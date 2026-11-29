@@ -1,0 +1,350 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --mc-dark: #181a1f;
+    --mc-parchment: #f4f1ea;
+    --mc-parchment-deep: #e7e1d4;
+    --mc-emerald: #3b8526;
+    --mc-emerald-light: #4ca333;
+    --mc-emerald-dark: #265a17;
+    --mc-gold: #ffd84d;
+    --mc-gold-dark: #c99a14;
+    --mc-ink: #1b1d22;
+    --mc-muted: #575043;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: var(--mc-ink);
+    background-color: #181a1f;
+    min-height: 100%;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-mc-display {
+    font-family: 'Chakra Petch', system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mc-mono {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Sharp MCPE 0px block world background */
+.mc-world-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background-image: url('/src/assets/images/mcpe_panorama_bg_1795949035553.jpg');
+  background-size: cover;
+  background-position: center 40%;
+  background-repeat: no-repeat;
+}
+
+.mc-world-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(16, 20, 26, 0.36) 0%,
+      rgba(16, 20, 26, 0.16) 42%,
+      rgba(16, 20, 26, 0.52) 100%
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.015) 0px,
+      rgba(255, 255, 255, 0.015) 1px,
+      transparent 1px,
+      transparent 32px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.015) 0px,
+      rgba(255, 255, 255, 0.015) 1px,
+      transparent 1px,
+      transparent 32px
+    );
+}
+
+/* Pixel grass & dirt strip below header */
+.mc-grass-strip {
+  height: 14px;
+  width: 100%;
+  background-color: #59a637;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.16) 50%, transparent 50%),
+    linear-gradient(180deg, #74cc4b 0%, #59a637 62%, #3f7d24 100%);
+  background-size: 14px 14px, 100% 100%;
+  border-top: 2px solid #8ae65f;
+}
+
+.mc-dirt-strip {
+  height: 14px;
+  width: 100%;
+  background-color: #6e492e;
+  background-image:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.18) 50%, rgba(255, 255, 255, 0.05) 50%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.18) 50%, transparent 50%);
+  background-size: 14px 14px, 14px 14px;
+  border-bottom: 3px solid #121418;
+}
+
+/* 4-sided sharp MCPE bevel panels */
+.mc-panel {
+  background-color: #f4f1ea;
+  border: 3px solid #121418;
+  box-shadow:
+    inset 4px 4px 0 #ffffff,
+    inset -4px -4px 0 #b8ae97,
+    0 7px 0 rgba(18, 20, 24, 0.55);
+  border-radius: 0;
+}
+
+.mc-panel-subtle {
+  background-color: #eae4d6;
+  border: 2px solid #7f7662;
+  box-shadow:
+    inset 3px 3px 0 #fbf9f3,
+    inset -3px -3px 0 #cac0ab;
+  border-radius: 0;
+}
+
+.mc-panel-dark {
+  background-color: #181a1f;
+  color: #f4f1ea;
+  border: 3px solid #090a0d;
+  box-shadow:
+    inset 3px 3px 0 #313643,
+    inset -3px -3px 0 #0b0c10,
+    0 7px 0 rgba(0, 0, 0, 0.55);
+  border-radius: 0;
+}
+
+/* Inventory slot stat box */
+.mc-slot {
+  background-color: #1e2129;
+  color: #f4f1ea;
+  border: 2px solid #0b0c10;
+  box-shadow:
+    inset 3px 3px 0 #0e1015,
+    inset -3px -3px 0 #3e4454;
+  border-radius: 0;
+}
+
+/* MCPE Segmented XP Bar */
+.mc-xp-track {
+  height: 10px;
+  background-color: #0e1014;
+  border: 2px solid #090a0d;
+  box-shadow: inset 1px 1px 0 #000000;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+  padding: 1px;
+}
+
+.mc-xp-seg {
+  height: 100%;
+  background-color: #262a34;
+}
+
+.mc-xp-seg-active {
+  background: linear-gradient(180deg, #86ef60 0%, #3b8526 100%);
+  box-shadow: inset 0 1px 0 #c6ffaf;
+}
+
+/* Pixel block header textures */
+.mc-tex-emerald {
+  background-color: #3b8526;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.07) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.1) 50%, transparent 50%);
+  background-size: 20px 20px;
+  border-bottom: 3px solid #225115;
+}
+
+.mc-tex-gold {
+  background-color: #b78512;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.09) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.1) 50%, transparent 50%);
+  background-size: 20px 20px;
+  border-bottom: 3px solid #755306;
+}
+
+/* Card hover lift */
+.mc-card-lift {
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mc-card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    inset 3px 3px 0 #ffffff,
+    inset -3px -3px 0 #bfb6a2,
+    0 10px 0 rgba(24, 26, 31, 0.55);
+}
+
+/* 3D Block Buttons with hover specular sheen */
+.mc-btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0;
+  border: 2px solid #181a1f;
+  font-family: 'Chakra Petch', system-ui, sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), filter 120ms ease;
+}
+
+.mc-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.32) 50%,
+    transparent 100%
+  );
+  transform: skewX(-18deg);
+  transition: left 360ms cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.mc-btn:hover:not(:disabled)::after {
+  left: 160%;
+}
+
+.mc-btn:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+.mc-btn:active:not(:disabled) {
+  transform: translateY(2px);
+}
+
+.mc-btn:disabled {
+  opacity: 0.52;
+  cursor: not-allowed;
+}
+
+.mc-btn-emerald {
+  background-color: #3b8526;
+  color: #ffffff;
+  box-shadow:
+    inset 2px 2px 0 #66bf4c,
+    inset -2px -3px 0 #235216;
+}
+
+.mc-btn-gold {
+  background-color: #ffd84d;
+  color: #181a1f;
+  box-shadow:
+    inset 2px 2px 0 #fff2a8,
+    inset -2px -3px 0 #b88a0f;
+}
+
+.mc-btn-stone {
+  background-color: #dcd6c8;
+  color: #181a1f;
+  box-shadow:
+    inset 2px 2px 0 #ffffff,
+    inset -2px -3px 0 #9f9682;
+}
+
+.mc-btn-dark {
+  background-color: #272b34;
+  color: #f4f1ea;
+  box-shadow:
+    inset 2px 2px 0 #424857,
+    inset -2px -3px 0 #12141a;
+}
+
+.mc-btn-danger {
+  background-color: #b42b2b;
+  color: #ffffff;
+  box-shadow:
+    inset 2px 2px 0 #e05c5c,
+    inset -2px -3px 0 #701717;
+}
+
+/* Floating Logo Animation */
+@keyframes mcFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.mc-logo-float {
+  animation: mcFloat 3.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mc-logo-float {
+    animation: none;
+  }
+  .mc-card-lift,
+  .mc-btn,
+  .mc-btn::after {
+    transition: none;
+  }
+}
+
+/* Official Google Sign-In button styling */
+.gsi-material-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  border: 2px solid #181a1f;
+  color: #1f1f1f;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  height: 44px;
+  padding: 0 16px;
+  cursor: pointer;
+  box-shadow:
+    inset 2px 2px 0 #ffffff,
+    inset -2px -2px 0 #d4d4d4;
+}
+
+.gsi-material-button:hover {
+  background-color: #f7f8f8;
+}
+
+.gsi-material-button-content-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.gsi-material-button-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}

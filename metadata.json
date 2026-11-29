@@ -1,0 +1,6 @@
+{
+  "name": "SAS Pintar - MauPintar Bimbingan Belajar Kelas 7",
+  "description": "Aplikasi persiapan Sumatif Akhir Semester (SAS) Kelas 7 SMP Kurikulum Merdeka dengan modul multi-bab, asisten pemandu belajar, simulasi ujian anti-cheat, dan sinkronisasi Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
