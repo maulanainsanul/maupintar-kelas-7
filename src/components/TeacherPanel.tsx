@@ -54,10 +54,11 @@ export function TeacherPanel({ subjects, onBackHome }: TeacherPanelProps) {
   const [loadingData, setLoadingData] = useState(false);
   const [recoveredNotice, setRecoveredNotice] = useState(false);
 
-  // Filters
+  // Filters & Card Seal Verification
   const [searchQuery, setSearchQuery] = useState('');
   const [subjectFilter, setSubjectFilter] = useState('all');
   const [dateFilter, setDateFilter] = useState('');
+  const [sealCheckInput, setSealCheckInput] = useState('');
   const [selectedViolationRecord, setSelectedViolationRecord] =
     useState<SubmissionRecord | null>(null);
 
@@ -208,7 +209,14 @@ export function TeacherPanel({ subjects, onBackHome }: TeacherPanelProps) {
     return submissions
       .filter((s) => {
         if (subjectFilter !== 'all' && s.subjectId !== subjectFilter) return false;
-        if (q && !s.studentName.toLowerCase().includes(q)) return false;
+        if (
+          q &&
+          !s.studentName.toLowerCase().includes(q) &&
+          !(s.sealCode || '').toLowerCase().includes(q) &&
+          !s.sessionId.toLowerCase().includes(q)
+        ) {
+          return false;
+        }
         if (dateFilter) {
           const itemDate = new Date(s.submittedAt).toISOString().slice(0, 10);
           if (itemDate !== dateFilter) return false;
@@ -217,6 +225,18 @@ export function TeacherPanel({ subjects, onBackHome }: TeacherPanelProps) {
       })
       .sort((a, b) => a.studentName.localeCompare(b.studentName, 'id', { sensitivity: 'base' }));
   }, [submissions, searchQuery, subjectFilter, dateFilter]);
+
+  const normalizedSealQuery = sealCheckInput.trim().toUpperCase();
+  const matchedSealRecord = useMemo(() => {
+    if (!normalizedSealQuery || normalizedSealQuery.length < 6) return null;
+    return (
+      submissions.find(
+        (s) =>
+          (s.sealCode || '').toUpperCase() === normalizedSealQuery ||
+          s.sessionId.toUpperCase() === normalizedSealQuery
+      ) ?? null
+    );
+  }, [submissions, normalizedSealQuery]);
 
   const subjectAverages = useMemo(() => {
     return subjects.map((subj) => {
@@ -278,6 +298,7 @@ export function TeacherPanel({ subjects, onBackHome }: TeacherPanelProps) {
   const handleExportCsv = () => {
     const headers = [
       'ID Sesi',
+      'Kode Segel Foto',
       'Nama Siswa',
       'Kelas',
       'Mata Pelajaran',
@@ -297,6 +318,7 @@ export function TeacherPanel({ subjects, onBackHome }: TeacherPanelProps) {
     };
     const rows = filteredSubmissions.map((r) => [
       r.sessionId,
+      r.sealCode || '-',
       r.studentName,
       r.grade,
       r.subjectName,
@@ -742,6 +764,60 @@ export function TeacherPanel({ subjects, onBackHome }: TeacherPanelProps) {
             </section>
           </div>
 
+          {/* Card Seal Anti-Edit Verification Tool */}
+          <section className="mc-panel p-4 sm:p-5 space-y-3">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
+              <div>
+                <h2 className="font-mc-display text-base sm:text-lg font-bold text-[#181a1f] flex items-center gap-2">
+                  <ShieldCheck className="w-5 h-5 text-[#3b8526]" />
+                  <span>Verifikasi Keaslian Foto Kartu (.PNG) Siswa</span>
+                </h2>
+                <p className="text-xs text-[#4a4337]">
+                  Ketik Kode Segel (contoh: MP7-XXXX-XXXX-XXXX) yang tertera pada stempel logo MauPintar di foto siswa untuk mengecek apakah nilai dan status kejujurannya asli atau hasil editan AI.
+                </p>
+              </div>
+              <div className="flex items-center gap-2 min-w-[260px]">
+                <input
+                  type="text"
+                  value={sealCheckInput}
+                  onChange={(e) => setSealCheckInput(e.target.value)}
+                  placeholder="Contoh: MP7-A1B2-C3D4-E5F6"
+                  className="w-full bg-white border-2 border-[#181a1f] px-3 py-2 text-xs sm:text-sm font-mc-mono uppercase"
+                />
+                {sealCheckInput && (
+                  <button
+                    type="button"
+                    onClick={() => setSealCheckInput('')}
+                    className="mc-btn mc-btn-stone px-2.5 py-2 text-xs"
+                  >
+                    Reset
+                  </button>
+                )}
+              </div>
+            </div>
+
+            {normalizedSealQuery.length >= 6 && (
+              matchedSealRecord ? (
+                <div className="bg-[#edf9ea] border-2 border-[#3b8526] p-3 text-xs sm:text-sm text-[#181a1f] flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <strong className="text-[#2b6b19]">TERVERIFIKASI ASLI:</strong>{' '}
+                    <span>
+                      {matchedSealRecord.studentName} · {matchedSealRecord.subjectName} · Nilai Asli{' '}
+                      <strong className="font-mc-mono">{matchedSealRecord.score}</strong> ({matchedSealRecord.correctCount}/{matchedSealRecord.totalQuestions}) · Percobaan ke-{matchedSealRecord.attemptNumber} · Pelanggaran: {matchedSealRecord.violationCount}
+                    </span>
+                  </div>
+                  <span className="font-mc-mono text-xs font-bold text-[#1b3b8c]">
+                    {matchedSealRecord.sealCode}
+                  </span>
+                </div>
+              ) : (
+                <div className="bg-[#fdecec] border-2 border-[#b42b2b] p-3 text-xs sm:text-sm text-[#8c1818] font-semibold">
+                  Kode Segel &ldquo;{normalizedSealQuery}&rdquo; tidak ditemukan pada data ujian server. Periksa kembali kode atau waspadai kemungkinan foto telah dimodifikasi.
+                </div>
+              )
+            )}
+          </section>
+
           {/* Filter & Table */}
           <section className="mc-panel p-5 space-y-4">
             <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
@@ -752,7 +828,7 @@ export function TeacherPanel({ subjects, onBackHome }: TeacherPanelProps) {
                     type="text"
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
-                    placeholder="Cari nama siswa..."
+                    placeholder="Cari nama siswa atau kode segel MP7-..."
                     className="w-full bg-white border-2 border-[#181a1f] pl-9 pr-3 py-2 text-xs sm:text-sm"
                   />
                 </div>
@@ -859,10 +935,17 @@ export function TeacherPanel({ subjects, onBackHome }: TeacherPanelProps) {
                           )}
                         </td>
                         <td className="p-3 font-mc-mono text-xs text-[#575043] whitespace-nowrap">
-                          {new Date(rec.submittedAt).toLocaleString('id-ID', {
-                            dateStyle: 'short',
-                            timeStyle: 'short',
-                          })}
+                          <div>
+                            {new Date(rec.submittedAt).toLocaleString('id-ID', {
+                              dateStyle: 'short',
+                              timeStyle: 'short',
+                            })}
+                          </div>
+                          {rec.sealCode && (
+                            <div className="text-[11px] font-bold text-[#1b3b8c] mt-0.5">
+                              {rec.sealCode}
+                            </div>
+                          )}
                         </td>
                       </tr>
                     ))

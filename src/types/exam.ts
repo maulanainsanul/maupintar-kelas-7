@@ -124,6 +124,7 @@ export interface SubmissionRecord {
   violations: ViolationEntry[];
   honestySummary: string;
   submittedAt: string;
+  sealCode?: string;
   driveSyncStatus?: 'synced' | 'pending' | 'local_only' | 'error';
   driveSyncMessage?: string;
 }

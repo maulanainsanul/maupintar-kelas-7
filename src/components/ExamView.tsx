@@ -19,6 +19,7 @@ import type {
   ViolationEntry,
 } from '../types/exam';
 import { playBlockSound, speakQuestionText, stopSpeech } from '../utils/sound';
+import { preloadMauPintarLogo } from '../utils/pngCard';
 
 interface ShuffledOption {
   text: string;
@@ -122,6 +123,10 @@ export function ExamView({
     h: typeof window !== 'undefined' ? window.innerHeight : 800,
   });
   const lastViolationTimeRef = useRef<Record<string, number>>({});
+
+  useEffect(() => {
+    preloadMauPintarLogo().catch(() => {});
+  }, []);
 
   useEffect(() => {
     onQuestionProgress(currentIndex, preparedQuestions.length);

@@ -17,6 +17,7 @@ import { HonestyModal } from './components/HonestyModal';
 import { ExamView } from './components/ExamView';
 import { ResultView } from './components/ResultView';
 import { TeacherPanel } from './components/TeacherPanel';
+import { computeCardSealDigest } from './utils/securitySeal';
 
 const LS_NAME_KEY = 'sas_mp7_student_name';
 const LS_HISTORY_KEY = 'sas_mp7_local_history';
@@ -150,6 +151,20 @@ export default function App() {
         ? 'Jujur (0 pelanggaran)'
         : `${violationCount} catatan pengawasan`;
 
+    const submittedAt = new Date().toISOString();
+    const attemptNumber = priorLocalCount + 1;
+    const sealDigest = computeCardSealDigest({
+      sessionId,
+      studentName: cleanName,
+      subjectId: subj.id,
+      score: payload.score,
+      correctCount: payload.correctCount,
+      totalQuestions: payload.totalQuestions,
+      attemptNumber,
+      violationCount,
+      submittedAt,
+    });
+
     const draftRecord: LocalExamSessionResult = {
       sessionId,
       studentName: cleanName,
@@ -161,12 +176,13 @@ export default function App() {
       correctCount: payload.correctCount,
       totalQuestions: payload.totalQuestions,
       durationSeconds: payload.durationSeconds,
-      attemptNumber: priorLocalCount + 1,
+      attemptNumber,
       readinessStatus: computeReadinessStatus(payload.score, violationCount),
       violationCount,
       violations: payload.violations,
       honestySummary,
-      submittedAt: new Date().toISOString(),
+      submittedAt,
+      sealCode: sealDigest.sealCode,
       driveSyncStatus: 'pending',
       driveSyncMessage: 'Mengirim ke server...',
       details: payload.details,
@@ -198,7 +214,11 @@ export default function App() {
           ...data.submission,
           details: payload.details,
         };
-        setActiveResult({ record: merged, autoDownload: false });
+        setActiveResult((prev) =>
+          prev && prev.record.sessionId === merged.sessionId
+            ? { record: merged, autoDownload: prev.autoDownload }
+            : prev
+        );
         saveHistoryRecord(merged);
       }
     } catch {
@@ -207,7 +227,11 @@ export default function App() {
         driveSyncStatus: 'local_only',
         driveSyncMessage: 'Tersimpan di perangkat (server sedang offline).',
       };
-      setActiveResult({ record: offlineRecord, autoDownload: false });
+      setActiveResult((prev) =>
+        prev && prev.record.sessionId === offlineRecord.sessionId
+          ? { record: offlineRecord, autoDownload: prev.autoDownload }
+          : prev
+      );
       saveHistoryRecord(offlineRecord);
     }
   };

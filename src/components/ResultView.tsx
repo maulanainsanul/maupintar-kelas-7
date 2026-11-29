@@ -5,12 +5,19 @@ import {
   CheckCircle2,
   Download,
   Eye,
+  Share2,
   ShieldCheck,
   X,
   XCircle,
 } from 'lucide-react';
 import type { LocalExamSessionResult } from '../types/exam';
-import { generateBackupScoreCardPng, triggerPngDownload } from '../utils/pngCard';
+import {
+  canShareScoreCardFile,
+  generateBackupScoreCardPng,
+  shareScoreCardToPhone,
+  triggerPngDownload,
+  type GeneratedScoreCard,
+} from '../utils/pngCard';
 import { playBlockSound } from '../utils/sound';
 
 interface ResultViewProps {
@@ -27,30 +34,37 @@ export function ResultView({
   onFinishAndSwitchSubject,
 }: ResultViewProps) {
   const [filterMode, setFilterMode] = useState<'all' | 'wrong'>('all');
-  const [pngDataUrl, setPngDataUrl] = useState<string>('');
+  const [scoreCard, setScoreCard] = useState<GeneratedScoreCard | null>(null);
   const [previewOpen, setPreviewOpen] = useState(false);
   const [downloadStatus, setDownloadStatus] = useState<string>('');
   const downloadedSessionRef = useRef<string>('');
+  const latestResultRef = useRef(result);
+  latestResultRef.current = result;
 
   useEffect(() => {
     let active = true;
-    generateBackupScoreCardPng(result).then((dataUrl) => {
-      if (!active || !dataUrl) return;
-      setPngDataUrl(dataUrl);
-      if (autoDownloadOnMount && downloadedSessionRef.current !== result.sessionId) {
-        downloadedSessionRef.current = result.sessionId;
-        try {
-          triggerPngDownload(dataUrl, result);
-          setDownloadStatus('Kartu bukti nilai (.PNG) otomatis diunduh sebagai cadangan.');
-        } catch {
-          setDownloadStatus('Kartu bukti siap diunduh secara manual.');
+    const snap = latestResultRef.current;
+    generateBackupScoreCardPng(snap).then((card) => {
+      if (!active || !card.dataUrl) return;
+      setScoreCard(card);
+      if (autoDownloadOnMount && downloadedSessionRef.current !== snap.sessionId) {
+        downloadedSessionRef.current = snap.sessionId;
+        const ok = triggerPngDownload(card);
+        if (ok) {
+          setDownloadStatus(
+            `Kartu bukti (.PNG) berstempel MauPintar otomatis diunduh (${card.filename}). Jika di HP tidak langsung masuk Unduhan/Galeri, ketuk tombol Simpan/Unduh di bawah.`
+          );
+        } else {
+          setDownloadStatus('Kartu bukti berstempel siap diunduh secara manual.');
         }
       }
     });
     return () => {
       active = false;
     };
-  }, [result, autoDownloadOnMount]);
+  }, [result.sessionId, result.score, result.attemptNumber, result.sealCode, autoDownloadOnMount]);
+
+  const canShareOnPhone = canShareScoreCardFile(scoreCard);
 
   const wrongCount = result.totalQuestions - result.correctCount;
   const filteredDetails =
@@ -168,19 +182,24 @@ export function ResultView({
         <div className="bg-white border-2 border-[#181a1f] p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div className="space-y-1">
             <p className="text-sm font-bold text-[#181a1f]">
-              Kartu Bukti Nilai &amp; Kejujuran (.PNG) — UJIAN MAU PINTAR
+              Kartu Bukti Nilai &amp; Kejujuran (.PNG) — Stempel Resmi MauPintar
             </p>
             <p className="text-xs text-[#575043]">
               {downloadStatus ||
-                'Simpan gambar kartu bukti nilai sebagai cadangan resmi apabila data server terganggu.'}
+                'Simpan gambar kartu bukti berstempel MauPintar sebagai cadangan resmi apabila data server terganggu.'}
               {result.driveSyncMessage ? ` · Server: ${result.driveSyncMessage}` : ''}
             </p>
+            {scoreCard?.sealCode && (
+              <p className="text-[11px] font-mc-mono font-bold text-[#1b3b8c]">
+                Segel Anti-Edit AI: {scoreCard.sealCode} (tertanam pada stempel &amp; watermark foto)
+              </p>
+            )}
           </div>
 
           <div className="flex flex-wrap items-center gap-2.5 shrink-0">
             <button
               type="button"
-              disabled={!pngDataUrl}
+              disabled={!scoreCard?.dataUrl}
               onClick={() => {
                 playBlockSound('click', soundMuted);
                 setPreviewOpen(true);
@@ -193,16 +212,37 @@ export function ResultView({
 
             <button
               type="button"
-              disabled={!pngDataUrl}
+              disabled={!scoreCard?.dataUrl}
               onClick={() => {
+                if (!scoreCard) return;
                 playBlockSound('select', soundMuted);
-                triggerPngDownload(pngDataUrl, result);
+                const ok = triggerPngDownload(scoreCard);
+                if (ok) {
+                  setDownloadStatus(`Foto kartu (.PNG) diunduh ulang: ${scoreCard.filename}`);
+                }
               }}
               className="mc-btn mc-btn-gold px-3.5 py-2 text-xs sm:text-sm"
             >
               <Download className="w-4 h-4" />
               <span>Unduh Foto (.PNG)</span>
             </button>
+
+            {canShareOnPhone && scoreCard && (
+              <button
+                type="button"
+                onClick={async () => {
+                  playBlockSound('select', soundMuted);
+                  const outcome = await shareScoreCardToPhone(scoreCard, result);
+                  if (outcome === 'shared') {
+                    setDownloadStatus('Kartu bukti berhasil dibagikan / disimpan melalui menu HP.');
+                  }
+                }}
+                className="mc-btn mc-btn-stone px-3.5 py-2 text-xs sm:text-sm"
+              >
+                <Share2 className="w-4 h-4" />
+                <span>Simpan / Kirim (HP)</span>
+              </button>
+            )}
 
             <button
               type="button"
@@ -321,7 +361,7 @@ export function ResultView({
       </section>
 
       {/* PNG Preview Modal */}
-      {previewOpen && pngDataUrl && (
+      {previewOpen && scoreCard?.dataUrl && (
         <div
           role="dialog"
           aria-modal="true"
@@ -330,7 +370,7 @@ export function ResultView({
           <div className="mc-panel max-w-4xl w-full p-4 sm:p-5 space-y-4">
             <div className="flex items-center justify-between gap-2">
               <h3 className="font-mc-display text-lg font-bold text-[#181a1f]">
-                Pratinjau Kartu Bukti Nilai (.PNG)
+                Pratinjau Kartu Bukti Nilai Berstempel (.PNG)
               </h3>
               <button
                 type="button"
@@ -342,11 +382,11 @@ export function ResultView({
               </button>
             </div>
             <img
-              src={pngDataUrl}
+              src={scoreCard.dataUrl}
               alt="Kartu Bukti Nilai UJIAN MAU PINTAR"
               className="w-full h-auto border-2 border-[#181a1f]"
             />
-            <div className="flex justify-end gap-3">
+            <div className="flex flex-wrap justify-end gap-3">
               <button
                 type="button"
                 onClick={() => setPreviewOpen(false)}
@@ -354,9 +394,19 @@ export function ResultView({
               >
                 Tutup
               </button>
+              {canShareOnPhone && (
+                <button
+                  type="button"
+                  onClick={() => shareScoreCardToPhone(scoreCard, result)}
+                  className="mc-btn mc-btn-gold px-4 py-2 text-sm"
+                >
+                  <Share2 className="w-4 h-4" />
+                  <span>Simpan / Kirim (HP)</span>
+                </button>
+              )}
               <button
                 type="button"
-                onClick={() => triggerPngDownload(pngDataUrl, result)}
+                onClick={() => triggerPngDownload(scoreCard)}
                 className="mc-btn mc-btn-emerald px-4 py-2 text-sm"
               >
                 <Download className="w-4 h-4" />

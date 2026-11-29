@@ -5,6 +5,7 @@ import express from 'express';
 import type { NextFunction, Request, Response } from 'express';
 import { GoogleGenAI } from '@google/genai';
 import type { DriveEnvStatus, SubmissionRecord, ViolationEntry } from '../src/types/exam.ts';
+import { computeCardSealDigest } from '../src/utils/securitySeal.ts';
 import {
   fetchSubmissionsFromDriveFallback,
   forwardToAppsScript,
@@ -348,6 +349,23 @@ app.post('/api/submit-exam', async (req, res) => {
         ? 'Nilai Cukup, Jaga Kejujuran Besok'
         : 'Harus Belajar Lagi';
 
+  const submittedAt =
+    typeof body.submittedAt === 'string' && body.submittedAt
+      ? body.submittedAt
+      : new Date().toISOString();
+
+  const sealDigest = computeCardSealDigest({
+    sessionId,
+    studentName: cleanName,
+    subjectId: body.subjectId,
+    score,
+    correctCount,
+    totalQuestions,
+    attemptNumber,
+    violationCount,
+    submittedAt,
+  });
+
   const record: SubmissionRecord = {
     sessionId,
     studentName: cleanName,
@@ -369,10 +387,8 @@ app.post('/api/submit-exam', async (req, res) => {
         : violationCount === 0
           ? 'Jujur (0 pelanggaran)'
           : `${violationCount} catatan pengawasan`,
-    submittedAt:
-      typeof body.submittedAt === 'string' && body.submittedAt
-        ? body.submittedAt
-        : new Date().toISOString(),
+    submittedAt,
+    sealCode: sealDigest.sealCode,
     driveSyncStatus: 'local_only',
     driveSyncMessage: 'Tersimpan di server lokal.',
   };
@@ -433,9 +449,24 @@ app.get('/api/submissions', requireTeacherAuth, async (_req, res) => {
     }
   }
 
-  const sorted = Array.from(merged.values()).sort((a, b) =>
-    a.studentName.localeCompare(b.studentName, 'id', { sensitivity: 'base' })
-  );
+  const sorted = Array.from(merged.values())
+    .map((item) => ({
+      ...item,
+      sealCode:
+        item.sealCode ||
+        computeCardSealDigest({
+          sessionId: item.sessionId,
+          studentName: item.studentName,
+          subjectId: item.subjectId,
+          score: item.score,
+          correctCount: item.correctCount,
+          totalQuestions: item.totalQuestions,
+          attemptNumber: item.attemptNumber,
+          violationCount: item.violationCount,
+          submittedAt: item.submittedAt,
+        }).sealCode,
+    }))
+    .sort((a, b) => a.studentName.localeCompare(b.studentName, 'id', { sensitivity: 'base' }));
 
   res.json({
     ok: true,
