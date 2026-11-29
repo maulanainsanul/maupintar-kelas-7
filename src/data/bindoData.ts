@@ -12,48 +12,48 @@ export const bindoSubject: SubjectData = {
   accentColor: '#c99e18',
   pixelBlockTheme: 'gold',
   description:
-    'Modul pendamping lengkap SAS Ganjil Kelas 7 Kabupaten Sidoarjo (Kemendikbudristek): Bab I Jelajah Nusantara (Teks Deskripsi), Bab II Berkelana di Dunia Imajinasi (Puisi Rakyat & Cerita Fantasi), dan Bab III Hal yang Baik bagi Tubuh (Teks Prosedur).',
+    'Modul pendamping lengkap SAS Ganjil Kelas 7 Kabupaten Sidoarjo sesuai Buku Siswa Bahasa Indonesia Kemendikbudristek (Bab I–III): Bab I Jelajah Nusantara (Teks Deskripsi), Bab II Berkelana di Dunia Imajinasi (Puisi Rakyat & Cerita Fantasi), dan Bab III Hal yang Baik bagi Tubuh (Teks Prosedur).',
   chapters: [
     {
       id: 'bab-1',
       number: 1,
       title: 'Jelajah Nusantara (Teks Deskripsi)',
-      subtitle: 'Objek Khusus, Struktur 3 Bagian, Kalimat Perincian, Pancaindra, Majas, Imbuhan meN-, & EYD V',
+      subtitle: 'Objek Khusus, Struktur Teks, Kata Konkret & Perincian, Pancaindra, Majas, Kaidah meN- (KPST), & EYD V',
       summary:
-        'Bab I Kurikulum Merdeka mengajak siswa memahami teks deskripsi untuk menggambarkan objek khusus (seperti Pulau Lusi Sidoarjo, Pantan Terong, atau Candi Borobudur) secara konkret sehingga pembaca seolah melihat, mendengar, dan merasakannya langsung.',
+        'Bab I Kurikulum Merdeka mengajak peserta didik memahami teks deskripsi untuk melukiskan objek khusus secara nyata dan terperinci (seperti Pantan Terong di Takengon, Aceh, maupun Pulau Lusi di Sidoarjo) sehingga pembaca seolah-olah melihat, mendengar, dan merasakannya langsung.',
       numberedPoints: [
         {
-          heading: '1. Ciri Tujuan, Objek Khusus, & Struktur Teks Deskripsi',
+          heading: '1. Ciri Tujuan, Objek Khusus, dan Struktur Teks Deskripsi',
           detail:
-            'Objek teks deskripsi bersifat khusus/spesifik dan personal (bukan teori umum). Strukturnya terdiri atas 3 bagian: (a) Identifikasi / Gambaran Umum (memperkenalkan nama objek, lokasi, serta sejarah/gambaran awal); (b) Deskripsi Bagian (memerinci bagian-bagian objek berdasarkan ruang, anggota, atau proses); (c) Simpulan / Kesan Penutup (kesan umum penulis terhadap objek).'
+            'Teks deskripsi bertujuan menggambarkan suatu objek (tempat wisata, benda, makanan, atau orang) secara jelas dan terperinci. Ciri utama objek teks deskripsi ialah bersifat khusus/spesifik dan personal (misalnya Pulau Lusi Sidoarjo, Bukit Pantan Terong, atau Candi Borobudur), bukan bahasan teori umum. Strukturnya terdiri atas: (a) Judul; (b) Identifikasi / Gambaran Umum (memperkenalkan nama objek, lokasi, dan gambaran awal); (c) Deskripsi Bagian (memerinci bagian-bagian objek berdasarkan ruang, ciri fisik, atau suasana); serta (d) Simpulan / Kesan (bersifat opsional, berisi kesan umum dan pendapat penulis terhadap objek).'
         },
         {
-          heading: '2. Kalimat Perincian & Citraan 5 Pancaindra',
+          heading: '2. Kata Konkret, Kalimat Perincian, dan Cerapan Pancaindra',
           detail:
-            'Kata umum diperjelas dengan kalimat perincian berisi kata konkret (contoh: "Pantai indah" diperinci menjadi "Langit jingga keemasan memantul di permukaan laut tenang disertai desiran ombak kecil menyapu pasir putih"). Cerapan pancaindra mencakup penglihatan (warna/bentuk), pendengaran (desiran ombak), penciuman ("aroma khas petis udang"), pengecapan ("sedapnya kuah lontong kupang"), dan perabaan.'
+            'Kata konkret adalah kata yang acuannya dapat diserap oleh pancaindra (misalnya kabut, pasir putih, ombak, aroma petis). Kata umum diperjelas dengan kalimat perincian yang memuat detail konkret, misalnya kalimat umum "Pantai itu indah" diperinci menjadi "Langit jingga keemasan memantul di permukaan laut tenang disertai desiran ombak kecil menyapu pasir putih". Cerapan pancaindra meliputi penglihatan (warna/bentuk), pendengaran (desiran ombak), penciuman ("aroma khas petis udang"), pengecapan ("sedapnya kuah lontong kupang"), dan perabaan.'
         },
         {
-          heading: '3. Majas Personifikasi, Asosiasi, & Kata Sapaan',
+          heading: '3. Majas Personifikasi, Kata Sapaan, dan Kaidah Peluluhan meN- (K, P, S, T)',
           detail:
-            'Majas personifikasi mengumpamakan benda mati atau tumbuhan seolah-olah hidup seperti manusia ("Angin pesisir Sidoarjo membelai lembut rambutku, pohon bakau menari-nari riang"). Teks deskripsi wisata/vlog juga akrab memakai kata sapaan kepada pembaca ("Hai, teman-teman!") serta kata berimbuhan meN- (kaidah peluluhan huruf K-T-S-P jika diikuti vokal, misal meN- + pesona -> memesona).'
+            'Majas personifikasi mengumpamakan benda mati atau tumbuhan seolah-olah hidup dan berperilaku seperti manusia (contoh: "Angin pesisir Sidoarjo membelai lembut rambutku, sementara pohon bakau menari-nari riang"). Teks deskripsi wisata atau vlog juga sering memakai kata sapaan kepada pembaca ("Hai, teman-teman!"). Dalam tata bahasa baku, awalan meN- meluluhkan huruf awal K, P, S, T apabila huruf kedua kata dasar adalah vokal dan terdiri atas dua suku kata atau lebih (contoh: meN- + pesona -> memesona; meN- + pengaruh -> memengaruhi; meN- + tulis -> menulis). Huruf K, P, S, T TIDAK luluh jika diikuti huruf konsonan/gugus konsonan (contoh: memproses, mengkritik, mentraktir), sedangkan kata dasar bersuku satu memakai awalan menge- (mengecat, mengetik).'
         },
         {
-          heading: '4. Kaidah EYD V: Kata Depan "di/ke/dari" & Huruf Kapital Geografi',
+          heading: '4. Kaidah EYD V: Kata Depan "di/ke/dari", Huruf Kapital Geografi, & Tanda Koma',
           detail:
-            'Kata depan "di", "ke", dan "dari" yang menyatakan tempat/arah ditulis TERPISAH dari kata yang mengikutinya (contoh: "ke Pulau Lusi di Kabupaten Sidoarjo"). Berbeda dengan awalan imbuhan "di-" pembentuk kata kerja pasif yang ditulis SERANGKAI (dipotong, dibaca). Nama geografi yang diikuti nama diri ditulis huruf kapital pada awal setiap kata (Pulau Lusi, Sungai Porong, Kabupaten Sidoarjo).'
+            'Sesuai EYD Edisi V, kata depan "di", "ke", dan "dari" yang menyatakan tempat atau arah ditulis TERPISAH dari kata yang mengikutinya (contoh: "berkunjung ke Pulau Lusi di Kabupaten Sidoarjo"). Sebaliknya, awalan imbuhan "di-" pembentuk kata kerja pasif ditulis SERANGKAI (dibaca, dipotong, dilihat). Huruf kapital dipakai pada huruf pertama nama diri geografi beserta jenisnya (Pulau Lusi, Sungai Porong, Kabupaten Sidoarjo, Bukit Pantan Terong). Tanda koma dipakai di antara unsur perincian serta sebelum kata penghubung pertentangan seperti "tetapi", "melainkan", dan "sedangkan".'
         }
       ],
       visualTables: [
         {
-          title: 'Tabel Panduan EYD V & Struktur Teks Deskripsi',
-          caption: 'Membedakan penulisan kata depan tempat vs imbuhan pasif serta bagian struktur teks deskripsi.',
+          title: 'Tabel Panduan EYD V, Peluluhan K-P-S-T, & Struktur Teks Deskripsi',
+          caption: 'Membedakan penulisan kata depan tempat vs imbuhan pasif, kaidah luluh meN-, dan huruf kapital nama geografi.',
           illustrationType: 'deskripsi',
-          headers: ['Kategori', 'Aturan Baku (EYD V / Modul)', 'Contoh Benar', 'Contoh Salah'],
+          headers: ['Kategori Kaidah', 'Aturan Baku (EYD V & Buku Paket)', 'Penulisan Benar', 'Penulisan Salah'],
           rows: [
-            ['Kata Depan Tempat (di, ke)', 'Ditulis TERPISAH dari kata tempat', 'di Kabupaten Sidoarjo, ke Pulau Lusi', 'diKabupaten Sidoarjo, kepulau Lusi'],
-            ['Imbuhan Pasif (di-)', 'Ditulis DIGABUNG dengan kata kerja', 'dibaca, dipotong, direbus', 'di baca, di potong'],
-            ['Huruf Kapital Geografi', 'Huruf awal nama geografi + nama diri kapital', 'Pulau Lusi, Kecamatan Jabon', 'pulau lusi, kecamatan jabon'],
-            ['Bagian Identifikasi', 'Memperkenalkan nama, lokasi & gambaran umum', 'Pulau Lusi terletak di muara Sungai Porong...', 'Langsung mengulas rasa makanan tanpa nama objek']
+            ['Kata Depan Tempat (di, ke, dari)', 'Ditulis TERPISAH dari kata yang mengikutinya', 'di Kabupaten Sidoarjo, ke Pulau Lusi', 'diKabupaten Sidoarjo, kepulau Lusi'],
+            ['Imbuhan Pasif (di-)', 'Ditulis SERANGKAI dengan kata kerja dasar', 'dibaca, dipotong, direbus, dilihat', 'di baca, di potong, di lihat'],
+            ['Peluluhan Awalan meN- (K, P, S, T)', 'Luluh jika diikuti vokal (2+ suku); utuh jika gugus konsonan', 'memesona, memengaruhi, memproses', 'mempesona, mempengaruhi, memroses'],
+            ['Huruf Kapital Geografi', 'Kapital pada awal jenis + nama diri geografis', 'Pulau Lusi, Kecamatan Jabon, Sungai Porong', 'pulau lusi, kecamatan jabon']
           ]
         }
       ],
@@ -63,112 +63,112 @@ export const bindoSubject: SubjectData = {
           exampleText:
             '"Pulau Lusi terletak di muara Sungai Porong, Kecamatan Jabon, Kabupaten Sidoarjo. Pulau wisata bahari yang terbentuk dari endapan lumpur ini menjadi destinasi ekowisata mangrove yang menawan."',
           sasApplication:
-            'Paragraf ini memperkenalkan nama & letak objek sehingga termasuk bagian Identifikasi.'
+            'Paragraf ini memperkenalkan nama, lokasi, dan gambaran umum objek sehingga termasuk bagian Identifikasi.'
         },
         {
-          caseTitle: 'Penerapan Citraan Pancaindra Kuliner Daerah',
+          caseTitle: 'Penerapan Cerapan Pancaindra Kuliner Daerah',
           exampleText:
             '"Aroma khas petis udang yang gurih berpadu dengan sedapnya kuah lontong kupang langsung menggugah selera makan."',
           sasApplication:
-            '"Aroma khas" = indra penciuman; "gurih/sedapnya kuah" = indra pengecapan.'
+            '"Aroma khas" menyerap indra penciuman; "gurih dan sedapnya kuah" menyerap indra pengecapan.'
         }
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 1',
       goldenRuleText:
-        'Objek = Khusus/Spesifik · Struktur = Identifikasi -> Deskripsi Bagian -> Simpulan · Personifikasi = Benda mati bertindak seperti manusia · Kata depan "di/ke" tempat = Selalu dipisah!'
+        'Objek = Khusus/Spesifik · Struktur = Identifikasi -> Deskripsi Bagian -> Simpulan (opsional) · Personifikasi = Benda mati bertindak seperti manusia · Kata depan "di/ke" = Dipisah · Imbuhan "di-" = Digabung · meN+pesona = memesona.'
     },
     {
       id: 'bab-2',
       number: 2,
       title: 'Berkelana di Dunia Imajinasi (Puisi Rakyat & Cerita Fantasi)',
-      subtitle: 'Pantun, Syair, Gurindam, Karmina, Mantra serta Klasifikasi, Struktur, & Kebahasaan Fantasi',
+      subtitle: 'Pantun, Syair, Gurindam, Karmina, Mantra serta Klasifikasi, Struktur Alur, & Kebahasaan Cerita Fantasi',
       summary:
-        'Bab II memadukan kekayaan sastra lama Nusantara (Puisi Rakyat: Pantun, Syair, Gurindam) dengan prosa imajinatif modern (Cerita Fantasi lintas waktu/sezaman dan total/irisan).',
+        'Bab II memadukan pengenalan sastra lama Nusantara berupa puisi rakyat (pantun, syair, gurindam, dan mantra) dengan teks naratif fiksi imajinatif berupa cerita fantasi (lintas waktu/sezaman dan total/irisan).',
       numberedPoints: [
         {
-          heading: '1. Ciri Lengkap Puisi Rakyat (Pantun, Syair, Gurindam)',
+          heading: '1. Ciri Lengkap Puisi Rakyat (Pantun, Syair, Gurindam, Karmina, & Mantra)',
           detail:
-            'Pantun: 1 bait = 4 larik, 8–12 suku kata, rima silang a-b-a-b, larik 1–2 sampiran, larik 3–4 isi/pesan moral. Syair: 1 bait = 4 larik, 8–14 suku kata, rima kembar a-a-a-a, keempat larik seluruhnya merupakan isi/cerita (sering memakai konjungsi tujuan seperti "agar", "supaya"). Gurindam: 1 bait = 2 larik, rima a-a, larik 1 berisi syarat/sebab dan larik 2 berisi jawaban/akibat.'
+            'Puisi rakyat adalah puisi lama yang terikat aturan bait, larik, suku kata, dan rima. (a) Pantun: 1 bait terdiri atas 4 larik (baris), 8–12 suku kata per larik, rima silang a-b-a-b, larik 1–2 disebut sampiran (pengantar rima) dan larik 3–4 merupakan isi/pesan moral. (b) Syair: 1 bait terdiri atas 4 larik, 8–14 suku kata per larik, rima kembar a-a-a-a, keempat larik seluruhnya merupakan isi cerita/nasihat (tidak ada sampiran, kerap memakai konjungsi tujuan "agar" atau "supaya"). (c) Gurindam: 1 bait terdiri atas 2 larik, umumnya 10–14 suku kata per larik, rima a-a, larik 1 berisi soal/syarat/sebab dan larik 2 berisi jawaban/akibat/perjanjian (contoh terkenal: Gurindam Dua Belas karya Raja Ali Haji). Selain itu terdapat Karmina (pantun kilat 2 larik a-a: baris 1 sampiran, baris 2 isi) serta Mantra (puisi tua dalam tradisi lisan yang dianggap memiliki daya magis/ritual).'
         },
         {
-          heading: '2. Pengelompokan Cerita Fantasi (Latar & Kesesuaian Dunia Nyata)',
+          heading: '2. Pengelompokan Cerita Fantasi (Latar Waktu & Kesesuaian Dunia Nyata)',
           detail:
-            'Berdasarkan latar waktu: (a) Fantasi Lintas Waktu memakai dua zaman berbeda atau lebih (contoh: pelajar SMP masa kini terlempar melalui cermin ajaib ke masa Kerajaan Majapahit); (b) Fantasi Sezaman hanya memakai satu latar zaman. Berdasarkan kesesuaian dengan kehidupan nyata: (a) Fantasi Total seluruh nama tokoh, benda, dan latar tempatnya rekaan murni pengarang (misal Narnia/Hogwarts); (b) Fantasi Irisan masih memadukan nama kota/peristiwa dunia nyata.'
+            'Cerita fantasi merupakan teks narasi fiksi yang menghadirkan peristiwa ajaib, aneh, dan imajinatif yang tidak dapat ditemui di dunia nyata. Berdasarkan latar waktu ceritanya, cerita fantasi dibagi menjadi: (a) Fantasi Lintas Waktu, yaitu menggunakan dua latar zaman berbeda atau lebih (contoh: pelajar SMP masa kini terlempar melalui cermin ajaib ke zaman Kerajaan Majapahit); dan (b) Fantasi Sezaman, yaitu hanya menggunakan satu latar waktu saja. Berdasarkan kesesuaian dengan kehidupan nyata: (a) Fantasi Total, yaitu seluruh nama tokoh, benda ajaib, dan latar tempatnya merupakan rekaan murni pengarang (misal Negeri Narnia atau Hogwarts); dan (b) Fantasi Irisan, yaitu cerita berunsur keajaiban yang masih memadukan nama kota atau peristiwa dunia nyata.'
         },
         {
-          heading: '3. Struktur Alur & Unsur Kebahasaan Cerita Fantasi',
+          heading: '3. Struktur Alur dan Ciri Kebahasaan Cerita Fantasi',
           detail:
-            'Struktur alur: (1) Orientasi (pengenalan tokoh, watak, dan latar ajaib); (2) Komplikasi (munculnya masalah, konflik antartokoh, hingga puncak ketegangan/klimaks); (3) Resolusi (penyelesaian konflik). Ciri kebahasaan khasnya meliputi kata ganti, kata cerapan pancaindra, konjungsi urutan waktu, serta ungkapan keterkejutan ("Tiba-tiba...", "Seketika...") yang menggerakkan keajaiban cerita.'
+            'Struktur alur cerita fantasi tersusun atas: (1) Orientasi (bagian pembuka berisi pengenalan tokoh, watak, latar tempat/waktu/suasana, dan awal menuju konflik); (2) Komplikasi (munculnya permasalahan, hubungan sebab-akibat antarkonflik, hingga memuncaknya ketegangan atau klimaks); dan (3) Resolusi (penyelesaian masalah atau akhir konflik, baik berakhir bahagia maupun sedih). Ciri kebahasaan khasnya mencakup penggunaan kata ganti orang, kata bermakna cerapan pancaindra untuk melukiskan latar ajaib, konjungsi penanda urutan waktu ("kemudian", "setelah itu"), kalimat langsung berdialog, serta ungkapan keterkejutan ("Tiba-tiba...", "Seketika...", "Tanpa diduga...") untuk menggerakkan keajaiban alur.'
         }
       ],
       visualTables: [
         {
           title: 'Tabel Perbandingan 3 Jenis Puisi Rakyat Utama',
-          caption: 'Perbedaan jumlah larik, pola rima akhir, dan susunan isi pada Pantun, Syair, serta Gurindam.',
+          caption: 'Perbedaan jumlah baris, jumlah suku kata, pola rima akhir, dan fungsi larik pada Pantun, Syair, dan Gurindam.',
           illustrationType: 'puisi',
-          headers: ['Jenis Puisi Rakyat', 'Jumlah Baris/Bait', 'Pola Rima', 'Susunan & Fungsi Baris', 'Ciri Khas Tambahan'],
+          headers: ['Jenis Puisi Rakyat', 'Jumlah Larik/Bait', 'Suku Kata/Larik', 'Pola Rima', 'Susunan & Fungsi Larik'],
           rows: [
-            ['Pantun', '4 larik', 'a-b-a-b', 'Baris 1–2 sampiran, Baris 3–4 isi/nasihat', 'Tiap baris 8–12 suku kata'],
-            ['Syair', '4 larik', 'a-a-a-a', 'Seluruh 4 baris merupakan isi cerita', 'Memakai kata hubung tujuan (mis. "agar")'],
-            ['Gurindam', '2 larik', 'a-a', 'Baris 1 syarat/sebab, Baris 2 akibat/jawaban', 'Berisi nasihat filosofis atau moral']
+            ['Pantun', '4 larik', '8–12 suku kata', 'a-b-a-b', 'Larik 1–2 sampiran; larik 3–4 isi/amanat'],
+            ['Syair', '4 larik', '8–14 suku kata', 'a-a-a-a', 'Keempat larik seluruhnya merupakan isi cerita/nasihat'],
+            ['Gurindam', '2 larik', '10–14 suku kata', 'a-a', 'Larik 1 syarat/sebab; larik 2 jawaban/akibat (semua isi)']
           ]
         }
       ],
       examples: [
         {
-          caseTitle: 'Analisis Cepat Puisi Rakyat',
+          caseTitle: 'Analisis Cepat Puisi Rakyat: Gurindam XII',
           exampleText:
             '"Jika hendak mengenal orang berilmu, / bertanya dan belajar tiadalah jemu."',
           sasApplication:
-            'Terdiri atas 2 baris berima a-a dengan hubungan sebab-akibat ("Jika...") -> termasuk Gurindam.'
+            'Terdiri atas 2 larik berima kembar a-a ("-mu", "-mu") dengan hubungan syarat-akibat -> termasuk Gurindam (bukan karmina).'
         },
         {
           caseTitle: 'Identifikasi Ungkapan Keterkejutan Cerita Fantasi',
           exampleText:
-            '"Tiba-tiba, dari dalam buku kuno bersampul emas itu memancar cahaya biru menyilaukan yang menarik tubuh Raka masuk ke lembah naga!"',
+            '"Tiba-tiba, dari dalam buku kuno bersampul emas itu memancar cahaya biru menyilaukan yang menarik tubuh Raka masuk ke sebuah lembah naga bersayap!"',
           sasApplication:
-            'Frasa "Tiba-tiba" merupakan penanda keterkejutan khas penggerak alur keajaiban cerita fantasi.'
+            'Frasa "Tiba-tiba" merupakan penanda keterkejutan yang berfungsi menggerakkan peristiwa ajaib dalam alur cerita fantasi.'
         }
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 2',
       goldenRuleText:
-        'Pantun = 4 baris a-b-a-b (1-2 sampiran, 3-4 isi) · Syair = 4 baris a-a-a-a (semua isi) · Gurindam = 2 baris a-a (sebab-akibat) · Lintas Waktu = 2 zaman · Fantasi Total = 100% rekaan · Komplikasi = Masalah hingga klimaks.'
+        'Pantun = 4 larik a-b-a-b (1-2 sampiran, 3-4 isi) · Syair = 4 larik a-a-a-a (semua isi) · Gurindam = 2 larik a-a (syarat-akibat) · Lintas Waktu = 2+ zaman · Fantasi Total = 100% rekaan · Komplikasi = Masalah hingga klimaks.'
     },
     {
       id: 'bab-3',
       number: 3,
       title: 'Hal yang Baik bagi Tubuh (Teks Prosedur)',
-      subtitle: '3 Jenis Prosedur, Struktur Wajib vs Opsional, Kalimat Imperatif, Adverbia, Temporal, & Elipsis',
+      subtitle: '3 Jenis Prosedur, Struktur Wajib vs Opsional, Kalimat Imperatif, Adverbia, Temporal, & Pelesapan (Elipsis)',
       summary:
-        'Bab III melatih keterampilan berpikir sistematis dan hidup sehat melalui teks prosedur: mulai dari membedakan jenis prosedur, menyusun langkah logis, hingga menyunting kalimat efektif dengan pelesapan (elipsis).',
+        'Bab III melatih peserta didik memahami dan menyusun teks prosedur bertema pola hidup sehat: mengenali jenis prosedur, menentukan bagian struktur wajib dan opsional, mengurutkan langkah logis, serta menyunting kalimat efektif dengan teknik pelesapan.',
       numberedPoints: [
         {
-          heading: '1. Tujuan & 3 Jenis Teks Prosedur',
+          heading: '1. Tujuan dan 3 Jenis Teks Prosedur',
           detail:
-            'Teks prosedur bertujuan memandu pembaca melakukan atau membuat sesuatu melalui urutan langkah yang tepat. Tiga jenisnya: (1) Cara Membuat Sesuatu (resep minuman jahe hangat, jus sayur, kerajinan); (2) Cara Melakukan Aktivitas (peregangan otot, mencuci tangan, menjaga posisi duduk); dan (3) Cara Menggunakan/Memainkan Alat (mesin blender, alat musik).'
+            'Teks prosedur bertujuan memandu pembaca melakukan atau membuat sesuatu melalui urutan langkah yang sistematis dan tepat. Berdasarkan isinya, teks prosedur terbagi atas tiga jenis: (1) Cara Membuat Sesuatu (seperti resep minuman jahe hangat, jus sayuran sehat, atau kerajinan tangan); (2) Cara Melakukan Suatu Aktivitas (seperti langkah peregangan otot, senam pagi, atau menjaga posisi duduk yang benar); dan (3) Cara Menggunakan/Memainkan Suatu Alat (seperti cara mengoperasikan blender atau memainkan angklung).'
         },
         {
-          heading: '2. Struktur Teks Prosedur & Bagian Opsional',
+          heading: '2. Struktur Teks Prosedur dan Bagian yang Bersifat Opsional',
           detail:
-            'Struktur teks prosedur terdiri atas: (1) Judul; (2) Tujuan (pengantar umum & manfaat kegiatan, sering dibuka kalimat interogatif/tanya untuk menarik perhatian pembaca); (3) Alat dan Bahan (mencantumkan ukuran kuantitas akurat misal 200 gram, 300 ml agar hasil praktik tidak gagal — bagian ini BERSIFAT OPSIONAL pada prosedur cara melakukan aktivitas yang tidak membutuhkan perlengkapan); (4) Langkah-Langkah urut logis; dan (5) Penutup/Simpulan.'
+            'Struktur teks prosedur tersusun atas: (1) Judul; (2) Tujuan (pengantar umum dan manfaat kegiatan, kerap dibuka dengan kalimat interogatif/tanya untuk menarik perhatian pembaca); (3) Alat dan Bahan (memuat daftar perlengkapan beserta ukuran/kuantitas akurat seperti 200 gram atau 300 ml agar hasil praktik tepat dan tidak gagal — bagian ini BERSIFAT OPSIONAL pada prosedur cara melakukan aktivitas yang tidak membutuhkan perlengkapan khusus, misalnya peregangan otot atau menjaga posisi duduk); (4) Langkah-Langkah (tahapan urut secara kronologis); dan (5) Penutup/Simpulan (bersifat opsional, berisi ucapan selamat atau ajakan mempraktikkan).'
         },
         {
-          heading: '3. Kaidah Kebahasaan & Teknik Pelesapan (Elipsis)',
+          heading: '3. Kaidah Kebahasaan dan Teknik Pelesapan (Elipsis)',
           detail:
-            'Kebahasaan teks prosedur meliputi: (a) Kalimat imperatif/perintah dengan partikel "-lah"/"-kan" dan tanda seru ("Cucilah bayam!", "Potonglah buah apel!"); (b) Kalimat anjuran & larangan ("Sebaiknya jangan memanaskan sayur bayam berulang kali..."); (c) Konjungsi temporal urutan waktu (pertama, selanjutnya, kemudian, setelah itu, lalu, terakhir); (d) Kata keterangan (adverbia) cara ("secara perlahan"), alat ("menggunakan sendok kayu"), tujuan, serta ukuran; (e) Pelesapan (elipsis), yaitu menghilangkan pengulangan objek/subjek agar kalimat hemat namun bermakna utuh.'
+            'Unsur kebahasaan teks prosedur meliputi: (a) Kalimat perintah (imperatif), yaitu kalimat berpola inversi (predikat mendahului objek) menggunakan kata kerja dasar berpartikel "-lah", "-kan", atau "-i" dan diakhiri tanda seru ("Cucilah bayam!", "Potonglah buah apel!"); (b) Kalimat anjuran dan larangan ("Sebaiknya jangan memanaskan sayur bayam berulang kali..."); (c) Konjungsi temporal (kata hubung urutan waktu: pertama, selanjutnya, kemudian, setelah itu, lalu, terakhir); (d) Kata keterangan (adverbia) cara ("secara perlahan"), alat ("menggunakan sendok kayu"), tujuan ("agar mudah dihaluskan"), serta ukuran kuantitas; dan (e) Pelesapan (elipsis), yaitu penghilangan pengulangan kata atau frasa objek/subjek yang sudah disebut pada klausa sebelumnya agar kalimat efektif dan tidak bertele-tele.'
         }
       ],
       visualTables: [
         {
           title: 'Tabel Kebahasaan & Pelesapan (Elipsis) Teks Prosedur',
-          caption: 'Contoh kalimat imperatif, jenis keterangan, dan perbaikan kalimat dengan teknik pelesapan.',
+          caption: 'Panduan penggunaan kalimat imperatif, jenis keterangan (adverbia), konjungsi temporal, dan pelesapan kalimat.',
           illustrationType: 'prosedur',
-          headers: ['Unsur Kebahasaan', 'Penjelasan Fungsi', 'Contoh Penerapan'],
+          headers: ['Unsur Kebahasaan', 'Fungsi dalam Teks Prosedur', 'Contoh Baku'],
           rows: [
-            ['Kalimat Imperatif', 'Perintah halus/tegas memakai partikel -lah dan (!)', 'Cucilah bayam dengan air mengalir! Potonglah buah apel!'],
-            ['Keterangan Cara & Alat', 'Memperjelas cara tindakan & alat yang dipakai', '"secara perlahan" (cara) · "menggunakan sendok kayu" (alat)'],
-            ['Konjungsi Temporal', 'Menghubungkan tahapan langkah secara kronologis', 'pertama, selanjutnya, kemudian, setelah itu, lalu, terakhir'],
-            ['Pelesapan (Elipsis)', 'Menghapus pengulangan kata agar kalimat efektif', 'Rebuslah air hingga mendidih, lalu masukkan potongan wortel!']
+            ['Kalimat Imperatif', 'Memberikan perintah tindakan dengan partikel -lah dan tanda seru (!)', 'Cucilah bayam hingga bersih! Potonglah buah apel!'],
+            ['Keterangan Cara & Alat', 'Memperjelas cara melakukan langkah dan alat yang digunakan', '"secara perlahan" (cara) · "menggunakan sendok kayu" (alat)'],
+            ['Konjungsi Temporal', 'Menghubungkan tahapan langkah secara berurutan (kronologis)', 'pertama, selanjutnya, kemudian, setelah itu, lalu, terakhir'],
+            ['Pelesapan (Elipsis)', 'Menghilangkan pengulangan kata agar kalimat hemat tanpa ubah makna', 'Rebuslah air hingga mendidih, lalu masukkan potongan wortel!']
           ]
         }
       ],
@@ -176,58 +176,58 @@ export const bindoSubject: SubjectData = {
         {
           caseTitle: 'Menyunting Kalimat dengan Pelesapan (Elipsis)',
           exampleText:
-            'Sebelum: "Rebuslah air di dalam panci hingga mendidih. Setelah air di dalam panci mendidih, masukkan potongan wortel ke dalam air mendidih tersebut."',
+            'Sebelum disunting: "Rebuslah air di dalam panci hingga mendidih. Setelah air di dalam panci mendidih, masukkan potongan wortel ke dalam air mendidih tersebut."',
           sasApplication:
             'Sesudah pelesapan: "Rebuslah air di dalam panci hingga mendidih, lalu masukkan potongan wortel!"'
         },
         {
-          caseTitle: 'Mengurutkan Langkah Prosedur Acak',
+          caseTitle: 'Mengurutkan Langkah Prosedur Acak Secara Logis',
           exampleText:
-            'Cuci & memarkan jahe (2) -> Rebus 10 menit (4) -> Saring & tambah madu (1) -> Siap dinikmati (3).',
+            'Cuci dan memarkan jahe (2) -> Rebus dalam 300 ml air selama 10 menit (4) -> Saring & tambah madu (1) -> Siap dinikmati hangat (3).',
           sasApplication:
-            'Selalu mulai dari tahap persiapan bahan mentah, proses memasak, penyaringan/finishing, lalu penyajian.'
+            'Selalu mulai dari persiapan bahan mentah, proses pengolahan, penyaringan/penambahan pelengkap, hingga tahap penyajian.'
         }
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 3',
       goldenRuleText:
-        'Alat & Bahan = Opsional pada aktivitas · Imperatif = Kata kerja + "-lah" + (!) · Temporal = Pertama, selanjutnya, kemudian, lalu, terakhir · Takaran Akurat = Agar hasil tepat · Elipsis = Hapus pengulangan kata.'
+        'Alat & Bahan = Opsional pada aktivitas tanpa alat · Imperatif = Kata kerja + "-lah" + (!) · Temporal = Pertama, selanjutnya, kemudian, lalu, terakhir · Takaran Akurat = Hasil tepat · Elipsis = Hilangkan pengulangan kata.'
     }
   ],
   quickReviewPoints: [
-    'Teks Deskripsi menggambarkan objek khusus (misal Pulau Lusi Sidoarjo) dengan struktur Identifikasi -> Deskripsi Bagian -> Simpulan.',
-    'Majas personifikasi memanusiakan benda mati/tumbuhan; citraan pancaindra melibatkan lihat, dengar, cium, kecap, raba.',
-    'Kata depan "di" dan "ke" untuk tempat selalu ditulis terpisah (di Kabupaten Sidoarjo, ke Pulau Lusi).',
-    'Pantun (4 baris a-b-a-b, ada sampiran & isi), Syair (4 baris a-a-a-a, semua isi), Gurindam (2 baris a-a, syarat-akibat).',
-    'Cerita Fantasi: Lintas waktu (2 zaman), Fantasi total (semua tokoh/latar rekaan murni), Komplikasi (muncul konflik hingga klimaks), ungkapan keterkejutan ("Tiba-tiba").',
-    'Teks Prosedur: 3 jenis (membuat, melakukan aktivitas, memakai alat); Alat & Bahan bersifat opsional pada aktivitas.',
-    'Kebahasaan Prosedur: kalimat imperatif (-lah), konjungsi temporal (lalu, kemudian), keterangan cara & alat, anjuran/larangan, pelesapan (elipsis), dan takaran akurat.'
+    'Teks Deskripsi melukiskan objek khusus/spesifik (seperti Pantan Terong dan Pulau Lusi Sidoarjo) dengan struktur Judul -> Identifikasi -> Deskripsi Bagian -> Simpulan (opsional).',
+    'Kalimat perincian memperjelas kata umum melalui kata konkret yang dapat diserap pancaindra (penglihatan, pendengaran, penciuman, pengecapan, perabaan).',
+    'Majas personifikasi memanusiakan benda mati/tumbuhan; huruf awal K, P, S, T luluh dengan awalan meN- jika diikuti vokal pada kata 2+ suku kata (memesona, memengaruhi), tetapi utuh jika diikuti gugus konsonan (memproses).',
+    'Kata depan "di", "ke", dan "dari" untuk tempat/arah ditulis terpisah (di Kabupaten Sidoarjo, ke Pulau Lusi), sedangkan imbuhan pasif "di-" ditulis serangkai (dibaca, dipotong).',
+    'Puisi Rakyat: Pantun (4 larik a-b-a-b, 8–12 suku kata, 1–2 sampiran & 3–4 isi), Syair (4 larik a-a-a-a, 8–14 suku kata, semua isi), Gurindam (2 larik a-a, 10–14 suku kata, syarat-akibat).',
+    'Cerita Fantasi: Lintas waktu (2+ zaman) vs Sezaman; Fantasi total (rekaan murni) vs Irisan; Struktur Orientasi -> Komplikasi -> Resolusi; serta ciri ungkapan keterkejutan ("Tiba-tiba").',
+    'Teks Prosedur: 3 jenis (cara membuat, melakukan aktivitas, memakai alat); bagian Alat & Bahan bersifat opsional pada aktivitas tanpa perlengkapan khusus; memakai kalimat imperatif (-lah), temporal, adverbia cara/alat, anjuran/larangan, takaran akurat, dan pelesapan (elipsis).'
   ],
   coreRules: [
     {
-      title: 'Rumus 3 Puisi Rakyat',
-      rule: 'Hitung jumlah baris + rima akhir: 2 baris (a-a) = Gurindam · 4 baris (a-b-a-b) = Pantun · 4 baris (a-a-a-a) = Syair.'
+      title: 'Rumus Cepat Membedakan 3 Puisi Rakyat',
+      rule: 'Hitung jumlah larik + pola rima akhir: 2 larik berima a-a (hubungan sebab-akibat) = Gurindam · 4 larik berima a-b-a-b (baris 1–2 sampiran, 3–4 isi) = Pantun · 4 larik berima a-a-a-a (semua isi) = Syair.'
     },
     {
-      title: 'Rumus Kata Depan "di" vs Imbuhan "di-"',
-      rule: 'Jika diikuti nama tempat/arah (di sekolah, di Sidoarjo, ke pasar) = DIPISAH. Jika membentuk kata kerja pasif (dibaca, dipotong) = DIGABUNG.'
+      title: 'Rumus Kata Depan "di" vs Imbuhan Pasif "di-"',
+      rule: 'Jika diikuti nama tempat atau arah (di sekolah, di Kabupaten Sidoarjo, ke Pulau Lusi) = DIPISAH. Jika membentuk kata kerja pasif yang bisa diubah menjadi meN- (dibaca -> membaca, dipotong -> memotong) = DIGABUNG.'
     },
     {
       title: 'Rumus Mengurutkan Langkah Teks Prosedur Acak',
-      rule: 'Cari tahap persiapan bahan mentah (cuci/kupas/memarkan) -> proses pengolahan (rebus/aduk) -> penyaringan/penambahan pelengkap -> tahap penyajian siap dinikmati.'
+      rule: 'Ikuti alur kronologis: persiapan bahan mentah (cuci/kupas/memarkan) -> proses pengolahan (rebus/aduk/masak) -> penyaringan atau penambahan pelengkap -> tahap penyajian siap dinikmati.'
     }
   ],
   sasTips: [
     {
-      title: 'Trik Soal Kalimat Perincian Deskripsi',
-      tip: 'Pilih opsi jawaban yang menghadirkan detail warna, suara, aroma, atau tekstur nyata yang bisa dibayangkan oleh pancaindra, bukan pernyataan informasi umum biasa.'
+      title: 'Trik Soal Kalimat Perincian & Pancaindra Deskripsi',
+      tip: 'Pilih kalimat yang menghadirkan detail konkret berupa warna, suara, aroma, rasa, atau sentuhan nyata yang bisa dibayangkan langsung oleh pembaca, bukan pernyataan informasi umum biasa.'
     },
     {
-      title: 'Trik Soal Menentukan Isi Pantun vs Syair',
-      tip: 'Pada pantun, langsung fokus membaca baris ke-3 dan ke-4 saja (baris 1–2 hanyalah sampiran). Pada syair, keempat barisnya merupakan satu kesatuan isi.'
+      title: 'Trik Soal Menentukan Pesan Pantun vs Syair vs Gurindam',
+      tip: 'Pada pantun, fokuslah membaca larik ke-3 dan ke-4 saja karena larik 1–2 hanyalah sampiran. Pada syair dan gurindam, seluruh lariknya adalah isi yang saling berkaitan.'
     },
     {
-      title: 'Trik Soal Pelesapan (Elipsis) Teks Prosedur',
-      tip: 'Pilih kalimat gabungan yang ringkas menggunakan konjungsi "lalu/kemudian" tanpa mengulang objek yang sudah disebut di klausa sebelumnya.'
+      title: 'Trik Soal Pelesapan (Elipsis) dalam Teks Prosedur',
+      tip: 'Pilih kalimat majemuk gabungan yang ringkas menggunakan konjungsi urutan ("lalu" atau "kemudian") dengan menghilangkan frasa objek/tempat yang berulang-ulang.'
     }
   ],
   officialSources: [
@@ -235,19 +235,19 @@ export const bindoSubject: SubjectData = {
       title: 'Buku Siswa Bahasa Indonesia SMP Kelas VII (Kurikulum Merdeka)',
       publisher: 'Pusat Perbukuan Kemendikbudristek',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Buku paket resmi Bahasa Indonesia Kelas 7 (Bab I Jelajah Nusantara, Bab II Dunia Imajinasi, Bab III Hal Baik bagi Tubuh).'
+      description: 'Buku paket resmi Bahasa Indonesia Kelas 7 (Bab I Jelajah Nusantara, Bab II Berkelana di Dunia Imajinasi, Bab III Hal yang Baik bagi Tubuh).'
     },
     {
       title: 'EYD V — Ejaan Bahasa Indonesia yang Disempurnakan Edisi Kelima',
       publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikbudristek',
       url: 'https://ejaan.kemdikbud.go.id/',
-      description: 'Panduan resmi penulisan huruf kapital nama geografi dan kata depan di/ke sesuai EYD V.'
+      description: 'Panduan resmi huruf kapital nama geografi, tanda koma, kata depan (di, ke, dari), dan imbuhan.'
     },
     {
       title: 'KBBI VI Daring — Kamus Besar Bahasa Indonesia',
-      publisher: 'Badan Bahasa Kemendikbudristek',
+      publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikbudristek',
       url: 'https://kbbi.kemdikbud.go.id/',
-      description: 'Rujukan baku kosakata, kata kerja imperatif, dan makna kata bahasa Indonesia.'
+      description: 'Rujukan resmi kata baku, kaidah peluluhan meN-, dan makna kata bahasa Indonesia.'
     }
   ],
   questions: [
@@ -257,7 +257,7 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-1',
       chapterTitle: 'Bab 1: Jelajah Nusantara (Teks Deskripsi)',
       prompt:
-        'Dalam Bab I tentang "Jelajah Nusantara", siswa mempelajari teks deskripsi yang bertujuan menggambarkan suatu objek wisata, benda, atau tokoh secara terperinci sehingga pembaca seolah-olah melihat, mendengar, dan merasakan langsung objek tersebut. Salah satu ciri utama objek dalam teks deskripsi adalah bersifat ....',
+        'Dalam Bab I tentang "Jelajah Nusantara", peserta didik mempelajari teks deskripsi yang bertujuan menggambarkan suatu objek wisata, benda, atau tokoh secara terperinci sehingga pembaca seolah-olah melihat, mendengar, dan merasakan langsung objek tersebut. Salah satu ciri utama objek dalam teks deskripsi adalah bersifat ....',
       options: [
         'umum dan abstrak berupa teori ilmu pengetahuan alam semata',
         'khusus atau spesifik (misalnya Pulau Lusi Sidoarjo atau Candi Borobudur)',
@@ -266,7 +266,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        'Objek teks deskripsi bersifat khusus atau spesifik (seperti Pulau Lusi Sidoarjo atau Candi Borobudur).'
+        'Sesuai Buku Siswa Bahasa Indonesia Kelas VII Bab I, objek yang digambarkan dalam teks deskripsi bersifat khusus/spesifik dan personal (seperti Pantan Terong di Aceh atau Pulau Lusi di Sidoarjo), bukan gagasan umum atau langkah prosedural.'
     },
     {
       id: 'bindo-2',
@@ -283,7 +283,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 2,
       explanation:
-        'Struktur teks deskripsi: Identifikasi (gambaran umum) -> Deskripsi Bagian -> Simpulan/Kesan.'
+        'Struktur teks deskripsi terdiri atas Identifikasi (gambaran umum tentang nama/lokasi objek), Deskripsi Bagian (perincian ciri fisik atau suasana objek), dan Simpulan/Kesan penutup. (Catatan: pernyataan umum-deretan penjelas adalah teks eksplanasi; orientasi-komplikasi-resolusi adalah teks narasi; tujuan-alat-langkah adalah teks prosedur).'
     },
     {
       id: 'bindo-3',
@@ -300,7 +300,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 3,
       explanation:
-        'Paragraf tersebut memperkenalkan nama objek, lokasi, dan gambaran umum Pulau Lusi (bagian Identifikasi).'
+        'Paragraf tersebut baru memperkenalkan nama objek (Pulau Lusi), letak geografisnya (Kecamatan Jabon, Kabupaten Sidoarjo), serta gambaran umum asal terbentuknya, sehingga termasuk bagian Identifikasi.'
     },
     {
       id: 'bindo-4',
@@ -317,7 +317,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 0,
       explanation:
-        'Kalimat perincian memperjelas kata umum "indah" menjadi gambaran konkret yang diserap pancaindra.'
+        'Kalimat perincian memperjelas kata umum ("indah") menggunakan kata-kata konkret yang dapat diserap pancaindra: warna ("langit jingga keemasan", "pasir putih") dan suara ("desiran ombak kecil"). Pilihan lain hanya memaparkan informasi umum tentang kunjungan wisata dan fasilitas.'
     },
     {
       id: 'bindo-5',
@@ -325,7 +325,7 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-1',
       chapterTitle: 'Bab 1: Jelajah Nusantara (Teks Deskripsi)',
       prompt:
-        'Perhatikan kalimat berikut: "Angin pesisir Sidoarjo membelai lembut rambutku, sementara pohon-pohon bakau menari-nari riang menyambut datangnya pagi." Gaya bahasa (majas) yang digunakan pada kalimat tersebut dengan mengumpamakan angin dan pohon bakau seolah-olah berperilaku seperti manusia disebut majas ....',
+        'Perhatikan kalimat berikut: "Angin pesisir Sidoarjo membelai lembut rambutku, sementara pohon-pohon bakau menari-nari riang menyambut datangnya pagi." Gaya bahasa (majas) yang digunakan pada kalimat tersebut dengan mengumpamakan angin dan pohon bakau seolah-olah berperilaku seperti manusia disebut ....',
       options: [
         'majas hiperbola',
         'majas personifikasi',
@@ -334,7 +334,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        'Majas personifikasi mengumpamakan benda mati/tumbuhan ("angin membelai", "pohon bakau menari") seperti manusia.'
+        'Majas personifikasi adalah gaya bahasa yang menggambarkan benda mati atau tumbuhan seolah-olah memiliki sifat, perasaan, atau perilaku manusia, seperti "angin membelai lembut" dan "pohon bakau menari-nari riang".'
     },
     {
       id: 'bindo-6',
@@ -351,7 +351,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 2,
       explanation:
-        '"Aroma khas petis udang" (penciuman) dan "sedapnya kuah lontong kupang" (pengecapan).'
+        'Frasa "aroma khas petis udang" menggambarkan cerapan indra penciuman (pembau), sedangkan "yang gurih" dan "sedapnya kuah lontong kupang" menggambarkan cerapan indra pengecapan (perasa lidah).'
     },
     {
       id: 'bindo-7',
@@ -359,7 +359,7 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-1',
       chapterTitle: 'Bab 1: Jelajah Nusantara (Teks Deskripsi)',
       prompt:
-        'Perhatikan penulisan kata depan dan huruf kapital pada kalimat-kalimat di bawah ini. Kalimat yang penulisannya paling sesuai dengan kaidah ejaan bahasa Indonesia (EYD V) adalah ....',
+        'Perhatikan penulisan kata depan, imbuhan, dan huruf kapital pada kalimat-kalimat di bawah ini. Kalimat yang penulisannya paling sesuai dengan kaidah EYD Edisi V dan KBBI adalah ....',
       options: [
         'Wisatawan berkunjung kepulau Lusi dikabupaten Sidoarjo untuk melihat hutan mangrove.',
         'Wisatawan berkunjung ke pulau lusi di kabupaten sidoarjo untuk melihat hutan mangrove.',
@@ -368,7 +368,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 3,
       explanation:
-        'Kata depan "ke" dan "di" ditulis terpisah dari kata tempat, serta huruf kapital dipakai pada nama geografi (Pulau Lusi, Kabupaten Sidoarjo).'
+        'Sesuai EYD V: (1) kata depan penunjuk tempat/arah "ke" dan "di" ditulis terpisah ("ke Pulau Lusi", "di Kabupaten Sidoarjo"); (2) huruf kapital dipakai pada nama diri geografi beserta jenisnya ("Pulau Lusi", "Kabupaten Sidoarjo"); (3) awalan pembentuk kata kerja "me-" ditulis serangkai ("melihat"); dan "mangrove" sudah merupakan kata baku dalam KBBI.'
     },
     {
       id: 'bindo-8',
@@ -376,7 +376,7 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-2',
       chapterTitle: 'Bab 2: Berkelana di Dunia Imajinasi (Puisi Rakyat & Fantasi)',
       prompt:
-        'Dalam Bab II tentang "Berkelana di Dunia Imajinasi", siswa mempelajari tiga bentuk puisi rakyat warisan nenek moyang yaitu pantun, syair, dan gurindam. Perbedaan mencolok antara pantun dengan syair terletak pada pola rima akhir dan fungsi baris-barisnya, yaitu ....',
+        'Dalam Bab II tentang "Berkelana di Dunia Imajinasi", peserta didik mempelajari tiga bentuk puisi rakyat warisan sastra Nusantara, yaitu pantun, syair, dan gurindam. Perbedaan mencolok antara pantun dengan syair terletak pada pola rima akhir dan fungsi baris-barisnya, yaitu ....',
       options: [
         'pantun berima a-b-a-b (baris 1–2 sampiran, 3–4 isi), sedangkan syair berima a-a-a-a (semua baris isi)',
         'pantun terdiri atas 2 baris berima a-a, sedangkan syair terdiri atas 4 baris berima a-b-a-b',
@@ -385,7 +385,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 0,
       explanation:
-        'Pantun berima a-b-a-b (baris 1–2 sampiran, 3–4 isi), sedangkan syair berima a-a-a-a (semua baris merupakan isi).'
+        'Baik pantun maupun syair sama-sama terdiri atas 4 larik per bait. Perbedaannya: pantun berima silang a-b-a-b dengan larik 1–2 sebagai sampiran dan larik 3–4 sebagai isi, sedangkan syair berima kembar a-a-a-a dan keempat lariknya seluruhnya merupakan isi cerita/nasihat.'
     },
     {
       id: 'bindo-9',
@@ -393,7 +393,7 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-2',
       chapterTitle: 'Bab 2: Berkelana di Dunia Imajinasi (Puisi Rakyat & Fantasi)',
       prompt:
-        'Perhatikan puisi rakyat berikut:\n"Jika hendak mengenal orang berilmu,\nbertanya dan belajar tiadalah jemu."\nBerdasarkan ciri jumlah baris per bait (2 baris), pola rima kembar (a-a), serta hubungan sebab-akibat antara baris pertama dan baris kedua, puisi rakyat tersebut termasuk jenis ....',
+        'Perhatikan puisi rakyat berikut:\n"Jika hendak mengenal orang berilmu,\nbertanya dan belajar tiadalah jemu."\nBerdasarkan ciri jumlah baris per bait (2 larik), pola rima kembar (a-a), serta hubungan sebab-akibat antara baris pertama dan baris kedua, puisi rakyat tersebut termasuk jenis ....',
       options: [
         'pantun nasihat',
         'gurindam',
@@ -402,7 +402,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        'Gurindam terdiri atas 2 baris per bait, berima kembar a-a, dengan baris 1 syarat/sebab dan baris 2 jawaban/akibat.'
+        'Kutipan dari Gurindam Dua Belas karya Raja Ali Haji tersebut termasuk gurindam karena terdiri atas 2 larik berima kembar a-a ("-mu", "-mu"), dengan larik pertama berisi syarat/sebab ("Jika hendak...") dan larik kedua berisi jawaban/akibat. (Pada karmina, larik pertama hanya sampiran, bukan syarat-akibat).'
     },
     {
       id: 'bindo-10',
@@ -419,7 +419,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 2,
       explanation:
-        'Isi pantun terletak pada baris ke-3 dan ke-4, yaitu rajin belajar sepanjang masa agar tercapai cita-cita.'
+        'Pada pantun, larik ke-1 dan ke-2 hanya berfungsi sebagai sampiran pengantar rima, sedangkan pesan atau isi pantun terdapat pada larik ke-3 dan ke-4 ("Rajinlah belajar sepanjang masa, agar tercapai cita-citamu").'
     },
     {
       id: 'bindo-11',
@@ -427,7 +427,7 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-2',
       chapterTitle: 'Bab 2: Berkelana di Dunia Imajinasi (Puisi Rakyat & Fantasi)',
       prompt:
-        'Perhatikan kutipan syair berikut:\n"Wahai ananda dengarlah pesan,\nilmu dituntut janganlah bosan,\nbekal hidupmu di masa depan,\nagar selamat dalam kehidupan."\nBerdasarkan kutipan syair di atas, kalimat yang menggunakan konjungsi hubungan tujuan adalah baris keempat dengan kata penghubung ....',
+        'Perhatikan kutipan syair berikut:\n"Wahai ananda dengarlah pesan,\nilmu dituntut janganlah bosan,\nbekal hidupmu di masa depan,\nagar selamat dalam kehidupan."\nBerdasarkan kutipan syair di atas, baris keempat menggunakan konjungsi (kata penghubung) hubungan tujuan berupa kata ....',
       options: [
         'wahai',
         'dalam',
@@ -436,7 +436,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 3,
       explanation:
-        'Konjungsi hubungan tujuan pada kutipan syair tersebut adalah kata "agar".'
+        'Kata "agar" (seperti halnya "supaya" dan "untuk") merupakan konjungsi hubungan tujuan dalam Bahasa Indonesia. Adapun "wahai" ialah kata seru/sapaan, "dalam" ialah kata depan, dan "janganlah" ialah kata larangan.'
     },
     {
       id: 'bindo-12',
@@ -444,7 +444,7 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-2',
       chapterTitle: 'Bab 2: Berkelana di Dunia Imajinasi (Puisi Rakyat & Fantasi)',
       prompt:
-        'Cerita fantasi merupakan genre cerita fiksi yang menghadirkan keajaiban, keanehan, atau kemisteriusan yang tidak mungkin terjadi di dunia nyata. Apabila sebuah cerita fantasi menggunakan latar dua zaman yang berbeda (misalnya seorang pelajar SMP masa kini tiba-tiba terlempar melalui cermin ajaib ke masa Kerajaan Majapahit), cerita fantasi tersebut dikategorikan berdasarkan latar ceritanya sebagai ....',
+        'Cerita fantasi merupakan genre cerita fiksi yang menghadirkan keajaiban, keanehan, atau kemisteriusan yang tidak terjadi di dunia nyata. Apabila sebuah cerita fantasi menggunakan latar dua zaman yang berbeda (misalnya seorang pelajar SMP masa kini tiba-tiba terlempar melalui cermin ajaib ke masa Kerajaan Majapahit), cerita fantasi tersebut dikategorikan berdasarkan latar waktunya sebagai ....',
       options: [
         'cerita fantasi latar lintas waktu',
         'cerita fantasi latar sezaman',
@@ -453,7 +453,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 0,
       explanation:
-        'Cerita fantasi dengan latar dua zaman berbeda (masa kini dan masa Kerajaan Majapahit) disebut fantasi latar lintas waktu.'
+        'Berdasarkan latar waktu dalam Buku Paket Bahasa Indonesia Kelas VII, cerita fantasi dibagi menjadi latar sezaman (satu latar waktu) dan latar lintas waktu (menggunakan dua latar zaman berbeda atau lebih, seperti masa kini dan masa Kerajaan Majapahit).'
     },
     {
       id: 'bindo-13',
@@ -470,7 +470,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        'Cerita fantasi total semua nama tokoh, benda, dan latar tempatnya merupakan rekaan murni pengarang.'
+        'Berdasarkan kesesuaiannya dengan kehidupan nyata, cerita fantasi terbagi menjadi fantasi total (seluruh nama tokoh, objek, dan latar tempat merupakan rekaan murni pengarang) dan fantasi irisan (masih memakai nama tempat atau peristiwa yang ada di dunia nyata).'
     },
     {
       id: 'bindo-14',
@@ -478,16 +478,16 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-2',
       chapterTitle: 'Bab 2: Berkelana di Dunia Imajinasi (Puisi Rakyat & Fantasi)',
       prompt:
-        'Struktur alur cerita fantasi terdiri atas orientasi, komplikasi, dan resolusi. Bagian dalam struktur cerita fantasi yang berisi munculnya permasalahan, pertentangan antar tokoh, hingga memuncaknya ketegangan cerita (klimaks) disebut ....',
+        'Struktur alur cerita fantasi terdiri atas orientasi, komplikasi, dan resolusi. Bagian dalam struktur cerita fantasi yang berisi munculnya permasalahan, pertentangan antartokoh, hingga memuncaknya ketegangan cerita (klimaks) disebut ....',
       options: [
         'orientasi',
         'resolusi',
         'komplikasi',
-        'identitas objek'
+        'identifikasi objek'
       ],
       correctIndex: 2,
       explanation:
-        'Komplikasi berisi munculnya masalah hingga puncak konflik (klimaks) dalam cerita fantasi.'
+        'Orientasi adalah bagian pengenalan tokoh dan latar; Komplikasi adalah bagian berkembangnya masalah dan konflik hingga mencapai klimaks; dan Resolusi adalah penyelesaian masalah pada akhir cerita.'
     },
     {
       id: 'bindo-15',
@@ -504,7 +504,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 3,
       explanation:
-        'Kata "Tiba-tiba" merupakan ungkapan keterkejutan yang khas menggerakkan alur cerita fantasi.'
+        'Salah satu ciri kebahasaan utama cerita fantasi adalah penggunaan kata atau ungkapan keterkejutan ("Tiba-tiba", "Seketika") untuk memicu peristiwa ajaib serta menggerakkan alur cerita ke dalam konflik.'
     },
     {
       id: 'bindo-16',
@@ -512,7 +512,7 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-3',
       chapterTitle: 'Bab 3: Hal yang Baik bagi Tubuh (Teks Prosedur)',
       prompt:
-        'Dalam Bab III tentang "Hal yang Baik bagi Tubuh", siswa mempelajari teks prosedur. Tujuan utama disusunnya sebuah teks prosedur adalah ....',
+        'Dalam Bab III tentang "Hal yang Baik bagi Tubuh", peserta didik mempelajari teks prosedur. Tujuan utama disusunnya sebuah teks prosedur adalah ....',
       options: [
         'memberikan panduan langkah-langkah secara urut dan tepat dalam membuat atau melakukan sesuatu',
         'menggambarkan keindahan suatu tempat wisata secara rinci dengan melibatkan pancaindra',
@@ -521,7 +521,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 0,
       explanation:
-        'Teks prosedur bertujuan memberikan panduan langkah-langkah secara urut dan tepat dalam membuat/melakukan sesuatu.'
+        'Teks prosedur disusun untuk membimbing atau memandu pembaca melakukan suatu kegiatan, membuat sesuatu, atau mengoperasikan alat melalui tahapan langkah yang urut, jelas, dan tepat.'
     },
     {
       id: 'bindo-17',
@@ -538,7 +538,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        '"Langkah-Langkah Melakukan Peregangan Otot" merupakan teks prosedur cara melakukan aktivitas/gerakan.'
+        '"Langkah-Langkah Melakukan Peregangan Otot Sebelum Olahraga Pagi" memandu cara melakukan suatu aktivitas fisik/kegiatan. (Opsi A dan D merupakan prosedur cara membuat sesuatu, sedangkan opsi C merupakan prosedur cara menggunakan alat).'
     },
     {
       id: 'bindo-18',
@@ -546,7 +546,7 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-3',
       chapterTitle: 'Bab 3: Hal yang Baik bagi Tubuh (Teks Prosedur)',
       prompt:
-        'Perhatikan struktur teks prosedur berikut:\n(1) Tujuan, (2) Alat dan Bahan, (3) Langkah-Langkah, (4) Penutup/Simpulan.\nPada teks prosedur jenis "Cara Melakukan Senam Pemanasan" atau "Cara Mencuci Tangan yang Benar", bagian struktur yang bersifat opsional (boleh tidak dicantumkan apabila tidak memerlukan perlengkapan khusus) adalah bagian ....',
+        'Perhatikan struktur teks prosedur berikut:\n(1) Tujuan, (2) Alat dan Bahan, (3) Langkah-Langkah, (4) Penutup/Simpulan.\nPada teks prosedur jenis "Cara Melakukan Senam Pemanasan" atau "Cara Menjaga Posisi Duduk yang Benar", bagian struktur yang bersifat opsional (boleh tidak dicantumkan apabila tidak memerlukan perlengkapan khusus) adalah bagian ....',
       options: [
         'tujuan kegiatan',
         'langkah-langkah',
@@ -555,7 +555,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 2,
       explanation:
-        'Bagian "Alat dan Bahan" bersifat opsional pada teks prosedur cara melakukan aktivitas yang tidak membutuhkan perlengkapan khusus.'
+        'Pada teks prosedur cara melakukan aktivitas yang tidak membutuhkan bahan olahan atau peralatan khusus (seperti senam pemanasan dan menjaga posisi duduk), bagian "Alat dan Bahan" (serta "Penutup") bersifat opsional, berbeda dari resep masakan atau pembuatan kerajinan.'
     },
     {
       id: 'bindo-19',
@@ -572,7 +572,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 3,
       explanation:
-        'Kalimat imperatif (perintah) ditandai dengan kata kerja berpartikel -lah ("Cucilah...") dan diakhiri tanda seru (!).'
+        'Kalimat imperatif (perintah) pada teks prosedur umumnya berpola inversi dengan kata kerja dasar berpartikel "-lah" ("Cucilah...") serta diakhiri tanda seru (!). Pilihan lain berturut-turut ialah kalimat deklaratif/berita (A & C) dan interogatif/tanya (B).'
     },
     {
       id: 'bindo-20',
@@ -589,7 +589,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 0,
       explanation:
-        'Urutan logis membuat minuman jahe: cuci & memarkan jahe (2) -> rebus 10 menit (4) -> saring & tambah madu (1) -> siap dinikmati (3).'
+        'Urutan logis pembuatan minuman jahe dimulai dari persiapan bahan (2: cuci dan memarkan jahe), perebusan (4: rebus selama 10 menit), penyaringan & penambahan madu (1), hingga tahap akhir penyajian (3: siap dinikmati).'
     },
     {
       id: 'bindo-21',
@@ -606,7 +606,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        '"Secara perlahan" adalah keterangan cara, sedangkan "menggunakan sendok kayu" adalah keterangan alat.'
+        'Frasa "secara perlahan" menjawab pertanyaan "bagaimana cara mengaduknya" (keterangan cara), sedangkan "menggunakan sendok kayu" menunjukkan sarana/benda yang dipakai untuk melakukan tindakan (keterangan alat).'
     },
     {
       id: 'bindo-22',
@@ -623,7 +623,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 2,
       explanation:
-        'Kata "Sebaiknya jangan..." menunjukkan kalimat anjuran dan larangan.'
+        'Penggunaan kata "sebaiknya" menunjukkan anjuran/saran, sedangkan kata "jangan" menyatakan larangan agar pembaca menghindari kesalahan yang merugikan hasil praktik.'
     },
     {
       id: 'bindo-23',
@@ -640,7 +640,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 3,
       explanation:
-        'Pertama, selanjutnya, kemudian, setelah itu, lalu, dan terakhir adalah konjungsi temporal (urutan waktu).'
+        'Kata "pertama, selanjutnya, kemudian, setelah itu, lalu, terakhir" merupakan penanda urutan waktu (konjungsi temporal). Adapun "karena/sebab" adalah konjungsi kausalitas (sebab-akibat), dan "meskipun/walaupun" adalah konjungsi konsesif (pertentangan).'
     },
     {
       id: 'bindo-24',
@@ -648,7 +648,7 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-3',
       chapterTitle: 'Bab 3: Hal yang Baik bagi Tubuh (Teks Prosedur)',
       prompt:
-        'Perhatikan penggalan kalimat prosedur berikut:\n"Rebuslah air di dalam panci hingga mendidih. Setelah air di dalam panci mendidih, masukkan potongan wortel ke dalam air mendidih tersebut."\nApabila kalimat kedua diperbaiki menggunakan teknik pelesapan (elipsis) agar kalimat menjadi lebih efektif dan tidak mengulang kata yang sama secara berlebihan, perbaikan yang tepat adalah ....',
+        'Perhatikan penggalan kalimat prosedur berikut:\n"Rebuslah air di dalam panci hingga mendidih. Setelah air di dalam panci mendidih, masukkan potongan wortel ke dalam air mendidih tersebut."\nApabila kalimat kedua diperbaiki menggunakan teknik pelesapan (elipsis) agar kalimat menjadi lebih efektif dan tidak mengulang kata yang sama secara berlebihan, perbaikan yang paling tepat adalah ....',
       options: [
         'Rebuslah air di dalam panci hingga mendidih, lalu masukkan potongan wortel!',
         'Rebuslah air di dalam panci hingga mendidih, kemudian air mendidih masukkan wortel!',
@@ -657,7 +657,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 0,
       explanation:
-        'Pelesapan (elipsis) menghilangkan pengulangan bagian kalimat yang sama agar efektif tanpa mengubah makna.'
+        'Pelesapan (elipsis) menghilangkan unsur kalimat yang diulang-ulang ("air di dalam panci mendidih" dan "ke dalam air mendidih tersebut") karena maknanya sudah dipahami dari klausa pertama, lalu menggabungkannya dengan konjungsi "lalu" sehingga menjadi kalimat efektif.'
     },
     {
       id: 'bindo-25',
@@ -674,7 +674,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        'Paragraf pembuka tersebut berisi pengantar umum dan manfaat kegiatan (bagian Tujuan).'
+        'Paragraf pembuka tersebut menjelaskan pentingnya sarapan sehat dan manfaatnya bagi tubuh sebelum memaparkan langkah kerja, sehingga menempati bagian Tujuan dalam struktur teks prosedur.'
     },
     {
       id: 'bindo-26',
@@ -691,7 +691,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 2,
       explanation:
-        'Kalimat interogatif di awal teks prosedur berfungsi menarik perhatian dan mengarahkan pembaca pada topik pembahasan.'
+        'Sesuai Buku Siswa Bahasa Indonesia Kelas VII Bab III, kalimat tanya (interogatif) pada paragraf pembuka teks prosedur berfungsi menyapa, menggugah rasa ingin tahu, dan mengarahkan perhatian pembaca ke topik prosedur.'
     },
     {
       id: 'bindo-27',
@@ -708,7 +708,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 3,
       explanation:
-        'Teks prosedur bertujuan memandu pembaca melakukan atau membuat sesuatu melalui urutan langkah sistematis.'
+        'Tujuan komunikasi utama teks prosedur adalah memberikan petunjuk langkah demi langkah yang runtut dan akurat agar pembaca berhasil membuat, melakukan, atau menggunakan sesuatu.'
     },
     {
       id: 'bindo-28',
@@ -725,7 +725,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 0,
       explanation:
-        'Imbuhan partikel "-lah" pada kata kerja "potonglah" membentuk kata kerja imperatif (perintah).'
+        'Penambahan partikel "-lah" pada kata kerja dasar ("potonglah", "aduklah", "cucilah") membentuk kata kerja imperatif (perintah) yang berbunyi sopan, jelas, dan tegas dalam teks prosedur.'
     },
     {
       id: 'bindo-29',
@@ -733,7 +733,7 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-3',
       chapterTitle: 'Bab 3: Hal yang Baik bagi Tubuh (Teks Prosedur)',
       prompt:
-        'Di dalam penulisan teks prosedur resep makanan sehat, penulisan takaran bahan harus dicantumkan secara jelas dan akurat (misalnya: 200 gram dada ayam, 2 siung bawang putih, 1 sendok teh garam). Tujuan pencantuman ukuran kuantitas yang akurat tersebut adalah ....',
+        'Di dalam penulisan teks prosedur resep makanan sehat, takaran bahan harus dicantumkan secara jelas dan akurat (misalnya: 200 gram dada ayam, 2 siung bawang putih, 1 sendok teh garam). Tujuan pencantuman ukuran kuantitas yang akurat tersebut adalah ....',
       options: [
         'agar pembaca kesulitan mencari bahan-bahan di pasar tradisional',
         'agar hasil makanan yang dibuat pembaca tepat takarannya dan tidak gagal',
@@ -742,7 +742,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        'Pencantuman ukuran kuantitas yang akurat (gram, ml, sendok) memastikan hasil praktik pembaca tepat dan berhasil.'
+        'Takaran atau ukuran kuantitas yang akurat (gram, mililiter, sendok teh, menit) menjadi syarat penting keterlaksanaan teks prosedur sehingga pembaca mendapatkan hasil yang tepat, konsisten, dan aman.'
     },
     {
       id: 'bindo-30',
@@ -759,7 +759,7 @@ export const bindoSubject: SubjectData = {
       ],
       correctIndex: 2,
       explanation:
-        'Ketiga bab melatih kemampuan mengamati lingkungan secara rinci, berimajinasi kreatif, dan bekerja secara sistematis.'
+        'Ketiga bab semester ganjil Bahasa Indonesia Kelas VII Kurikulum Merdeka melatih literasi secara utuh: kepekaan mengamati lingkungan secara rinci (Bab I), kreativitas sastra & imajinasi (Bab II), serta kecermatan bertindak sistematis untuk hidup sehat (Bab III).'
     }
   ]
 };

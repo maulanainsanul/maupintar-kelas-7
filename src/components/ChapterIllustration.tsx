@@ -77,7 +77,7 @@ export function ChapterIllustration({ type }: ChapterIllustrationProps) {
             atau selamat bahaya
           </text>
           <text x="73" y="108" textAnchor="middle" fill="#6ee760" fontSize="9">
-            Sunah Muakkad
+            Hukum: Sunah
           </text>
 
           {/* Card 2 */}
@@ -87,7 +87,7 @@ export function ChapterIllustration({ type }: ChapterIllustrationProps) {
             SUJUD SAHWI
           </text>
           <text x="210" y="56" textAnchor="middle" fill="#ffd84d" fontSize="10" fontWeight="bold">
-            2x · Akhir Salat
+            2x · Dalam Salat
           </text>
           <text x="210" y="76" textAnchor="middle" fill="#f4f1ea" fontSize="9.5">
             Ragu, kurang, atau
@@ -96,7 +96,7 @@ export function ChapterIllustration({ type }: ChapterIllustrationProps) {
             kelebihan rakaat
           </text>
           <text x="210" y="108" textAnchor="middle" fill="#ffd84d" fontSize="9">
-            Subhana man la yanamu
+            Subhaana man laa yanaamu
           </text>
 
           {/* Card 3 */}
@@ -151,7 +151,7 @@ export function ChapterIllustration({ type }: ChapterIllustrationProps) {
             </g>
           ))}
           <text x="210" y="108" textAnchor="middle" fill="#cbd5e1" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
-            Pusat Pemerintahan: Damaskus · 5 Diwan + Baitul Hikmah Awal
+            Pusat: Damaskus · 5 Diwan Negara · Ilmu Nahwu (Ad-Du&apos;ali)
           </text>
         </svg>
       );
@@ -180,7 +180,7 @@ export function ChapterIllustration({ type }: ChapterIllustrationProps) {
             2. DESKRIPSI BAGIAN
           </text>
           <text x="210" y="45" textAnchor="middle" fill="#f4f1ea" fontSize="9">
-            Rincian panca indera:
+            Rincian pancaindra:
           </text>
           <text x="210" y="58" textAnchor="middle" fill="#f4f1ea" fontSize="9">
             lihat, dengar, rasa
@@ -198,8 +198,8 @@ export function ChapterIllustration({ type }: ChapterIllustrationProps) {
           </text>
 
           <rect x="10" y="82" width="400" height="36" fill="#2b2f3a" stroke="#ffd84d" strokeWidth="1.5" />
-          <text x="210" y="97" textAnchor="middle" fill="#ffd84d" fontSize="9.5" fontWeight="bold" fontFamily="JetBrains Mono, monospace">
-            RUMUS LULUH meN- + K-T-S-P (1 suku/konsonan tunggal): meN+pesona = memesona
+          <text x="210" y="97" textAnchor="middle" fill="#ffd84d" fontSize="9" fontWeight="bold" fontFamily="JetBrains Mono, monospace">
+            K-P-S-T + VOKAL (2+ suku) LULUH: memesona  |  + KONSONAN: memproses
           </text>
           <text x="210" y="111" textAnchor="middle" fill="#6ee760" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
             di- (SPASI = Tempat: di rumah)  |  di- (GABUNG = Kerja Pasif: ditulis)
@@ -248,7 +248,7 @@ export function ChapterIllustration({ type }: ChapterIllustrationProps) {
             Baris 2: Jawaban/Akibat
           </text>
           <text x="210" y="109" textAnchor="middle" fill="#f4f1ea" fontSize="9">
-            Nasihat moral padat
+            10–14 suku kata/baris
           </text>
 
           <rect x="284" y="10" width="126" height="112" fill="#252932" stroke="#60a5fa" strokeWidth="2" />
@@ -266,7 +266,7 @@ export function ChapterIllustration({ type }: ChapterIllustrationProps) {
             Tidak ada sampiran
           </text>
           <text x="347" y="109" textAnchor="middle" fill="#f4f1ea" fontSize="9">
-            Mengisahkan cerita
+            8–14 suku kata/baris
           </text>
         </svg>
       );

@@ -12,200 +12,212 @@ export const pabpSubject: SubjectData = {
   accentColor: '#3b8526',
   pixelBlockTheme: 'emerald',
   description:
-    'Modul pendamping lengkap SAS Ganjil Kelas 7 Kabupaten Sidoarjo (Kemendikbudristek & Kemenag): Al-Qur’an & Sunah, Asmaulhusna, Salat & Zikir, Sujud Sunnah, serta Sejarah Bani Umayyah di Damaskus.',
+    'Modul pendamping lengkap SAS Ganjil Kelas 7 Kabupaten Sidoarjo sesuai Buku Siswa PAI & Budi Pekerti Kemendikbudristek (Bab I–V): Al-Qur’an & Sunah, Asmaulhusna, Salat & Zikir, Sujud Sunah, serta Damaskus Pusat Peradaban Bani Umayyah.',
   chapters: [
     {
       id: 'bab-1',
       number: 1,
       title: 'Al-Qur’an dan Sunah sebagai Pedoman Hidup',
-      subtitle: 'Q.S. an-Nisa’ [4]: 59, Q.S. an-Nahl [16]: 64, Tajwid Alif Lam, dan 4 Fungsi Hadis',
+      subtitle: 'Q.S. an-Nisa’ [4]: 59, Q.S. an-Nahl [16]: 64, Tajwid Alif Lam, serta Kedudukan & Fungsi Hadis',
       summary:
-        'Bab ini membahas kedudukan Al-Qur’an sebagai sumber hukum Islam pertama dan Hadis/Sunah Nabi Muhammad saw. sebagai sumber hukum kedua, tata cara menyikapi perbedaan pendapat, serta hukum bacaan Alif Lam Syamsiyyah dan Qamariyah.',
+        'Bab I membahas kedudukan Al-Qur’an sebagai sumber hukum Islam pertama dan Sunah/Hadis Nabi Muhammad saw. sebagai sumber hukum kedua, tata cara menyikapi perbedaan pendapat secara islami, serta hukum tajwid Alif Lam Syamsiyyah dan Alif Lam Qamariyah.',
       numberedPoints: [
         {
           heading: '1. Kandungan Lengkap Q.S. an-Nisa’ [4]: 59 (Ketaatan & Solusi Perselisihan)',
           detail:
-            'Allah Swt. berfirman: "Yaa ayyuhalladziina aamanuu athii’ullaaha wa athii’ur-rasuula wa ulil-amri minkum..." Artinya: Wahai orang-orang yang beriman! Taatilah Allah dan taatilah Rasul (Muhammad), dan Ululamri (pemegang kekuasaan) di antara kamu. Ketaatan kepada Allah dan Rasul bersifat mutlak, sedangkan kepada Ululamri (orang tua, guru, pemimpin) wajib selama tidak memerintahkan kemaksiatan. Jika terjadi perselisihan pendapat, umat Islam wajib mengembalikannya kepada Al-Qur’an dan Sunah Rasul.'
+            'Allah Swt. berfirman: "Yaa ayyuhalladziina aamanuu athii’ullaaha wa athii’ur-rasuula wa ulil-amri minkum..." (Wahai orang-orang yang beriman! Taatilah Allah dan taatilah Rasul [Muhammad], dan Ululamri [pemegang kekuasaan] di antara kamu. Kemudian, jika kamu berbeda pendapat tentang sesuatu, maka kembalikanlah kepada Allah [Al-Qur’an] dan Rasul [sunahnya], jika kamu beriman kepada Allah dan hari kemudian). Ketaatan kepada Allah Swt. dan Rasul-Nya bersifat mutlak. Sementara itu, ketaatan kepada ululamri (pemimpin, pemerintah, orang tua, dan guru) wajib dilaksanakan selama perintahnya tidak bertentangan dengan ajaran Allah Swt. dan Rasul-Nya. Apabila terjadi perselisihan pendapat, umat Islam wajib mengembalikan penyelesaiannya kepada Al-Qur’an dan Sunah.'
         },
         {
           heading: '2. Kandungan Lengkap Q.S. an-Nahl [16]: 64 (Fungsi Turunnya Al-Qur’an)',
           detail:
-            'Lafaz "Wa maa anzalnaa ‘alaikal-kitaaba illaa litubayyina lahumul-ladzikhtalafuu fiihi wa hudan wa rahmatan liqaumiy-yu’minuun" menegaskan dua misi utama Al-Qur’an: menjelaskan perkara yang diperselisihkan umat serta menjadi petunjuk (huda) dan rahmat bagi kaum yang beriman.'
+            'Allah Swt. berfirman: "Wa maa anzalnaa ‘alaikal-kitaaba illaa litubayyina lahumul-ladzikhtalafuu fiihi wa hudan wa rahmatan liqaumiy-yu’minuun" (Dan Kami tidak menurunkan Kitab [Al-Qur’an] ini kepadamu [Muhammad], melainkan agar engkau dapat menjelaskan kepada mereka apa yang mereka perselisihkan itu serta menjadi petunjuk dan rahmat bagi orang-orang yang beriman). Ayat ini menegaskan dua fungsi pokok diturunkannya Al-Qur’an: (a) menjelaskan perkara yang diperselisihkan oleh manusia dan (b) menjadi petunjuk (huda) serta rahmat bagi kaum yang beriman.'
         },
         {
-          heading: '3. Hukum Tajwid Alif Lam Syamsiyyah dan Alif Lam Qamariyah',
+          heading: '3. Hukum Bacaan Tajwid Alif Lam Syamsiyyah dan Alif Lam Qamariyah',
           detail:
-            'Alif Lam Syamsiyyah (Idgham Syamsiyyah) terjadi bila ال bertemu 14 huruf: ت ث د ذ ر ز س ش ص ض ط ظ ل ن. Bunyi Lam dileburkan ke huruf berikutnya yang bertasydid (contoh: الرَّسُوْلَ dibaca ar-rasuula, الَّذِيْنَ dibaca alladziina). Alif Lam Qamariyah (Izhar Qamariyah) terjadi bila ال bertemu 14 huruf (ابغ حجك وخف عقيمه): ا ب غ ح ج ك و خ ف ع ق ي م هـ. Huruf Lam bertanda sukun dan dibaca terang jelas (contoh: الْاَمْرِ, الْيَوْمِ الْاٰخِرِ, الْكِتٰبَ).'
+            'Alif Lam Ta’rif (ال) terbagi dua. Pertama, Alif Lam Syamsiyyah (Idgham Syamsiyyah): terjadi apabila ال bertemu salah satu dari 14 huruf Syamsiyyah (ت ث د ذ ر ز س ش ص ض ط ظ ل ن). Cara membacanya ialah bunyi huruf Lam dileburkan (tidak terdengar "al-") langsung ke huruf berikutnya yang bertanda tasydid (ّ), ibarat bintang yang tak tampak di bawah cahaya matahari (syams). Contoh dalam ayat: الرَّسُوْلَ (dibaca ar-rasuula) dan الشَّمْسُ (asy-syamsu). Kedua, Alif Lam Qamariyah (Izhar Qamariyah): terjadi apabila ال bertemu salah satu dari 14 huruf Qamariyah (ا ب غ ح ج ك و خ ف ع ق ي م هـ — terhimpun dalam kalimat "ibghi hajjaka wa khaf ‘aqiimah"). Huruf Lam bertanda sukun (ْ) dan dibaca terang serta jelas bunyi "al-", ibarat bintang yang tetap tampak terang di bawah cahaya bulan (qamar). Contoh: الْاَمْرِ (al-amri), الْيَوْمِ الْاٰخِرِ (al-yaumil-aakhiri), dan الْكِتٰبَ (al-kitaaba).'
         },
         {
-          heading: '4. Bentuk dan 4 Fungsi Hadis/Sunah terhadap Al-Qur’an',
+          heading: '4. Kedudukan, Bentuk, dan Fungsi Hadis/Sunah terhadap Al-Qur’an',
           detail:
-            'Hadis terbagi menjadi Qauliyah (perkataan), Fi’liyah (perbuatan), dan Taqririyah (ketetapan/persetujuan Nabi). Empat fungsi Hadis terhadap Al-Qur’an: (1) Bayan at-Taqrir: memperkuat hukum yang sudah jelas di Al-Qur’an (misal kewajiban puasa Ramadan & larangan durhaka); (2) Bayan at-Tafsir: merinci ayat yang masih global/mujmal (misal tata cara, waktu, dan jumlah rakaat salat); (3) Bayan at-Tasyri’: menetapkan hukum baru yang belum dirinci Al-Qur’an; (4) Bayan an-Nasakh: mengganti ketentuan hukum terdahulu.'
+            'Sunah atau Hadis adalah segala perkataan (qauliyah), perbuatan (fi’liyah), ketetapan/persetujuan (taqririyah), dan cita-cita/keinginan (hammiyah) Nabi Muhammad saw. Hadis berkedudukan sebagai sumber hukum Islam kedua setelah Al-Qur’an. Tiga fungsi utama Hadis terhadap Al-Qur’an dalam Buku Siswa PAI Kelas 7 adalah: (1) Bayan at-Taqrir (at-Ta’kid), yakni memperkuat dan menegaskan kembali hukum yang sudah jelas di Al-Qur’an (contoh: hadis kewajiban puasa Ramadan & larangan durhaka kepada orang tua); (2) Bayan at-Tafsir, yakni merinci dan menjelaskan ayat Al-Qur’an yang masih bersifat global/mujmal (contoh: rincian waktu, gerakan, dan jumlah rakaat salat); serta (3) Bayan at-Tasyri’, yakni menetapkan hukum baru yang belum diatur secara rinci dalam Al-Qur’an (contoh: larangan memakan hewan buas bertaring dan burung berkuku tajam). Sebagian ulama usul fikih juga menambahkan fungsi keempat, yaitu Bayan an-Nasakh (mengganti ketentuan hukum terdahulu).'
         }
       ],
       visualTables: [
         {
-          title: 'Tabel Perbandingan Alif Lam Syamsiyyah vs Alif Lam Qamariyah',
-          caption: 'Perbedaan ciri huruf, tanda baca, pelafalan, dan contoh pada Q.S. an-Nisa’: 59 & an-Nahl: 64.',
+          title: 'Tabel Perbandingan Alif Lam Syamsiyyah dan Alif Lam Qamariyah',
+          caption: 'Perbedaan ciri huruf, tanda baca, pelafalan, dan contoh pada Q.S. an-Nisa’ [4]: 59 & Q.S. an-Nahl [16]: 64.',
           illustrationType: 'tajwid',
-          headers: ['Aspek', 'Alif Lam Syamsiyyah (Idgham)', 'Alif Lam Qamariyah (Izhar)'],
+          headers: ['Aspek Pembeda', 'Alif Lam Syamsiyyah (Idgham)', 'Alif Lam Qamariyah (Izhar)'],
           rows: [
-            ['Cara Membaca Huruf Lam', 'Dileburkan / tidak terdengar "al-"', 'Dibaca terang dan jelas bunyi "al-"'],
+            ['Cara Membaca Huruf Lam', 'Dileburkan ke huruf berikutnya (bunyi "al-" hilang)', 'Dibaca terang dan jelas bunyi "al-"'],
             ['Tanda Baca Khas', 'Huruf setelah ال bertanda tasydid (ّ)', 'Huruf Lam bertanda sukun (ْ)'],
-            ['Jumlah & Huruf', '14 huruf: ت ث د ذ ر ز س ش ص ض ط ظ ل ن', '14 huruf: ا ب غ ح ج ك و خ ف ع ق ي م هـ'],
-            ['Contoh pada Ayat', 'الرَّسُوْلَ (ar-rasuula), الَّذِيْنَ (alladziina)', 'الْاَمْرِ (al-amri), الْكِتٰبَ (al-kitaaba)']
+            ['Jumlah & Huruf (14 + 14)', 'ت ث د ذ ر ز س ش ص ض ط ظ ل ن', 'ا ب غ ح ج ك و خ ف ع ق ي م هـ'],
+            ['Contoh Bacaan Ayat', 'الرَّسُوْلَ (ar-rasuula), الشَّمْسُ (asy-syamsu)', 'الْاَمْرِ (al-amri), الْيَوْمِ (al-yaumi), الْكِتٰبَ (al-kitaaba)']
           ]
         }
       ],
       examples: [
         {
-          caseTitle: 'Penerapan Soal SAS: Ketaatan kepada Pemimpin',
+          caseTitle: 'Penerapan Soal SAS: Ketaatan kepada Ululamri',
           exampleText:
-            'Ketua OSIS atau guru mengajak siswa melakukan bakti sosial dan menaati tata tertib sekolah yang baik.',
+            'Guru dan kepala sekolah menetapkan tata tertib sekolah demi kedisiplinan, keamanan, dan kenyamanan belajar siswa.',
           sasApplication:
-            'Perintah ululamri wajib ditaati selama tidak bertentangan dengan ajaran Allah Swt. dan Rasul-Nya.'
+            'Perintah ululamri (orang tua, guru, dan pemimpin) wajib ditaati selama tidak memerintahkan kemaksiatan atau melanggar syariat Allah Swt. dan Rasul-Nya.'
         },
         {
-          caseTitle: 'Penerapan Soal SAS: Identifikasi Fungsi Hadis',
+          caseTitle: 'Penerapan Soal SAS: Membedakan Fungsi Hadis',
           exampleText:
-            'Al-Qur’an mewajibkan salat, lalu Hadis merinci 5 waktu, rakaat, dan gerakan takbir hingga salam.',
+            'Al-Qur’an memerintahkan "dirikanlah salat", lalu Hadis Nabi saw. mencontohkan gerakan takbir hingga salam beserta jumlah rakaatnya.',
           sasApplication:
-            'Hadis yang merinci ayat global disebut Bayan at-Tafsir; yang menegaskan hukum yang sudah ada disebut Bayan at-Taqrir.'
+            'Hadis yang merinci perintah global di Al-Qur’an disebut Bayan at-Tafsir; yang menegaskan hukum yang sudah jelas disebut Bayan at-Taqrir; yang menetapkan hukum baru disebut Bayan at-Tasyri’.'
         }
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 1',
       goldenRuleText:
-        'Taat Allah & Rasul = Mutlak · Taat Ululamri = Selama tidak maksiat · Perselisihan = Kembali ke Al-Qur’an & Sunah · Tasydid = Syamsiyyah · Lam Sukun = Qamariyah · Tafsir = Merinci · Taqrir = Memperkuat.'
+        'Taat Allah & Rasul = Mutlak · Taat Ululamri = Wajib selama bukan maksiat · Perselisihan = Kembalikan ke Al-Qur’an & Sunah · Tasydid = Syamsiyyah · Lam Sukun = Qamariyah · Tafsir = Merinci · Taqrir = Memperkuat · Tasyri’ = Menetapkan hukum baru.'
     },
     {
       id: 'bab-2',
       number: 2,
       title: 'Meneladani Nama dan Sifat Allah untuk Kebaikan Hidup',
-      subtitle: 'Makna, Dalil Naqli, dan Penerapan Asmaulhusna Al-‘Alim, Al-Khabir, As-Sami’, & Al-Bashir',
+      subtitle: 'Makna, Dalil Naqli, dan Penerapan Asmaulhusna Al-‘Alim, Al-Khabir, As-Sami’, dan Al-Bashir',
       summary:
-        'Allah Swt. memiliki 99 Asmaulhusna (Q.S. al-A’raf [7]: 180). Bab ini memfokuskan empat nama agung yang membentuk karakter pelajar jujur, teliti, haus ilmu, dan santun bertutur kata.',
+        'Allah Swt. memiliki 99 nama yang baik dan indah (Asmaulhusna) sebagaimana disebutkan dalam Q.S. al-A’raf [7]: 180. Bab II memfokuskan empat sifat agung yang membentuk karakter pelajar cerdas, teliti, santun bertutur kata, dan jujur setiap saat.',
       numberedPoints: [
         {
           heading: '1. Al-‘Alim (اَلْعَلِيْمُ — Yang Maha Mengetahui)',
           detail:
-            'Allah mengetahui segala sesuatu yang lahir maupun tersembunyi di langit dan bumi tanpa batas ruang dan waktu (Q.S. al-An’am [6]: 59 & Q.S. al-A’raf [7]: 180). Keteladanan pelajar SMP: rajin menuntut ilmu, gemar membaca buku, bersungguh-sungguh belajar, serta bersikap rendah hati (tawadu) dan tidak pelit berbagi ilmu.'
+            'Allah Swt. mengetahui segala sesuatu yang tampak maupun tersembunyi di langit dan di bumi tanpa batas ruang dan waktu (Q.S. al-An’am [6]: 59). Keteladanan bagi pelajar SMP: bersemangat menuntut ilmu, gemar membaca buku pelajaran, terus mencari kebenaran ilmiah, sekaligus bersikap rendah hati (tawaduk) dan tidak sombong karena ilmu manusia sangat terbatas dibanding ilmu Allah Swt.'
         },
         {
           heading: '2. Al-Khabir (اَلْخَبِيْرُ — Yang Mahateliti)',
           detail:
-            'Allah mengetahui segala perkara sekecil atom hingga rahasia niat di lubuk hati manusia (Q.S. at-Taubah [9]: 16). Keteladanan pelajar saat ujian: membaca soal cermat, mengecek jawaban dengan teliti, tidak tergesa-gesa, dan mengerjakan tugas dengan rapi.'
+            'Allah Swt. Mahateliti mengetahui hingga hal-hal yang paling halus, tersembunyi, dan rahasia niat di dalam hati makhluk-Nya (Q.S. at-Taubah [9]: 16). Keteladanan pelajar SMP: membaca soal ujian dengan cermat, memeriksa kembali hasil pekerjaan secara teliti, tidak tergesa-gesa, serta melaksanakan tugas rumah dan sekolah dengan rapi.'
         },
         {
           heading: '3. As-Sami’ (اَلسَّمِيْعُ — Yang Maha Mendengar)',
           detail:
-            'Allah mendengar seluruh suara di alam semesta sekaligus bisikan doa dalam hati (Q.S. al-Baqarah [2]: 256). Keteladanan pelajar: menjadi pendengar yang baik ketika guru/orang tua berbicara, menjaga lisan dari ghibah (menggunjing), dusta, serta membiasakan zikir dan doa.'
+            'Allah Swt. Maha Mendengar seluruh suara di alam semesta sekecil apa pun, termasuk bisikan doa hamba-Nya (Q.S. al-Baqarah [2]: 256). Keteladanan pelajar SMP: menjadi pendengar yang baik ketika guru atau orang tua menasihati, menjaga lisan dari perkataan kasar, dusta, dan gibah (menggunjing keburukan orang lain), serta membiasakan doa dan zikir.'
         },
         {
           heading: '4. Al-Bashir (اَلْبَصِيْرُ — Yang Maha Melihat)',
           detail:
-            'Allah melihat seluruh amal perbuatan makhluk baik di tempat terang maupun tersembunyi (Q.S. al-Hujurat [49]: 18). Keteladanan pelajar: berperilaku mawas diri (muraqabah) dan jujur di mana saja, misalnya membayar pas di kantin kejujuran sekolah meski tanpa penjaga.'
+            'Allah Swt. Maha Melihat seluruh amal perbuatan makhluk baik yang dikerjakan secara terang-terangan maupun sembunyi-sembunyi (Q.S. al-Hujurat [49]: 18). Keteladanan pelajar SMP: membiasakan sikap mawas diri (muraqabah) dan kejujuran di mana pun berada, seperti membayar pas di kantin kejujuran sekolah atau tidak menyontek saat ujian meski tanpa pengawas.'
         }
       ],
       examples: [
         {
           caseTitle: 'Studi Kasus Kantin Kejujuran Sekolah',
           exampleText:
-            'Seorang siswa mengambil roti dan membayar tepat di kotak kantin kejujuran walau tidak ada petugas atau CCTV.',
+            'Seorang siswa mengambil makanan dan membayar sesuai harga ke dalam kotak kantin kejujuran meskipun tidak ada petugas atau kamera pengawas.',
           sasApplication:
-            'Keyakinan bahwa Allah selalu melihat setiap perbuatan meneladani Asmaulhusna Al-Bashir.'
+            'Kesadaran bahwa Allah Swt. selalu melihat setiap amal perbuatan mencerminkan keteladanan terhadap Asmaulhusna Al-Bashir.'
         },
         {
           caseTitle: 'Studi Kasus Ketelitian Saat Ujian',
           exampleText:
-            'Siswa memeriksa ulang lembar soal SAS sebelum dikumpulkan agar tidak ada nomor yang terlewat.',
+            'Siswa meneliti ulang seluruh jawaban ujian sebelum menekan tombol selesai agar tidak ada soal yang terlewat.',
           sasApplication:
-            'Sikap teliti, cermat, dan tidak tergesa-gesa merupakan wujud meneladani Al-Khabir.'
+            'Sikap teliti, cermat, dan tidak ceroboh merupakan wujud meneladani Asmaulhusna Al-Khabir.'
         }
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 2',
       goldenRuleText:
-        'Al-‘Alim = Rajin ilmu & rendah hati · Al-Khabir = Teliti & cermat · As-Sami’ = Pendengar baik & jaga lisan · Al-Bashir = Jujur meski tak ada manusia melihat.'
+        'Al-‘Alim (al-An’am: 59) = Gemar ilmu & tawaduk · Al-Khabir (at-Taubah: 16) = Teliti & cermat · As-Sami’ (al-Baqarah: 256) = Pendengar baik & jaga lisan · Al-Bashir (al-Hujurat: 18) = Jujur & mawas diri di mana saja.'
     },
     {
       id: 'bab-3',
       number: 3,
       title: 'Menghadirkan Salat dan Zikir dalam Kehidupan',
-      subtitle: 'Syarat, Rukun, Hikmah Salat (al-‘Ankabut: 45), dan Lafaz serta Hikmah Zikir (ar-Ra’d: 28)',
+      subtitle: 'Hakikat, Syarat, 13 Rukun Salat, Makmum Masbuq, Hikmah Salat (al-‘Ankabut: 45), dan Zikir (ar-Ra’d: 28)',
       summary:
-        'Salat adalah tiang agama (‘imad ad-din) yang menjaga perilaku seorang muslim dari perbuatan keji dan mungkar, sedangkan zikir menjadi penyejuk dan penenteram hati.',
+        'Salat merupakan tiang agama (‘imad ad-din) yang menjaga perilaku muslim dari perbuatan keji dan mungkar, sedangkan zikir mengingatkan hati kepada Allah Swt. sehingga jiwa menjadi tenang dan tenteram.',
       numberedPoints: [
         {
-          heading: '1. Makna, Syarat, dan Rukun Salat',
+          heading: '1. Hakikat, Syarat Wajib, Syarat Sah, dan 13 Rukun Salat',
           detail:
-            'Secara bahasa, salat berarti doa. Secara istilah fikih, salat ialah ibadah yang tersusun dari perkataan dan perbuatan tertentu dimulai dengan takbiratul ihram dan diakhiri salam sesuai syarat dan rukunnya. Syarat wajib: Islam, balig, berakal sehat. Syarat sah: suci dari hadas/najis, menutup aurat, masuk waktu, menghadap kiblat. Rukun salat berjumlah 13 (niat, berdiri bagi yang mampu, takbiratul ihram, al-Fatihah, rukuk, i’tidal, sujud, duduk antara dua sujud, tasyahud akhir, duduk tasyahud akhir, salawat, salam pertama, tertib).'
+            'Secara bahasa, salat berarti doa. Secara istilah fikih, salat ialah ibadah yang tersusun dari perkataan dan perbuatan tertentu, diawali dengan takbiratul ihram dan diakhiri dengan salam sesuai syarat dan rukunnya. Syarat wajib salat: Islam, balig, dan berakal sehat. Syarat sah salat: suci dari hadas kecil/besar dan najis, menutup aurat, masuk waktu salat, serta menghadap kiblat. Rukun salat berjumlah 13 perkara: (1) niat, (2) berdiri tegak bagi yang mampu, (3) takbiratul ihram, (4) membaca Surah al-Fatihah, (5) rukuk dengan tuma’ninah, (6) i’tidal dengan tuma’ninah, (7) sujud dengan tuma’ninah, (8) duduk antara dua sujud dengan tuma’ninah, (9) duduk tasyahud akhir, (10) membaca tasyahud akhir, (11) membaca selawat Nabi pada tasyahud akhir, (12) mengucap salam pertama, dan (13) tertib.'
         },
         {
           heading: '2. Kedudukan & Hikmah Salat (Q.S. al-‘Ankabut [29]: 45)',
           detail:
-            'Rasulullah saw. menyebut salat sebagai tiang agama (‘imad ad-din). Dalam Q.S. al-‘Ankabut [29]: 45: "Innash-shalaata tanhaa ‘anil-fahsyaa’i wal-munkar" — sesungguhnya salat itu mencegah dari perbuatan keji (dosa berat/memalukan) dan perbuatan mungkar (segala yang bertentangan dengan syariat).'
+            'Rasulullah saw. menegaskan bahwa salat merupakan tiang agama (‘imad ad-din). Dalam Q.S. al-‘Ankabut [29]: 45, Allah Swt. berfirman: "Innash-shalaata tanhaa ‘anil-fahsyaa’i wal-munkar" (Sesungguhnya salat itu mencegah dari [perbuatan] keji dan mungkar). Perbuatan keji (fahsya’) ialah dosa berat yang melanggar kesusilaan, sedangkan mungkar ialah segala perbuatan yang bertentangan dengan akal sehat dan syariat Islam.'
         },
         {
-          heading: '3. Pengertian, Bacaan, dan Hikmah Zikir (Q.S. ar-Ra’d [13]: 28)',
+          heading: '3. Ketentuan Salat Berjamaah dan Makmum Masbuq',
           detail:
-            'Zikir artinya mengingat dan menyebut nama Allah Swt. baik di hati maupun lisan melalui tasbih (Subhanallah), tahmid (Alhamdulillah), tahlil (Laa ilaaha illallah), takbir (Allahu Akbar), istigfar (Astaghfirullah), dan hauqalah. Allah berfirman dalam Q.S. ar-Ra’d [13]: 28 ("Alaa bidzikrillaahi tathma’innul-quluub") bahwa dengan berzikir hati menjadi tenteram dan jauh dari kegelisahan.'
+            'Salat berjamaah memiliki keutamaan pahala 27 derajat dibanding salat sendirian (munfarid). Makmum yang datang terlambat saat imam sudah mulai salat disebut makmum masbuq. Apabila makmum masbuq sempat mengikuti rukuk bersama imam dengan tuma’ninah, ia terhitung mendapat rakaat tersebut. Jika ia baru bergabung setelah imam bangkit dari rukuk, ia wajib mengikuti gerakan imam hingga salam, lalu berdiri menyempurnakan kekurangan rakaatnya setelah imam mengucap salam.'
+        },
+        {
+          heading: '4. Makna, Bacaan, dan Hikmah Zikir (Q.S. ar-Ra’d [13]: 28)',
+          detail:
+            'Zikir berarti mengingat dan menyebut nama Allah Swt. dengan hati maupun lisan, antara lain melalui kalimat tayibah tasbih (Subhaanallaah), tahmid (Alhamdulillaah), tahlil (Laa ilaaha illallaah), takbir (Allaahu Akbar), dan istigfar (Astaghfirullaah). Allah Swt. menegaskan dalam Q.S. ar-Ra’d [13]: 28 ("Alaa bidzikrillaahi tathma’innul-quluub") bahwa dengan berzikir mengingat Allah, hati menjadi tenteram dan jauh dari kegelisahan.'
         }
       ],
       examples: [
         {
-          caseTitle: 'Salat Sebagai Benteng Akhlak Pelajar',
+          caseTitle: 'Salat sebagai Benteng Akhlak Pelajar',
           exampleText:
-            'Siswa yang menjaga salat lima waktu secara khusyuk terhindar dari perilaku mencontek, berkata kasar, dan membully teman.',
+            'Pelajar yang menjaga salat lima waktu secara khusyuk, jujur, dan tepat waktu terdorong menjauhi perilaku menyontek, berkata kasar, dan perundungan.',
           sasApplication:
-            'Sesuai Q.S. al-‘Ankabut [29]: 45, salat mencegah perbuatan keji dan mungkar.'
+            'Sesuai Q.S. al-‘Ankabut [29]: 45, salat yang benar mencegah perbuatan keji (fahsya’) dan mungkar.'
+        },
+        {
+          caseTitle: 'Zikir Menenteramkan Jiwa Sebelum Ujian',
+          exampleText:
+            'Sebelum mengerjakan soal SAS, siswa berdoa dan berzikir agar hati tenang serta tidak gugup.',
+          sasApplication:
+            'Sesuai Q.S. ar-Ra’d [13]: 28, berzikir mengingat Allah Swt. membuat hati menjadi tenteram dan damai.'
         }
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 3',
       goldenRuleText:
-        'Salat = Doa & Tiang Agama (‘Imad ad-Din) · al-‘Ankabut: 45 = Mencegah keji (fahsya’) & mungkar · ar-Ra’d: 28 = Zikir menenteramkan hati.'
+        'Salat = Doa & Tiang Agama (‘Imad ad-Din) · al-‘Ankabut: 45 = Mencegah keji (fahsya’) & mungkar · ar-Ra’d: 28 = Zikir menenteramkan hati · Makmum Masbuq = Tambah rakaat yang tertinggal setelah imam salam.'
     },
     {
       id: 'bab-4',
       number: 4,
-      title: 'Mengagungkan Allah dengan Tunduk pada Perintah-Nya',
-      subtitle: 'Tata Cara, Sebab, Bacaan, & Perbedaan Sujud Syukur, Sujud Sahwi, dan Sujud Tilawah',
+      title: 'Mengagungkan Allah Swt. dengan Tunduk pada Perintah-Nya',
+      subtitle: 'Hukum, Sebab, Tata Cara, Bacaan, & Perbedaan Sujud Syukur, Sujud Sahwi, dan Sujud Tilawah',
       summary:
-        'Mempelajari tiga sujud sunnah secara tuntas: kapan dikerjakan (di dalam atau di luar salat), berapa kali sujud, bacaan doanya, serta daftar Ayat Sajdah.',
+        'Bab IV membahas tiga macam sujud sunah dalam syariat Islam beserta perbedaannya secara rinci: tempat pelaksanaan (di dalam atau di luar salat), jumlah sujud, sebab disunahkan, bacaan doa, dan daftar 15 Ayat Sajdah.',
       numberedPoints: [
         {
           heading: '1. Sujud Syukur (1 Kali di Luar Salat)',
           detail:
-            'Sujud terima kasih kepada Allah Swt. ketika memperoleh nikmat besar (lulus ujian/juara olimpiade) atau selamat dari musibah/kecelakaan. Tata cara: suci dari hadas dan najis, menghadap kiblat, niat sujud syukur, takbir lalu bersujud 1 kali membaca doa syukur/tahmid ("Subhaanallahi walhamdulillaahi wa laa ilaaha illallaahu wallaahu akbar..."), bangun duduk sejenak, lalu salam.'
+            'Sujud syukur ialah sujud satu kali yang hukumnya sunah dan dilakukan di luar salat sebagai ungkapan terima kasih kepada Allah Swt. ketika memperoleh nikmat besar (seperti lulus ujian atau juara lomba) maupun ketika selamat dari bahaya atau musibah. Tata caranya: (1) suci dari hadas dan najis, (2) menghadap kiblat dan berniat sujud syukur, (3) bertakbir lalu turun bersujud 1 kali sambil membaca doa syukur/tahmid ("Subhaanallaahi walhamdulillaahi wa laa ilaaha illallaahu wallaahu akbar..." atau doa syukur Nabi Sulaiman a.s. dalam Q.S. an-Naml [27]: 19), (4) bangun untuk duduk sejenak, lalu (5) mengucap salam.'
         },
         {
           heading: '2. Sujud Sahwi (2 Kali di Dalam Salat)',
           detail:
-            'Sujud dua kali di akhir salat (sebelum salam, atau sesudah salam jika baru ingat) karena: (a) kelebihan atau kekurangan rakaat/rukun, (b) lupa meninggalkan sunnah ab’ad seperti tasyahud awal atau qunut, (c) ragu-ragu jumlah rakaat. Jika ragu 3 atau 4 rakaat, wajib ambil yang paling sedikit/yakin (3 rakaat), tambah 1 rakaat, lalu sujud sahwi 2 kali dengan bacaan: "Subhaana man laa yanaamu wa laa yashuu".'
+            'Sujud sahwi ialah sujud dua kali pada akhir salat (sebelum salam setelah tahiyat akhir, atau sesudah salam apabila baru teringat setelah salam dalam jeda waktu yang dekat) karena lupa atau ragu dalam salat. Sebabnya ada tiga: (a) kelebihan atau kekurangan bilangan rakaat atau rukun salat, (b) lupa meninggalkan sunah ab’ad seperti tasyahud awal atau qunut, dan (c) ragu mengenai jumlah rakaat. Berdasarkan hadis sahih riwayat Muslim dari Abu Sa’id al-Khudri r.a., apabila seseorang ragu (misalnya 3 atau 4 rakaat), ia wajib membuang keraguan dengan berpegang pada bilangan yang paling sedikit yang diyakini (3 rakaat), menambah 1 rakaat untuk menyempurnakannya, lalu sujud sahwi 2 kali sebelum salam. Bacaan yang diajarkan secara luas pada buku sekolah adalah "Subhaana man laa yanaamu wa laa yashuu" (Mahasuci Zat yang tidak tidur dan tidak lupa).'
         },
         {
-          heading: '3. Sujud Tilawah (1 Kali di Dalam atau Luar Salat)',
+          heading: '3. Sujud Tilawah (1 Kali di Dalam atau di Luar Salat)',
           detail:
-            'Sujud satu kali saat membaca atau mendengar 15 Ayat Sajdah dalam Al-Qur’an (antara lain Q.S. al-A’raf: 206, ar-Ra’d: 15, an-Nahl: 50, al-Isra’: 109, Maryam: 58, al-Hajj: 18 & 77, al-Furqan: 60, an-Naml: 26, as-Sajdah: 15, Shad: 24, Fushshilat: 38, an-Najm: 62, al-Insyiqaq: 21, dan Q.S. al-‘Alaq: 19 di Juz 30). Bacaan sujudnya: "Sajada wajhiya lilladzii khalaqahuu wa shawwarahuu wa syaqqa sam’ahuu wa basharahuu bihaulihii wa quwwatihii".'
+            'Sujud tilawah adalah sujud satu kali yang disunahkan baik di dalam maupun di luar salat ketika membaca atau mendengar salah satu dari 15 Ayat Sajdah (ditandai lambang kubah/sajdah ۩), yaitu Q.S. al-A’raf: 206, ar-Ra’d: 15, an-Nahl: 49–50, al-Isra’: 107–109, Maryam: 58, al-Hajj: 18 dan 77, al-Furqan: 60, an-Naml: 25–26, as-Sajdah: 15, Shad: 24, Fushshilat: 37–38, an-Najm: 62, al-Insyiqaq: 21, dan Q.S. al-‘Alaq: 19 (di Juz 30). Bacaan sujud tilawah ialah: "Sajada wajhiya lilladzii khalaqahuu wa shawwarahuu wa syaqqa sam’ahuu wa basharahuu bihaulihii wa quwwatihii fatabaarakallaahu ahsanul-khaaliqiin".'
         }
       ],
       visualTables: [
         {
-          title: 'Tabel Perbandingan Lengkap 3 Macam Sujud Sunnah',
-          caption: 'Ringkasan perbedaan tempat pelaksanaan, jumlah sujud, sebab, dan bacaan doa.',
+          title: 'Tabel Perbandingan Lengkap 3 Macam Sujud Sunah',
+          caption: 'Ringkasan perbedaan hukum, tempat pelaksanaan, jumlah sujud, sebab utama, dan bacaan doa.',
           illustrationType: 'sujud',
-          headers: ['Jenis Sujud', 'Tempat Pelaksanaan', 'Jumlah', 'Sebab Utama', 'Bacaan Doa Khas'],
+          headers: ['Jenis Sujud', 'Tempat Pelaksanaan', 'Jumlah', 'Sebab Utama', 'Bacaan Doa'],
           rows: [
             [
               'Sujud Syukur',
               'Hanya di LUAR salat',
               '1 kali',
-              'Mendapat nikmat atau selamat dari musibah',
-              'Tasbih, tahmid, atau doa syukur Q.S. an-Naml: 19'
+              'Memperoleh nikmat atau selamat dari musibah',
+              'Subhaanallaahi walhamdulillaah... / Q.S. an-Naml: 19'
             ],
             [
               'Sujud Sahwi',
-              'Hanya di DALAM salat',
+              'Di DALAM salat (akhir salat)',
               '2 kali',
-              'Lupa/ragu jumlah rakaat, tinggal sunnah ab’ad',
+              'Ragu/kurang/kelebihan rakaat, lupa sunah ab’ad',
               'Subhaana man laa yanaamu wa laa yashuu'
             ],
             [
@@ -213,7 +225,7 @@ export const pabpSubject: SubjectData = {
               'Di DALAM atau di LUAR salat',
               '1 kali',
               'Membaca / mendengar 15 Ayat Sajdah (mis. al-‘Alaq: 19)',
-              'Sajada wajhiya lilladzii khalaqahuu...'
+              'Sajada wajhiya lilladzii khalaqahuu wa shawwarahuu...'
             ]
           ]
         }
@@ -222,108 +234,108 @@ export const pabpSubject: SubjectData = {
         {
           caseTitle: 'Solusi Fikih Ragu Jumlah Rakaat Salat',
           exampleText:
-            'Saat salat Zuhur, Ahmad ragu antara sudah 3 rakaat atau 4 rakaat.',
+            'Saat salat Zuhur, Ahmad ragu apakah ia baru mengerjakan 3 rakaat atau sudah 4 rakaat.',
           sasApplication:
-            'Tetapkan bilangan yang lebih sedikit (3 rakaat), tambah 1 rakaat lagi, lalu sujud sahwi 2 kali sebelum salam.'
+            'Sesuai tuntunan Rasulullah saw. (HR. Muslim), Ahmad wajib menetapkan bilangan yang lebih sedikit dan paling diyakini (3 rakaat), menambah 1 rakaat lagi, lalu sujud sahwi 2 kali sebelum salam.'
         }
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 4',
       goldenRuleText:
-        'Syukur = 1x luar salat · Sahwi = 2x dalam salat (Subhaana man laa yanaamu wa laa yashuu) · Tilawah = 1x dalam/luar salat (15 Ayat Sajdah, Juz 30 = al-‘Alaq: 19).'
+        'Syukur = 1x di luar salat · Sahwi = 2x di akhir salat (Subhaana man laa yanaamu wa laa yashuu) · Tilawah = 1x di dalam atau luar salat (15 Ayat Sajdah, contoh Juz 30: Q.S. al-‘Alaq ayat 19).'
     },
     {
       id: 'bab-5',
       number: 5,
       title: 'Damaskus: Pusat Peradaban Timur Islam (661–750 M)',
-      subtitle: 'Berdirinya Dinasti Bani Umayyah, Sistem Pemerintahan, Lembaga Negara, & Khalifah Besar',
+      subtitle: 'Berdirinya Dinasti Bani Umayyah, Sistem Pemerintahan, Lembaga Negara, Ilmuwan, & Khalifah Besar',
       summary:
-        'Mengulas berdirinya Dinasti Bani Umayyah pasca peristiwa ‘Amul Jama’ah tahun 41 H (661 M), pemindahan ibu kota ke Damaskus, sistem pemerintahan monarki, departemen negara, pembukuan hadis, hingga ekspansi ke Spanyol.',
+        'Bab V mengulas sejarah berdirinya Dinasti Bani Umayyah setelah peristiwa ‘Amul Jama’ah tahun 41 H (661 M), pemindahan pusat pemerintahan ke Damaskus, sistem pemerintahan monarki, lembaga negara (diwan), perkembangan ilmu pengetahuan dan bahasa Arab, serta keteladanan para khalifahnya.',
       numberedPoints: [
         {
-          heading: '1. Peristiwa ‘Amul Jama’ah & Ibu Kota Damaskus',
+          heading: '1. Peristiwa ‘Amul Jama’ah dan Ibu Kota Damaskus',
           detail:
-            'Tahun 41 Hijriah (661 M), Hasan bin Ali r.a. dengan ikhlas menyerahkan kepemimpinan kepada Mu’awiyah bin Abi Sufyan demi menghindari perang saudara dan menyatukan umat Islam. Tahun persatuan ini disebut ‘Amul Jama’ah. Ibu kota dipindah dari Kufah ke Damaskus (Suriah) dan berkuasa ±90 tahun (661–750 M) dipimpin 14 orang khalifah.'
+            'Pada tahun 41 Hijriah (661 M), Hasan bin Ali r.a. dengan ikhlas menyerahkan kepemimpinan kekhalifahan kepada Mu’awiyah bin Abi Sufyan demi menghindari perang saudara dan menyatukan kembali umat Islam. Tahun perdamaian dan persatuan ini dikenal sebagai ‘Amul Jama’ah (Tahun Persatuan). Ibu kota negara dipindahkan dari Kufah (Irak) ke Damaskus (Suriah). Dinasti Bani Umayyah di Damaskus berkuasa selama ±90 tahun (661–750 M) dan dipimpin oleh 14 orang khalifah.'
         },
         {
-          heading: '2. Sistem Monarki & 5 Departemen Pemerintahan (Diwan)',
+          heading: '2. Perubahan Sistem Pemerintahan dan 5 Departemen (Diwan)',
           detail:
-            'Mu’awiyah bin Abi Sufyan mengubah sistem pemilihan khalifah dari musyawarah (Khulafaur Rasyidin) menjadi monarki (turun-temurun). Administrasi negara ditata lewat lima lembaga: Diwan al-Kharaj (pajak), Diwan al-Barid (departemen pos/kurir berita negara), Diwan al-Jundi (militer), Diwan ar-Rasa’il (sekretariat/surat-menyurat), dan Diwan al-Khatam (stempel/arsip resmi).'
+            'Mu’awiyah bin Abi Sufyan mengubah sistem pemilihan khalifah dari musyawarah (seperti pada masa Khulafaur Rasyidin) menjadi sistem monarki atau kerajaan (pergantian pemimpin secara turun-temurun). Administrasi negara ditata rapi melalui lima departemen (diwan), yaitu: (1) Diwan al-Kharaj (keuangan/pajak), (2) Diwan al-Barid (pelayanan pos dan pengiriman berita negara), (3) Diwan al-Jundi (pertahanan militer), (4) Diwan ar-Rasa’il (sekretariat/surat-menyurat), dan (5) Diwan al-Khatam (pencatatan dan stempel resmi negara). Sebagai catatan penting sejarah: lembaga Baitul Hikmah didirikan pada masa Dinasti Bani Abbasiyah di Baghdad, bukan Bani Umayyah.'
         },
         {
-          heading: '3. Khalifah Abdul Malik bin Marwan & Khalifah Al-Walid bin Abdul Malik',
+          heading: '3. Khalifah Abdul Malik bin Marwan dan Khalifah Al-Walid bin Abdul Malik',
           detail:
-            'Abdul Malik bin Marwan (685–705 M) menetapkan bahasa Arab sebagai bahasa resmi administrasi negara dan mencetak mata uang resmi Islam pertama (dinar emas dan dirham perak). Puncak perluasan wilayah terjadi pada masa Khalifah Al-Walid bin Abdul Malik (705–715 M) meliputi Andalusia (Spanyol) dipimpin panglima Thariq bin Ziyad serta lembah Sungai Indus (India) oleh Muhammad bin Qasim.'
+            'Khalifah Abdul Malik bin Marwan (685–705 M) menetapkan bahasa Arab sebagai bahasa resmi administrasi negara, mencetak mata uang resmi negara Islam pertama (dinar emas dan dirham perak), serta membangun Kubah Batu (Dome of the Rock). Puncak perluasan wilayah dan pembangunan fasilitas sosial (seperti Masjid Agung Damaskus dan rumah sakit) tercapai pada masa Khalifah Al-Walid bin Abdul Malik (705–715 M). Wilayah Islam meluas ke Andalusia/Spanyol (711 M) dipimpin panglima Thariq bin Ziyad dan Musa bin Nushair, ke Lembah Sungai Indus (Sind/India) oleh Muhammad bin Qasim, serta ke Asia Tengah oleh Qutaibah bin Muslim.'
         },
         {
-          heading: '4. Khalifah Umar bin Abdul Aziz & Pembukuan Hadis',
+          heading: '4. Khalifah Umar bin Abdul Aziz, Pembukuan Hadis, & Ilmu Pengetahuan',
           detail:
-            'Umar bin Abdul Aziz (717–720 M) terkenal sangat saleh, adil, jujur, dan zuhud hingga dijuluki "Khulafaur Rasyidin Kelima". Jasa monumentalnya adalah menginstruksikan pengumpulan dan pembukuan hadis Nabi secara resmi negara melalui ulama besar Ibnu Syihab az-Zuhri agar hadis terjaga kemurniannya.'
+            'Khalifah Umar bin Abdul Aziz (717–720 M) terkenal sangat saleh, adil, jujur, dan zuhud hingga dijuluki "Khulafaur Rasyidin Kelima". Jasa monumentalnya ialah menginstruksikan pengumpulan dan pembukuan hadis-hadis Nabi secara resmi oleh ulama besar Ibnu Syihab az-Zuhri agar hadis terjaga keasliannya. Selain itu, pada masa Bani Umayyah pula ilmu tata bahasa Arab (Nahwu) dirintis oleh Abul Aswad ad-Du’ali demi menjaga ketepatan bacaan Al-Qur’an.'
         }
       ],
       visualTables: [
         {
           title: 'Tabel Garis Waktu & Prestasi Khalifah Bani Umayyah di Damaskus',
-          caption: 'Pemetaan tokoh, periode/peristiwa kunci, dan kontribusi peradaban Islam.',
+          caption: 'Pemetaan tokoh, periode pemerintahan, serta terobosan penting dalam pemerintahan dan ilmu pengetahuan.',
           illustrationType: 'umayyah',
-          headers: ['Tokoh / Khalifah', 'Peristiwa / Masa', 'Terobosan & Jasa Utama'],
+          headers: ['Tokoh / Khalifah', 'Periode / Peristiwa', 'Terobosan & Jasa Utama'],
           rows: [
             ['Mu’awiyah bin Abi Sufyan', 'Pendiri (41 H / 661 M)', '‘Amul Jama’ah bersama Hasan bin Ali; ibu kota di Damaskus; sistem monarki & Diwan al-Barid'],
-            ['Abdul Malik bin Marwan', '685–705 M', 'Bahasa Arab sebagai bahasa resmi negara; mencetak mata uang dinar & dirham pertama'],
-            ['Al-Walid bin Abdul Malik', '705–715 M', 'Puncak perluasan wilayah hingga Andalusia/Spanyol (Thariq bin Ziyad); Masjid Agung Damaskus'],
-            ['Umar bin Abdul Aziz', '717–720 M', 'Dijuluki Khulafaur Rasyidin ke-5; pembukuan hadis resmi oleh Ibnu Syihab az-Zuhri']
+            ['Abdul Malik bin Marwan', '685–705 M', 'Bahasa Arab bahasa resmi administrasi negara; mencetak mata uang dinar & dirham pertama; Kubah Batu'],
+            ['Al-Walid bin Abdul Malik', '705–715 M', 'Masjid Agung Damaskus; ekspansi ke Andalusia/Spanyol (Thariq bin Ziyad) & Sind (Muhammad bin Qasim)'],
+            ['Umar bin Abdul Aziz', '717–720 M', 'Dijuluki Khulafaur Rasyidin kelima; pembukuan hadis resmi negara oleh Ibnu Syihab az-Zuhri']
           ]
         }
       ],
       examples: [
         {
-          caseTitle: 'Keteladanan Persatuan & Keadilan',
+          caseTitle: 'Keteladanan Persatuan & Kepemimpinan Adil',
           exampleText:
-            'Hasan bin Ali r.a. mengalah demi persatuan umat Islam, dan Umar bin Abdul Aziz hidup sederhana serta memuliakan ilmu.',
+            'Hasan bin Ali r.a. rela menyerahkan kepemimpinan demi menghindari perang saudara, sedangkan Khalifah Umar bin Abdul Aziz mengembalikan harta negara dan hidup sederhana.',
           sasApplication:
-            'Nilai teladan Bani Umayyah: mengutamakan persatuan umat di atas ambisi kekuasaan, keadilan, dan cinta ilmu pengetahuan.'
+            'Nilai teladan Bani Umayyah: mengutamakan persatuan umat di atas ambisi kekuasaan, keadilan pemimpin, dan semangat mengembangkan ilmu pengetahuan.'
         }
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 5',
       goldenRuleText:
-        '41 H = ‘Amul Jama’ah · Damaskus = 90 thn, 14 khalifah · Monarki · Abdul Malik = Bahasa Arab & Dinar/Dirham · Al-Walid = Thariq bin Ziyad (Spanyol) · Umar bin Abdul Aziz = Az-Zuhri (pembukuan hadis) · Pos = Diwan al-Barid.'
+        '41 H / 661 M = ‘Amul Jama’ah · Damaskus = ±90 thn, 14 khalifah · Monarki · Abdul Malik = Bahasa Arab & Dinar/Dirham · Al-Walid = Thariq bin Ziyad (Spanyol) · Umar bin Abdul Aziz = Az-Zuhri (pembukuan hadis) · Pos = Diwan al-Barid.'
     }
   ],
   quickReviewPoints: [
-    'Q.S. an-Nisa’ [4]: 59 memerintahkan taat kepada Allah, Rasul, dan ululamri selama tidak bertentangan dengan syariat; perselisihan dikembalikan ke Al-Qur’an & Sunah.',
-    'Q.S. an-Nahl [16]: 64 menjelaskan Al-Qur’an sebagai penjelas perkara yang diperselisihkan, petunjuk (huda), dan rahmat.',
-    'Alif Lam Syamsiyyah melebur ke huruf bertasydid (الرَّسُوْلَ); Alif Lam Qamariyah membaca Lam sukun dengan jelas (الْاَمْرِ، الْكِتٰبَ).',
-    'Fungsi Hadis: Bayan at-Tafsir (merinci ayat global), Bayan at-Taqrir (memperkuat hukum Al-Qur’an), Bayan at-Tasyri’, Bayan an-Nasakh.',
-    'Asmaulhusna: Al-‘Alim (Maha Mengetahui), Al-Khabir (Mahateliti), As-Sami’ (Maha Mendengar), Al-Bashir (Maha Melihat).',
-    'Salat = tiang agama (‘imad ad-din), mencegah keji & mungkar (al-‘Ankabut: 45); Zikir menenteramkan hati (ar-Ra’d: 28).',
-    'Sujud Syukur (1x luar salat), Sujud Sahwi (2x dalam salat), Sujud Tilawah (1x dalam/luar salat saat baca/dengar 15 Ayat Sajdah, misal al-‘Alaq: 19).',
-    'Dinasti Bani Umayyah berdiri 661 M (‘Amul Jama’ah), berpusat di Damaskus, sistem monarki, mencetak dinar/dirham, Diwan al-Barid, menaklukkan Andalusia (Thariq bin Ziyad), dan membukukan hadis pada masa Umar bin Abdul Aziz melalui Ibnu Syihab az-Zuhri.'
+    'Q.S. an-Nisa’ [4]: 59 memerintahkan taat kepada Allah Swt. dan Rasul secara mutlak, taat kepada ululamri selama tidak memerintahkan maksiat, serta mengembalikan perselisihan kepada Al-Qur’an dan Sunah.',
+    'Q.S. an-Nahl [16]: 64 menjelaskan bahwa Al-Qur’an diturunkan untuk menjelaskan perkara yang diperselisihkan serta menjadi petunjuk (huda) dan rahmat bagi kaum yang beriman.',
+    'Alif Lam Syamsiyyah meleburkan bunyi Lam ke huruf berikutnya yang bertasydid (الرَّسُوْلَ); Alif Lam Qamariyah membaca Lam sukun secara terang dan jelas (الْاَمْرِ، الْيَوْمِ، الْكِتٰبَ).',
+    'Fungsi Hadis terhadap Al-Qur’an: Bayan at-Tafsir (merinci ayat global), Bayan at-Taqrir (memperkuat hukum yang sudah ada), Bayan at-Tasyri’ (menetapkan hukum baru), dan menurut sebagian ulama Bayan an-Nasakh.',
+    'Empat Asmaulhusna Kelas 7: Al-‘Alim (Maha Mengetahui), Al-Khabir (Mahateliti), As-Sami’ (Maha Mendengar), dan Al-Bashir (Maha Melihat).',
+    'Salat adalah tiang agama (‘imad ad-din) yang mencegah perbuatan keji dan mungkar (Q.S. al-‘Ankabut [29]: 45); zikir menjadikan hati tenteram (Q.S. ar-Ra’d [13]: 28).',
+    'Sujud Syukur (1x di luar salat), Sujud Sahwi (2x di dalam salat), dan Sujud Tilawah (1x di dalam atau di luar salat saat membaca/mendengar 15 Ayat Sajdah, misal Q.S. al-‘Alaq: 19).',
+    'Dinasti Bani Umayyah berdiri tahun 661 M (‘Amul Jama’ah), berpusat di Damaskus dengan sistem monarki, memiliki Diwan al-Barid (pos), mencetak dinar/dirham (Abdul Malik), menaklukkan Spanyol (Thariq bin Ziyad), dan membukukan hadis melalui Ibnu Syihab az-Zuhri (Umar bin Abdul Aziz).'
   ],
   coreRules: [
     {
       title: 'Rumus Cepat Menentukan Tajwid Alif Lam',
-      rule: 'Lihat huruf setelah ال: jika bertasydid = Alif Lam Syamsiyyah; jika huruf Lam memiliki tanda sukun dan dibaca "al-" = Alif Lam Qamariyah.'
+      rule: 'Lihat huruf sesudah ال: jika huruf setelahnya bertanda tasydid = Alif Lam Syamsiyyah (Lam tidak dibaca); jika huruf Lam bertanda sukun dan dibaca jelas "al-" = Alif Lam Qamariyah.'
     },
     {
-      title: 'Rumus Perbedaan 3 Sujud Sunnah',
-      rule: 'Syukur (1x, luar salat, nikmat/selamat) · Sahwi (2x, dalam salat, lupa/ragu rakaat) · Tilawah (1x, dalam & luar salat, Ayat Sajdah).'
+      title: 'Rumus Perbedaan 3 Sujud Sunah',
+      rule: 'Syukur (1x, hanya di luar salat, karena nikmat/selamat) · Sahwi (2x, di dalam salat, karena lupa/ragu) · Tilawah (1x, di dalam atau luar salat, karena membaca/mendengar Ayat Sajdah).'
     },
     {
-      title: 'Rumus Mengatasi Ragu Jumlah Rakaat',
-      rule: 'Pilih angka yang lebih sedikit (paling yakin), tambahkan kekurangannya, lalu lakukan Sujud Sahwi 2 kali sebelum salam sambil membaca "Subhaana man laa yanaamu wa laa yashuu".'
+      title: 'Rumus Mengatasi Ragu Jumlah Rakaat Salat',
+      rule: 'Buang keraguan dengan mengambil bilangan rakaat yang paling sedikit yang diyakini (HR. Muslim), tambah kekurangannya, lalu kerjakan Sujud Sahwi 2 kali sebelum salam.'
     }
   ],
   sasTips: [
     {
       title: 'Cermati Kata Kunci pada Soal Studi Kasus Asmaulhusna',
-      tip: 'Jika soal bercerita tentang "mengerjakan soal cermat tanpa tergesa" = Al-Khabir; "membayar di kantin kejujuran tanpa penjaga" = Al-Bashir; "menjaga lisan dari ghibah" = As-Sami’; "rajin belajar & rendah hati" = Al-‘Alim.'
+      tip: 'Teliti & cermat saat memeriksa pekerjaan = Al-Khabir · Jujur membayar di kantin tanpa penjaga = Al-Bashir · Mendengar dengan baik & menjaga lisan dari gibah = As-Sami’ · Rajin menuntut ilmu & tawaduk = Al-‘Alim.'
     },
     {
-      title: 'Jangan Tertukar Fungsi Hadis Tafsir vs Taqrir',
-      tip: 'Tafsir berarti Al-Qur’an menyebut perintah secara garis besar lalu Hadis merinci tata caranya (contoh salat). Taqrir berarti Al-Qur’an sudah menyebut jelas lalu Hadis menegaskan kembali.'
+      title: 'Bedakan Fungsi Hadis Tafsir, Taqrir, dan Tasyri’',
+      tip: 'Tafsir berarti Al-Qur’an memerintahkan secara garis besar lalu Hadis merinci tata caranya (seperti salat). Taqrir berarti Al-Qur’an sudah menyebutkan hukumnya lalu Hadis mempertegasnya kembali. Tasyri’ berarti Hadis menetapkan aturan baru yang tidak dirinci di Al-Qur’an.'
     },
     {
-      title: 'Hafalkan Pasangan Tokoh & Prestasi Bani Umayyah',
-      tip: 'Mu’awiyah (pendiri, ‘Amul Jama’ah) · Abdul Malik (mata uang dinar/dirham & bahasa Arab) · Al-Walid/Thariq bin Ziyad (Spanyol/Andalusia) · Umar bin Abdul Aziz/Az-Zuhri (pembukuan hadis).'
+      title: 'Jangan Tertukar Dinasti Bani Umayyah dan Bani Abbasiyah',
+      tip: 'Bani Umayyah berpusat di Damaskus (661–750 M, pendiri Mu’awiyah, terkenal pembukuan hadis oleh Az-Zuhri & Diwan al-Barid), sedangkan Baitul Hikmah di Baghdad merupakan puncak kejayaan Bani Abbasiyah.'
     }
   ],
   officialSources: [
@@ -331,19 +343,19 @@ export const pabpSubject: SubjectData = {
       title: 'Buku Siswa PAI dan Budi Pekerti SMP Kelas VII (Kurikulum Merdeka)',
       publisher: 'Pusat Perbukuan Kemendikbudristek & Kemenag RI',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Portal resmi buku teks pelajaran Kurikulum Merdeka (Bab I–V Kelas 7 SMP).'
+      description: 'Buku teks pelajaran resmi PAI & Budi Pekerti Kelas 7 SMP Kurikulum Merdeka (Bab I–V).'
     },
     {
       title: 'Al-Qur’an Digital & Tafsir Resmi Kementerian Agama RI',
       publisher: 'Lajnah Pentashihan Mushaf Al-Qur’an Kemenag RI',
       url: 'https://quran.kemenag.go.id/',
-      description: 'Referensi resmi lafaz, terjemah, dan tafsir Q.S. an-Nisa’ [4]: 59, an-Nahl [16]: 64, al-‘Ankabut [29]: 45, dan ar-Ra’d [13]: 28.'
+      description: 'Referensi resmi teks Arab, terjemah, dan tafsir Q.S. an-Nisa’ [4]: 59, an-Nahl [16]: 64, al-‘Ankabut [29]: 45, dan ar-Ra’d [13]: 28.'
     },
     {
       title: 'Portal Pendidikan Agama Islam Kemenag RI',
       publisher: 'Direktorat Jenderal Pendidikan Islam Kemenag RI',
       url: 'https://pendis.kemenag.go.id/',
-      description: 'Informasi resmi kurikulum dan penguatan materi PAI & Budi Pekerti madrasah dan sekolah.'
+      description: 'Portal resmi materi penguatan dan kurikulum Pendidikan Agama Islam.'
     }
   ],
   questions: [
@@ -353,7 +365,7 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-1',
       chapterTitle: 'Bab 1: Al-Qur’an dan Sunah sebagai Pedoman Hidup',
       prompt:
-        'Perhatikan potongan ayat Q.S. an-Nisa\' [4]: 59 berikut:\n"يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اَطِيْعُوا اللّٰهَ وَاَطِيْعُوا الرَّسُوْلَ وَاُولِى الْاَمْرِ مِنْكُمْۚ"\nPerintah utama yang terkandung di dalam potongan ayat tersebut adalah kewajiban orang-orang yang beriman untuk menaati Allah Swt., menaati Rasul-Nya, serta menaati ululamri (pemegang kekuasaan) dengan batasan ketentuan bahwa ketaatan kepada ululamri wajib dilaksanakan selama ....',
+        'Perhatikan potongan ayat Q.S. an-Nisa’ [4]: 59 berikut:\n"يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اَطِيْعُوا اللّٰهَ وَاَطِيْعُوا الرَّسُوْلَ وَاُولِى الْاَمْرِ مِنْكُمْۚ"\nPerintah utama yang terkandung di dalam potongan ayat tersebut adalah kewajiban orang-orang yang beriman untuk menaati Allah Swt., menaati Rasul-Nya, serta menaati ululamri (pemegang kekuasaan) dengan ketentuan bahwa ketaatan kepada ululamri wajib dilaksanakan selama ....',
       options: [
         'perintahnya menguntungkan kelompok dan keluarga sendiri saja',
         'perintahnya tidak bertentangan dengan ajaran Allah Swt. dan Rasul-Nya',
@@ -362,7 +374,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        'Ketaatan kepada Allah dan Rasul bersifat mutlak, sedangkan ketaatan kepada ululamri wajib selama tidak bertentangan dengan perintah Allah dan Rasul-Nya.'
+        'Berdasarkan Q.S. an-Nisa’ [4]: 59 dan penjelasannya dalam Buku Siswa PAI Kelas VII, ketaatan kepada Allah Swt. dan Rasul-Nya bersifat mutlak, sedangkan ketaatan kepada ululamri (pemimpin, pemerintah, orang tua, guru) wajib dijalankan selama perintahnya tidak bertentangan dengan syariat Allah Swt. dan Rasul-Nya (tidak memerintahkan kemaksiatan).'
     },
     {
       id: 'pabp-2',
@@ -370,16 +382,16 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-1',
       chapterTitle: 'Bab 1: Al-Qur’an dan Sunah sebagai Pedoman Hidup',
       prompt:
-        'Lanjutan bunyi ayat Q.S. an-Nisa\' [4]: 59 setelah perintah menaati Allah, Rasul, dan ululamri menjelaskan solusi terbaik apabila umat Islam mengalami perselisihan atau perbedaan pendapat dalam suatu perkara. Berdasarkan ayat tersebut, apabila terjadi perbedaan pendapat tentang sesuatu, maka umat Islam wajib ....',
+        'Lanjutan bunyi ayat Q.S. an-Nisa’ [4]: 59 setelah perintah menaati Allah, Rasul, dan ululamri menjelaskan solusi terbaik apabila umat Islam mengalami perselisihan atau perbedaan pendapat dalam suatu perkara. Berdasarkan ayat tersebut, apabila terjadi perbedaan pendapat tentang sesuatu, umat Islam wajib ....',
       options: [
         'menyelesaikannya dengan pertengkaran fisik dan permusuhan',
         'memaksakan pendapat golongan yang jumlahnya paling banyak',
-        'mengembalikannya kepada Al-Qur\'an dan Sunah Rasul',
+        'mengembalikannya kepada Al-Qur’an dan Sunah Rasul',
         'membiarkan perselisihan berlarut-larut tanpa mencari solusi'
       ],
       correctIndex: 2,
       explanation:
-        'Q.S. an-Nisa\' [4]: 59 memerintahkan apabila terjadi perselisihan pendapat, hendaklah dikembalikan kepada Al-Qur\'an dan Sunah Rasul.'
+        'Penggalan "fa in tanaaza’tum fii syai’in farudduuhu ilallaahi war-rasuul" dalam Q.S. an-Nisa’ [4]: 59 memerintahkan bahwa apabila terjadi perbedaan pendapat, umat Islam wajib mengembalikan penyelesaiannya kepada Allah Swt. (Al-Qur’an) dan Rasul-Nya (Sunah/Hadis).'
     },
     {
       id: 'pabp-3',
@@ -387,7 +399,7 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-1',
       chapterTitle: 'Bab 1: Al-Qur’an dan Sunah sebagai Pedoman Hidup',
       prompt:
-        'Perhatikan lafaz Q.S. an-Nahl [16]: 64 berikut:\n"وَمَآ اَنْزَلْنَا عَلَيْكَ الْكِتٰبَ اِلَّا لِتُبَيِّنَ لَهُمُ الَّذِى اخْتَلَفُوْا فِيْهِۙ وَهُدًى وَّرَحْمَةً لِّقَوْمٍ يُّؤْمِنُوْنَ"\nBerdasarkan kandungan ayat tersebut, fungsi diturunkannya Kitab Suci Al-Qur\'an kepada Nabi Muhammad saw. bagi orang-orang yang beriman adalah untuk menjelaskan perkara yang diperselisihkan umat serta sebagai ....',
+        'Perhatikan lafaz Q.S. an-Nahl [16]: 64 berikut:\n"وَمَآ اَنْزَلْنَا عَلَيْكَ الْكِتٰبَ اِلَّا لِتُبَيِّنَ لَهُمُ الَّذِى اخْتَلَفُوْا فِيْهِۙ وَهُدًى وَّرَحْمَةً لِّقَوْمٍ يُّؤْمِنُوْنَ"\nBerdasarkan kandungan ayat tersebut, fungsi diturunkannya Kitab Suci Al-Qur’an kepada Nabi Muhammad saw. bagi orang-orang yang beriman adalah untuk menjelaskan perkara yang diperselisihkan umat serta sebagai ....',
       options: [
         'bahan perdebatan panjang tanpa diamalkan isinya',
         'bacaan indah saat perlombaan tilawah tingkat nasional saja',
@@ -396,7 +408,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 3,
       explanation:
-        'Q.S. an-Nahl [16]: 64 menerangkan Al-Qur\'an diturunkan untuk menjelaskan perkara yang diperselisihkan serta menjadi petunjuk (huda) dan rahmat bagi orang beriman.'
+        'Lafaz "wa hudan wa rahmatan liqaumiy-yu’minuun" dalam Q.S. an-Nahl [16]: 64 menerangkan bahwa selain menjelaskan perkara yang diperselisihkan manusia, Al-Qur’an diturunkan sebagai petunjuk hidup (huda) dan rahmat bagi orang-orang yang beriman.'
     },
     {
       id: 'pabp-4',
@@ -404,7 +416,7 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-1',
       chapterTitle: 'Bab 1: Al-Qur’an dan Sunah sebagai Pedoman Hidup',
       prompt:
-        'Dalam hukum bacaan tajwid pada Q.S. an-Nisa\' [4]: 59 terdapat lafaz "الرَّسُوْلَ" (ar-rasuula) dan "الَّذِيْنَ" (alladziina). Kedua lafaz tersebut mengandung hukum bacaan Alif Lam Syamsiyyah karena huruf Alif Lam bertemu huruf Ra (ر) dan Lam (ل), yang cara membacanya adalah ....',
+        'Dalam hukum bacaan tajwid pada Q.S. an-Nisa’ [4]: 59 terdapat lafaz "الرَّسُوْلَ" (ar-rasuula) dan "الَّذِيْنَ" (alladziina). Kedua lafaz tersebut dikelompokkan ke dalam hukum bacaan Alif Lam Syamsiyyah (Idgham Syamsiyyah), yang cara membacanya adalah ....',
       options: [
         'bunyi huruf Lam dileburkan ke huruf berikutnya yang bertanda tasydid',
         'bunyi huruf Lam dibaca terang dan jelas dengan tanda sukun',
@@ -413,7 +425,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 0,
       explanation:
-        'Alif Lam Syamsiyyah dibaca dengan meleburkan bunyi Lam ke huruf berikutnya yang bertanda tasydid.'
+        'Alif Lam Syamsiyyah (Idgham Syamsiyyah) terjadi apabila ال bertemu salah satu dari 14 huruf Syamsiyyah (seperti ر pada الرَّسُوْلَ atau ل pada الَّذِيْنَ). Cara membacanya adalah meleburkan bunyi huruf Lam sehingga tidak terdengar "al-" dan langsung masuk ke huruf berikutnya yang bertanda tasydid (ar-rasuula, alladziina).'
     },
     {
       id: 'pabp-5',
@@ -421,7 +433,7 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-1',
       chapterTitle: 'Bab 1: Al-Qur’an dan Sunah sebagai Pedoman Hidup',
       prompt:
-        'Perhatikan tiga potongan lafaz dari Q.S. an-Nisa\' [4]: 59 dan Q.S. an-Nahl [16]: 64 berikut: "الْاَمْرِ" (al-amri), "الْيَوْمِ الْاٰخِرِ" (al-yaumil-aakhiri), dan "الْكِتٰبَ" (al-kitaaba). Ketiga lafaz tersebut memiliki kesamaan hukum bacaan tajwid, yaitu ....',
+        'Perhatikan tiga potongan lafaz dari Q.S. an-Nisa’ [4]: 59 dan Q.S. an-Nahl [16]: 64 berikut: "الْاَمْرِ" (al-amri), "الْيَوْمِ الْاٰخِرِ" (al-yaumil-aakhiri), dan "الْكِتٰبَ" (al-kitaaba). Ketiga lafaz tersebut memiliki kesamaan hukum bacaan tajwid, yaitu ....',
       options: [
         'Alif Lam Syamsiyyah (Idgham Syamsiyyah) karena huruf Lam dilebur',
         'Alif Lam Qamariyah (Izhar Qamariyah) karena huruf Lam dibaca jelas',
@@ -430,7 +442,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        'الْاَمْرِ، الْيَوْمِ الْاٰخِرِ، الْكِتٰبَ semuanya mengandung Alif Lam Qamariyah karena huruf Lam bertanda sukun dibaca jelas.'
+        'Pada lafaz الْاَمْرِ (bertemu hamzah/alif ا), الْيَوْمِ (bertemu ya ي), الْاٰخِرِ (bertemu hamzah/alif ا), dan الْكِتٰبَ (bertemu kaf ك), huruf Alif Lam bertemu huruf-huruf Qamariyah dan huruf Lam bertanda sukun (ْ) sehingga dibaca terang serta jelas bunyi "al-" (Izhar Qamariyah).'
     },
     {
       id: 'pabp-6',
@@ -438,16 +450,16 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-1',
       chapterTitle: 'Bab 1: Al-Qur’an dan Sunah sebagai Pedoman Hidup',
       prompt:
-        'Hadis atau Sunah merupakan segala perkataan (qauliyah), perbuatan (fi\'liyah), dan ketetapan (taqririyah) Nabi Muhammad saw. yang berkedudukan sebagai sumber hukum Islam kedua setelah Al-Qur\'an. Di dalam Al-Qur\'an terdapat perintah kewajiban mendirikan salat, namun rincian jumlah rakaat, waktu pelaksanaan, dan gerakan salatnya dijelaskan secara detail oleh Hadis Nabi. Fungsi Hadis terhadap Al-Qur\'an pada contoh tersebut disebut ....',
+        'Hadis atau Sunah merupakan segala perkataan (qauliyah), perbuatan (fi’liyah), dan ketetapan (taqririyah) Nabi Muhammad saw. yang berkedudukan sebagai sumber hukum Islam kedua setelah Al-Qur’an. Di dalam Al-Qur’an terdapat perintah kewajiban mendirikan salat, sedangkan rincian jumlah rakaat, waktu pelaksanaan, dan gerakan salatnya dijelaskan melalui Hadis Nabi. Fungsi Hadis terhadap Al-Qur’an pada contoh tersebut disebut ....',
       options: [
-        'Bayan at-Taqrir (memperkuat hukum yang sudah jelas di Al-Qur\'an)',
-        'Bayan at-Tasyri\' (menetapkan hukum baru yang belum ada di Al-Qur\'an)',
-        'Bayan at-Tafsir (merinci ayat Al-Qur\'an yang masih global/mujmal)',
-        'Bayan an-Nasakh (membatalkan ketentuan hukum sebelumnya)'
+        'Bayan at-Taqrir (memperkuat hukum yang sudah jelas di Al-Qur’an)',
+        'Bayan at-Tasyri’ (menetapkan hukum baru yang belum dirinci di Al-Qur’an)',
+        'Bayan at-Tafsir (merinci ayat Al-Qur’an yang masih bersifat global/mujmal)',
+        'Bayan an-Nasakh (mengganti ketentuan hukum terdahulu)'
       ],
       correctIndex: 2,
       explanation:
-        'Hadis yang merinci ayat Al-Qur\'an yang masih global (seperti tata cara dan rakaat salat) berfungsi sebagai Bayan at-Tafsir.'
+        'Bayan at-Tafsir adalah fungsi hadis untuk menjelaskan dan merinci ayat-ayat Al-Qur’an yang masih bersifat global (mujmal), umum (‘am), atau mutlak—seperti hadis Nabi saw. yang menjelaskan tata cara, waktu, dan rakaat salat fardu.'
     },
     {
       id: 'pabp-7',
@@ -455,16 +467,16 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-1',
       chapterTitle: 'Bab 1: Al-Qur’an dan Sunah sebagai Pedoman Hidup',
       prompt:
-        'Selain merinci ayat yang masih global, Hadis Nabi juga berfungsi memperkuat dan menegaskan kembali ketentuan hukum yang telah tercantum secara jelas di dalam Al-Qur\'an (misalnya hadis tentang kewajiban berpuasa Ramadan dan larangan durhaka kepada orang tua). Fungsi Hadis untuk mempertegas hukum dalam Al-Qur\'an tersebut dinamakan ....',
+        'Selain merinci ayat yang masih global, Hadis Nabi juga berfungsi memperkuat dan menegaskan kembali ketentuan hukum yang telah tercantum secara jelas di dalam Al-Qur’an (misalnya hadis tentang kewajiban berpuasa Ramadan saat melihat hilal atau larangan durhaka kepada orang tua). Fungsi Hadis untuk mempertegas hukum dalam Al-Qur’an tersebut dinamakan ....',
       options: [
         'Bayan at-Tafsir',
-        'Bayan at-Tasyri\'',
+        'Bayan at-Tasyri’',
         'Bayan an-Nasakh',
         'Bayan at-Taqrir'
       ],
       correctIndex: 3,
       explanation:
-        'Hadis yang memperkuat dan menegaskan kembali hukum yang sudah ada di Al-Qur\'an disebut Bayan at-Taqrir.'
+        'Bayan at-Taqrir (disebut juga bayan at-ta’kid) ialah fungsi hadis untuk memperkuat, mengokohkan, dan menegaskan kembali ketentuan hukum yang sudah tercantum jelas di dalam Al-Qur’an.'
     },
     {
       id: 'pabp-8',
@@ -472,7 +484,7 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-2',
       chapterTitle: 'Bab 2: Meneladani Nama dan Sifat Allah (Asmaulhusna)',
       prompt:
-        'Allah Swt. memiliki 99 Asmaulhusna sebagaimana diterangkan dalam Q.S. al-A\'raf [7]: 180. Asmaulhusna "Al-\'Alim" (اَلْعَلِيْمُ) memiliki arti Allah Maha Mengetahui segala sesuatu yang tampak maupun tersembunyi tanpa batas ruang dan waktu. Perilaku terpuji pelajar SMP yang meneladani Asmaulhusna Al-\'Alim adalah ....',
+        'Allah Swt. memiliki 99 Asmaulhusna sebagaimana diterangkan dalam Q.S. al-A’raf [7]: 180. Asmaulhusna "Al-‘Alim" (اَلْعَلِيْمُ) berarti Allah Maha Mengetahui segala sesuatu yang tampak maupun tersembunyi tanpa batas ruang dan waktu. Perilaku terpuji pelajar SMP yang meneladani Asmaulhusna Al-‘Alim adalah ....',
       options: [
         'rajin menuntut ilmu, gemar membaca, dan bersikap rendah hati tidak sombong',
         'merasa paling pintar di kelas sehingga meremehkan teman yang bertanya',
@@ -481,7 +493,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 0,
       explanation:
-        'Al-\'Alim (Maha Mengetahui) diteladani dengan rajin menuntut ilmu, gemar membaca, dan rendah hati tidak sombong.'
+        'Meneladani sifat Al-‘Alim (Maha Mengetahui, Q.S. al-An’am [6]: 59) diwujudkan dengan rajin menuntut ilmu, gemar membaca, mau berbagi pengetahuan, serta tetap rendah hati (tawaduk) karena menyadari betapa luasnya ilmu Allah Swt.'
     },
     {
       id: 'pabp-9',
@@ -489,7 +501,7 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-2',
       chapterTitle: 'Bab 2: Meneladani Nama dan Sifat Allah (Asmaulhusna)',
       prompt:
-        'Asmaulhusna "Al-Khabir" (اَلْخَبِيْرُ) berarti Allah Swt. Mahateliti mengetahui segala perkara sedetail-detailnya hingga ke dalam lubuk hati dan batin makhluk-Nya (Q.S. at-Taubah [9]: 16). Sikap yang mencerminkan keteladanan terhadap Asmaulhusna Al-Khabir saat menghadapi ujian sekolah adalah ....',
+        'Asmaulhusna "Al-Khabir" (اَلْخَبِيْرُ) berarti Allah Swt. Mahateliti mengetahui segala perkara sekecil apa pun hingga ke lubuk hati dan batin makhluk-Nya (Q.S. at-Taubah [9]: 16). Sikap yang mencerminkan keteladanan terhadap Asmaulhusna Al-Khabir saat menghadapi ujian sekolah adalah ....',
       options: [
         'menjawab soal secara asal-asalan agar cepat keluar dari ruang ujian',
         'mengerjakan soal ujian dengan teliti, cermat, dan tidak tergesa-gesa',
@@ -498,7 +510,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        'Al-Khabir (Mahateliti) diteladani dengan sikap teliti, cermat, dan tidak tergesa-gesa saat mengerjakan tugas/ujian.'
+        'Al-Khabir (Mahateliti, Q.S. at-Taubah [9]: 16) diteladani dengan membiasakan ketelitian, kecermatan, kehati-hatian, dan mengecek kembali jawaban saat belajar atau mengerjakan ujian agar tidak ceroboh.'
     },
     {
       id: 'pabp-10',
@@ -506,16 +518,16 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-2',
       chapterTitle: 'Bab 2: Meneladani Nama dan Sifat Allah (Asmaulhusna)',
       prompt:
-        'Allah Swt. memiliki sifat "As-Sami\'" (اَلسَّمِيْعُ) yang artinya Maha Mendengar segala suara sekecil apa pun, termasuk bisikan hati hamba-Nya (Q.S. al-Baqarah [2]: 256). Wujud nyata meneladani Asmaulhusna As-Sami\' dalam pergaulan sehari-hari adalah ....',
+        'Allah Swt. memiliki sifat "As-Sami’" (اَلسَّمِيْعُ) yang artinya Maha Mendengar segala suara sekecil apa pun, termasuk bisikan hati hamba-Nya (Q.S. al-Baqarah [2]: 256). Wujud nyata meneladani Asmaulhusna As-Sami’ dalam pergaulan sehari-hari adalah ....',
       options: [
         'membicarakan keburukan teman di belakangnya dengan suara berbisik',
         'memotong pembicaraan guru dan orang tua dengan suara keras',
-        'menjadi pendengar yang baik, menjaga lisan dari ghibah, dan gemar berzikir',
+        'menjadi pendengar yang baik, menjaga lisan dari gibah, dan gemar berzikir',
         'mengucapkan kata-kata kasar dan kotor ketika sedang marah'
       ],
       correctIndex: 2,
       explanation:
-        'As-Sami\' (Maha Mendengar) diteladani dengan menjadi pendengar yang baik, menjaga ucapan dari ghibah/kata kotor, dan rajin berzikir.'
+        'Meneladani As-Sami’ (Maha Mendengar, Q.S. al-Baqarah [2]: 256) berarti meyakini setiap ucapan didengar Allah Swt., sehingga pelajar menjadi pendengar yang baik, menjauhi gibah dan kata kasar, serta gemar berdoa dan berzikir.'
     },
     {
       id: 'pabp-11',
@@ -525,14 +537,14 @@ export const pabpSubject: SubjectData = {
       prompt:
         'Seorang siswa selalu menjaga kejujurannya saat berbelanja di kantin kejujuran sekolah dengan membayar sesuai harga makanan yang diambilnya meskipun tidak ada penjaga kantin yang mengawasi, karena ia yakin Allah Swt. selalu melihat setiap perbuatannya. Perilaku mawas diri siswa tersebut meneladani Asmaulhusna ....',
       options: [
-        'Al-\'Alim (Yang Maha Mengetahui)',
-        'As-Sami\' (Yang Maha Mendengar)',
+        'Al-‘Alim (Yang Maha Mengetahui)',
+        'As-Sami’ (Yang Maha Mendengar)',
         'Al-Khabir (Yang Mahateliti)',
         'Al-Bashir (Yang Maha Melihat)'
       ],
       correctIndex: 3,
       explanation:
-        'Bersikap jujur dan mawas diri karena yakin diawasi Allah setiap saat meneladani Asmaulhusna Al-Bashir (Maha Melihat).'
+        'Al-Bashir (Maha Melihat, Q.S. al-Hujurat [49]: 18) mengajarkan sikap mawas diri (muraqabah): jujur dan menjaga amanah di mana pun berada karena yakin penglihatan Allah Swt. meliputi perbuatan yang tampak maupun tersembunyi.'
     },
     {
       id: 'pabp-12',
@@ -542,14 +554,14 @@ export const pabpSubject: SubjectData = {
       prompt:
         'Secara bahasa Arab, kata "salat" berarti doa, sedangkan secara istilah fikih salat adalah ibadah yang tersusun dari beberapa perkataan dan perbuatan tertentu yang dimulai dengan takbiratul ihram dan diakhiri dengan salam sesuai syarat dan rukunnya. Kedudukan ibadah salat dalam ajaran Islam diibaratkan oleh Rasulullah saw. sebagai ....',
       options: [
-        'tiang agama (\'imad ad-din) yang menegakkan keislaman seseorang',
+        'tiang agama (‘imad ad-din) yang menegakkan keislaman seseorang',
         'amalan tambahan yang boleh ditinggalkan apabila sedang sibuk bekerja',
-        'ibadah sunnah yang hanya dikerjakan pada hari raya Idulfitri saja',
+        'ibadah sunah yang hanya dikerjakan pada hari raya Idulfitri saja',
         'tradisi budaya masyarakat Arab yang tidak wajib bagi umat masa kini'
       ],
       correctIndex: 0,
       explanation:
-        'Salat merupakan tiang agama (\'imad ad-din) yang menegakkan keislaman seorang muslim.'
+        'Dalam hadis Nabi Muhammad saw. disebutkan "Ash-shalaatu ‘imaadud-diin" (Salat adalah tiang agama). Salat wajib lima waktu menegakkan keislaman seorang muslim dan menjadi amalan pertama yang dihisab pada hari kiamat.'
     },
     {
       id: 'pabp-13',
@@ -557,7 +569,7 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-3',
       chapterTitle: 'Bab 3: Menghadirkan Salat dan Zikir dalam Kehidupan',
       prompt:
-        'Perhatikan firman Allah Swt. dalam Q.S. al-\'Ankabut [29]: 45 berikut:\n"اِنَّ الصَّلٰوةَ تَنْهٰى عَنِ الْفَحْشَاۤءِ وَالْمُنْكَرِ"\nPenggalan ayat tersebut menjelaskan hikmah utama mendirikan salat secara khusyuk dan istikamah dalam kehidupan seorang muslim, yaitu salat mampu ....',
+        'Perhatikan firman Allah Swt. dalam Q.S. al-‘Ankabut [29]: 45 berikut:\n"اِنَّ الصَّلٰوةَ تَنْهٰى عَنِ الْفَحْشَاۤءِ وَالْمُنْكَرِ"\nPenggalan ayat tersebut menjelaskan hikmah utama mendirikan salat secara khusyuk dan istikamah dalam kehidupan seorang muslim, yaitu salat mampu ....',
       options: [
         'mendatangkan kekayaan harta melimpah tanpa perlu bekerja keras',
         'mencegah seseorang dari perbuatan keji dan perbuatan mungkar',
@@ -566,7 +578,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        'Q.S. al-\'Ankabut [29]: 45 menegaskan bahwa salat mencegah dari perbuatan keji dan mungkar.'
+        'Q.S. al-‘Ankabut [29]: 45 secara tegas menyatakan bahwa salat yang dilaksanakan dengan khusyuk dan benar dapat mencegah pelakunya dari perbuatan keji (fahsya’, dosa yang melanggar kesusilaan) dan perbuatan mungkar (tindakan yang bertentangan dengan syariat).'
     },
     {
       id: 'pabp-14',
@@ -574,7 +586,7 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-3',
       chapterTitle: 'Bab 3: Menghadirkan Salat dan Zikir dalam Kehidupan',
       prompt:
-        'Sedangkan hikmah membiasakan zikir mengingat Allah Swt. melalui bacaan tasbih, tahmid, tahlil, takbir, dan istigfar sebagaimana ditegaskan dalam Q.S. ar-Ra\'d [13]: 28 ("Alaa bidzikrillaahi tathma\'innul-quluub") adalah ....',
+        'Hikmah membiasakan zikir mengingat Allah Swt. melalui bacaan tasbih, tahmid, tahlil, takbir, dan istigfar sebagaimana ditegaskan dalam Q.S. ar-Ra’d [13]: 28 ("Alaa bidzikrillaahi tathma’innul-quluub") adalah ....',
       options: [
         'membuat hati menjadi sombong dan merasa lebih suci dari orang lain',
         'menghilangkan kewajiban melaksanakan salat fardu lima waktu sehari',
@@ -583,7 +595,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 2,
       explanation:
-        'Q.S. ar-Ra\'d [13]: 28 menegaskan bahwa dengan berzikir mengingat Allah hati menjadi tenteram dan damai.'
+        'Lafaz "Alaa bidzikrillaahi tathma’innul-quluub" dalam Q.S. ar-Ra’d [13]: 28 berarti "Ingatlah, hanya dengan mengingat Allah hati menjadi tenteram." Berzikir menumbuhkan ketenangan batin dan kekuatan mental dalam menghadapi berbagai persoalan.'
     },
     {
       id: 'pabp-15',
@@ -591,7 +603,7 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-4',
       chapterTitle: 'Bab 4: Mengagungkan Allah dengan Tunduk pada Perintah-Nya',
       prompt:
-        'Di dalam Bab IV dipelajari tiga macam sujud sunnah yaitu sujud syukur, sujud sahwi, dan sujud tilawah. Seseorang yang baru saja menerima pengumuman lulus sebagai juara pertama olimpiade sains tingkat kabupaten atau baru saja selamat dari kecelakaan lalu lintas disunnahkan melakukan sujud satu kali di luar salat sebagai ungkapan terima kasih kepada Allah Swt. yang disebut ....',
+        'Di dalam Bab IV dipelajari tiga macam sujud sunah, yaitu sujud syukur, sujud sahwi, dan sujud tilawah. Seseorang yang baru saja menerima pengumuman lulus sebagai juara pertama olimpiade sains tingkat kabupaten atau baru saja selamat dari kecelakaan lalu lintas disunahkan melakukan sujud satu kali di luar salat sebagai ungkapan terima kasih kepada Allah Swt. yang disebut ....',
       options: [
         'sujud sahwi',
         'sujud tilawah',
@@ -600,7 +612,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 3,
       explanation:
-        'Sujud syukur dilakukan satu kali di luar salat sebagai ungkapan terima kasih karena mendapat nikmat atau terhindar dari musibah.'
+        'Sujud syukur dilakukan sebanyak satu kali di luar salat sebagai ungkapan rasa syukur kepada Allah Swt. saat memperoleh nikmat besar atau terhindar dari bahaya/musibah.'
     },
     {
       id: 'pabp-16',
@@ -608,7 +620,7 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-4',
       chapterTitle: 'Bab 4: Mengagungkan Allah dengan Tunduk pada Perintah-Nya',
       prompt:
-        'Perhatikan pernyataan-pernyataan mengenai tata cara sujud berikut:\n(1) Dilakukan di luar salat dalam keadaan suci dari hadas dan najis.\n(2) Menghadap ke arah kiblat lalu berniat melakukan sujud.\n(3) Bertakbir lalu turun bersujud sebanyak satu kali membaca doa tahmid/syukur.\n(4) Bangun dari sujud untuk duduk sejenak kemudian diakhiri salam.\nUrutan tata cara di atas merupakan pelaksanaan dari ibadah ....',
+        'Perhatikan pernyataan mengenai tata cara sujud berikut:\n(1) Dilakukan di luar salat dalam keadaan suci dari hadas dan najis.\n(2) Menghadap ke arah kiblat lalu berniat melakukan sujud.\n(3) Bertakbir lalu turun bersujud sebanyak satu kali membaca doa tahmid/syukur.\n(4) Bangun dari sujud untuk duduk sejenak kemudian diakhiri salam.\nUrutan tata cara di atas merupakan pelaksanaan dari ibadah ....',
       options: [
         'sujud syukur atas nikmat atau terhindar dari musibah',
         'sujud sahwi karena ragu-ragu jumlah rakaat salat',
@@ -617,7 +629,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 0,
       explanation:
-        'Tata cara tersebut adalah tata cara pelaksanaan sujud syukur di luar salat.'
+        'Ciri utama sujud syukur ialah dikerjakan di luar salat (1 kali sujud) setelah suci dari hadas/najis dan menghadap kiblat untuk berterima kasih atas nikmat atau keselamatan dari musibah.'
     },
     {
       id: 'pabp-17',
@@ -625,16 +637,16 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-4',
       chapterTitle: 'Bab 4: Mengagungkan Allah dengan Tunduk pada Perintah-Nya',
       prompt:
-        'Sujud sahwi merupakan sujud dua kali yang dilakukan di akhir salat (sebelum salam, atau sesudah salam jika baru teringat) karena lupa atau ragu-ragu dalam salat. Di bawah ini yang BUKAN merupakan sebab disunnahkannya sujud sahwi adalah ....',
+        'Sujud sahwi merupakan sujud dua kali yang dilakukan di akhir salat (sebelum salam, atau sesudah salam jika baru teringat) karena lupa atau ragu dalam salat. Di bawah ini yang BUKAN merupakan sebab disunahkannya sujud sahwi adalah ....',
       options: [
         'kelebihan atau kekurangan jumlah rakaat maupun rukun salat',
         'mendengar bacaan ayat sajdah dari imam saat salat berjamaah',
-        'lupa meninggalkan sunnah ab\'ad seperti tasyahud awal atau qunut',
-        'ragu-ragu mengenai jumlah rakaat salat yang telah dikerjakan'
+        'lupa meninggalkan sunah ab’ad seperti tasyahud awal atau qunut',
+        'ragu mengenai jumlah rakaat salat yang telah dikerjakan'
       ],
       correctIndex: 1,
       explanation:
-        'Mendengar ayat sajdah adalah sebab sujud tilawah, bukan sebab sujud sahwi.'
+        'Membaca atau mendengar Ayat Sajdah merupakan sebab disunahkannya sujud tilawah (1 kali), bukan sujud sahwi. Adapun sujud sahwi (2 kali) dilakukan karena ragu jumlah rakaat, kelebihan/kekurangan rakaat atau rukun, atau lupa meninggalkan sunah ab’ad seperti tasyahud awal.'
     },
     {
       id: 'pabp-18',
@@ -651,7 +663,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 2,
       explanation:
-        'Jika ragu jumlah rakaat (3 atau 4), ambil bilangan yang lebih sedikit/diyakini (3 rakaat), tambah 1 rakaat, lalu sujud sahwi sebelum salam.'
+        'Sesuai hadis sahih riwayat Muslim dari Abu Sa’id al-Khudri r.a., apabila seseorang ragu tentang bilangan rakaat salatnya (3 atau 4), ia wajib membuang keraguan dengan berpegang pada bilangan yang paling sedikit yang diyakini (3 rakaat), menambah 1 rakaat untuk menyempurnakannya, lalu sujud sahwi 2 kali sebelum salam.'
     },
     {
       id: 'pabp-19',
@@ -659,7 +671,7 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-4',
       chapterTitle: 'Bab 4: Mengagungkan Allah dengan Tunduk pada Perintah-Nya',
       prompt:
-        'Bacaan doa yang disunnahkan untuk dibaca ketika melaksanakan dua kali sujud sahwi di akhir salat adalah ....',
+        'Bacaan doa yang disunahkan dan diajarkan secara luas dalam buku pelajaran ketika melaksanakan dua kali sujud sahwi di akhir salat adalah ....',
       options: [
         'سَجَدَ وَجْهِيَ لِلَّذِيْ خَلَقَهٗ وَصَوَّرَهٗ (Sajada wajhiya lilladzii khalaqahuu...)',
         'رَبَّنَا اٰتِنَا فِى الدُّنْيَا حَسَنَةً وَفِى الْاٰخِرَةِ حَسَنَةً',
@@ -668,7 +680,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 3,
       explanation:
-        'Bacaan sujud sahwi adalah "Subhaana man laa yanaamu wa laa yashuu" (Mahasuci Zat yang tidak tidur dan tidak lupa).'
+        'Lafaz doa yang diajarkan pada materi sujud sahwi ialah "Subhaana man laa yanaamu wa laa yashuu" yang artinya "Mahasuci Zat yang tidak pernah tidur dan tidak pernah lupa." Sementara "Sajada wajhiya lilladzii khalaqahuu..." adalah doa sujud tilawah.'
     },
     {
       id: 'pabp-20',
@@ -676,16 +688,16 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-4',
       chapterTitle: 'Bab 4: Mengagungkan Allah dengan Tunduk pada Perintah-Nya',
       prompt:
-        'Sujud tilawah adalah sujud satu kali yang disunnahkan baik di dalam salat maupun di luar salat apabila seseorang membaca atau mendengar ayat-ayat tertentu di dalam Al-Qur\'an yang disebut Ayat Sajdah (berjumlah 15 ayat). Salah satu contoh Ayat Sajdah yang terdapat pada akhir surah juz ke-30 adalah ....',
+        'Sujud tilawah adalah sujud satu kali yang disunahkan baik di dalam salat maupun di luar salat apabila seseorang membaca atau mendengar ayat-ayat tertentu di dalam Al-Qur’an yang disebut Ayat Sajdah (berjumlah 15 ayat). Salah satu contoh Ayat Sajdah yang terdapat pada akhir surah juz ke-30 adalah ....',
       options: [
-        'Q.S. al-\'Alaq ayat 19 ("Kallaa laa tuthi\'hu wasjud waqtarib")',
+        'Q.S. al-‘Alaq ayat 19 ("Kallaa laa tuthi’hu wasjud waqtarib")',
         'Q.S. al-Ikhlas ayat 1 ("Qul huwallaahu ahad")',
-        'Q.S. al-Kautsar ayat 1 ("Innaa a\'thainaakal-kautsar")',
+        'Q.S. al-Kautsar ayat 1 ("Innaa a’thainaakal-kautsar")',
         'Q.S. an-Nas ayat 6 ("Minal-jinnati wan-naas")'
       ],
       correctIndex: 0,
       explanation:
-        'Q.S. al-\'Alaq ayat 19 merupakan salah satu dari 15 Ayat Sajdah yang disunnahkan sujud tilawah saat membaca atau mendengarnya.'
+        'Q.S. al-‘Alaq [96]: 19 merupakan salah satu dari 15 Ayat Sajdah dalam Al-Qur’an dan menjadi ayat sajdah terakhir yang terdapat di Juz 30 (terdapat tanda sajdah ۩ dan perintah "wasjud waqtarib" — bersujudlah dan dekatkanlah dirimu kepada Allah).'
     },
     {
       id: 'pabp-21',
@@ -693,7 +705,7 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-4',
       chapterTitle: 'Bab 4: Mengagungkan Allah dengan Tunduk pada Perintah-Nya',
       prompt:
-        'Perhatikan perbedaan tempat pelaksanaan ketiga sujud sunnah berikut: Sujud yang hanya boleh dikerjakan di dalam rangkaian salat adalah sujud sahwi, sujud yang hanya dikerjakan di luar salat adalah sujud syukur, sedangkan sujud yang dapat dikerjakan baik di dalam maupun di luar salat adalah ....',
+        'Perhatikan perbedaan tempat pelaksanaan ketiga sujud sunah berikut: Sujud yang dikerjakan di dalam rangkaian salat adalah sujud sahwi, sujud yang hanya dikerjakan di luar salat adalah sujud syukur, sedangkan sujud yang dapat dikerjakan baik di dalam maupun di luar salat adalah ....',
       options: [
         'sujud syukur',
         'sujud tilawah',
@@ -702,7 +714,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        'Sujud tilawah dapat dilakukan baik di dalam salat maupun di luar salat ketika membaca/mendengar ayat sajdah.'
+        'Sujud tilawah (1 kali sujud) bersifat fleksibel: dapat dikerjakan di dalam salat (ketika imam/munfarid membaca Ayat Sajdah) maupun di luar salat (saat tilawah atau mendengar Ayat Sajdah dibacakan).'
     },
     {
       id: 'pabp-22',
@@ -710,16 +722,16 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-5',
       chapterTitle: 'Bab 5: Damaskus Pusat Peradaban Timur Islam (Bani Umayyah)',
       prompt:
-        'Dalam Bab V tentang Sejarah Peradaban Islam masa Bani Umayyah (661–750 M), berdirinya Dinasti Bani Umayyah dilatarbelakangi oleh peristiwa bersejarah pada tahun 41 Hijriah (661 M) ketika Hasan bin Ali r.a. dengan ikhlas menyerahkan kepemimpinan kekhalifahan kepada Mu\'awiyah bin Abi Sufyan demi mencegah pertumpahan darah dan menyatukan kembali umat Islam. Peristiwa tahun persatuan umat Islam tersebut dikenal dengan sebutan ....',
+        'Dalam Bab V tentang Sejarah Peradaban Islam masa Bani Umayyah (661–750 M), berdirinya Dinasti Bani Umayyah dilatarbelakangi oleh peristiwa bersejarah pada tahun 41 Hijriah (661 M) ketika Hasan bin Ali r.a. dengan ikhlas menyerahkan kepemimpinan kekhalifahan kepada Mu’awiyah bin Abi Sufyan demi mencegah pertumpahan darah dan menyatukan kembali umat Islam. Peristiwa tahun persatuan umat Islam tersebut dikenal dengan sebutan ....',
       options: [
         'Fathu Makkah (Pembebasan Kota Makkah)',
-        'Baiat \'Aqabah (Perjanjian Setia Madinah)',
-        '\'Amul Jama\'ah (Tahun Persatuan)',
+        'Baiat ‘Aqabah (Perjanjian Setia Madinah)',
+        '‘Amul Jama’ah (Tahun Persatuan)',
         'Perang Jamal (Pertempuran Unta)'
       ],
       correctIndex: 2,
       explanation:
-        'Peristiwa penyerahan kekhalifahan dari Hasan bin Ali r.a. kepada Mu\'awiyah bin Abi Sufyan tahun 41 H disebut \'Amul Jama\'ah (Tahun Persatuan).'
+        'Peristiwa damai ketika Hasan bin Ali r.a. menyerahkan jabatan khalifah kepada Mu’awiyah bin Abi Sufyan pada tahun 41 H (661 M) demi menjaga persatuan kaum muslimin disebut ‘Amul Jama’ah (Tahun Persatuan).'
     },
     {
       id: 'pabp-23',
@@ -736,7 +748,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 3,
       explanation:
-        'Dinasti Bani Umayyah berpusat di Damaskus (Suriah) selama ±90 tahun (661–750 M) dengan 14 khalifah.'
+        'Mu’awiyah bin Abi Sufyan memindahkan ibu kota pemerintahan Islam dari Kufah (Irak) ke Damaskus (Suriah). Dinasti Bani Umayyah di Damaskus berkuasa selama ±90 tahun (661–750 M) dipimpin oleh 14 orang khalifah. (Catatan: Baghdad adalah pusat Bani Abbasiyah, sedangkan Cordoba adalah pusat Bani Umayyah II di Andalusia).'
     },
     {
       id: 'pabp-24',
@@ -744,7 +756,7 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-5',
       chapterTitle: 'Bab 5: Damaskus Pusat Peradaban Timur Islam (Bani Umayyah)',
       prompt:
-        'Perubahan mendasar dalam sistem pemerintahan yang terjadi sejak masa kekhalifahan Mu\'awiyah bin Abi Sufyan (pendiri Bani Umayyah) dibandingkan dengan masa Khulafaur Rasyidin adalah perubahan sistem pemilihan pemimpin dari musyawarah/demokrasi menjadi sistem ....',
+        'Perubahan mendasar dalam sistem pemerintahan yang terjadi sejak masa kekhalifahan Mu’awiyah bin Abi Sufyan (pendiri Bani Umayyah) dibandingkan dengan masa Khulafaur Rasyidin adalah perubahan sistem pemilihan pemimpin dari musyawarah menjadi sistem ....',
       options: [
         'monarki atau kerajaan (pergantian pemimpin secara turun-temurun)',
         'pemilihan umum langsung oleh seluruh rakyat setiap lima tahun',
@@ -753,7 +765,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 0,
       explanation:
-        'Bani Umayyah mengubah sistem pemilihan pemimpin dari musyawarah menjadi monarki (turun-temurun).'
+        'Pada masa Khulafaur Rasyidin, pemilihan khalifah dilakukan secara musyawarah. Sejak berdirinya Dinasti Bani Umayyah oleh Mu’awiyah bin Abi Sufyan, sistem suksesi kepemimpinan diubah menjadi monarki (turun-temurun dalam satu dinasti).'
     },
     {
       id: 'pabp-25',
@@ -770,7 +782,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        'Khalifah Abdul Malik bin Marwan menetapkan bahasa Arab sebagai bahasa resmi administrasi dan mencetak mata uang dinar/dirham resmi pertama.'
+        'Khalifah Abdul Malik bin Marwan (685–705 M) melakukan arabisasi administrasi pemerintahan dengan menjadikan bahasa Arab sebagai bahasa resmi negara serta mencetak mata uang resmi Islam pertama berupa dinar emas dan dirham perak.'
     },
     {
       id: 'pabp-26',
@@ -787,7 +799,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 2,
       explanation:
-        'Panglima Thariq bin Ziyad memimpin penaklukan wilayah Andalusia (Spanyol) pada masa Khalifah Al-Walid bin Abdul Malik.'
+        'Pada masa Khalifah Al-Walid bin Abdul Malik, panglima Thariq bin Ziyad (bersama gubernur Musa bin Nushair) memimpin penaklukan wilayah Andalusia/Spanyol pada tahun 711 M. Adapun Muhammad bin Qasim memimpin ekspansi ke Lembah Sungai Indus (Sind/India).'
     },
     {
       id: 'pabp-27',
@@ -797,14 +809,14 @@ export const pabpSubject: SubjectData = {
       prompt:
         'Di antara empat belas khalifah Dinasti Bani Umayyah di Damaskus, terdapat seorang khalifah yang terkenal sangat saleh, adil, jujur, dan hidup sangat sederhana (zuhud) sehingga rakyat merasakan kemakmuran luar biasa dan para ulama menjulukinya sebagai "Khulafaur Rasyidin Kelima". Khalifah Bani Umayyah yang dimaksud adalah ....',
       options: [
-        'Khalifah Yazid bin Mu\'awiyah',
+        'Khalifah Yazid bin Mu’awiyah',
         'Khalifah Marwan bin Hakam',
         'Khalifah Sulaiman bin Abdul Malik',
         'Khalifah Umar bin Abdul Aziz'
       ],
       correctIndex: 3,
       explanation:
-        'Khalifah Umar bin Abdul Aziz dijuluki Khulafaur Rasyidin kelima karena kesalehan, keadilan, dan kezuhudannya.'
+        'Khalifah Umar bin Abdul Aziz (717–720 M) dijuluki Khulafaur Rasyidin kelima karena kejujuran, keadilan sosial, kezuhudan (mengembalikan harta yang tidak sah ke kas negara), dan kepeduliannya terhadap rakyat serta ilmu pengetahuan.'
     },
     {
       id: 'pabp-28',
@@ -817,11 +829,11 @@ export const pabpSubject: SubjectData = {
         'Ibnu Syihab az-Zuhri',
         'Imam al-Ghazali',
         'Ibnu Sina',
-        'Imam Syafi\'i'
+        'Imam Syafi’i'
       ],
       correctIndex: 0,
       explanation:
-        'Khalifah Umar bin Abdul Aziz menugaskan ulama besar Ibnu Syihab az-Zuhri untuk membukukan hadis secara resmi.'
+        'Khalifah Umar bin Abdul Aziz memelopori kodifikasi (pembukuan) hadis Nabi saw. secara resmi oleh negara dengan memerintahkan gubernur Madinah (Abu Bakar bin Muhammad bin Hazm) dan ulama besar Ibnu Syihab az-Zuhri untuk menghimpun hadis.'
     },
     {
       id: 'pabp-29',
@@ -838,7 +850,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 1,
       explanation:
-        'Lembaga departemen pos pada masa Dinasti Bani Umayyah bernama Diwan al-Barid.'
+        'Diwan al-Barid adalah departemen pos dan komunikasi negara pada masa Dinasti Bani Umayyah. (Catatan: Diwan al-Kharaj mengurus pajak, Diwan al-Jundi mengurus militer, sedangkan Baitul Hikmah adalah pusat keilmuan yang didirikan pada masa Dinasti Bani Abbasiyah di Baghdad).'
     },
     {
       id: 'pabp-30',
@@ -855,7 +867,7 @@ export const pabpSubject: SubjectData = {
       ],
       correctIndex: 2,
       explanation:
-        'Sejarah Bani Umayyah mengajarkan nilai mengutamakan persatuan umat, keadilan pemimpin, dan semangat mengembangkan ilmu pengetahuan.'
+        'Dalam Buku Siswa PAI Kelas VII Bab V, ibrah sejarah Bani Umayyah di Damaskus menekankan pentingnya mengutamakan persatuan umat (sikap Hasan bin Ali r.a.), kepemimpinan adil dan jujur (Umar bin Abdul Aziz), serta semangat menuntut dan mengembangkan ilmu pengetahuan.'
     }
   ]
 };
