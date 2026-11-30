@@ -18,6 +18,8 @@ import { ExamView } from './components/ExamView';
 import { ResultView } from './components/ResultView';
 import { TeacherPanel } from './components/TeacherPanel';
 import { computeCardSealDigest } from './utils/securitySeal';
+import { downloadAllSubjectsStudyPdf } from './utils/printoutPdf';
+import { playBlockSound } from './utils/sound';
 
 const LS_NAME_KEY = 'sas_mp7_student_name';
 const LS_HISTORY_KEY = 'sas_mp7_local_history';
@@ -256,6 +258,11 @@ export default function App() {
       <Header
         currentRoute={route}
         examActive={examActive}
+        onDownloadAllMaterials={() => {
+          if (examActive) return;
+          playBlockSound('complete', soundMuted);
+          downloadAllSubjectsStudyPdf(SUBJECTS);
+        }}
         onNavigate={(nextRoute) => {
           if (examActive) return;
           setRoute(nextRoute);
@@ -283,6 +290,10 @@ export default function App() {
             onChangeStudentName={setStudentName}
             localHistory={localHistory}
             soundMuted={soundMuted}
+            onDownloadAllMaterials={() => {
+              playBlockSound('complete', soundMuted);
+              return downloadAllSubjectsStudyPdf(SUBJECTS);
+            }}
             onOpenStudy={(subjId) => handleOpenStudy(subjId)}
             onRequestStartExam={(subjId) => {
               setSelectedSubjectId(subjId);
@@ -303,6 +314,10 @@ export default function App() {
             selectedSubject={selectedSubject}
             activeChapterId={activeChapter.id}
             soundMuted={soundMuted}
+            onDownloadAllMaterials={() => {
+              playBlockSound('complete', soundMuted);
+              return downloadAllSubjectsStudyPdf(SUBJECTS);
+            }}
             onSelectSubject={(subjId) => {
               const subj = getSubjectById(subjId);
               setSelectedSubjectId(subjId);

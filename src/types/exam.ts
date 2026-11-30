@@ -1,11 +1,78 @@
 export type OptionLetter = 'A' | 'B' | 'C' | 'D';
 
+export type SubjectId =
+  | 'pabp-7'
+  | 'pancasila-7'
+  | 'bindo-7'
+  | 'binggris-7'
+  | 'matematika-7'
+  | 'ipa-7'
+  | 'ips-7'
+  | 'informatika-7'
+  | 'senibudaya-7'
+  | 'pjok-7'
+  | 'prakarya-7'
+  | 'bjawa-7';
+
+export type PixelBlockTheme =
+  | 'emerald'
+  | 'gold'
+  | 'lapis'
+  | 'redstone'
+  | 'diamond'
+  | 'copper'
+  | 'oak'
+  | 'amethyst'
+  | 'moss'
+  | 'terracotta'
+  | 'quartz'
+  | 'obsidian';
+
+export type IllustrationType =
+  | 'tajwid'
+  | 'sujud'
+  | 'umayyah'
+  | 'deskripsi'
+  | 'puisi'
+  | 'prosedur'
+  | 'pancasila'
+  | 'norma'
+  | 'bilangan'
+  | 'rasio'
+  | 'sains'
+  | 'zat'
+  | 'kalor'
+  | 'gerak'
+  | 'peta'
+  | 'praaksara'
+  | 'english_about'
+  | 'english_culinary'
+  | 'komputasional'
+  | 'hardware'
+  | 'senirupa'
+  | 'pola'
+  | 'bolabesar'
+  | 'atletik'
+  | 'kerajinan'
+  | 'pengolahan'
+  | 'jawadeskripsi'
+  | 'unggahungguh';
+
+export interface QuestionTableData {
+  title: string;
+  subtitle?: string;
+  illustrationVariant?: 'emerald' | 'gold' | 'lapis' | 'copper';
+  headers: string[];
+  rows: string[][];
+}
+
 export interface QuestionItem {
   id: string;
   number: number;
   chapterId: string;
   chapterTitle: string;
   prompt: string;
+  questionTable?: QuestionTableData;
   options: [string, string, string, string];
   correctIndex: number;
   explanation: string;
@@ -20,7 +87,7 @@ export interface ChapterExample {
 export interface ChapterIllustratedTable {
   title: string;
   caption: string;
-  illustrationType: 'tajwid' | 'sujud' | 'umayyah' | 'deskripsi' | 'puisi' | 'prosedur';
+  illustrationType: IllustrationType;
   headers: string[];
   rows: string[][];
 }
@@ -49,7 +116,7 @@ export interface OfficialSourceLink {
 }
 
 export interface SubjectData {
-  id: 'pabp-7' | 'bindo-7';
+  id: SubjectId;
   code: string;
   name: string;
   shortName: string;
@@ -58,7 +125,7 @@ export interface SubjectData {
   audioLang: 'id-ID' | 'en-US';
   audioLabel: string;
   accentColor: string;
-  pixelBlockTheme: 'emerald' | 'gold';
+  pixelBlockTheme: PixelBlockTheme;
   description: string;
   chapters: StudyChapter[];
   questions: QuestionItem[];
@@ -101,6 +168,7 @@ export interface AnsweredQuestionDetail {
   chapterId: string;
   chapterTitle: string;
   prompt: string;
+  questionTable?: QuestionTableData;
   selectedOptionText: string | null;
   correctOptionText: string;
   isCorrect: boolean;

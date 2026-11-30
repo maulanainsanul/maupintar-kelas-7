@@ -429,11 +429,35 @@ export async function fetchSubmissionsFromDriveFallback(): Promise<SubmissionRec
         for (const r of valJson.values || []) {
           if (!r[0] || !r[1]) continue;
           const subjectName = r[3] || 'Pendidikan Agama Islam & Budi Pekerti';
+          const sn = subjectName.toLowerCase();
+          const resolvedSubjectId = sn.includes('pancasila')
+            ? 'pancasila-7'
+            : sn.includes('indonesia')
+              ? 'bindo-7'
+              : sn.includes('inggris')
+                ? 'binggris-7'
+                : sn.includes('matematika')
+                  ? 'matematika-7'
+                  : sn.includes('ipa') || sn.includes('alam')
+                    ? 'ipa-7'
+                    : sn.includes('ips') || sn.includes('sosial')
+                      ? 'ips-7'
+                      : sn.includes('informatika')
+                        ? 'informatika-7'
+                        : sn.includes('seni')
+                          ? 'senibudaya-7'
+                          : sn.includes('pjok') || sn.includes('jasmani')
+                            ? 'pjok-7'
+                            : sn.includes('prakarya')
+                              ? 'prakarya-7'
+                              : sn.includes('jawa')
+                                ? 'bjawa-7'
+                                : 'pabp-7';
           results.push({
             sessionId: r[0],
             studentName: r[1],
             grade: 'Kelas 7',
-            subjectId: subjectName.toLowerCase().includes('indonesia') ? 'bindo-7' : 'pabp-7',
+            subjectId: resolvedSubjectId,
             subjectName,
             mode: (r[4] || '').toLowerCase().includes('cepat') ? 'quick' : 'full',
             score: Number(r[5]) || 0,

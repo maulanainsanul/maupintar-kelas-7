@@ -1,0 +1,718 @@
+import type { SubjectData } from '../types/exam';
+
+export const pjokSubject: SubjectData = {
+  id: 'pjok-7',
+  code: 'PJOK-7',
+  name: 'PJOK (Olahraga & Kesehatan)',
+  shortName: 'PJOK',
+  grade: 'Kelas 7',
+  curriculum: 'Kurikulum Merdeka',
+  audioLang: 'id-ID',
+  audioLabel: 'Indonesia',
+  accentColor: '#b45309',
+  pixelBlockTheme: 'copper',
+  description:
+    'Modul resmi PJOK Kelas 7 Semester Ganjil: Aktivitas Gerak Spesifik Permainan Bola Besar (Sepak Bola, Bola Voli, Bola Basket), Permainan Bola Kecil (Bulu Tangkis, Tenis Meja, Kasti), Atletik, dan Pencak Silat.',
+  chapters: [
+    {
+      id: 'bab-1',
+      number: 1,
+      title: 'Permainan Invasi & Net: Bola Besar',
+      subtitle: 'Gerak Spesifik Sepak Bola, Bola Voli, dan Bola Basket',
+      summary:
+        'Permainan bola besar pada Kurikulum Merdeka Kelas 7 melatih keterampilan gerak spesifik (menendang, menggiring, passing, servis, dan menembak), koordinasi tim, serta sportivitas.',
+      numberedPoints: [
+        {
+          heading: '1. Gerak Spesifik Permainan Sepak Bola',
+          detail:
+            'Teknik dasar sepak bola meliputi: (a) Menendang (passing/shooting) menggunakan kaki bagian dalam untuk operan jarak pendek yang akurat, punggung kaki untuk tendangan keras ke gawang, dan kaki bagian luar untuk umpan melengkung; (b) Menghentikan bola (controlling/stopping) dengan telapak kaki, kaki bagian dalam, paha, atau dada; (c) Menggiring bola (dribbling) untuk melewati lawan dengan sentuhan kaki terkontrol; serta (d) Menyundul (heading) menggunakan dahi saat bola melambung.',
+        },
+        {
+          heading: '2. Gerak Spesifik Permainan Bola Voli',
+          detail:
+            'Bola voli dimainkan dua regu beranggotakan masing-masing 6 pemain di lapangan yang dipisahkan net. Teknik dasar meliputi: Servis bawah dan servis atas (pukulan awal memulai permainan), Passing bawah (lengan lurus rapat sejajar di depan badan, lutut mengeper untuk menerima servis atau bola rendah), Passing atas (jari-jari tangan terbuka lentur di atas dahi untuk mengumpan/set-up), serta Smash (pukulan menukik tajam).',
+        },
+        {
+          heading: '3. Gerak Spesifik Permainan Bola Basket',
+          detail:
+            'Bola basket dimainkan 5 pemain per regu. Teknik operan dasar (passing) terdiri atas: Chest Pass (operan setinggi dada lurus dan cepat), Bounce Pass (operan pantul lantai untuk melewati penjagaan ketat lawan tinggi), dan Overhead Pass (operan dari atas kepala untuk jarak jauh). Teknik lainnya adalah Dribbling (memantul-mantulkan bola dengan satu telapak tangan terbuka tanpa memukul) dan Shooting / Lay-up (tembakan ke ring).',
+        },
+      ],
+      visualTables: [
+        {
+          title: 'Gerak Spesifik Utama Tiga Cabang Permainan Bola Besar',
+          caption: 'Ringkasan teknik dasar bola besar sesuai Buku Siswa PJOK Kelas VII Kemendikbudristek.',
+          illustrationType: 'bolabesar',
+          headers: ['Cabang Olahraga', 'Jumlah Pemain / Regu', 'Teknik Dasar Kunci', 'Fungsi Khusus'],
+          rows: [
+            ['Sepak Bola', '11 pemain', 'Passing kaki dalam, punggung kaki, stopping', 'Operan pendek akurat vs tembakan keras'],
+            ['Bola Voli', '6 pemain', 'Servis, passing bawah, passing atas, smash', 'Passing bawah terima servis; atas umpan smash'],
+            ['Bola Basket', '5 pemain', 'Chest pass, bounce pass, overhead pass, lay-up', 'Bounce pass untuk melewati pemain jangkung'],
+          ],
+        },
+      ],
+      examples: [
+        {
+          caseTitle: 'Memilih Operan Tepat Saat Bermain Basket',
+          exampleText:
+            'Raka dijaga ketat oleh pemain bertahan bertubuh lebih tinggi yang mengangkat kedua tangannya ke atas.',
+          sasApplication:
+            'Operan paling efektif melewati penjagaan atas adalah Bounce Pass (operan pantul ke lantai di sela ruang kosong menuju rekan).',
+        },
+        {
+          caseTitle: 'Sikap Lengan pada Passing Bawah Voli',
+          exampleText:
+            'Saat bola datang rendah dan cepat dari servis lawan, kedua lengan dirapatkan lurus ke depan dengan ibu jari sejajar serta lutut ditekuk.',
+          sasApplication:
+            'Perkenaan bola tepat di lengan bagian dalam di atas pergelangan tangan membuat pantulan stabil dan tidak liar.',
+        },
+      ],
+      goldenRuleTitle: 'Kaidah Emas Bab 1: Kaki Dalam Akurat, Bounce Pass Pantul',
+      goldenRuleText:
+        'Sepak bola: kaki bagian dalam = operan akurat; punggung kaki = tendangan keras; dahi = menyundul. Voli: lengan lurus + lutut mengeper = passing bawah. Basket: chest pass (dada), bounce pass (pantul), overhead pass (atas kepala).',
+    },
+    {
+      id: 'bab-2',
+      number: 2,
+      title: 'Permainan Net & Lapangan: Bola Kecil',
+      subtitle: 'Gerak Spesifik Bulu Tangkis, Tenis Meja, dan Kasti/Rounders',
+      summary:
+        'Permainan bola kecil melatih kelincahan reaksi mata dan tangan, ketepatan pukulan, variasi pegangan raket/bet, serta kerja sama regu pemukul dan penjaga.',
+      numberedPoints: [
+        {
+          heading: '1. Gerak Spesifik Bulu Tangkis (Badminton)',
+          detail:
+            'Cara memegang raket (grip) terdiri atas Forehand Grip (seperti berjabat tangan, ibu jari dan telunjuk membentuk huruf V) dan Backhand Grip (ibu jari menempel di sisi lebar pegangan untuk pukulan punggung tangan). Jenis pukulan dasar: Servis pendek dan servis panjang/tinggi, Pukulan Lob (melambung tinggi ke belakang garis lawan), Pukulan Dropshot (menukik tipis dekat net), dan Smash (pukulan keras menukik tajam).',
+        },
+        {
+          heading: '2. Gerak Spesifik Tenis Meja',
+          detail:
+            'Pegangan bet tenis meja terdiri atas Shakehand Grip (seperti berjabat tangan, populer di Eropa dan memudahkan forehand-backhand) dan Penhold Grip (seperti memegang pena). Pukulan dasar meliputi Push (dorongan datar bertahan), Drive (pukulan cepat bertenaga dengan putaran atas/topspin), dan Chop (tebasan bertahan menghasilkan backspin).',
+        },
+        {
+          heading: '3. Gerak Spesifik Permainan Kasti',
+          detail:
+            'Kasti dimainkan 12 pemain per regu dengan teknik dasar melempar bola (lemparan melambung, mendatar, dan menyusur tanah), menangkap bola (melambung, mendatar, menggelinding), serta memukul bola dengan tongkat kayu ke arah kosong untuk berlari menuju tiang hinggap.',
+        },
+      ],
+      examples: [
+        {
+          caseTitle: 'Strategi Serangan Net pada Bulu Tangkis',
+          exampleText:
+            'Lawan berdiri jauh di garis belakang lapangan untuk mengantisipasi pukulan lob.',
+          sasApplication:
+            'Pemain melakukan pukulan Dropshot pelan yang jatuh menukik tipis di dekat net agar lawan sulit menjangkau.',
+        },
+        {
+          caseTitle: 'Menangkap Bola Melambung dalam Kasti',
+          exampleText:
+            'Pemukul memukul bola tinggi ke arah lapangan tengah tempat penjaga bersiap.',
+          sasApplication:
+            'Penjaga membuka kedua telapak tangan membentuk corong menghadap datangnya bola dan menarik lengan mengikuti arah bola untuk meredam benturan.',
+        },
+      ],
+      goldenRuleTitle: 'Kaidah Emas Bab 2: Forehand Berjabat Tangan, Lob vs Dropshot',
+      goldenRuleText:
+        'Pegangan Shakehand/Forehand = posisi berjabat tangan; Penhold = seperti memegang pena. Di bulu tangkis, Lob melambung jauh ke garis belakang, sedangkan Dropshot jatuh tipis di depan net.',
+    },
+    {
+      id: 'bab-3',
+      number: 3,
+      title: 'Atletik, Bela Diri Pencak Silat, & Kebugaran',
+      subtitle: 'Jalan Cepat, Lari Jarak Pendek (Start Jongkok), Lompat Jauh, dan Pencak Silat',
+      summary:
+        'Atletik merupakan induk seluruh cabang olahraga (berjalan, berlari, melompat, melempar), dilengkapi bela diri warisan Nusantara Pencak Silat yang mengedepankan keseimbangan, kelenturan, dan etika pengendalian diri.',
+      numberedPoints: [
+        {
+          heading: '1. Jalan Cepat vs Lari Jarak Pendek (Sprint)',
+          detail:
+            'Perbedaan mendasar jalan cepat dengan lari ialah pada jalan cepat salah satu telapak kaki harus selalu menapak (kontak) dengan tanah sehingga tidak ada fase melayang. Sementara lari jarak pendek (100 m, 200 m, 400 m) memiliki fase melayang dan wajib menggunakan Start Jongkok (crouch start) dengan tiga aba-aba resmi: "Bersedia!" (posisi berlutut di balok start, tangan membentuk huruf V terbalik di belakang garis), "Siap!" (pinggul diangkat sedikit lebih tinggi dari bahu), dan "Ya!" / bunyi pistol (tolakan kaki cepat ke depan).',
+        },
+        {
+          heading: '2. Lompat Jauh (Long Jump)',
+          detail:
+            'Empat tahapan berurutan dalam lompat jauh adalah: (1) Awalan (lari cepat terkontrol menuju papan tumpu), (2) Tolakan/Tumpuan (menolak kuat ke atas-depan dengan satu kaki terkuat tepat di papan tolakan), (3) Melayang di udara (gaya jongkok, menggantung, atau berjalan di udara), dan (4) Mendarat (mendarat dengan kedua kaki rapat, lutut mengeper, dan badan condong ke depan agar tidak jatuh ke belakang).',
+        },
+        {
+          heading: '3. Gerak Spesifik Pencak Silat dan Kebugaran Jasmani',
+          detail:
+            'Pencak silat adalah seni bela diri tradisional Indonesia yang melatih sikap pasang, kuda-kuda (depan, belakang, tengah, samping) untuk kestabilan pijakan, pola langkah, pukulan, tendangan, serta belaan (tangkisan dan elakan/hindaran tanpa kontak badan). Komponen kebugaran jasmani dasar meliputi kekuatan (push-up/sit-up), daya tahan jantung-paru (lari pelan/jogging), kelincahan (lari zig-zag/shuttle run), dan kelenturan.',
+        },
+      ],
+      visualTables: [
+        {
+          title: 'Aba-Aba Start Jongkok Lari Jarak Pendek & Tahapan Lompat Jauh',
+          caption: 'Standar gerak atletik berdasarkan Buku Panduan PJOK Kelas VII Kemendikbudristek.',
+          illustrationType: 'atletik',
+          headers: ['Nomor Atletik', 'Tahapan / Aba-Aba', 'Posisi Tubuh Benar'],
+          rows: [
+            ['Lari Jarak Pendek', 'Aba-aba "Bersedia!"', 'Satu lutut di tanah, tangan di belakang garis start membentuk huruf V terbalik'],
+            ['Lari Jarak Pendek', 'Aba-aba "Siap!"', 'Lutut diangkat, pinggul naik sedikit lebih tinggi dari bahu, pandangan ke depan bawah'],
+            ['Lari Jarak Pendek', 'Aba-aba "Ya!" / Bunyi Pistol', 'Menolak kuat dari balok start dan ayunkan lengan cepat condong ke depan'],
+            ['Lompat Jauh', 'Saat Mendarat di Bak Pasir', 'Kedua kaki mendarat bersamaan, lutut ditekuk mengeper, berat badan condong ke depan'],
+          ],
+        },
+      ],
+      examples: [
+        {
+          caseTitle: 'Menghindari Diskualifikasi Jalan Cepat',
+          exampleText:
+            'Dalam perlombaan jalan cepat 3.000 meter, seorang peserta melangkah terlalu lebar sambil melompat sehingga kedua kakinya sempat melayang di udara.',
+          sasApplication:
+            'Pelanggaran "kehilangan kontak dengan tanah" (melayang) berakibat kartu peringatan hingga diskualifikasi dalam jalan cepat.',
+        },
+        {
+          caseTitle: 'Perbedaan Tangkisan dan Elakan di Pencak Silat',
+          exampleText:
+            'Pesilat A melangkah mundur atau memiringkan tubuh menghindari tendangan lawan tanpa menyentuh kaki lawan.',
+          sasApplication:
+            'Usaha pembelaan dengan memindahkan posisi tubuh tanpa kontak langsung dengan serangan lawan disebut elakan/hindaran, sedangkan tangkisan menahan langsung serangan lawan dengan lengan atau kaki.',
+        },
+      ],
+      goldenRuleTitle: 'Kaidah Emas Bab 3: Kontak Kaki Jalan Cepat & Posisi Pinggul Start',
+      goldenRuleText:
+        'Jalan cepat = selalu ada kaki menyentuh tanah (tanpa fase melayang). Start jongkok saat "Siap!" = pinggul diangkat sedikit lebih tinggi dari bahu. Mendarat lompat jauh = dua kaki bersamaan dengan badan condong ke depan.',
+    },
+  ],
+  questions: [
+    {
+      id: 'pjok-1',
+      number: 1,
+      chapterId: 'bab-1',
+      chapterTitle: 'Bab 1: Bola Besar',
+      prompt:
+        'Bagian kaki yang paling tepat digunakan seorang pemain sepak bola saat ingin mengirim umpan pendek mendatar yang terukur akurat kepada rekan setim di dekatnya adalah ....',
+      options: [
+        'tumit bagian belakang',
+        'kaki bagian dalam',
+        'ujung jari kaki depan',
+        'bagian tulang kering',
+      ],
+      correctIndex: 1,
+      explanation:
+        'Permukaan kaki bagian dalam memiliki bidang sentuh lebar dan datar sehingga menghasilkan arah umpan pendek yang sangat akurat.',
+    },
+    {
+      id: 'pjok-2',
+      number: 2,
+      chapterId: 'bab-1',
+      chapterTitle: 'Bab 1: Bola Besar',
+      prompt:
+        'Ketika bola lambung datang setinggi kepala dari umpan tendangan sudut, teknik menyundul bola (heading) dalam sepak bola dilakukan menggunakan bagian ....',
+      options: [
+        'ubun-ubun kepala',
+        'belakang tengkuk leher',
+        'dahi bagian depan',
+        'pelipis bagian samping',
+      ],
+      correctIndex: 2,
+      explanation:
+        'Menyundul bola dilakukan memakai dahi karena tulangnya kuat, aman dari cedera, serta memudahkan pengarah pandangan ke sasaran.',
+    },
+    {
+      id: 'pjok-3',
+      number: 3,
+      chapterId: 'bab-1',
+      chapterTitle: 'Bab 1: Bola Besar',
+      prompt:
+        'Jumlah pemain inti dalam satu regu permainan bola voli yang berada di dalam lapangan saat pertandingan resmi berlangsung berjumlah ....',
+      options: ['6 orang', '5 orang', '9 orang', '11 orang'],
+      correctIndex: 0,
+      explanation:
+        'Satu regu bola voli dimainkan oleh 6 pemain di lapangan (3 posisi baris depan dekat net dan 3 posisi baris belakang).',
+    },
+    {
+      id: 'pjok-4',
+      number: 4,
+      chapterId: 'bab-1',
+      chapterTitle: 'Bab 1: Bola Besar',
+      prompt:
+        'Teknik dasar dalam permainan bola voli yang digunakan sebagai pembuka permainan dengan memukul bola melintasi net menuju area lawan disebut ....',
+      options: ['teknik passing', 'teknik smash', 'teknik blocking', 'teknik servis'],
+      correctIndex: 3,
+      explanation:
+        'Servis (bawah atau atas) merupakan pukulan awal dari luar garis belakang untuk memulai suatu reli permainan bola voli.',
+    },
+    {
+      id: 'pjok-5',
+      number: 5,
+      chapterId: 'bab-1',
+      chapterTitle: 'Bab 1: Bola Besar',
+      prompt:
+        'Perhatikan tabel jenis operan permainan bola basket berikut! Nama jenis operan yang tepat untuk mengisi kolom kosong bertanda [X] adalah ....',
+      questionTable: {
+        title: 'Klasifikasi Teknik Operan Dasar Bola Basket',
+        subtitle: 'Materi Gerak Spesifik Bola Besar PJOK Kelas VII',
+        illustrationVariant: 'copper',
+        headers: ['Nama Operan', 'Arah Lontaran Bola', 'Situasi Penggunaan Ideal'],
+        rows: [
+          ['Chest Pass', 'Lurus mendatar dari depan dada', 'Umpan cepat saat ruang depan terbuka bebas'],
+          ['[ ... X ... ]', 'Dipantulkan ke lantai 2/3 jarak penerima', 'Melewati pemain bertahan jangkung yang merentangkan tangan'],
+          ['Overhead Pass', 'Dilontarkan dari atas kepala', 'Umpan jarak jauh melampaui kerumunan pemain'],
+        ],
+      },
+      options: ['Pivot Turn', 'Lay-up Shoot', 'Bounce Pass', 'Jump Ball'],
+      correctIndex: 2,
+      explanation:
+        'Bounce pass adalah operan pantul ke lantai yang bertujuan menghindari jangkauan tangan pemain bertahan yang tinggi.',
+    },
+    {
+      id: 'pjok-6',
+      number: 6,
+      chapterId: 'bab-1',
+      chapterTitle: 'Bab 1: Bola Besar',
+      prompt:
+        'Bacalah pengamatan pertandingan bola voli berikut!\nDalam turnamen antar-kelas SMP Sidoarjo, tim VII-A menerima servis keras yang meluncur rendah ke arah garis belakang. Pemain pengambil bola segera menekuk kedua lutut, merapatkan kedua lengan lurus ke depan badan, lalu mengayunkannya ke atas hingga bola memantul teratur menuju pengumpan (tosser).\nGerakan yang diperagakan pemain penerima servis pada cerita tersebut adalah ....',
+      options: [
+        'passing atas dua tangan',
+        'passing bawah dua lengan',
+        'servis lompat bertenaga',
+        'smash keras di atas net',
+      ],
+      correctIndex: 1,
+      explanation:
+        'Merapatkan kedua lengan lurus di depan badan dengan lutut menekuk untuk menerima bola servis rendah adalah ciri khas teknik passing bawah bola voli.',
+    },
+    {
+      id: 'pjok-7',
+      number: 7,
+      chapterId: 'bab-1',
+      chapterTitle: 'Bab 1: Bola Besar',
+      prompt:
+        'Pada saat melakukan gerakan menggiring bola (dribbling) dalam permainan bola basket, bagian tangan yang menyentuh bola agar pantulannya terkendali adalah ....',
+      options: [
+        'siku lengan bagian dalam',
+        'kepalan tinju tertutup rapat',
+        'punggung telapak tangan luar',
+        'telapak dan jari lentur',
+      ],
+      correctIndex: 3,
+      explanation:
+        'Dribbling bola basket dilakukan dengan mendorong bola memakai jari-jari dan telapak tangan secara lentur, tidak dipukul atau ditepuk keras.',
+    },
+    {
+      id: 'pjok-8',
+      number: 8,
+      chapterId: 'bab-1',
+      chapterTitle: 'Bab 1: Bola Besar',
+      prompt:
+        'Gerakan memutar badan ke segala arah dalam permainan bola basket dengan bertumpu pada satu kaki sebagai poros sementara kaki lainnya melangkah disebut ....',
+      options: ['gerak pivot', 'gerak passing', 'gerak dribbling', 'gerak rebound'],
+      correctIndex: 0,
+      explanation:
+        'Pivot adalah gerakan memutar tubuh dengan satu kaki tetap menjadi poros di lantai guna melindungi bola dari rebutan lawan tanpa melakukan pelanggaran traveling.',
+    },
+    {
+      id: 'pjok-9',
+      number: 9,
+      chapterId: 'bab-1',
+      chapterTitle: 'Bab 1: Bola Besar',
+      prompt:
+        'Dalam permainan bola voli, teknik pukulan cepat dengan kedua ujung jari terbuka membentuk mangkuk di atas dahi untuk memberi umpan matang kepada pemukul smash adalah ....',
+      options: ['passing bawah', 'passing atas', 'servis bawah', 'bendungan net'],
+      correctIndex: 1,
+      explanation:
+        'Passing atas menggunakan jari-jari lentur di atas dahi dan berfungsi utama sebagai umpan akurat (set-up) sebelum smash.',
+    },
+    {
+      id: 'pjok-10',
+      number: 10,
+      chapterId: 'bab-1',
+      chapterTitle: 'Bab 1: Bola Besar',
+      prompt:
+        'Upaya dua pemain bertahan di depan net yang melompat bersamaan sambil mengangkat kedua lengan lurus ke atas untuk menahan serangan smash lawan disebut ....',
+      options: ['servis atas', 'shooting jarak jauh', 'dribbling cepat', 'blocking (bendungan)'],
+      correctIndex: 3,
+      explanation:
+        'Blocking (bendungan) dilakukan pemain garis depan dekat net untuk membendung laju bola hasil smash lawan.',
+    },
+    {
+      id: 'pjok-11',
+      number: 11,
+      chapterId: 'bab-2',
+      chapterTitle: 'Bab 2: Bola Kecil',
+      prompt:
+        'Cara memegang raket bulu tangkis yang posisinya menyerupai sikap tangan berjabat tangan dengan huruf V antara ibu jari dan jari telunjuk disebut pegangan ....',
+      options: ['backhand grip', 'penhold grip', 'forehand grip', 'american grip'],
+      correctIndex: 2,
+      explanation:
+        'Forehand grip (English grip) dipegang seperti posisi berjabat tangan, membentuk celah huruf V antara pangkal ibu jari dan telunjuk.',
+    },
+    {
+      id: 'pjok-12',
+      number: 12,
+      chapterId: 'bab-2',
+      chapterTitle: 'Bab 2: Bola Kecil',
+      prompt:
+        'Pukulan dalam permainan bulu tangkis yang dilakukan dengan melambungkan kok setinggi-tingginya agar jatuh jauh di dekat garis belakang lapangan lawan disebut ....',
+      options: ['pukulan lob', 'pukulan dropshot', 'pukulan smash', 'pukulan drive'],
+      correctIndex: 0,
+      explanation:
+        'Pukulan lob bertujuan menerbangkan kok melambung tinggi ke daerah belakang lapangan lawan untuk mengatur tempo atau mengembalikan serangan.',
+    },
+    {
+      id: 'pjok-13',
+      number: 13,
+      chapterId: 'bab-2',
+      chapterTitle: 'Bab 2: Bola Kecil',
+      prompt:
+        'Dalam olahraga tenis meja, teknik memegang bet yang bentuk pegangannya mirip seperti seseorang sedang memegang pena atau sumpit disebut ....',
+      options: [
+        'shakehand grip',
+        'western grip',
+        'backhand grip',
+        'penhold grip',
+      ],
+      correctIndex: 3,
+      explanation:
+        'Penhold grip menempatkan ibu jari dan jari telunjuk melingkari leher gagang bet layaknya memegang alat tulis pena.',
+    },
+    {
+      id: 'pjok-14',
+      number: 14,
+      chapterId: 'bab-2',
+      chapterTitle: 'Bab 2: Bola Kecil',
+      prompt:
+        'Perhatikan tabel jenis pukulan bulu tangkis berikut! Jenis pukulan apakah yang tepat mengisi kolom kosong bertanda [Y]?',
+      questionTable: {
+        title: 'Klasifikasi Pukulan Serangan dan Bertahan Bulu Tangkis',
+        subtitle: 'Modul Gerak Spesifik Bola Kecil Kelas VII',
+        illustrationVariant: 'emerald',
+        headers: ['Jenis Pukulan', 'Lintasan Kok di Udara', 'Tujuan Taktis'],
+        rows: [
+          ['Pukulan Smash', 'Menukik keras dan sangat cepat', 'Mematikan lawan secara langsung'],
+          ['[ ... Y ... ]', 'Melayang pelan lalu jatuh tipis di depan net', 'Memaksa lawan berlari maju ke depan'],
+          ['Pukulan Drive', 'Mendatar cepat sejajar di atas net', 'Menjaga tempo permainan cepat'],
+        ],
+      },
+      options: ['Pukulan Lob Tinggi', 'Pukulan Dropshot Tipis', 'Servis Panjang Belakang', 'Pukulan Backhand Jauh'],
+      correctIndex: 1,
+      explanation:
+        'Pukulan dropshot mengarahkan kok secara pelan dan menukik tajam tepat di seberang net area depan lawan.',
+    },
+    {
+      id: 'pjok-15',
+      number: 15,
+      chapterId: 'bab-2',
+      chapterTitle: 'Bab 2: Bola Kecil',
+      prompt:
+        'Bacalah cerita latihan kasti berikut!\nPada jam pelajaran PJOK, regu pemukul bergantian menghadapi pelempar bola. Ketika giliran Gilang memukul, ia mengayunkan kayu pemukul mendatar ke area sisi lapangan yang sepi penjaga, lalu langsung berlari cepat melewati tiang hinggap pertama hingga kembali ke ruang bebas dengan selamat.\nSikap sportivitas dan kerjasama utama yang dilatih lewat permainan kasti di sekolah tersebut adalah ....',
+      options: [
+        'menghargai peran teman dan mematuhi aturan wasit',
+        'memukul bola ke arah badan teman dengan keras',
+        'menyalahkan rekan satu tim saat bola tertangkap',
+        'menolak bergantian posisi antara regu pemukul',
+      ],
+      correctIndex: 0,
+      explanation:
+        'Permainan beregu kasti menanamkan sikap sportif, kerja sama tim antara pelari dan pemukul, serta kepatuhan terhadap keputusan wasit.',
+    },
+    {
+      id: 'pjok-16',
+      number: 16,
+      chapterId: 'bab-2',
+      chapterTitle: 'Bab 2: Bola Kecil',
+      prompt:
+        'Jika dalam permainan kasti seorang rekan berdiri cukup jauh di seberang lapangan dan kita harus mengoper bola melewati atas kepala pemain lawan, maka jenis lemparan yang tepat dipakai adalah ....',
+      options: [
+        'lemparan bola memantul dinding',
+        'lemparan bola menyusur tanah',
+        'lemparan bola melambung',
+        'lemparan bola ke belakang badan',
+      ],
+      correctIndex: 2,
+      explanation:
+        'Lemparan melambung menghasilkan lintasan parabolik tinggi yang ideal untuk mengoper bola ke jarak jauh melewati jangkauan lawan.',
+    },
+    {
+      id: 'pjok-17',
+      number: 17,
+      chapterId: 'bab-2',
+      chapterTitle: 'Bab 2: Bola Kecil',
+      prompt:
+        'Saat hendak melakukan servis pendek (short service) pada pertandingan bulu tangkis ganda, tinggi kepala raket ketika memukul kok tidak boleh melampaui ....',
+      options: [
+        'batas lutut bagian bawah pemain',
+        'batas pinggang / aturan resmi servis',
+        'ketinggian net bagian atas tengah',
+        'tinggi bahu sebelah kiri pemain',
+      ],
+      correctIndex: 1,
+      explanation:
+        'Sesuai peraturan servis bulu tangkis, perkenaan kok dengan kepala raket dilakukan dari bawah ke atas di bawah ketinggian batas pinggang/1,15 meter.',
+    },
+    {
+      id: 'pjok-18',
+      number: 18,
+      chapterId: 'bab-2',
+      chapterTitle: 'Bab 2: Bola Kecil',
+      prompt:
+        'Dalam permainan tenis meja, gaya memegang bet yang paling fleksibel memudahkan pemain melakukan pukulan forehand maupun backhand tanpa memutar posisi tangan adalah ....',
+      options: [
+        'reverse grip',
+        'penhold grip',
+        'claw grip',
+        'shakehand grip',
+      ],
+      correctIndex: 3,
+      explanation:
+        'Shakehand grip menggunakan kedua sisi permukaan karet bet secara alami sehingga mudah melakukan pukulan forehand dan backhand bergantian.',
+    },
+    {
+      id: 'pjok-19',
+      number: 19,
+      chapterId: 'bab-2',
+      chapterTitle: 'Bab 2: Bola Kecil',
+      prompt:
+        'Tujuan utama melakukan latihan pendinginan (cooling down) setelah bermain bulu tangkis atau kasti selesai dilaksanakan adalah untuk ....',
+      options: [
+        'menurunkan detak jantung secara bertahap',
+        'meningkatkan kelelahan otot kaki tiba-tiba',
+        'membuat suhu tubuh naik semakin tinggi',
+        'menggantikan fungsi pemanasan di awal',
+      ],
+      correctIndex: 0,
+      explanation:
+        'Pendinginan membantu mengembalikan frekuensi detak jantung dan suhu tubuh ke kondisi normal secara bertahap serta mengurangi kekakuan otot.',
+    },
+    {
+      id: 'pjok-20',
+      number: 20,
+      chapterId: 'bab-3',
+      chapterTitle: 'Bab 3: Atletik & Bela Diri',
+      prompt:
+        'Perbedaan paling prinsip antara teknik jalan cepat dengan cabang lari terletak pada aturan gerakan kakinya, yaitu pada jalan cepat ....',
+      options: [
+        'lutut selalu tertekuk sepanjang langkah',
+        'kedua kaki harus melompat bersamaan',
+        'selalu ada satu kaki menyentuh tanah',
+        'peserta berjalan mundur di garis akhir',
+      ],
+      correctIndex: 2,
+      explanation:
+        'Dalam jalan cepat (race walking), sekurang-kurangnya satu kaki wajib selalu kontak dengan lintasan sehingga tidak pernah ada fase melayang seperti lari.',
+    },
+    {
+      id: 'pjok-21',
+      number: 21,
+      chapterId: 'bab-3',
+      chapterTitle: 'Bab 3: Atletik & Bela Diri',
+      prompt:
+        'Jenis start resmi yang wajib digunakan oleh seluruh pelari dalam perlombaan lari jarak pendek (sprint 100 meter) adalah ....',
+      options: ['start berdiri', 'start melayang', 'start berbalik', 'start jongkok'],
+      correctIndex: 3,
+      explanation:
+        'Pelari jarak pendek (100 m, 200 m, 400 m) wajib menggunakan start jongkok (crouch start) untuk menghasilkan tolakan awal yang eksplosif.',
+    },
+    {
+      id: 'pjok-22',
+      number: 22,
+      chapterId: 'bab-3',
+      chapterTitle: 'Bab 3: Atletik & Bela Diri',
+      prompt:
+        'Pada aba-aba "Siap!" dalam start jongkok lari jarak pendek, posisi pinggul pelari yang benar sebelum mendengar aba-aba "Ya!" adalah ....',
+      options: [
+        'diturunkan menempel rapat di atas lintasan',
+        'diangkat sedikit lebih tinggi dari bahu',
+        'didorong mundur menjauhi garis start',
+        'dimiringkan ke sisi kiri lintasan lari',
+      ],
+      correctIndex: 1,
+      explanation:
+        'Pada aba-aba "Siap!", lutut kaki belakang diangkat dari tanah dan pinggul diangkat sedikit lebih tinggi daripada bahu agar siap melesat ke depan.',
+    },
+    {
+      id: 'pjok-23',
+      number: 23,
+      chapterId: 'bab-3',
+      chapterTitle: 'Bab 3: Atletik & Bela Diri',
+      prompt:
+        'Dalam nomor atletik lompat jauh, kaki yang digunakan untuk melakukan tolakan kuat di atas papan tumpuan tepat sebelum melayang ke udara adalah ....',
+      options: [
+        'bagian lutut kaki kiri saja',
+        'kedua kaki secara bersamaan',
+        'satu kaki yang paling kuat',
+        'ujung tumit kaki kanan pelan',
+      ],
+      correctIndex: 2,
+      explanation:
+        'Berbeda dengan mendarat yang memakai dua kaki bersamaan, tolakan di papan tumpu lompat jauh dilakukan menggunakan satu kaki terkuat.',
+    },
+    {
+      id: 'pjok-24',
+      number: 24,
+      chapterId: 'bab-3',
+      chapterTitle: 'Bab 3: Atletik & Bela Diri',
+      prompt:
+        'Agar hasil lompatan jauh terukur maksimal dan tubuh pelompat tidak jatuh terduduk ke belakang ketika menyentuh bak pasir, sikap badan yang benar saat mendarat adalah ....',
+      options: [
+        'lutut mengeper dan badan condong depan',
+        'kaki lurus kaku dan badan tegak belakang',
+        'tangan diayun ke belakang menyentuh pasir',
+        'kepala menengadah ke langit sambil berdiri',
+      ],
+      correctIndex: 0,
+      explanation:
+        'Menekuk kedua lutut (mengeper) disertai dorongan tubuh condong ke depan membuat titik jatuh bagian tubuh terbelakang berada paling depan sehingga hasil lompatan jauh.',
+    },
+    {
+      id: 'pjok-25',
+      number: 25,
+      chapterId: 'bab-3',
+      chapterTitle: 'Bab 3: Atletik & Bela Diri',
+      prompt:
+        'Perhatikan tabel hasil pengukuran tes kebugaran jasmani siswa kelas VII-D berikut! Berdasarkan tabel tersebut, nama siswa yang perlu memprioritaskan latihan daya tahan jantung-paru (seperti jogging teratur) adalah ....',
+      questionTable: {
+        title: 'Catatan Uji Kebugaran Jasmani SMP Kelas VII',
+        subtitle: 'Penilaian Kekuatan, Kelincahan, dan Daya Tahan',
+        illustrationVariant: 'lapis',
+        headers: ['Nama Siswa', 'Push-Up 30 Detik', 'Shuttle Run (Kelincahan)', 'Lari Daya Tahan 800 m'],
+        rows: [
+          ['Bagas', '24 kali (Baik)', '16 detik (Baik)', '3 menit 40 detik (Baik)'],
+          ['Tio', '21 kali (Baik)', '17 detik (Baik)', '6 menit 15 detik (Kurang)'],
+          ['Fajar', '23 kali (Baik)', '15 detik (Baik)', '3 menit 50 detik (Baik)'],
+        ],
+      },
+      options: [
+        'Fajar karena shuttle run paling cepat',
+        'Bagas karena push-up sudah sangat banyak',
+        'Tio karena waktu tempuh 800 m lambat',
+        'Bagas karena lari 800 m tercepat',
+      ],
+      correctIndex: 2,
+      explanation:
+        'Dari tabel, kekuatan (push-up) dan kelincahan Tio sudah baik, tetapi daya tahan lari 800 meternya tercatat lambat (6 menit 15 detik / Kurang) sehingga perlu latihan aerobik/jogging.',
+    },
+    {
+      id: 'pjok-26',
+      number: 26,
+      chapterId: 'bab-3',
+      chapterTitle: 'Bab 3: Atletik & Bela Diri',
+      prompt:
+        'Dalam seni bela diri Pencak Silat, sikap dasar memposisikan kedua kaki menapak kuat di tanah dengan lutut ditekuk guna menjaga keseimbangan tubuh saat menyerang maupun bertahan disebut ....',
+      options: ['pukulan lurus', 'sikap hormat', 'gerakan sapuan', 'sikap kuda-kuda'],
+      correctIndex: 3,
+      explanation:
+        'Kuda-kuda merupakan posisi dasar kaki untuk memperkukuh pijakan serta menjaga keseimbangan dalam seluruh teknik Pencak Silat.',
+    },
+    {
+      id: 'pjok-27',
+      number: 27,
+      chapterId: 'bab-3',
+      chapterTitle: 'Bab 3: Atletik & Bela Diri',
+      prompt:
+        'Usaha pembelaan diri dalam Pencak Silat dengan cara memindahkan sasaran tubuh ke samping atau belakang menghindari serangan lawan tanpa menyentuh tubuh lawan disebut ....',
+      options: ['tangkisan', 'elakan', 'kuncian', 'bantingan'],
+      correctIndex: 1,
+      explanation:
+        'Elakan (hindaran) menghindari serangan dengan menggeser posisi tubuh tanpa kontak fisik, berbeda dengan tangkisan yang membenturkan lengan/kaki terhadap serangan.',
+    },
+    {
+      id: 'pjok-28',
+      number: 28,
+      chapterId: 'bab-3',
+      chapterTitle: 'Bab 3: Atletik & Bela Diri',
+      prompt:
+        'Bacalah cerita latihan bela diri berikut!\nSelama berlatih Pencak Silat di halaman sekolah, pelatih selalu mengingatkan seluruh peserta bahwa jurus tendangan dan tangkisan hanya boleh digunakan untuk berolahraga, menjaga kesehatan, serta membela diri jika terpaksa dalam bahaya.\nNilai luhur utama yang ditanamkan dalam ajaran Pencak Silat sesuai bacaan tersebut adalah ....',
+      options: [
+        'pengendalian diri dan tidak bersikap sombong',
+        'kebiasaan menantang teman di luar sekolah',
+        'penggunaan kekuatan fisik untuk memaksa orang',
+        'keengganan membantu teman yang sedang jatuh',
+      ],
+      correctIndex: 0,
+      explanation:
+        'Pencak silat bukan sekadar olah fisik, melainkan pendidikan akhlak yang menekankan pengendalian diri, kerendahan hati, dan menjauhi kekerasan.',
+    },
+    {
+      id: 'pjok-29',
+      number: 29,
+      chapterId: 'bab-3',
+      chapterTitle: 'Bab 3: Atletik & Bela Diri',
+      prompt:
+        'Bentuk latihan jasmani yang paling efektif untuk mengukur serta melatih kelincahan tubuh (agility) dalam mengubah arah gerak secara cepat tanpa kehilangan keseimbangan adalah ....',
+      options: [
+        'duduk tenang menarik napas dalam',
+        'sikap lilin statis di matras',
+        'lari bolak-balik cepat (shuttle run)',
+        'berdiri satu kaki memejamkan mata',
+      ],
+      correctIndex: 2,
+      explanation:
+        'Shuttle run (lari bolak-balik memindahkan objek) atau lari zig-zag melatih kemampuan tubuh mengubah arah gerak secara cepat dan lincah.',
+    },
+    {
+      id: 'pjok-30',
+      number: 30,
+      chapterId: 'bab-3',
+      chapterTitle: 'Bab 3: Atletik & Bela Diri',
+      prompt:
+        'Bagian tubuh seorang pelari jarak pendek yang menjadi penentu sah ketika melewati garis finis untuk dinyatakan mencapai garis akhir perlombaan adalah ....',
+      options: [
+        'tumit kaki bagian paling belakang',
+        'ujung jari tangan yang menjulur',
+        'ujung topi yang dipakai pelari',
+        'bagian dada/togok tubuhnya',
+      ],
+      correctIndex: 3,
+      explanation:
+        'Menurut peraturan atletik resmi, seorang pelari dinyatakan menyentuh garis finis saat bagian togok/dadanya (bukan kepala, leher, lengan, atau kaki) melampaui bidang vertikal garis finis.',
+    },
+  ],
+  quickReviewPoints: [
+    'Sepak bola: kaki dalam (operan akurat), punggung kaki (tendangan keras), dahi (menyundul).',
+    'Bola voli (6 pemain): servis memulai game, passing bawah (lengan lurus + lutut mengeper), passing atas (jari di atas dahi), smash, blocking.',
+    'Bola basket (5 pemain): chest pass (dada), bounce pass (pantul lantai lewati lawan tinggi), overhead pass (atas kepala), pivot (1 kaki poros).',
+    'Bulu tangkis & Tenis Meja: forehand/shakehand grip (jabat tangan), penhold (seperti pena); lob (lambung belakang) vs dropshot (tipis depan net).',
+    'Atletik: jalan cepat wajib selalu ada kaki menapak tanah; lari 100 m memakai start jongkok ("Siap!" = pinggul lebih tinggi dari bahu); lompat jauh tolakan 1 kaki, mendarat 2 kaki condong depan.',
+    'Pencak silat: kuda-kuda menjaga keseimbangan; tangkisan (kontak menahan) vs elakan (menghindar tanpa kontak).',
+  ],
+  coreRules: [
+    {
+      title: 'Tiga Aba-Aba Start Jongkok',
+      rule: '"Bersedia" (lutut menempel tanah, jari V terbalik) → "Siap" (pinggul lebih tinggi dari bahu) → "Ya!" (menolak kuat ke depan).',
+    },
+    {
+      title: 'Perbedaan Mutlak Jalan Cepat vs Lari',
+      rule: 'Jalan cepat selalu memiliki kontak salah satu kaki di lintasan (tidak ada fase melayang). Lari memiliki saat melayang di udara.',
+    },
+    {
+      title: 'Urutan 4 Fase Lompat Jauh',
+      rule: 'Awalan (lari cepat) → Tolakan (1 kaki terkuat di papan) → Melayang di udara → Mendarat (2 kaki rapat, lutut mengeper, badan condong depan).',
+    },
+  ],
+  sasTips: [
+    {
+      title: 'Bedakan Fungsi Jenis Operan Bola Basket',
+      tip: 'Ruang kosong terbuka = Chest Pass; Lawan jangkung menutup atas = Bounce Pass; Operan jauh melintas kerumunan = Overhead Pass.',
+    },
+    {
+      title: 'Ingat Aturan Garis Finis Lari & Sikap Mendarat Lompat Jauh',
+      tip: 'Garis finis ditentukan bagian dada/togok (bukan tangan/kaki). Mendarat lompat jauh harus condong ke depan agar jarak tidak berkurang.',
+    },
+    {
+      title: 'Pahami Beda Tangkisan dan Elakan di Pencak Silat',
+      tip: 'Tangkisan ada kontak fisik menahan serangan; elakan memindahkan sasaran tubuh agar serangan tidak mengenai badan.',
+    },
+  ],
+  officialSources: [
+    {
+      title: 'Buku Panduan Guru Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SMP/MTs Kelas VII',
+      publisher: 'Muhajir & Ebta Heri Susanto — Kemendikbudristek (SIBI)',
+      url: 'https://buku.kemdikbud.go.id/katalog/buku-panduan-guru-pendidikan-jasmani-olahraga-dan-kesehatan-untuk-smpmts-kelas-vii',
+      description: 'Buku Panduan Resmi PJOK Kelas 7 Kurikulum Merdeka (Permainan Invasi, Net, Lapangan, Atletik, Bela Diri).',
+    },
+    {
+      title: 'Portal Resmi Sistem Informasi Perbukuan Indonesia (SIBI)',
+      publisher: 'Pusat Perbukuan Kemendikbudristek',
+      url: 'https://buku.kemdikbud.go.id/',
+      description: 'Sumber rujukan buku kurikulum merdeka terverifikasi pemerintah.',
+    },
+    {
+      title: 'Kementerian Pemuda dan Olahraga RI — Pembinaan Olahraga Prestasi & Pencak Silat',
+      publisher: 'Kemenpora Republik Indonesia',
+      url: 'https://www.kemenpora.go.id/',
+      description: 'Referensi resmi aturan cabang olahraga atletik, permainan bola, dan bela diri nasional.',
+    },
+  ],
+};

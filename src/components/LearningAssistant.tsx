@@ -290,7 +290,7 @@ export function LearningAssistant({
   return (
     <section
       aria-label="Asisten Pemandu Belajar MauPintar"
-      className="mc-panel-dark p-3.5 sm:p-4 mb-5"
+      className="mc-panel-dark p-3.5 sm:p-4 mb-5 no-print"
     >
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="flex items-start gap-3 min-w-0 flex-1">

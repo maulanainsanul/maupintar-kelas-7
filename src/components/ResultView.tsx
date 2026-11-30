@@ -19,6 +19,7 @@ import {
   type GeneratedScoreCard,
 } from '../utils/pngCard';
 import { playBlockSound } from '../utils/sound';
+import { QuestionTableGraphic } from './QuestionTableGraphic';
 
 interface ResultViewProps {
   result: LocalExamSessionResult;
@@ -331,6 +332,10 @@ export function ResultView({
                 <p className="text-sm text-[#181a1f] font-medium whitespace-pre-line leading-relaxed">
                   {item.prompt}
                 </p>
+
+                {item.questionTable && (
+                  <QuestionTableGraphic table={item.questionTable} compact />
+                )}
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs sm:text-sm pt-1">
                   <div

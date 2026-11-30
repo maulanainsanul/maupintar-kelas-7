@@ -39,15 +39,16 @@
   }
 }
 
-/* Sharp MCPE 0px block world background */
+/* Authentic MCPE In-Game World Background */
 .mc-world-backdrop {
   position: fixed;
   inset: 0;
   z-index: -2;
-  background-image: url('/src/assets/images/mcpe_panorama_bg_1795949035553.jpg');
+  background-image: url('/src/assets/images/mcpe_authentic_world_bg_1796035280488.jpg');
   background-size: cover;
-  background-position: center 40%;
+  background-position: center center;
   background-repeat: no-repeat;
+  image-rendering: pixelated;
 }
 
 .mc-world-scrim {
@@ -57,9 +58,9 @@
   background:
     linear-gradient(
       180deg,
-      rgba(16, 20, 26, 0.36) 0%,
-      rgba(16, 20, 26, 0.16) 42%,
-      rgba(16, 20, 26, 0.52) 100%
+      rgba(16, 20, 26, 0.24) 0%,
+      rgba(16, 20, 26, 0.12) 45%,
+      rgba(16, 20, 26, 0.42) 100%
     ),
     repeating-linear-gradient(
       0deg,
@@ -164,11 +165,11 @@
   box-shadow: inset 0 1px 0 #c6ffaf;
 }
 
-/* Pixel block header textures */
+/* Pixel block header textures (12 Minecraft block biomes/ores) */
 .mc-tex-emerald {
   background-color: #3b8526;
   background-image:
-    linear-gradient(90deg, rgba(255, 255, 255, 0.07) 50%, transparent 50%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 50%, transparent 50%),
     linear-gradient(0deg, rgba(0, 0, 0, 0.1) 50%, transparent 50%);
   background-size: 20px 20px;
   border-bottom: 3px solid #225115;
@@ -181,6 +182,96 @@
     linear-gradient(0deg, rgba(0, 0, 0, 0.1) 50%, transparent 50%);
   background-size: 20px 20px;
   border-bottom: 3px solid #755306;
+}
+
+.mc-tex-lapis {
+  background-color: #1f4f9c;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.12) 50%, transparent 50%);
+  background-size: 20px 20px;
+  border-bottom: 3px solid #133163;
+}
+
+.mc-tex-redstone {
+  background-color: #9e2323;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.12) 50%, transparent 50%);
+  background-size: 20px 20px;
+  border-bottom: 3px solid #5e1313;
+}
+
+.mc-tex-diamond {
+  background-color: #157b88;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.09) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.1) 50%, transparent 50%);
+  background-size: 20px 20px;
+  border-bottom: 3px solid #0d4b54;
+}
+
+.mc-tex-copper {
+  background-color: #b0562b;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.12) 50%, transparent 50%);
+  background-size: 20px 20px;
+  border-bottom: 3px solid #6b3115;
+}
+
+.mc-tex-oak {
+  background-color: #7c542e;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.07) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.12) 50%, transparent 50%);
+  background-size: 20px 20px;
+  border-bottom: 3px solid #4d3219;
+}
+
+.mc-tex-amethyst {
+  background-color: #6b3b94;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.12) 50%, transparent 50%);
+  background-size: 20px 20px;
+  border-bottom: 3px solid #42225e;
+}
+
+.mc-tex-moss {
+  background-color: #4b7329;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.11) 50%, transparent 50%);
+  background-size: 20px 20px;
+  border-bottom: 3px solid #2d4618;
+}
+
+.mc-tex-terracotta {
+  background-color: #9b4f3a;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.12) 50%, transparent 50%);
+  background-size: 20px 20px;
+  border-bottom: 3px solid #5d2c1f;
+}
+
+.mc-tex-quartz {
+  background-color: #3d6b62;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.11) 50%, transparent 50%);
+  background-size: 20px 20px;
+  border-bottom: 3px solid #23413b;
+}
+
+.mc-tex-obsidian {
+  background-color: #2f2848;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.07) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.14) 50%, transparent 50%);
+  background-size: 20px 20px;
+  border-bottom: 3px solid #181427;
 }
 
 /* Card hover lift */
@@ -347,4 +438,52 @@
   width: 20px;
   height: 20px;
   flex-shrink: 0;
+}
+
+/* Printout styles for Materi Inti booklet */
+@page {
+  size: A4 portrait;
+  margin: 14mm;
+}
+
+@media print {
+  .mc-world-backdrop,
+  .mc-world-scrim,
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .mc-panel,
+  .mc-panel-subtle,
+  .mc-slot,
+  .mc-panel-dark {
+    box-shadow: none !important;
+    background: #ffffff !important;
+    color: #111111 !important;
+    border-color: #333333 !important;
+  }
+
+  .mc-slot *,
+  .mc-panel-dark * {
+    color: #111111 !important;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
 }

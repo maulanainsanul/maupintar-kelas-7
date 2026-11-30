@@ -20,6 +20,7 @@ import type {
 } from '../types/exam';
 import { playBlockSound, speakQuestionText, stopSpeech } from '../utils/sound';
 import { preloadMauPintarLogo } from '../utils/pngCard';
+import { QuestionTableGraphic } from './QuestionTableGraphic';
 
 interface ShuffledOption {
   text: string;
@@ -179,6 +180,7 @@ export function ExamView({
         chapterId: item.original.chapterId,
         chapterTitle: item.original.chapterTitle,
         prompt: item.original.prompt,
+        questionTable: item.original.questionTable,
         selectedOptionText: chosenOpt ? chosenOpt.text : null,
         correctOptionText: correctOpt ? correctOpt.text : item.original.options[0],
         isCorrect,
@@ -295,10 +297,22 @@ export function ExamView({
 
   const readCurrentQuestion = useCallback(() => {
     if (!currentItem) return;
+    const isEnglish = subject.audioLang === 'en-US';
     const optsText = currentItem.shuffledOptions
-      .map((o, idx) => `Pilihan ${OPTION_LETTERS[idx]}: ${o.text}`)
+      .map((o, idx) =>
+        isEnglish
+          ? `Option ${OPTION_LETTERS[idx]}: ${o.text}`
+          : `Pilihan ${OPTION_LETTERS[idx]}: ${o.text}`
+      )
       .join('. ');
-    const fullText = `Soal nomor ${currentIndex + 1}. ${currentItem.original.prompt}. ${optsText}`;
+    const tableNotice = currentItem.original.questionTable
+      ? isEnglish
+        ? `Look at the table titled ${currentItem.original.questionTable.title}. `
+        : `Perhatikan tabel berjudul ${currentItem.original.questionTable.title}. `
+      : '';
+    const fullText = isEnglish
+      ? `Question number ${currentIndex + 1}. ${tableNotice}${currentItem.original.prompt}. ${optsText}`
+      : `Soal nomor ${currentIndex + 1}. ${tableNotice}${currentItem.original.prompt}. ${optsText}`;
     setIsSpeaking(true);
     const ok = speakQuestionText(fullText, subject.audioLang, () => setIsSpeaking(false));
     if (!ok) setIsSpeaking(false);
@@ -455,10 +469,13 @@ export function ExamView({
             </button>
           </div>
 
-          <div className="bg-white border-2 border-[#c7beaa] p-4 sm:p-5">
+          <div className="bg-white border-2 border-[#c7beaa] p-4 sm:p-5 space-y-4">
             <p className="text-sm sm:text-base text-[#181a1f] leading-relaxed whitespace-pre-line font-medium">
               {currentItem.original.prompt}
             </p>
+            {currentItem.original.questionTable && (
+              <QuestionTableGraphic table={currentItem.original.questionTable} />
+            )}
           </div>
 
           <div className="space-y-2.5">

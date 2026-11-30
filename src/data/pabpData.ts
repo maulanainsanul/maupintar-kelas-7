@@ -340,10 +340,10 @@ export const pabpSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Buku Siswa PAI dan Budi Pekerti SMP Kelas VII (Kurikulum Merdeka)',
-      publisher: 'Pusat Perbukuan Kemendikbudristek & Kemenag RI',
+      title: 'Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas VII',
+      publisher: 'Rudi Ahmad Suryadi & Sumiyati — Kemendikbudristek (SIBI)',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Buku teks pelajaran resmi PAI & Budi Pekerti Kelas 7 SMP Kurikulum Merdeka (Bab I–V).'
+      description: 'Buku paket resmi PAI & Budi Pekerti Kelas 7 SMP Kurikulum Merdeka (Bab I–V).'
     },
     {
       title: 'Al-Qur’an Digital & Tafsir Resmi Kementerian Agama RI',
@@ -418,10 +418,10 @@ export const pabpSubject: SubjectData = {
       prompt:
         'Dalam hukum bacaan tajwid pada Q.S. an-Nisa’ [4]: 59 terdapat lafaz "الرَّسُوْلَ" (ar-rasuula) dan "الَّذِيْنَ" (alladziina). Kedua lafaz tersebut dikelompokkan ke dalam hukum bacaan Alif Lam Syamsiyyah (Idgham Syamsiyyah), yang cara membacanya adalah ....',
       options: [
-        'bunyi huruf Lam dileburkan ke huruf berikutnya yang bertanda tasydid',
-        'bunyi huruf Lam dibaca terang dan jelas dengan tanda sukun',
-        'bunyi huruf Lam dipantulkan kuat seperti huruf qalqalah',
-        'bunyi huruf Lam disamarkan disertai dengung dua harakat'
+        'huruf Lam dileburkan ke huruf berikutnya yang bertasydid',
+        'huruf Lam dibaca sangat jelas dengan tanda sukun',
+        'huruf Lam dipantulkan kuat seperti bacaan hukum qalqalah',
+        'huruf Lam disamarkan panjang disertai dengung dua harakat'
       ],
       correctIndex: 0,
       explanation:
@@ -433,16 +433,27 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-1',
       chapterTitle: 'Bab 1: Al-Qur’an dan Sunah sebagai Pedoman Hidup',
       prompt:
-        'Perhatikan tiga potongan lafaz dari Q.S. an-Nisa’ [4]: 59 dan Q.S. an-Nahl [16]: 64 berikut: "الْاَمْرِ" (al-amri), "الْيَوْمِ الْاٰخِرِ" (al-yaumil-aakhiri), dan "الْكِتٰبَ" (al-kitaaba). Ketiga lafaz tersebut memiliki kesamaan hukum bacaan tajwid, yaitu ....',
+        'Perhatikan tabel pengelompokan lafaz Alif Lam dalam Q.S. an-Nisa’ [4]: 59 dan Q.S. an-Nahl [16]: 64 berikut! Hukum bacaan yang paling tepat untuk mengisi kotak kosong [X] dan [Y] secara berurutan adalah ....',
+      questionTable: {
+        title: 'Identifikasi Hukum Tajwid Alif Lam dalam Ayat Pilihan',
+        subtitle: 'Bab 1 PAI & Budi Pekerti Kelas VII',
+        illustrationVariant: 'emerald',
+        headers: ['Potongan Lafaz Ayat', 'Ciri Tanda Baca', 'Hukum Bacaan Tajwid'],
+        rows: [
+          ['الرَّسُوْلَ (ar-rasuula)', 'Lam tanpa sukun + huruf Ra bertasydid', 'Alif Lam Syamsiyyah'],
+          ['الْاَمْرِ (al-amri)', 'Lam bertanda sukun, dibaca jelas "al-"', '[ ... X ... ]'],
+          ['الْكِتٰبَ (al-kitaaba)', 'Lam bertanda sukun, bertemu Kaf', '[ ... Y ... ]'],
+        ],
+      },
       options: [
-        'Alif Lam Syamsiyyah (Idgham Syamsiyyah) karena huruf Lam dilebur',
-        'Alif Lam Qamariyah (Izhar Qamariyah) karena huruf Lam dibaca jelas',
-        'Mad Wajib Muttasil karena mad bertemu hamzah dalam satu kata',
-        'Ikhfa Syafawi karena mim sukun bertemu dengan huruf ba'
+        'Alif Lam Syamsiyyah dan Alif Lam Qamariyah',
+        'Alif Lam Qamariyah dan Alif Lam Qamariyah',
+        'Alif Lam Qamariyah dan Alif Lam Syamsiyyah',
+        'Alif Lam Syamsiyyah dan Alif Lam Syamsiyyah'
       ],
       correctIndex: 1,
       explanation:
-        'Pada lafaz الْاَمْرِ (bertemu hamzah/alif ا), الْيَوْمِ (bertemu ya ي), الْاٰخِرِ (bertemu hamzah/alif ا), dan الْكِتٰبَ (bertemu kaf ك), huruf Alif Lam bertemu huruf-huruf Qamariyah dan huruf Lam bertanda sukun (ْ) sehingga dibaca terang serta jelas bunyi "al-" (Izhar Qamariyah).'
+        'Pada lafaz الْاَمْرِ (bertemu alif/hamzah ا) dan الْكِتٰبَ (bertemu kaf ك), huruf Alif Lam bertemu huruf Qamariyah dan huruf Lam bertanda sukun (ْ) sehingga dibaca terang serta jelas bunyi "al-" (keduanya Alif Lam Qamariyah).'
     },
     {
       id: 'pabp-6',
@@ -452,10 +463,10 @@ export const pabpSubject: SubjectData = {
       prompt:
         'Hadis atau Sunah merupakan segala perkataan (qauliyah), perbuatan (fi’liyah), dan ketetapan (taqririyah) Nabi Muhammad saw. yang berkedudukan sebagai sumber hukum Islam kedua setelah Al-Qur’an. Di dalam Al-Qur’an terdapat perintah kewajiban mendirikan salat, sedangkan rincian jumlah rakaat, waktu pelaksanaan, dan gerakan salatnya dijelaskan melalui Hadis Nabi. Fungsi Hadis terhadap Al-Qur’an pada contoh tersebut disebut ....',
       options: [
-        'Bayan at-Taqrir (memperkuat hukum yang sudah jelas di Al-Qur’an)',
-        'Bayan at-Tasyri’ (menetapkan hukum baru yang belum dirinci di Al-Qur’an)',
-        'Bayan at-Tafsir (merinci ayat Al-Qur’an yang masih bersifat global/mujmal)',
-        'Bayan an-Nasakh (mengganti ketentuan hukum terdahulu)'
+        'Bayan at-Taqrir (memperkuat hukum yang tertulis jelas)',
+        'Bayan at-Tasyri’ (menetapkan aturan hukum syariat baru)',
+        'Bayan at-Tafsir (merinci ayat yang masih global)',
+        'Bayan an-Nasakh (mengganti hukum yang telah lalu)'
       ],
       correctIndex: 2,
       explanation:
@@ -520,10 +531,10 @@ export const pabpSubject: SubjectData = {
       prompt:
         'Allah Swt. memiliki sifat "As-Sami’" (اَلسَّمِيْعُ) yang artinya Maha Mendengar segala suara sekecil apa pun, termasuk bisikan hati hamba-Nya (Q.S. al-Baqarah [2]: 256). Wujud nyata meneladani Asmaulhusna As-Sami’ dalam pergaulan sehari-hari adalah ....',
       options: [
-        'membicarakan keburukan teman di belakangnya dengan suara berbisik',
-        'memotong pembicaraan guru dan orang tua dengan suara keras',
-        'menjadi pendengar yang baik, menjaga lisan dari gibah, dan gemar berzikir',
-        'mengucapkan kata-kata kasar dan kotor ketika sedang marah'
+        'membicarakan keburukan teman dekat dengan berbisik pelan',
+        'memotong pembicaraan guru dan orang tua dengan keras',
+        'menjaga lisan dari gibah serta menjadi pendengar baik',
+        'mengucapkan perkataan kasar ketika sedang merasa sangat marah'
       ],
       correctIndex: 2,
       explanation:
@@ -535,7 +546,18 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-2',
       chapterTitle: 'Bab 2: Meneladani Nama dan Sifat Allah (Asmaulhusna)',
       prompt:
-        'Seorang siswa selalu menjaga kejujurannya saat berbelanja di kantin kejujuran sekolah dengan membayar sesuai harga makanan yang diambilnya meskipun tidak ada penjaga kantin yang mengawasi, karena ia yakin Allah Swt. selalu melihat setiap perbuatannya. Perilaku mawas diri siswa tersebut meneladani Asmaulhusna ....',
+        'Perhatikan tabel keterkaitan Asmaulhusna dan perilaku pelajar berikut! Asmaulhusna yang paling tepat mengisi kotak [Z] bagi perilaku membayar pas di kantin kejuran sekolah adalah ....',
+      questionTable: {
+        title: 'Pemetaan Asmaulhusna dan Akhlak Pelajar Kelas VII',
+        subtitle: 'Bab 2 PAI & Budi Pekerti Kurikulum Merdeka',
+        illustrationVariant: 'gold',
+        headers: ['Asmaulhusna', 'Makna Utama', 'Contoh Sikap Pelajar'],
+        rows: [
+          ['Al-‘Alim', 'Maha Mengetahui', 'Rajin belajar dan bersikap rendah hati'],
+          ['Al-Khabir', 'Mahateliti', 'Mengecek ulang jawaban ujian dengan cermat'],
+          ['[ ... Z ... ]', 'Maha Melihat', 'Membayar jujur di kantin meski tanpa penjaga'],
+        ],
+      },
       options: [
         'Al-‘Alim (Yang Maha Mengetahui)',
         'As-Sami’ (Yang Maha Mendengar)',
@@ -607,7 +629,7 @@ export const pabpSubject: SubjectData = {
       options: [
         'sujud sahwi',
         'sujud tilawah',
-        'sujud rukun salat',
+        'sujud salat',
         'sujud syukur'
       ],
       correctIndex: 3,
@@ -656,10 +678,10 @@ export const pabpSubject: SubjectData = {
       prompt:
         'Ketika sedang melaksanakan salat Zuhur, Ahmad merasa ragu apakah ia baru mengerjakan tiga rakaat atau sudah empat rakaat. Berdasarkan tuntunan fikih sujud sahwi, langkah yang wajib dilakukan Ahmad untuk mengatasi keraguan jumlah rakaat tersebut adalah ....',
       options: [
-        'langsung mengucap salam mengakhiri salat tanpa menambah rakaat yang diragukan',
-        'menetapkan bilangan rakaat yang terbanyak (empat rakaat) lalu segera salam tanpa sujud sahwi',
-        'menetapkan bilangan rakaat yang lebih sedikit (tiga rakaat) lalu menambah satu rakaat dan sujud sahwi',
-        'membatalkan salatnya dan tidak perlu mengulangi salat Zuhur pada hari itu'
+        'mengucap salam langsung tanpa menambah rakaat salat yang diragukan',
+        'memilih bilangan terbanyak empat rakaat lalu salam tanpa sujud sahwi',
+        'memilih bilangan sedikit tiga rakaat, tambah satu rakaat, sujud sahwi',
+        'membatalkan seluruh salatnya dan tidak mengulangi salat Zuhur lagi'
       ],
       correctIndex: 2,
       explanation:
@@ -673,10 +695,10 @@ export const pabpSubject: SubjectData = {
       prompt:
         'Bacaan doa yang disunahkan dan diajarkan secara luas dalam buku pelajaran ketika melaksanakan dua kali sujud sahwi di akhir salat adalah ....',
       options: [
-        'سَجَدَ وَجْهِيَ لِلَّذِيْ خَلَقَهٗ وَصَوَّرَهٗ (Sajada wajhiya lilladzii khalaqahuu...)',
-        'رَبَّنَا اٰتِنَا فِى الدُّنْيَا حَسَنَةً وَفِى الْاٰخِرَةِ حَسَنَةً',
-        'اَللّٰهُمَّ اغْفِرْ لِيْ ذُنُوْبِيْ وَلِوَالِدَيَّ وَارْحَمْهُمَا',
-        'سُبْحَانَ مَنْ لَا يَنَامُ وَلَا يَسْهُوْ (Subhaana man laa yanaamu wa laa yashuu)'
+        'Sajada wajhiya lilladzii khalaqahuu wa shawwarahuu wa syaqqa sam’ahuu',
+        'Rabbanaa aatinaa fid-dunyaa hasanatan wa fil-aakhirati hasanah',
+        'Allaahummaghfir lii dzunuubii wa liwaalidayya warhamhumaa kamaa',
+        'Subhaana man laa yanaamu wa laa yashuu (Mahasuci Allah)'
       ],
       correctIndex: 3,
       explanation:
@@ -690,10 +712,10 @@ export const pabpSubject: SubjectData = {
       prompt:
         'Sujud tilawah adalah sujud satu kali yang disunahkan baik di dalam salat maupun di luar salat apabila seseorang membaca atau mendengar ayat-ayat tertentu di dalam Al-Qur’an yang disebut Ayat Sajdah (berjumlah 15 ayat). Salah satu contoh Ayat Sajdah yang terdapat pada akhir surah juz ke-30 adalah ....',
       options: [
-        'Q.S. al-‘Alaq ayat 19 ("Kallaa laa tuthi’hu wasjud waqtarib")',
-        'Q.S. al-Ikhlas ayat 1 ("Qul huwallaahu ahad")',
-        'Q.S. al-Kautsar ayat 1 ("Innaa a’thainaakal-kautsar")',
-        'Q.S. an-Nas ayat 6 ("Minal-jinnati wan-naas")'
+        'Q.S. al-‘Alaq ayat 19 (wasjud waqtarib)',
+        'Q.S. al-Ikhlas ayat 1 (qul huwallaahu)',
+        'Q.S. al-Kautsar ayat 1 (innaa a’thainaakal)',
+        'Q.S. an-Nas ayat 6 (minal-jinnati wan-naas)'
       ],
       correctIndex: 0,
       explanation:
@@ -705,7 +727,18 @@ export const pabpSubject: SubjectData = {
       chapterId: 'bab-4',
       chapterTitle: 'Bab 4: Mengagungkan Allah dengan Tunduk pada Perintah-Nya',
       prompt:
-        'Perhatikan perbedaan tempat pelaksanaan ketiga sujud sunah berikut: Sujud yang dikerjakan di dalam rangkaian salat adalah sujud sahwi, sujud yang hanya dikerjakan di luar salat adalah sujud syukur, sedangkan sujud yang dapat dikerjakan baik di dalam maupun di luar salat adalah ....',
+        'Perhatikan tabel perbandingan ketiga sujud sunah di bawah ini! Nama sujud yang tepat mengisi bagian kosong bertanda [P] adalah ....',
+      questionTable: {
+        title: 'Perbandingan Tempat, Jumlah, dan Sebab Tiga Sujud Sunah',
+        subtitle: 'Bab 4 PAI & Budi Pekerti Kelas VII',
+        illustrationVariant: 'lapis',
+        headers: ['Jenis Sujud', 'Tempat Pelaksanaan', 'Jumlah', 'Sebab Utama'],
+        rows: [
+          ['Sujud Syukur', 'Hanya di LUAR salat', '1 kali', 'Mendapat nikmat atau selamat dari bahaya'],
+          ['[ ... P ... ]', 'Di DALAM atau di LUAR salat', '1 kali', 'Membaca/mendengar salah satu dari 15 Ayat Sajdah'],
+          ['Sujud Sahwi', 'Di DALAM akhir salat', '2 kali', 'Lupa rukun/sunah ab’ad atau ragu jumlah rakaat'],
+        ],
+      },
       options: [
         'sujud syukur',
         'sujud tilawah',
@@ -775,10 +808,10 @@ export const pabpSubject: SubjectData = {
       prompt:
         'Pada masa pemerintahan Khalifah Abdul Malik bin Marwan, Dinasti Bani Umayyah mencapai kemajuan administrasi kenegaraan yang sangat penting bagi identitas peradaban Islam, di antaranya adalah menetapkan bahasa Arab sebagai bahasa resmi administrasi negara serta ....',
       options: [
-        'memindahkan pusat pemerintahan Bani Umayyah ke Kota Madinah Al-Munawwarah',
-        'mencetak mata uang resmi negara Islam (dinar emas dan dirham perak) pertama kali',
-        'melarang penerjemahan buku-buku ilmu pengetahuan ke dalam bahasa Arab',
-        'membubarkan seluruh departemen pemerintahan dan dinas pos negara'
+        'memindahkan ibu kota Bani Umayyah menuju Kota Madinah Al-Munawwarah',
+        'mencetak mata uang resmi negara Islam berupa dinar dan dirham',
+        'melarang penerjemahan seluruh buku ilmu pengetahuan ke bahasa Arab',
+        'membubarkan seluruh departemen pemerintahan dan dinas pos surat negara'
       ],
       correctIndex: 1,
       explanation:
@@ -792,10 +825,10 @@ export const pabpSubject: SubjectData = {
       prompt:
         'Puncak perluasan wilayah kekuasaan Dinasti Bani Umayyah tercapai pada masa kepemimpinan Khalifah Al-Walid bin Abdul Malik (705–715 M) hingga wilayah Islam membentang luas dari Afrika Utara sampai ke Semenanjung Iberia (Spanyol/Andalusia) di Eropa Barat. Panglima perang muslim pemberani yang berhasil memimpin penaklukan wilayah Andalusia (Spanyol) tersebut adalah ....',
       options: [
-        'Muhammad bin Qasim',
-        'Khalid bin Walid',
-        'Thariq bin Ziyad',
-        'Amr bin Ash'
+        'Panglima Muhammad bin Qasim',
+        'Panglima Khalid bin Walid',
+        'Panglima Thariq bin Ziyad',
+        'Panglima Amr bin Ash'
       ],
       correctIndex: 2,
       explanation:
@@ -827,9 +860,9 @@ export const pabpSubject: SubjectData = {
         'Salah satu jasa monumental Khalifah Umar bin Abdul Aziz bagi pelestarian ajaran Islam hingga masa kini adalah menginstruksikan pengumpulan dan pembukuan hadis-hadis Nabi Muhammad saw. secara resmi negara agar tidak hilang atau tercampur hadis palsu dengan menugaskan ulama besar bernama ....',
       options: [
         'Ibnu Syihab az-Zuhri',
-        'Imam al-Ghazali',
-        'Ibnu Sina',
-        'Imam Syafi’i'
+        'Abu Hamid al-Ghazali',
+        'Abu Ali Ibnu Sina',
+        'Muhammad bin Idris asy-Syafi’i'
       ],
       correctIndex: 0,
       explanation:
@@ -843,10 +876,10 @@ export const pabpSubject: SubjectData = {
       prompt:
         'Untuk memperlancar komunikasi pemerintahan di wilayah kekuasaan yang sangat luas dari Spanyol hingga perbatasan Tiongkok dan India, Dinasti Bani Umayyah membentuk lembaga departemen negara khusus yang mengurusi pelayanan pos dan pengiriman berita negara yang diberi nama ....',
       options: [
-        'Diwan al-Kharaj (Departemen Pajak Tanah)',
+        'Diwan al-Kharaj (Departemen Pajak)',
         'Diwan al-Barid (Departemen Pos)',
-        'Diwan al-Jundi (Departemen Pertahanan Militer)',
-        'Baitul Hikmah (Perpustakaan dan Pusat Penerjemahan)'
+        'Diwan al-Jundi (Departemen Militer)',
+        'Baitul Hikmah (Pusat Penerjemahan)'
       ],
       correctIndex: 1,
       explanation:
@@ -860,10 +893,10 @@ export const pabpSubject: SubjectData = {
       prompt:
         'Nilai keteladanan utama yang dapat dipetik oleh pelajar SMP dari sejarah perjuangan dan kemajuan peradaban Islam pada masa Dinasti Bani Umayyah (terutama dari sosok Hasan bin Ali r.a. dan Khalifah Umar bin Abdul Aziz) adalah ....',
       options: [
-        'mempertahankan kekuasaan dengan cara memecah belah persaudaraan sesama umat Islam',
-        'hidup bermewah-mewahan menggunakan harta negara tanpa mempedulikan rakyat miskin',
-        'mengutamakan persatuan umat di atas ambisi kekuasaan, keadilan, dan cinta ilmu pengetahuan',
-        'mengabaikan pengembangan ilmu pengetahuan dan kebudayaan demi kepentingan pribadi'
+        'mempertahankan kekuasaan dengan memecah belah persaudaraan sesama umat',
+        'hidup bermewah-mewahan memakai harta negara tanpa mempedulikan rakyat',
+        'mengutamakan persatuan umat, menegakkan keadilan, serta mencintai ilmu',
+        'mengabaikan pengembangan ilmu pengetahuan demi kepentingan diri sendiri'
       ],
       correctIndex: 2,
       explanation:

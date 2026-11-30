@@ -3,10 +3,13 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  Download,
   ExternalLink,
+  FileDown,
   Layers,
   Lightbulb,
   Play,
+  Printer,
   Sparkles,
   Square,
   Table2,
@@ -19,6 +22,7 @@ import {
   speakQuestionText,
   stopSpeech,
 } from '../utils/sound';
+import { downloadPrintableStudyHtml, getPixelBlockThemeClass } from '../utils/themeHelper';
 import { ChapterIllustration } from './ChapterIllustration';
 
 interface StudyModulePageProps {
@@ -26,6 +30,7 @@ interface StudyModulePageProps {
   selectedSubject: SubjectData;
   activeChapterId: string;
   soundMuted: boolean;
+  onDownloadAllMaterials: () => number;
   onSelectSubject: (subjectId: SubjectData['id']) => void;
   onSelectChapter: (chapterId: string) => void;
   onStartExam: (subjectId: SubjectData['id']) => void;
@@ -37,14 +42,29 @@ export function StudyModulePage({
   selectedSubject,
   activeChapterId,
   soundMuted,
+  onDownloadAllMaterials,
   onSelectSubject,
   onSelectChapter,
   onStartExam,
   onBackHome,
 }: StudyModulePageProps) {
   const [viewAllChapters, setViewAllChapters] = useState(false);
+  const [printBarOpen, setPrintBarOpen] = useState(false);
   const [speakingChapterId, setSpeakingChapterId] = useState<string | null>(null);
   const speechAvailable = isSpeechSupported();
+
+  const handleOpenPrintout = () => {
+    playBlockSound('select', soundMuted);
+    setViewAllChapters(true);
+    setPrintBarOpen(true);
+    window.setTimeout(() => {
+      try {
+        window.print();
+      } catch {
+        // Fallback bar remains open for HTML download or manual print
+      }
+    }, 180);
+  };
 
   useEffect(() => {
     return () => {
@@ -105,7 +125,7 @@ export function StudyModulePage({
     <div className="space-y-6">
       {/* Top Subject Bar & Mode Switch */}
       <section className="mc-panel p-4 sm:p-6 space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex flex-wrap items-center justify-between gap-3 no-print">
           <button
             type="button"
             onClick={() => {
@@ -118,7 +138,7 @@ export function StudyModulePage({
             <span>Kembali ke Beranda</span>
           </button>
 
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex flex-wrap items-center gap-1.5">
             {subjects.map((subj) => (
               <button
                 key={subj.id}
@@ -127,7 +147,7 @@ export function StudyModulePage({
                   playBlockSound('click', soundMuted);
                   onSelectSubject(subj.id);
                 }}
-                className={`mc-btn px-3 py-2 text-xs sm:text-sm whitespace-nowrap ${
+                className={`mc-btn px-2.5 py-1.5 text-xs whitespace-nowrap ${
                   subj.id === selectedSubject.id ? 'mc-btn-gold' : 'mc-btn-stone'
                 }`}
               >
@@ -137,11 +157,7 @@ export function StudyModulePage({
           </div>
         </div>
 
-        <div
-          className={`p-4 sm:p-5 text-white ${
-            selectedSubject.pixelBlockTheme === 'emerald' ? 'mc-tex-emerald' : 'mc-tex-gold'
-          }`}
-        >
+        <div className={`p-4 sm:p-5 text-white ${getPixelBlockThemeClass(selectedSubject.pixelBlockTheme)}`}>
           <p className="text-xs font-mc-mono text-[#fff4c2]">
             Modul Belajar Resmi · {selectedSubject.grade} · {selectedSubject.curriculum}
           </p>
@@ -153,8 +169,8 @@ export function StudyModulePage({
           </p>
         </div>
 
-        {/* Chapter Tabs & Focus/All Toggle */}
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 pt-1">
+        {/* Chapter Tabs, Focus/All Toggle & Printout Button */}
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 pt-1 no-print">
           <div className="flex flex-wrap items-center gap-2">
             {selectedSubject.chapters.map((chap) => (
               <button
@@ -176,20 +192,77 @@ export function StudyModulePage({
             ))}
           </div>
 
-          <button
-            type="button"
-            onClick={() => {
-              playBlockSound('click', soundMuted);
-              setViewAllChapters((v) => !v);
-            }}
-            className={`mc-btn px-3.5 py-2 text-xs sm:text-sm whitespace-nowrap ${
-              viewAllChapters ? 'mc-btn-gold' : 'mc-btn-dark'
-            }`}
-          >
-            <Layers className="w-4 h-4" />
-            <span>{viewAllChapters ? 'Mode Fokus Per Bab' : 'Lihat Semua Bab'}</span>
-          </button>
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => {
+                playBlockSound('click', soundMuted);
+                setViewAllChapters((v) => !v);
+              }}
+              className={`mc-btn px-3.5 py-2 text-xs sm:text-sm whitespace-nowrap ${
+                viewAllChapters ? 'mc-btn-gold' : 'mc-btn-dark'
+              }`}
+            >
+              <Layers className="w-4 h-4" />
+              <span>{viewAllChapters ? 'Mode Fokus Per Bab' : 'Lihat Semua Bab'}</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={handleOpenPrintout}
+              className="mc-btn mc-btn-emerald px-3.5 py-2 text-xs sm:text-sm whitespace-nowrap"
+            >
+              <Printer className="w-4 h-4" />
+              <span>Printout {selectedSubject.shortName}</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => onDownloadAllMaterials()}
+              className="mc-btn mc-btn-gold px-3.5 py-2 text-xs sm:text-sm whitespace-nowrap"
+            >
+              <FileDown className="w-4 h-4" />
+              <span>Unduh Semua ({subjects.length} Mapel · PDF)</span>
+            </button>
+          </div>
         </div>
+
+        {printBarOpen && (
+          <div className="bg-[#fff9e3] border-2 border-[#181a1f] p-3.5 flex flex-wrap items-center justify-between gap-3 no-print">
+            <div className="text-xs sm:text-sm text-[#181a1f]">
+              <strong>Mode Printout Aktif:</strong> Seluruh {selectedSubject.chapters.length} bab materi{' '}
+              <strong>{selectedSubject.shortName}</strong> ditampilkan lengkap agar siap dicetak ke kertas atau PDF.
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={() => window.print()}
+                className="mc-btn mc-btn-emerald px-3 py-1.5 text-xs"
+              >
+                <Printer className="w-3.5 h-3.5" />
+                <span>Cetak / Simpan PDF</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  playBlockSound('select', soundMuted);
+                  downloadPrintableStudyHtml(selectedSubject);
+                }}
+                className="mc-btn mc-btn-gold px-3 py-1.5 text-xs"
+              >
+                <Download className="w-3.5 h-3.5" />
+                <span>Unduh Printout (.HTML)</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setPrintBarOpen(false)}
+                className="mc-btn mc-btn-stone px-2.5 py-1.5 text-xs"
+              >
+                Tutup
+              </button>
+            </div>
+          </div>
+        )}
       </section>
 
       {/* Rendered Chapters */}
@@ -211,7 +284,7 @@ export function StudyModulePage({
                 <button
                   type="button"
                   onClick={() => handleToggleChapterVoice(chap)}
-                  className={`mc-btn px-3.5 py-2 text-xs shrink-0 ${
+                  className={`mc-btn px-3.5 py-2 text-xs shrink-0 no-print ${
                     speakingChapterId === chap.id ? 'mc-btn-gold' : 'mc-btn-emerald'
                   }`}
                 >
@@ -349,7 +422,7 @@ export function StudyModulePage({
 
       {/* Chapter Prev / Next Navigation (when in Focus Mode) */}
       {!viewAllChapters && (
-        <div className="mc-panel p-4 flex flex-wrap items-center justify-between gap-3">
+        <div className="mc-panel p-4 flex flex-wrap items-center justify-between gap-3 no-print">
           <button
             type="button"
             disabled={currentIdx === 0}
@@ -481,7 +554,23 @@ export function StudyModulePage({
           </div>
         </div>
 
-        <div className="pt-2 flex justify-end">
+        <div className="pt-2 flex flex-wrap justify-end gap-3 no-print">
+          <button
+            type="button"
+            onClick={() => onDownloadAllMaterials()}
+            className="mc-btn mc-btn-stone px-4 py-3 text-sm sm:text-base"
+          >
+            <FileDown className="w-4 h-4" />
+            <span>Unduh Semua ({subjects.length} Mapel · PDF)</span>
+          </button>
+          <button
+            type="button"
+            onClick={handleOpenPrintout}
+            className="mc-btn mc-btn-gold px-5 py-3 text-sm sm:text-base"
+          >
+            <Printer className="w-4 h-4" />
+            <span>Printout {selectedSubject.shortName}</span>
+          </button>
           <button
             type="button"
             onClick={() => {

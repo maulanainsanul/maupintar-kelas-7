@@ -137,11 +137,24 @@ function listAllSubmissions() {
     rows.forEach(function(r) {
       if (!r[0] || !r[1]) return;
       const subjectName = String(r[3] || '');
+      const sn = subjectName.toLowerCase();
+      const resolvedId =
+        sn.indexOf('pancasila') >= 0 ? 'pancasila-7' :
+        sn.indexOf('indonesia') >= 0 ? 'bindo-7' :
+        sn.indexOf('inggris') >= 0 ? 'binggris-7' :
+        sn.indexOf('matematika') >= 0 ? 'matematika-7' :
+        (sn.indexOf('ipa') >= 0 || sn.indexOf('alam') >= 0) ? 'ipa-7' :
+        (sn.indexOf('ips') >= 0 || sn.indexOf('sosial') >= 0) ? 'ips-7' :
+        sn.indexOf('informatika') >= 0 ? 'informatika-7' :
+        sn.indexOf('seni') >= 0 ? 'senibudaya-7' :
+        (sn.indexOf('pjok') >= 0 || sn.indexOf('jasmani') >= 0) ? 'pjok-7' :
+        sn.indexOf('prakarya') >= 0 ? 'prakarya-7' :
+        sn.indexOf('jawa') >= 0 ? 'bjawa-7' : 'pabp-7';
       submissions.push({
         sessionId: String(r[0]),
         studentName: String(r[1]),
         grade: 'Kelas 7',
-        subjectId: subjectName.toLowerCase().indexOf('indonesia') >= 0 ? 'bindo-7' : 'pabp-7',
+        subjectId: resolvedId,
         subjectName: subjectName,
         mode: String(r[4]).toLowerCase().indexOf('cepat') >= 0 ? 'quick' : 'full',
         score: Number(r[5]) || 0,

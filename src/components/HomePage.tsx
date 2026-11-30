@@ -1,6 +1,8 @@
-import { BookOpen, CheckCircle2, Play, ShieldCheck, UserCheck } from 'lucide-react';
+import { useState } from 'react';
+import { BookOpen, CheckCircle2, FileDown, Play, ShieldCheck, UserCheck } from 'lucide-react';
 import type { LocalExamSessionResult, SubjectData } from '../types/exam';
 import { playBlockSound } from '../utils/sound';
+import { getPixelBlockThemeClass } from '../utils/themeHelper';
 
 interface HomePageProps {
   subjects: SubjectData[];
@@ -8,6 +10,7 @@ interface HomePageProps {
   onChangeStudentName: (name: string) => void;
   localHistory: LocalExamSessionResult[];
   soundMuted: boolean;
+  onDownloadAllMaterials: () => number;
   onOpenStudy: (subjectId: SubjectData['id']) => void;
   onRequestStartExam: (subjectId: SubjectData['id']) => void;
   onOpenSavedResult: (result: LocalExamSessionResult) => void;
@@ -19,10 +22,12 @@ export function HomePage({
   onChangeStudentName,
   localHistory,
   soundMuted,
+  onDownloadAllMaterials,
   onOpenStudy,
   onRequestStartExam,
   onOpenSavedResult,
 }: HomePageProps) {
+  const [pdfMessage, setPdfMessage] = useState<string | null>(null);
   const normalizedName = studentName.trim().toLowerCase();
   const studentRecords = normalizedName
     ? localHistory.filter((item) => item.studentName.trim().toLowerCase() === normalizedName)
@@ -134,19 +139,38 @@ export function HomePage({
 
       {/* Subject Cards Grid */}
       <section aria-label="Daftar Mata Pelajaran Kelas 7" className="space-y-4">
-        <div className="mc-panel-dark px-4 py-3 flex flex-wrap items-center justify-between gap-2">
-          <h2 className="font-mc-display text-lg sm:text-xl font-bold text-[#ffd84d]">
-            Pilih Mata Pelajaran SAS Kelas 7
-          </h2>
-          <p className="text-xs text-[#d6d1c4]">
-            Disusun sesuai Bank Soal SAS Ganjil Kabupaten Sidoarjo
-          </p>
+        <div className="mc-panel-dark px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 className="font-mc-display text-lg sm:text-xl font-bold text-[#ffd84d]">
+              Pilih Mata Pelajaran SAS Kelas 7
+            </h2>
+            <p className="text-xs text-[#d6d1c4]">
+              Disusun sesuai Buku Kemendikbudristek, Modul Pendamping &amp; Bank Soal SAS Sidoarjo
+            </p>
+          </div>
+          <div className="flex flex-col items-start sm:items-end gap-1">
+            <button
+              type="button"
+              onClick={() => {
+                const pages = onDownloadAllMaterials();
+                setPdfMessage(
+                  `1 file PDF seluruh ${subjects.length} mapel (${pages} halaman, maks. 2 hal/mapel) berhasil diunduh!`
+                );
+              }}
+              className="mc-btn mc-btn-gold px-3.5 py-2 text-xs sm:text-sm whitespace-nowrap"
+            >
+              <FileDown className="w-4 h-4" />
+              <span>Print Out Seluruh Materi (PDF)</span>
+            </button>
+            {pdfMessage && (
+              <span className="text-[11px] font-mc-mono text-[#6ee760]">{pdfMessage}</span>
+            )}
+          </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {subjects.map((subject) => {
             const stats = getSubjectStats(subject.id);
-            const isEmerald = subject.pixelBlockTheme === 'emerald';
             return (
               <article
                 key={subject.id}
@@ -155,9 +179,9 @@ export function HomePage({
                 <div>
                   {/* Pixel Block Texture Header */}
                   <div
-                    className={`px-5 py-4 text-white ${
-                      isEmerald ? 'mc-tex-emerald' : 'mc-tex-gold'
-                    }`}
+                    className={`px-5 py-4 text-white ${getPixelBlockThemeClass(
+                      subject.pixelBlockTheme
+                    )}`}
                   >
                     <p className="text-xs font-mc-mono text-[#fff4c2]">
                       {subject.code} · {subject.grade} · {subject.curriculum}

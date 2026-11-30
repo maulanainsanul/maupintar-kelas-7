@@ -30,6 +30,7 @@ import {
   signOutTeacherGoogle,
   syncSubmissionsViaTeacherOAuth,
 } from '../utils/firebaseDrive';
+import { QuestionTableGraphic } from './QuestionTableGraphic';
 
 interface TeacherPanelProps {
   subjects: SubjectData[];
@@ -973,7 +974,7 @@ export function TeacherPanel({ subjects, onBackHome }: TeacherPanelProps) {
                 </p>
               </div>
 
-              <div className="flex flex-wrap gap-2">
+              <div className="flex flex-wrap gap-1.5">
                 {subjects.map((subj) => (
                   <button
                     key={subj.id}
@@ -983,11 +984,11 @@ export function TeacherPanel({ subjects, onBackHome }: TeacherPanelProps) {
                       setQuestionChapterFilter('all');
                       setQuestionSearch('');
                     }}
-                    className={`mc-btn px-3.5 py-2 text-xs sm:text-sm ${
+                    className={`mc-btn px-2.5 py-1.5 text-xs ${
                       mappedSubject.id === subj.id ? 'mc-btn-gold' : 'mc-btn-stone'
                     }`}
                   >
-                    {subj.shortName} ({subj.questions.length} Soal)
+                    {subj.shortName} ({subj.questions.length})
                   </button>
                 ))}
               </div>
@@ -1059,9 +1060,11 @@ export function TeacherPanel({ subjects, onBackHome }: TeacherPanelProps) {
                     </span>
                   </div>
 
-                  <p className="text-sm sm:text-base font-semibold text-[#181a1f] leading-relaxed">
+                  <p className="text-sm sm:text-base font-semibold text-[#181a1f] leading-relaxed whitespace-pre-line">
                     {q.prompt}
                   </p>
+
+                  {q.questionTable && <QuestionTableGraphic table={q.questionTable} compact />}
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     {q.options.map((opt, oIdx) => {

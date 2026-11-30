@@ -232,8 +232,8 @@ export const bindoSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Buku Siswa Bahasa Indonesia SMP Kelas VII (Kurikulum Merdeka)',
-      publisher: 'Pusat Perbukuan Kemendikbudristek',
+      title: 'Bahasa Indonesia untuk SMP Kelas VII (Kurikulum Merdeka)',
+      publisher: 'Rakhma Subarna, Sofie Dewayani, Cicilia Erni Setyowati — Kemendikbudristek (SIBI)',
       url: 'https://buku.kemdikbud.go.id/',
       description: 'Buku paket resmi Bahasa Indonesia Kelas 7 (Bab I Jelajah Nusantara, Bab II Berkelana di Dunia Imajinasi, Bab III Hal yang Baik bagi Tubuh).'
     },
@@ -259,10 +259,10 @@ export const bindoSubject: SubjectData = {
       prompt:
         'Dalam Bab I tentang "Jelajah Nusantara", peserta didik mempelajari teks deskripsi yang bertujuan menggambarkan suatu objek wisata, benda, atau tokoh secara terperinci sehingga pembaca seolah-olah melihat, mendengar, dan merasakan langsung objek tersebut. Salah satu ciri utama objek dalam teks deskripsi adalah bersifat ....',
       options: [
-        'umum dan abstrak berupa teori ilmu pengetahuan alam semata',
-        'khusus atau spesifik (misalnya Pulau Lusi Sidoarjo atau Candi Borobudur)',
-        'khayalan dunia sihir yang tidak mungkin dijumpai di dunia nyata',
-        'langkah-langkah urutan cara memasak makanan tradisional daerah'
+        'umum dan abstrak berupa teori ilmu pengetahuan alam murni',
+        'khusus serta spesifik seperti Pulau Lusi atau Candi Borobudur',
+        'khayalan dunia sihir yang tidak dijumpai di dunia nyata',
+        'langkah berurutan cara memasak makanan tradisional daerah Nusantara'
       ],
       correctIndex: 1,
       explanation:
@@ -310,14 +310,14 @@ export const bindoSubject: SubjectData = {
       prompt:
         'Untuk membuat gambaran objek menjadi hidup dan nyata di benak pembaca, penulis teks deskripsi menggunakan kalimat perincian yang menjelaskan kata umum menjadi kata konkret. Manakah di bawah ini kalimat perincian yang paling tepat untuk menjelaskan kalimat umum "Pantai itu sangat indah pada sore hari"?',
       options: [
-        'Langit jingga keemasan memantul di permukaan air laut yang tenang disertai desiran ombak kecil menyapu pasir putih.',
-        'Pantai itu merupakan salah satu tempat wisata terkenal yang dikunjungi banyak wisatawan setiap hari libur akhir pekan.',
-        'Pemerintah daerah membangun berbagai fasilitas umum di sekitar kawasan pantai untuk kenyamanan pengunjung.',
-        'Banyak pengunjung datang ke pantai bersama keluarga menggunakan kendaraan pribadi maupun angkutan umum.'
+        'Langit jingga keemasan memantul di air laut tenang disertai debur ombak lembut menyapu pasir.',
+        'Pantai itu merupakan destinasi wisata populer yang selalu ramai dikunjungi warga setiap akhir pekan.',
+        'Pemerintah daerah membangun berbagai sarana fasilitas umum di sekitar kawasan wisata untuk pengunjung.',
+        'Banyak wisatawan datang berlibur bersama keluarga menuju pantai memakai kendaraan pribadi maupun bus.'
       ],
       correctIndex: 0,
       explanation:
-        'Kalimat perincian memperjelas kata umum ("indah") menggunakan kata-kata konkret yang dapat diserap pancaindra: warna ("langit jingga keemasan", "pasir putih") dan suara ("desiran ombak kecil"). Pilihan lain hanya memaparkan informasi umum tentang kunjungan wisata dan fasilitas.'
+        'Kalimat perincian memperjelas kata umum ("indah") menggunakan kata-kata konkret yang dapat diserap pancaindra: warna ("langit jingga keemasan", "pasir") dan suara ("debur ombak lembut"). Pilihan lain hanya memaparkan informasi umum tentang kunjungan wisata dan fasilitas.'
     },
     {
       id: 'bindo-5',
@@ -330,7 +330,7 @@ export const bindoSubject: SubjectData = {
         'majas hiperbola',
         'majas personifikasi',
         'majas metafora',
-        'majas ironi'
+        'majas litotes'
       ],
       correctIndex: 1,
       explanation:
@@ -359,16 +359,28 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-1',
       chapterTitle: 'Bab 1: Jelajah Nusantara (Teks Deskripsi)',
       prompt:
-        'Perhatikan penulisan kata depan, imbuhan, dan huruf kapital pada kalimat-kalimat di bawah ini. Kalimat yang penulisannya paling sesuai dengan kaidah EYD Edisi V dan KBBI adalah ....',
+        'Perhatikan tabel suntingan kaidah EYD Edisi V pada kalimat deskripsi di bawah ini! Kalimat nomor berapakah yang seluruh penulisan kata depan, imbuhan, dan huruf kapital geografisnya SUDAH BENAR?',
+      questionTable: {
+        title: 'Uji Sunting Ejaan EYD V — Bab 1 Jelajah Nusantara',
+        subtitle: 'Cek Kata Depan (di/ke), Imbuhan Pasif (di-), dan Kapital Geografi',
+        illustrationVariant: 'gold',
+        headers: ['Kode', 'Kalimat Hasil Suntingan'],
+        rows: [
+          ['Kalimat 1', 'Wisatawan berkunjung kepulau Lusi dikabupaten Sidoarjo untuk me lihat bakau.'],
+          ['Kalimat 2', 'Wisatawan berkunjung ke pulau lusi di kabupaten sidoarjo untuk melihat bakau.'],
+          ['Kalimat 3', 'Wisatawan berkunjung ke Pulau Lusi diKabupaten Sidoarjo untuk di lihat bakau.'],
+          ['Kalimat 4', 'Wisatawan berkunjung ke Pulau Lusi di Kabupaten Sidoarjo untuk melihat bakau.'],
+        ],
+      },
       options: [
-        'Wisatawan berkunjung kepulau Lusi dikabupaten Sidoarjo untuk melihat hutan mangrove.',
-        'Wisatawan berkunjung ke pulau lusi di kabupaten sidoarjo untuk melihat hutan mangrove.',
-        'Wisatawan berkunjung ke Pulau Lusi diKabupaten Sidoarjo untuk me lihat hutan mangrove.',
-        'Wisatawan berkunjung ke Pulau Lusi di Kabupaten Sidoarjo untuk melihat hutan mangrove.'
+        'Kalimat 1 sesuai EYD V',
+        'Kalimat 2 sesuai EYD V',
+        'Kalimat 3 sesuai EYD V',
+        'Kalimat 4 sesuai EYD V'
       ],
       correctIndex: 3,
       explanation:
-        'Sesuai EYD V: (1) kata depan penunjuk tempat/arah "ke" dan "di" ditulis terpisah ("ke Pulau Lusi", "di Kabupaten Sidoarjo"); (2) huruf kapital dipakai pada nama diri geografi beserta jenisnya ("Pulau Lusi", "Kabupaten Sidoarjo"); (3) awalan pembentuk kata kerja "me-" ditulis serangkai ("melihat"); dan "mangrove" sudah merupakan kata baku dalam KBBI.'
+        'Sesuai EYD V: kata depan "ke" dan "di" ditulis terpisah ("ke Pulau Lusi", "di Kabupaten Sidoarjo"), huruf kapital dipakai pada nama diri geografi beserta jenisnya ("Pulau Lusi", "Kabupaten Sidoarjo"), dan awalan "me-" ditulis serangkai ("melihat").'
     },
     {
       id: 'bindo-8',
@@ -378,9 +390,9 @@ export const bindoSubject: SubjectData = {
       prompt:
         'Dalam Bab II tentang "Berkelana di Dunia Imajinasi", peserta didik mempelajari tiga bentuk puisi rakyat warisan sastra Nusantara, yaitu pantun, syair, dan gurindam. Perbedaan mencolok antara pantun dengan syair terletak pada pola rima akhir dan fungsi baris-barisnya, yaitu ....',
       options: [
-        'pantun berima a-b-a-b (baris 1–2 sampiran, 3–4 isi), sedangkan syair berima a-a-a-a (semua baris isi)',
+        'pantun berima a-b-a-b (baris 1–2 sampiran, 3–4 isi), syair berima a-a-a-a (semua baris isi)',
         'pantun terdiri atas 2 baris berima a-a, sedangkan syair terdiri atas 4 baris berima a-b-a-b',
-        'pantun semua barisnya berupa cerita utuh, sedangkan syair memiliki sampiran pada baris pertama',
+        'pantun semua barisnya berupa cerita utuh, sedangkan syair memiliki sampiran di baris awal',
         'pantun berisi syarat dan akibat dalam dua larik, sedangkan syair berisi teka-teki jenaka'
       ],
       correctIndex: 0,
@@ -396,7 +408,7 @@ export const bindoSubject: SubjectData = {
         'Perhatikan puisi rakyat berikut:\n"Jika hendak mengenal orang berilmu,\nbertanya dan belajar tiadalah jemu."\nBerdasarkan ciri jumlah baris per bait (2 larik), pola rima kembar (a-a), serta hubungan sebab-akibat antara baris pertama dan baris kedua, puisi rakyat tersebut termasuk jenis ....',
       options: [
         'pantun nasihat',
-        'gurindam',
+        'gurindam nasihat',
         'syair sejarah',
         'karmina kilat'
       ],
@@ -410,16 +422,27 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-2',
       chapterTitle: 'Bab 2: Berkelana di Dunia Imajinasi (Puisi Rakyat & Fantasi)',
       prompt:
-        'Perhatikan bait pantun berikut:\n"Pergi ke pasar membeli pepaya,\npulangnya mampir membeli jamu.\nRajinlah belajar sepanjang masa,\nagar tercapai cita-citamu."\nPesan moral atau isi utama dari pantun tersebut terdapat pada baris ketiga dan keempat, yaitu anjuran untuk ....',
+        'Perhatikan tabel perbandingan ciri tiga jenis puisi rakyat di bawah ini! Isian yang paling tepat untuk kolom bertanda [X] pada jenis Pantun adalah ....',
+      questionTable: {
+        title: 'Tabel Ciri Baku Puisi Rakyat Nusantara',
+        subtitle: 'Bab 2 Bahasa Indonesia Kurikulum Merdeka',
+        illustrationVariant: 'emerald',
+        headers: ['Jenis Puisi Rakyat', 'Jumlah Larik', 'Pola Rima', 'Susunan Isi & Sampiran'],
+        rows: [
+          ['Pantun', '4 larik / bait', 'a-b-a-b', '[ ... X ... ]'],
+          ['Syair', '4 larik / bait', 'a-a-a-a', 'Keempat larik seluruhnya merupakan isi cerita'],
+          ['Gurindam', '2 larik / bait', 'a-a', 'Larik 1 syarat/sebab; larik 2 jawaban/akibat'],
+        ],
+      },
       options: [
-        'pergi ke pasar membeli buah pepaya dan jamu tradisional',
-        'selalu mampir ke rumah teman setiap pulang dari pasar',
-        'rajin belajar sepanjang masa agar cita-cita dapat tercapai',
-        'mengumpulkan berbagai jenis buah-buahan segar di rumah'
+        'Larik 1–2 isi cerita; larik 3–4 sampiran',
+        'Larik 1–2 syarat; larik 3–4 akibat hukum',
+        'Larik 1–2 sampiran; larik 3–4 isi amanat',
+        'Keempat lariknya bebas tanpa aturan rima'
       ],
       correctIndex: 2,
       explanation:
-        'Pada pantun, larik ke-1 dan ke-2 hanya berfungsi sebagai sampiran pengantar rima, sedangkan pesan atau isi pantun terdapat pada larik ke-3 dan ke-4 ("Rajinlah belajar sepanjang masa, agar tercapai cita-citamu").'
+        'Pada pantun, larik ke-1 dan ke-2 berfungsi sebagai sampiran pengantar rima, sedangkan pesan atau isi pantun terdapat pada larik ke-3 dan ke-4.'
     },
     {
       id: 'bindo-11',
@@ -429,10 +452,10 @@ export const bindoSubject: SubjectData = {
       prompt:
         'Perhatikan kutipan syair berikut:\n"Wahai ananda dengarlah pesan,\nilmu dituntut janganlah bosan,\nbekal hidupmu di masa depan,\nagar selamat dalam kehidupan."\nBerdasarkan kutipan syair di atas, baris keempat menggunakan konjungsi (kata penghubung) hubungan tujuan berupa kata ....',
       options: [
-        'wahai',
-        'dalam',
-        'janganlah',
-        'agar'
+        'kata wahai',
+        'kata dalam',
+        'kata janganlah',
+        'kata agar'
       ],
       correctIndex: 3,
       explanation:
@@ -480,9 +503,9 @@ export const bindoSubject: SubjectData = {
       prompt:
         'Struktur alur cerita fantasi terdiri atas orientasi, komplikasi, dan resolusi. Bagian dalam struktur cerita fantasi yang berisi munculnya permasalahan, pertentangan antartokoh, hingga memuncaknya ketegangan cerita (klimaks) disebut ....',
       options: [
-        'orientasi',
-        'resolusi',
-        'komplikasi',
+        'orientasi awal',
+        'resolusi akhir',
+        'komplikasi alur',
         'identifikasi objek'
       ],
       correctIndex: 2,
@@ -514,10 +537,10 @@ export const bindoSubject: SubjectData = {
       prompt:
         'Dalam Bab III tentang "Hal yang Baik bagi Tubuh", peserta didik mempelajari teks prosedur. Tujuan utama disusunnya sebuah teks prosedur adalah ....',
       options: [
-        'memberikan panduan langkah-langkah secara urut dan tepat dalam membuat atau melakukan sesuatu',
-        'menggambarkan keindahan suatu tempat wisata secara rinci dengan melibatkan pancaindra',
-        'menghibur pembaca melalui kisah petualangan tokoh sakti di dunia imajinasi fantasi',
-        'menjelaskan sebab-akibat terjadinya bencana alam seperti gempa bumi dan tsunami'
+        'memberikan panduan langkah urut dalam membuat atau melakukan suatu hal',
+        'menggambarkan keindahan suatu wisata alam secara rinci memakai pancaindra',
+        'menghibur pembaca lewat petualangan tokoh sakti di dunia imajinasi',
+        'menjelaskan sebab-akibat peristiwa bencana alam seperti gempa bumi dan tsunami'
       ],
       correctIndex: 0,
       explanation:
@@ -565,10 +588,10 @@ export const bindoSubject: SubjectData = {
       prompt:
         'Ciri kebahasaan paling utama yang membedakan teks prosedur dengan jenis teks lainnya adalah banyaknya penggunaan kalimat perintah (imperatif). Manakah di bawah ini contoh kalimat imperatif yang tepat digunakan dalam teks prosedur?',
       options: [
-        'Sayuran hijau seperti bayam dan brokoli mengandung banyak vitamin dan zat besi bagi tubuh.',
-        'Apakah kamu sudah mengonsumsi sayur dan buah segar setiap hari untuk menjaga kesehatan?',
-        'Kemarin sore ibu membeli dua ikat bayam segar dan setengah kilogram wortel di pasar.',
-        'Cucilah bayam dan wortel menggunakan air bersih yang mengalir hingga tidak ada tanah menempel!'
+        'Sayuran hijau seperti bayam dan brokoli mengandung banyak vitamin bagi kesehatan tubuh.',
+        'Apakah kamu rutin mengonsumsi buah dan sayuran segar setiap pagi sebelum berangkat?',
+        'Kemarin sore ibu membeli dua ikat bayam segar dan wortel di pasar tradisional.',
+        'Cucilah bayam dan wortel memakai air mengalir hingga tidak ada tanah menempel!'
       ],
       correctIndex: 3,
       explanation:
@@ -597,7 +620,18 @@ export const bindoSubject: SubjectData = {
       chapterId: 'bab-3',
       chapterTitle: 'Bab 3: Hal yang Baik bagi Tubuh (Teks Prosedur)',
       prompt:
-        'Dalam teks prosedur sering digunakan kata keterangan (adverbia) untuk memperjelas cara, alat, tujuan, maupun ukuran kuantitas agar pembaca tidak salah mempraktikkan petunjuk. Perhatikan kalimat berikut: "Tuangkan 250 ml air hangat ke dalam gelas lalu aduk secara perlahan menggunakan sendok kayu." Jenis kata keterangan yang terdapat pada frasa "secara perlahan" dan "menggunakan sendok kayu" secara berurutan adalah ....',
+        'Perhatikan tabel analisis unsur kebahasaan teks prosedur di bawah ini! Jenis adverbia (kata keterangan) yang tepat untuk mengisi kotak [P] dan [Q] secara berurutan adalah ....',
+      questionTable: {
+        title: 'Identifikasi Kata Keterangan (Adverbia) Teks Prosedur',
+        subtitle: 'Bab 3 Hal yang Baik bagi Tubuh Kelas VII',
+        illustrationVariant: 'copper',
+        headers: ['Frasa dalam Kalimat Prosedur', 'Fungsi Penjelas', 'Jenis Keterangan'],
+        rows: [
+          ['"aduk adonan secara perlahan"', 'Menjelaskan cara melakukan langkah', '[ ... P ... ]'],
+          ['"menggunakan sendok kayu bersih"', 'Menjelaskan benda sarana pengaduk', '[ ... Q ... ]'],
+          ['"selama sepuluh menit tepat"', 'Menjelaskan durasi lama waktu', 'Keterangan waktu'],
+        ],
+      },
       options: [
         'keterangan waktu dan keterangan tempat',
         'keterangan cara dan keterangan alat',
@@ -633,10 +667,10 @@ export const bindoSubject: SubjectData = {
       prompt:
         'Untuk menghubungkan tahapan satu dengan tahapan berikutnya secara kronologis di dalam teks prosedur, penulis menggunakan konjungsi temporal (kata penghubung urutan waktu). Kelompok kata di bawah ini yang seluruhnya termasuk konjungsi temporal adalah ....',
       options: [
-        'karena, sebab, oleh karena itu, akibatnya, sehingga',
-        'meskipun, walaupun, biarpun, padahal, sedangkan',
-        'dan, serta, atau, maupun, melainkan, tetapi',
-        'pertama, selanjutnya, kemudian, setelah itu, lalu, terakhir'
+        'karena, sebab, akibatnya, dan sehingga',
+        'meskipun, walaupun, padahal, dan sedangkan',
+        'dan, serta, maupun, dan tetapi',
+        'pertama, selanjutnya, kemudian, dan terakhir'
       ],
       correctIndex: 3,
       explanation:
@@ -735,10 +769,10 @@ export const bindoSubject: SubjectData = {
       prompt:
         'Di dalam penulisan teks prosedur resep makanan sehat, takaran bahan harus dicantumkan secara jelas dan akurat (misalnya: 200 gram dada ayam, 2 siung bawang putih, 1 sendok teh garam). Tujuan pencantuman ukuran kuantitas yang akurat tersebut adalah ....',
       options: [
-        'agar pembaca kesulitan mencari bahan-bahan di pasar tradisional',
-        'agar hasil makanan yang dibuat pembaca tepat takarannya dan tidak gagal',
-        'untuk memperpanjang jumlah halaman buku resep agar terlihat tebal',
-        'sebagai hiasan tulisan tanpa perlu diikuti saat mempraktikkan resep'
+        'agar pembaca kesulitan mencari bahan pokok di pasar tradisional',
+        'agar hasil olahan makanan tepat takaran serta tidak gagal',
+        'untuk menambah tebal halaman buku resep di toko buku',
+        'sebagai hiasan kalimat tanpa perlu diikuti saat praktik memasak'
       ],
       correctIndex: 1,
       explanation:
@@ -752,10 +786,10 @@ export const bindoSubject: SubjectData = {
       prompt:
         'Melalui pembelajaran Bahasa Indonesia kelas tujuh semester ganjil (Teks Deskripsi Jelajah Nusantara, Puisi Rakyat & Cerita Fantasi, serta Teks Prosedur Hal yang Baik bagi Tubuh), keterampilan berbahasa yang dilatih bagi peserta didik adalah ....',
       options: [
-        'kemampuan menghafal rumus kimia tanpa memahami isi bacaan berbahasa Indonesia',
-        'kebiasaan menulis kalimat tidak baku dan mengabaikan tanda baca dalam karangan',
-        'kemampuan mengamati lingkungan secara rinci, berimajinasi kreatif, dan bertindak sistematis',
-        'kemampuan meniru karya tulisan orang lain tanpa mencantumkan sumber aslinya'
+        'kemampuan menghafal rumus kimia tanpa memahami bacaan bahasa Indonesia',
+        'kebiasaan menulis kalimat panjang serta mengabaikan aturan tanda baca',
+        'kepekaan mengamati lingkungan, berimajinasi kreatif, dan bertindak sistematis',
+        'kebiasaan menyalin karya orang lain tanpa mencantumkan sumber resmi'
       ],
       correctIndex: 2,
       explanation:
