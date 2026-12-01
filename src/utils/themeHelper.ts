@@ -13,6 +13,9 @@ const THEME_CLASS_MAP: Record<PixelBlockTheme, string> = {
   terracotta: 'mc-tex-terracotta',
   quartz: 'mc-tex-quartz',
   obsidian: 'mc-tex-obsidian',
+  prismarine: 'mc-tex-prismarine',
+  crimson: 'mc-tex-crimson',
+  honey: 'mc-tex-honey',
 };
 
 export function getPixelBlockThemeClass(theme: PixelBlockTheme): string {

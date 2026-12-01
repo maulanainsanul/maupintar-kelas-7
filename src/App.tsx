@@ -278,6 +278,7 @@ export default function App() {
           activeChapter={activeChapter}
           examResult={activeResult?.record}
           triedSubjectsCount={triedSubjectsCount}
+          totalSubjectsCount={SUBJECTS.length}
           currentExamQuestionIndex={examProgress.current}
           totalExamQuestions={examProgress.total}
           onGoStudy={(subjId, chapId) => handleOpenStudy(subjId, chapId)}

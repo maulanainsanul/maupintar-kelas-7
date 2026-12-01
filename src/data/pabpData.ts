@@ -352,10 +352,16 @@ export const pabpSubject: SubjectData = {
       description: 'Referensi resmi teks Arab, terjemah, dan tafsir Q.S. an-Nisa’ [4]: 59, an-Nahl [16]: 64, al-‘Ankabut [29]: 45, dan ar-Ra’d [13]: 28.'
     },
     {
-      title: 'Portal Pendidikan Agama Islam Kemenag RI',
-      publisher: 'Direktorat Jenderal Pendidikan Islam Kemenag RI',
-      url: 'https://pendis.kemenag.go.id/',
-      description: 'Portal resmi materi penguatan dan kurikulum Pendidikan Agama Islam.'
+      title: 'Portal Asesmen Literasi PAI Pusmendik & Pendis Kemenag',
+      publisher: 'Pusmendik Kemendikdasmen & Ditjen Pendis Kemenag RI',
+      url: 'https://pusmendik.kemdikdasmen.go.id/',
+      description: 'Referensi latihan soal literasi keagamaan berbasis teks dan tabel konteks SMP Kurikulum Merdeka.'
+    },
+    {
+      title: 'Artikel Pendamping Pembelajaran PAI Kelas VII',
+      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
+      url: 'https://www.kompas.com/skola',
+      description: 'Artikel ringkasan mudah dipahami mengenai Al-Qur’an & Hadis, Asmaulhusna, salat, sujud sunah, dan Bani Umayyah.'
     }
   ],
   questions: [
@@ -859,10 +865,10 @@ export const pabpSubject: SubjectData = {
       prompt:
         'Salah satu jasa monumental Khalifah Umar bin Abdul Aziz bagi pelestarian ajaran Islam hingga masa kini adalah menginstruksikan pengumpulan dan pembukuan hadis-hadis Nabi Muhammad saw. secara resmi negara agar tidak hilang atau tercampur hadis palsu dengan menugaskan ulama besar bernama ....',
       options: [
-        'Ibnu Syihab az-Zuhri',
-        'Abu Hamid al-Ghazali',
-        'Abu Ali Ibnu Sina',
-        'Muhammad bin Idris asy-Syafi’i'
+        'Imam Ibnu Syihab az-Zuhri',
+        'Imam Abu Hamid al-Ghazali',
+        'Ilmuwan Abu Ali Ibnu Sina',
+        'Imam Ahmad bin Hanbal'
       ],
       correctIndex: 0,
       explanation:

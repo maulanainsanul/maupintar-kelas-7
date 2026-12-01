@@ -10,9 +10,12 @@ export type SubjectId =
   | 'ips-7'
   | 'informatika-7'
   | 'senibudaya-7'
+  | 'senimusik-7'
+  | 'senitari-7'
   | 'pjok-7'
   | 'prakarya-7'
-  | 'bjawa-7';
+  | 'bjawa-7'
+  | 'btq-7';
 
 export type PixelBlockTheme =
   | 'emerald'
@@ -26,7 +29,10 @@ export type PixelBlockTheme =
   | 'moss'
   | 'terracotta'
   | 'quartz'
-  | 'obsidian';
+  | 'obsidian'
+  | 'prismarine'
+  | 'crimson'
+  | 'honey';
 
 export type IllustrationType =
   | 'tajwid'
@@ -56,7 +62,11 @@ export type IllustrationType =
   | 'kerajinan'
   | 'pengolahan'
   | 'jawadeskripsi'
-  | 'unggahungguh';
+  | 'unggahungguh'
+  | 'musik'
+  | 'tari'
+  | 'btq'
+  | 'aljabar';
 
 export interface QuestionTableData {
   title: string;

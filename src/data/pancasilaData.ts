@@ -25,22 +25,22 @@ export const pancasilaSubject: SubjectData = {
         {
           heading: '1. Pembentukan BPUPK (Dokuritsu Zyunbi Tyoosakai)',
           detail:
-            'Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan (BPUPK) diumumkan pembentukannya oleh pemerintah Jepang pada 1 Maret 1945 dan diresmikan pada 29 April 1945. Ketuanya adalah dr. K.R.T. Radjiman Wedyodiningrat dengan dua wakil ketua, yaitu Ichibangase Yosio dan R.P. Soeroso, beranggotakan 62 tokoh bangsa Indonesia serta 7 anggota istimewa dari Jepang.',
+            'Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan (BPUPK) diumumkan pembentukannya oleh pemerintah Jepang pada 1 Maret 1945 dan diresmikan pada 29 April 1945 di Gedung Chuo Sangi In. Ketuanya adalah dr. K.R.T. Radjiman Wedyodiningrat dengan dua wakil ketua, yaitu Ichibangase Yosio dan R.P. Soeroso, beranggotakan 62 tokoh bangsa Indonesia serta 7 anggota istimewa dari Jepang tanpa hak suara.',
         },
         {
-          heading: '2. Sidang Pertama BPUPK (29 Mei – 1 Juni 1945)',
+          heading: '2. Sidang Pertama BPUPK (29 Mei – 1 Juni 1945) & Tiga Rumusan Tokoh',
           detail:
-            'Sidang pertama membahas rancangan dasar negara Indonesia merdeka. Tiga tokoh menyampaikan rumusan gagasan dasar negara secara berurutan: Mohammad Yamin (29 Mei 1945), Soepomo (31 Mei 1945), dan Ir. Soekarno (1 Juni 1945). Pada 1 Juni 1945, Ir. Soekarno mengusulkan nama "Pancasila" (lima dasar), yang kini diperingati sebagai Hari Lahir Pancasila.',
+            'Sidang pertama membahas dasar negara Indonesia merdeka. Tiga tokoh menyampaikan gagasan berurutan: (a) Mohammad Yamin (29 Mei) menyampaikan 5 asas lisan (Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, Kesejahteraan Rakyat) dan 5 asas tertulis; (b) Prof. Dr. Soepomo (31 Mei) mengemukakan konsep negara integralistik (persatuan negara dengan rakyat) berisi Persatuan, Kekeluargaan, Keseimbangan Lahir Batin, Musyawarah, dan Keadilan Rakyat; (c) Ir. Soekarno (1 Juni) mengusulkan 5 sila bernama "Pancasila" (Kebangsaan Indonesia, Internasionalisme/Perikemanusiaan, Mufakat/Demokrasi, Kesejahteraan Sosial, Ketuhanan yang Berkebudayaan) yang dapat diperas menjadi Trisila dan Ekasila (Gotong Royong).',
         },
         {
-          heading: '3. Panitia Sembilan dan Piagam Jakarta (22 Juni 1945)',
+          heading: '3. Panitia Sembilan, Piagam Jakarta (22 Juni), & Sidang II BPUPK',
           detail:
-            'Setelah sidang pertama, dibentuk Panitia Sembilan yang diketuai Ir. Soekarno untuk menampung usulan anggota BPUPK. Pada 22 Juni 1945, Panitia Sembilan menghasilkan naskah rancangan pembukaan hukum dasar bernama Piagam Jakarta (Jakarta Charter).',
+            'Panitia Sembilan yang diketuai Ir. Soekarno bersama Moh. Hatta, A.A. Maramis, Abikoesno Tjokrosoejoso, Abdul Kahar Muzakir, H. Agus Salim, Achmad Soebardjo, K.H. Wahid Hasyim, dan Muh. Yamin merumuskan naskah rancangan pembukaan hukum dasar bernama Piagam Jakarta (Jakarta Charter) pada 22 Juni 1945. Selanjutnya pada Sidang Kedua BPUPK (10–17 Juli 1945), dibentuk Panitia Perancang UUD yang merumuskan rancangan batang tubuh UUD, bentuk negara republik, dan wilayah Indonesia.',
         },
         {
-          heading: '4. Penetapan Pancasila oleh PPKI (18 Agustus 1945)',
+          heading: '4. Penetapan Pancasila & Tiga Keputusan PPKI (18 Agustus 1945)',
           detail:
-            'Setelah Proklamasi Kemerdekaan 17 Agustus 1945, PPKI (Panitia Persiapan Kemerdekaan Indonesia) bersidang pada 18 Agustus 1945. Atas usul Drs. Moh. Hatta setelah menerima masukan dari wakil Indonesia bagian timur demi menjaga persatuan bangsa, rumusan sila pertama dalam Piagam Jakarta diubah menjadi "Ketuhanan Yang Maha Esa", lalu Pancasila resmi disahkan dalam Pembukaan UUD NRI Tahun 1945 alinea keempat.',
+            'Setelah BPUPK dibubarkan dan diganti PPKI (7 Agustus 1945), pada 18 Agustus 1945 PPKI menggelar sidang pertama dan menetapkan tiga keputusan penting: (1) mengesahkan UUD NRI Tahun 1945 dengan Pancasila resmi tercantum pada Pembukaan alinea ke-4—di mana tujuh kata sila pertama Piagam Jakarta diubah menjadi "Ketuhanan Yang Maha Esa" atas usul Drs. Moh. Hatta demi persatuan bangsa; (2) memilih Ir. Soekarno sebagai Presiden dan Drs. Moh. Hatta sebagai Wakil Presiden; serta (3) membentuk Komite Nasional Indonesia Pusat (KNIP) untuk membantu Presiden sebelum MPR/DPR terbentuk.',
         },
       ],
       visualTables: [
@@ -86,19 +86,19 @@ export const pancasilaSubject: SubjectData = {
         'Pancasila bukan sekadar teks hafalan, melainkan pedoman sikap dan perbuatan sehari-hari di lingkungan keluarga, sekolah, masyarakat, serta ruang digital.',
       numberedPoints: [
         {
-          heading: '1. Pancasila sebagai Dasar Negara dan Pandangan Hidup',
+          heading: '1. Pancasila sebagai Dasar Negara, Pandangan Hidup, & Lambang Negara',
           detail:
-            'Sebagai dasar negara, Pancasila menjadi landasan penyelenggaraan negara dan sumber dari segala sumber hukum di Indonesia. Sebagai pandangan hidup bangsa (way of life), Pancasila menuntun perilaku setiap warga negara agar hidup rukun, adil, dan bermartabat.',
+            'Sebagai dasar negara, Pancasila menjadi landasan penyelenggaraan negara dan sumber dari segala sumber hukum. Sebagai pandangan hidup bangsa (way of life), Pancasila menuntun perilaku warga agar rukun dan bermartabat. Lambang negara Garuda Pancasila memuat jumlah bulu bermakna proklamasi (17 sayap, 8 ekor, 19 pangkal ekor, 45 leher), semboyan Bhinneka Tunggal Ika, serta perisai bersimbol Bintang (Sila 1), Rantai Baja persegi-bulat (Sila 2), Pohon Beringin (Sila 3), Kepala Banteng (Sila 4), dan Padi Kapas (Sila 5).',
         },
         {
-          heading: '2. Pengamalan Sila Pertama dan Sila Kedua',
+          heading: '2. Pengamalan Sila Pertama dan Sila Kedua (Termasuk Ruang Digital)',
           detail:
-            'Sila ke-1 (Ketuhanan Yang Maha Esa) diwujudkan dengan rajin beribadah sesuai agama masing-masing, tidak memaksakan keyakinan kepada orang lain, dan menghormati teman yang sedang beribadah. Sila ke-2 (Kemanusiaan yang Adil dan Beradab) diwujudkan melalui sikap empati, menolong korban bencana, serta menolak perundungan (bullying).',
+            'Sila ke-1 (Ketuhanan Yang Maha Esa) diwujudkan dengan rajin beribadah sesuai agama masing-masing, tidak memaksakan keyakinan, dan menghormati teman yang beribadah. Sila ke-2 (Kemanusiaan yang Adil dan Beradab) diwujudkan melalui empati, menolong korban bencana, mengakui persamaan derajat manusia, serta menolak perundungan (bullying) baik di sekolah maupun di media sosial (berkomentar santun dan anti-ujaran kebencian).',
         },
         {
           heading: '3. Pengamalan Sila Ketiga, Keempat, dan Kelima',
           detail:
-            'Sila ke-3 (Persatuan Indonesia) tampak dari semangat gotong royong, bangga memakai produk buatan lokal Sidoarjo/Indonesia, dan menjaga keutuhan NKRI. Sila ke-4 (Kerakyatan...) diwujudkan lewat musyawarah kelas, menghargai pendapat teman, dan melaksanakan hasil keputusan bersama. Sila ke-5 (Keadilan Sosial...) diterapkan melalui sikap adil, gemar menabung, hidup sederhana, dan tidak merusak fasilitas umum.',
+            'Sila ke-3 (Persatuan Indonesia) tampak dari gotong royong, menjaga keutuhan NKRI, serta bangga memakai produk lokal seperti kerajinan Sidoarjo/Indonesia. Sila ke-4 (Kerakyatan...) diwujudkan lewat musyawarah mufakat, menghargai pendapat berbeda, dan melaksanakan keputusan bersama dengan lapang dada. Sila ke-5 (Keadilan Sosial...) diterapkan melalui sikap adil, gemar menabung, hidup hemat, menghargai hasil karya orang lain, dan merawat fasilitas umum.',
         },
       ],
       examples: [
@@ -132,17 +132,17 @@ export const pancasilaSubject: SubjectData = {
         {
           heading: '1. Pengertian dan Fungsi Norma dalam Masyarakat',
           detail:
-            'Menurut Aristoteles, manusia adalah zoon politikon (makhluk yang selalu hidup bermasyarakat). Agar interaksi antarmanusia berjalan tertib dan tidak terjadi benturan kepentingan, dibutuhkan norma sebagai pedoman bertingkah laku, pengendali sosial, dan pelindung hak setiap orang.',
+            'Menurut Aristoteles, manusia adalah zoon politikon (makhluk yang selalu hidup bermasyarakat dan berinteraksi). Agar kehidupan bersama berjalan tertib, damai, dan tidak terjadi benturan kepentingan, dibutuhkan norma sebagai pedoman bertingkah laku, pengendali sosial, pemberi arah keadilan, dan pelindung hak setiap warga.',
         },
         {
-          heading: '2. Empat Macam Norma di Indonesia',
+          heading: '2. Empat Macam Norma di Indonesia (Sumber, Sanksi, & Contoh)',
           detail:
-            'Dalam kehidupan bermasyarakat berlaku empat jenis norma: (a) Norma Agama yang bersumber dari wahyu Tuhan Yang Maha Esa dengan sanksi dosa; (b) Norma Kesusilaan yang bersumber dari suara hati nurani manusia dengan sanksi penyesalan dan rasa malu; (c) Norma Kesopanan yang bersumber dari tata pergaulan/adat masyarakat dengan sanksi celaan atau cemoohan sosial; (d) Norma Hukum yang bersumber dari lembaga berwenang negara (UU/Perda) dengan sanksi tegas, nyata, dan memaksa seperti denda atau penjara.',
+            'Empat jenis norma meliputi: (a) Norma Agama bersumber dari kitab suci dan wahyu Tuhan Yang Maha Esa dengan sanksi tidak langsung berupa dosa; (b) Norma Kesusilaan bersumber dari suara hati nurani manusia dengan sanksi batin berupa penyesalan, gelisah, dan rasa malu; (c) Norma Kesopanan bersumber dari adat pergaulan/tata krama masyarakat setempat dengan sanksi teguran, celaan, atau pengucilan sosial; (d) Norma Hukum bersumber dari peraturan tertulis lembaga berwenang negara (UUD 1945, UU, Perda) dengan sanksi paling tegas, nyata, dan memaksa (tilang, denda, kurungan/penjara).',
         },
         {
-          heading: '3. Keseimbangan Hak, Kewajiban, dan Kepatuhan Hukum',
+          heading: '3. Keseimbangan Hak, Kewajiban, & Pasal Kunci UUD NRI Tahun 1945',
           detail:
-            'Setiap warga negara memiliki hak (sesuatu yang layak diterima) sekaligus kewajiban (sesuatu yang harus dilaksanakan dengan tanggung jawab). Contohnya, pelajar berhak mendapat pengajaran di kelas dan wajib menaati tata tertib sekolah serta mematuhi peraturan lalu lintas di jalan raya.',
+            'UUD NRI Tahun 1945 merupakan hukum dasar tertulis tertinggi di Indonesia. Hak (sesuatu yang layak diterima) dan kewajiban (sesuatu yang wajib ditunaikan) diatur seimbang dalam UUD 1945: Pasal 27 ayat (1) tentang persamaan kedudukan di depan hukum dan pemerintahan; Pasal 28E dan 29 ayat (2) tentang kebebasan memeluk agama dan beribadah; Pasal 30 ayat (1) tentang hak dan kewajiban bela negara; serta Pasal 31 ayat (1)–(2) tentang hak mendapat pendidikan dan kewajiban mengikuti pendidikan dasar. Wujud kepatuhan pelajar: belajar tekun, mematuhi tata tertib sekolah, menjaga lingkungan, serta tertib berlalu lintas.',
         },
       ],
       visualTables: [
@@ -783,10 +783,16 @@ export const pancasilaSubject: SubjectData = {
       description: 'Referensi resmi sejarah perumusan Pancasila, Hari Lahir Pancasila 1 Juni, dan pengamalan nilai-nilai Pancasila.',
     },
     {
-      title: 'Referensi Kurikulum Merdeka Fase D',
-      publisher: 'Kemendikbudristek RI',
-      url: 'https://kurikulum.kemdikbud.go.id/',
-      description: 'Capaian Pembelajaran Pendidikan Pancasila SMP Kelas VII Fase D.',
+      title: 'Portal Asesmen Literasi Pendidikan Pancasila Pusmendik',
+      publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
+      url: 'https://pusmendik.kemdikdasmen.go.id/',
+      description: 'Rujukan bentuk soal literasi kewarganegaraan dan tabel norma Kurikulum Merdeka Fase D.',
+    },
+    {
+      title: 'Artikel Edukasi Sejarah Pancasila, Norma, & UUD 1945 Kelas VII',
+      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
+      url: 'https://www.kompas.com/skola',
+      description: 'Artikel penjelasan rinci sidang BPUPK, Panitia Sembilan, PPKI, pengamalan sila, dan macam-macam norma.',
     },
   ],
 };

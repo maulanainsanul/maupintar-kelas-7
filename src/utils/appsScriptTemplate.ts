@@ -146,10 +146,13 @@ function listAllSubmissions() {
         (sn.indexOf('ipa') >= 0 || sn.indexOf('alam') >= 0) ? 'ipa-7' :
         (sn.indexOf('ips') >= 0 || sn.indexOf('sosial') >= 0) ? 'ips-7' :
         sn.indexOf('informatika') >= 0 ? 'informatika-7' :
+        sn.indexOf('musik') >= 0 ? 'senimusik-7' :
+        sn.indexOf('tari') >= 0 ? 'senitari-7' :
         sn.indexOf('seni') >= 0 ? 'senibudaya-7' :
         (sn.indexOf('pjok') >= 0 || sn.indexOf('jasmani') >= 0) ? 'pjok-7' :
         sn.indexOf('prakarya') >= 0 ? 'prakarya-7' :
-        sn.indexOf('jawa') >= 0 ? 'bjawa-7' : 'pabp-7';
+        sn.indexOf('jawa') >= 0 ? 'bjawa-7' :
+        (sn.indexOf('btq') >= 0 || sn.indexOf('tartil') >= 0 || sn.indexOf('baca tulis') >= 0) ? 'btq-7' : 'pabp-7';
       submissions.push({
         sessionId: String(r[0]),
         studentName: String(r[1]),

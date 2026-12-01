@@ -8,9 +8,12 @@ import { ipaSubject } from './ipaData';
 import { ipsSubject } from './ipsData';
 import { informatikaSubject } from './informatikaData';
 import { senibudayaSubject } from './senibudayaData';
+import { senimusikSubject } from './senimusikData';
+import { senitariSubject } from './senitariData';
 import { pjokSubject } from './pjokData';
 import { prakaryaSubject } from './prakaryaData';
 import { bjawaSubject } from './bjawaData';
+import { btqSubject } from './btqData';
 
 export const SUBJECTS: SubjectData[] = [
   pabpSubject,
@@ -22,9 +25,12 @@ export const SUBJECTS: SubjectData[] = [
   ipsSubject,
   informatikaSubject,
   senibudayaSubject,
+  senimusikSubject,
+  senitariSubject,
   pjokSubject,
   prakaryaSubject,
   bjawaSubject,
+  btqSubject,
 ];
 
 export function getSubjectById(id: string): SubjectData {

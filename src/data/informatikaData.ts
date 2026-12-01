@@ -25,22 +25,22 @@ export const informatikaSubject: SubjectData = {
         {
           heading: '1. Hakikat Informatika dan Keterampilan Generik',
           detail:
-            'Informatika di era Revolusi Industri 4.0 bukan sekadar mengoperasikan aplikasi perkantoran, melainkan mencakup berpikir komputasional, sistem komputer, jaringan, analisis data, dan dampak sosial teknologi. Keterampilan generik penting dalam bekerja ialah kolaborasi dalam tim (bekerja bersama dengan pembagian peran jelas) dan komunikasi hasil kerja melalui infografis maupun presentasi.',
+            'Informatika di era Industri 4.0 mencakup berpikir komputasional, sistem komputer, jaringan, analisis data, pemrograman, dan dampak sosial teknologi. Keterampilan generik penting dalam bekerja ialah kolaborasi tim (pembagian peran adil dan terstruktur) serta komunikasi hasil kerja secara jelas melalui infografis maupun presentasi.',
         },
         {
-          heading: '2. Empat Pilar Berpikir Komputasional',
+          heading: '2. Empat Pilar Berpikir Komputasional (Computational Thinking)',
           detail:
-            'Berpikir komputasional terdiri atas empat fondasi utama: (1) Dekomposisi (memecah masalah besar menjadi bagian-bagian kecil agar mudah diselesaikan), (2) Pengenalan Pola (menemukan kesamaan atau keteraturan berulang pada data/langkah), (3) Abstraksi (menyaring informasi penting dan mengabaikan detail yang tidak relevan), dan (4) Algoritma (menyusun urutan langkah logis terurut untuk menyelesaikan masalah).',
+            'Empat fondasi berpikir komputasional: (1) Dekomposisi (memecah masalah besar menjadi submasalah kecil agar mudah diselesaikan), (2) Pengenalan Pola (menemukan kesamaan/keteraturan berulang pada data), (3) Abstraksi (menyaring inti informasi penting dan membuang detail yang tidak relevan), dan (4) Algoritma (menyusun urutan langkah logis terurut dan terbatas menuju solusi).',
         },
         {
-          heading: '3. Optimasi Penjadwalan dan Struktur Data (Daftar/Tumpukan)',
+          heading: '3. Optimasi Penjadwalan, Himpunan, & Struktur Data (Stack vs Queue)',
           detail:
-            'Optimasi penjadwalan bertujuan memilih urutan aktivitas agar waktu tunggu atau biaya menjadi paling minimum tanpa melanggar syarat urutan. Struktur data seperti daftar terurut (list), tumpukan (stack/LIFO — Last In First Out), dan antrean (queue/FIFO — First In First Out) membantu mengatur data secara terstruktur.',
+            'Optimasi penjadwalan memilih urutan aktivitas atau kerja paralel agar total waktu tunggu paling singkat. Logika himpunan dan operator Boolean memadukan syarat: AND (bernilai benar hanya jika semua syarat benar), OR (benar jika salah satu syarat benar), dan NOT (kebalikan). Struktur data mencakup daftar (list), Tumpukan (Stack -> LIFO: Last In First Out, masuk terakhir keluar pertama), dan Antrean (Queue -> FIFO: First In First Out, masuk pertama keluar pertama).',
         },
         {
-          heading: '4. Representasi Data Sederhana',
+          heading: '4. Representasi Data dan Pengenalan Sistem Bilangan',
           detail:
-            'Data dapat direpresentasikan memakai simbol atau bilangan agar mudah dibaca mesin maupun manusia, seperti kode sandi posisi kotak, tabel benar/salah, dan sistem bilangan biner (basis 2 yang hanya mengenal angka 0 dan 1).',
+            'Komputer merepresentasikan teks, gambar, dan angka memakai sistem bilangan. Selain desimal (basis 10: 0–9), sistem bilangan terpenting ialah biner (basis 2: hanya 0 dan 1), serta pengenalan oktal (basis 8: 0–7) dan heksadesimal (basis 16: 0–9 dan A–F).',
         },
       ],
       visualTables: [
@@ -86,24 +86,24 @@ export const informatikaSubject: SubjectData = {
         'Penguasaan TIK membantu siswa mengelola berkas digital secara tertib menggunakan antarmuka grafis (GUI), menelusuri informasi di internet secara aman dengan peramban, serta membuat dokumen dan surel profesional.',
       numberedPoints: [
         {
-          heading: '1. Antarmuka Pengguna Grafis (GUI)',
+          heading: '1. Antarmuka Pengguna Grafis (GUI) & Etika Digital (Netiket)',
           detail:
-            'GUI (Graphical User Interface) adalah antarmuka yang memungkinkan pengguna berinteraksi dengan komputer memakai elemen visual seperti ikon, jendela (window), tombol, dan menu, dibandingkan antarmuka berbasis teks (CLI).',
+            'GUI (Graphical User Interface) memudahkan pengguna berinteraksi dengan komputer lewat ikon, jendela (window), tombol, dan menu (berbeda dengan CLI berbasis teks). Di ruang digital, pelajar wajib menjaga etika (netiket): berbahasa sopan, tidak menyebarkan berita palsu (hoaks), menjaga privasi kata sandi, dan menyadari jejak digital yang bersifat permanen.',
         },
         {
-          heading: '2. Pengelolaan Folder dan Ekstensi File',
+          heading: '2. Pengelolaan Folder Hierarkis dan Ekstensi File Standar',
           detail:
-            'File adalah berkas digital penyimpan data, sedangkan folder adalah wadah pengelompokan file secara hierarkis agar rapi dan cepat ditemukan. Setiap tipe file memiliki ekstensi di belakang namanya: .docx/.odt (dokumen pengolah kata), .xlsx (lembar kerja), .pptx (presentasi), .jpg/.png (gambar), .mp3 (audio), dan .pdf (dokumen portabel).',
+            'File adalah berkas penyimpan data digital, sedangkan folder (direktori) adalah wadah pengelompokan file secara bertingkat agar tertata rapi. Kenali ekstensi file: .docx/.odt (pengolah kata), .xlsx/.ods (pengolah angka/spreadsheet), .pptx (presentasi), .jpg/.png (gambar), .mp3 (audio), dan .pdf (dokumen tetap portabel). Pintasan utama: Ctrl+C (Copy), Ctrl+X (Cut/pindah), Ctrl+V (Paste), Ctrl+Z (Undo), Ctrl+S (Save).',
         },
         {
-          heading: '3. Peramban (Browser), Mesin Pencari, dan Surel',
+          heading: '3. Peramban (Web Browser), Mesin Pencari, dan Bagian Surel',
           detail:
-            'Peramban (seperti Chrome, Firefox, Edge) ialah aplikasi untuk membuka halaman web, sedangkan mesin pencari (search engine) berfungsi menemukan alamat situs berdasarkan kata kunci. Surat elektronik (surel/email) memiliki bagian penting: To (penerima utama), CC (tembusan terbuka), BCC (tembusan tersembunyi), Subject (judul pesan), dan Attachment (lampiran file).',
+            'Peramban (Chrome, Firefox, Edge) ialah aplikasi pembuka halaman web, sedangkan mesin pencari menemukan situs kredibel berdasar kata kunci (pilih situs resmi pemerintah/lembaga pendidikan). Pada surel (email): To (tujuan utama), CC (tembusan terbaca semua), BCC (tembusan rahasia agar privasi alamat terjaga), Subject (judul pesan), dan Attachment (lampiran berkas).',
         },
         {
-          heading: '4. Aplikasi Perkantoran (Pengolah Kata)',
+          heading: '4. Pengolah Kata (Word) & Rumus Dasar Pengolah Angka (Excel/Spreadsheet)',
           detail:
-            'Pengolah kata digunakan menyusun laporan atau surat dengan fitur Page Layout (ukuran kertas & margin), Font Formatting (jenis, ukuran, tebal/miring), Insert Table, dan Cut/Copy/Paste (Ctrl+X, Ctrl+C, Ctrl+V).',
+            'Pengolah kata mengatur Margin/Page Setup, Font, dan Tabel. Pada pengolah angka (Excel/Calc), perpotongan kolom dan baris disebut Sel (misal B2), sedangkan kumpulan sel disebut Range (misal B2:B6). Rumus fungsi wajib diawali tanda "=": =SUM(range) menjumlahkan data, =AVERAGE(range) menghitung rata-rata, =MAX(range) mencari nilai tertinggi, =MIN(range) mencari nilai terendah, dan =COUNT(range) menghitung banyaknya sel berisi angka.',
         },
       ],
       examples: [
@@ -137,22 +137,22 @@ export const informatikaSubject: SubjectData = {
         {
           heading: '1. Tiga Komponen Utama Sistem Komputer',
           detail:
-            'Komputer bekerja melalui sinergi: (1) Hardware (perangkat keras fisik seperti CPU, monitor, papan ketik), (2) Software (program/instruksi tak berwujud fisik seperti sistem operasi dan aplikasi), dan (3) Brainware (manusia sebagai pengguna, operator, atau pemrogram).',
+            'Komputer bekerja lewat sinergi: (1) Hardware (perangkat keras fisik), (2) Software (perangkat lunak/instruksi digital), dan (3) Brainware (manusia sebagai pengguna, operator, maupun programmer). Alur kerjanya mengikuti siklus I-P-O-S: Input -> Process -> Output -> Storage.',
         },
         {
-          heading: '2. Klasifikasi Perangkat Keras (Hardware)',
+          heading: '2. Klasifikasi Perangkat Keras (Input–Process–Output–Storage)',
           detail:
-            'Berdasarkan fungsinya, hardware terbagi menjadi empat kelompok: Perangkat Masukan/Input (keyboard, mouse, scanner, mikrofon), Perangkat Pemroses/Process (CPU/Processor sebagai otak penghitung, ALU & CU), Perangkat Keluaran/Output (monitor, printer, speaker, proyektor), dan Perangkat Penyimpanan/Storage (RAM sebagai memori sementara yang bersifat volatile, serta SSD/Harddisk/Flashdisk sebagai penyimpanan permanen/non-volatile).',
+            'Hardware terdiri atas: Input Device (keyboard, mouse, scanner pemindai gambar, mikrofon, webcam); Processing Device berupa CPU/Processor berisi ALU (Arithmetic Logic Unit untuk hitung matematika & logika) dan CU (Control Unit pengendali instruksi); Output Device (monitor, printer pencetak kertas, speaker, proyektor); serta Storage Device berupa RAM (memori kerja sementara bersifat volatile/hilang saat listrik mati), ROM (memori baca permanen), dan SSD/HDD/Flashdisk (non-volatile permanen).',
         },
         {
-          heading: '3. Klasifikasi Perangkat Lunak (Software)',
+          heading: '3. Perangkat Lunak (Software) & Pemrograman Visual Scratch',
           detail:
-            'Software terbagi atas: Sistem Operasi (OS seperti Windows, Linux, Android, iOS) yang mengelola sumber daya perangkat keras; Perangkat Lunak Aplikasi (pengolah kata, peramban, pengolah gambar); dan Bahasa Pemrograman/Utilitas.',
+            'Software terbagi atas Sistem Operasi/OS (Windows, Linux, macOS, Android, iOS) yang mengatur hardware dan Aplikasi (Word, Excel, Chrome, Canva). Dalam pembelajaran pemrograman visual blok (Scratch), siswa mengenal Sprite (karakter/objek bergerak), Stage (panggung latar belakang/Backdrop), Costume (tampilan karakter), serta blok skrip (Motion, Looks, Events, Control) yang dirangkai secara logis.',
         },
         {
-          heading: '4. Pengkodean Data dengan Bilangan Biner',
+          heading: '4. Pengkodean Data Komputer dengan Bilangan Biner (Bit & Byte)',
           detail:
-            'Di dalam sirkuit elektronik, komputer hanya mengenal dua keadaan listrik: mati (0) dan menyala (1). Sistem bilangan berbasis 2 ini disebut bilangan biner. Tiap digit 0 atau 1 disebut bit (binary digit), sedangkan 8 bit membentuk 1 byte.',
+            'Di tingkat sirkuit elektronik, komputer mengenal dua kondisi sinyal: mati (0) dan menyala (1). Sistem bilangan basis 2 ini disebut biner. Tiap digit 0 atau 1 adalah 1 bit (binary digit), sedangkan 8 bit = 1 byte. Untuk mengubah biner ke desimal, kalikan tiap bit dengan bobot posisi dari kanan ke kiri (1, 2, 4, 8, 16, 32, ...) lalu jumlahkan yang ber-bit 1.',
         },
       ],
       visualTables: [
@@ -328,7 +328,7 @@ export const informatikaSubject: SubjectData = {
       chapterTitle: 'Bab 2: TIK & Pengelolaan File',
       prompt:
         'Sari mengirim laporan tugas lewat surel kepada gurunya, sekaligus ingin mengirim salinan kepada 15 ketua kelompok tanpa saling menampakkan alamat surel mereka. Kolom penerima yang tepat dipakai Sari untuk 15 ketua kelompok adalah ....',
-      options: ['kolom From', 'kolom Subject', 'kolom CC', 'kolom BCC'],
+      options: ['kolom pengirim From', 'kolom judul Subject', 'kolom salinan CC', 'kolom rahasia BCC'],
       correctIndex: 3,
       explanation:
         'BCC (Blind Carbon Copy) mengirim salinan surel ke banyak penerima sambil menyembunyikan alamat surel mereka satu sama lain demi privasi.',
@@ -430,11 +430,16 @@ export const informatikaSubject: SubjectData = {
       chapterId: 'bab-2',
       chapterTitle: 'Bab 2: TIK & Pengelolaan File',
       prompt:
-        'Pengaturan batas jarak tepi kertas atas, bawah, kiri, dan kanan sebelum mencetak laporan pada aplikasi pengolah kata diatur melalui menu ....',
-      options: ['Font Color', 'Bullets', 'Margins', 'Zoom'],
+        'Pada aplikasi pengolah angka (Microsoft Excel atau Calc), terdapat daftar nilai ulangan Informatika siswa yang tersimpan pada sel B2 sampai B6. Penulisan rumus fungsi yang paling tepat untuk menghitung nilai rata-rata dari kelima nilai tersebut adalah ....',
+      options: [
+        '=SUM(B2:B6) nilai',
+        '=MAX(B2:B6) nilai',
+        '=AVERAGE(B2:B6) nilai',
+        '=MIN(B2:B6) nilai',
+      ],
       correctIndex: 2,
       explanation:
-        'Menu Margins pada bagian Layout/Page Setup berfungsi mengatur jarak ruang kosong di keempat sisi tepi halaman dokumen.',
+        'Fungsi =AVERAGE(range) menghitung rata-rata angka pada suatu rentang sel; =SUM() untuk menjumlahkan, =MAX() nilai tertinggi, dan =MIN() nilai terendah.',
     },
     {
       id: 'inf-17',
@@ -693,22 +698,22 @@ export const informatikaSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Informatika untuk SMP Kelas VII (Edisi Kurikulum Merdeka)',
-      publisher: 'Maresha Caroline Wijanto, Irya Wisnubhadra, Vania Natali, dkk. — Kemendikbudristek (SIBI)',
-      url: 'https://buku.kemdikbud.go.id/katalog/informatika-untuk-smp-kelas-vii',
-      description: 'Buku Paket Resmi Informatika Kelas 7 Semester 1 (Berpikir Komputasional, TIK, & Sistem Komputer).',
-    },
-    {
-      title: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikbudristek)',
-      publisher: 'Pusat Perbukuan Kemendikbudristek',
+      title: 'Informatika untuk SMP Kelas VII (Maresha Caroline Wijanto, dkk.)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikbudristek (SIBI)',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Portal resmi unduhan buku siswa dan panduan guru Informatika SMP.',
+      description: 'Buku Paket Resmi Informatika Kelas 7 Semester 1 (Berpikir Komputasional, TIK, Spreadsheet, & Sistem Komputer).',
     },
     {
-      title: 'Gerakan Literasi Digital Nasional Siberkreasi',
-      publisher: 'Kementerian Komunikasi dan Informatika RI',
-      url: 'https://literasidigital.id/',
-      description: 'Referensi resmi kecakapan digital, keamanan siber, dan etika berinternet bagi pelajar.',
+      title: 'Artikel Berpikir Komputasional, Excel Dasar, & Hardware SMP',
+      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
+      url: 'https://www.kompas.com/skola',
+      description: 'Artikel ringkasan algoritma, struktur data Stack/Queue, rumus Excel, Scratch, sistem komputer, dan bilangan biner.',
+    },
+    {
+      title: 'Portal Asesmen Literasi Digital & Komputasional Pusmendik',
+      publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
+      url: 'https://pusmendik.kemdikdasmen.go.id/',
+      description: 'Referensi soal berpikir komputasional, logika biner, dan kecakapan digital SMP.',
     },
   ],
 };

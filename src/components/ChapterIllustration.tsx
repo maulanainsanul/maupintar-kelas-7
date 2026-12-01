@@ -534,5 +534,72 @@ export function ChapterIllustration({ type }: ChapterIllustrationProps) {
           ))}
         </svg>
       );
+
+    case 'musik':
+      return (
+        <svg viewBox="0 0 420 124" className="w-full h-auto bg-[#181a1f] border-2 border-[#0d0e12]" role="img" aria-label="Ilustrasi Teknik Vokal dan Klasifikasi Alat Musik">
+          <rect x="10" y="12" width="196" height="98" fill="#252932" stroke="#38bdf8" strokeWidth="2" />
+          <text x="108" y="34" textAnchor="middle" fill="#38bdf8" fontSize="10" fontWeight="bold">TEKNIK VOKAL &amp; SUARA</text>
+          <text x="108" y="54" textAnchor="middle" fill="#f4f1ea" fontSize="9">Pernapasan Diafragma (Terbaik)</text>
+          <text x="108" y="72" textAnchor="middle" fill="#ffd84d" fontSize="9">Artikulasi · Intonasi · Phrasering</text>
+          <text x="108" y="92" textAnchor="middle" fill="#6ee760" fontSize="8.5">Putri: Sopran-Alto | Putra: Tenor-Bas</text>
+          <rect x="214" y="12" width="196" height="98" fill="#252932" stroke="#ffd84d" strokeWidth="2" />
+          <text x="312" y="34" textAnchor="middle" fill="#ffd84d" fontSize="10" fontWeight="bold">FUNGSI ALAT MUSIK</text>
+          <text x="312" y="54" textAnchor="middle" fill="#f4f1ea" fontSize="9">Ritmis: Kendang, Rebana, Drum</text>
+          <text x="312" y="72" textAnchor="middle" fill="#f4f1ea" fontSize="9">Melodis: Pianika, Rekorder, Suling</text>
+          <text x="312" y="92" textAnchor="middle" fill="#93c5fd" fontSize="8.5">Harmonis: Gitar, Piano, Sasando</text>
+        </svg>
+      );
+
+    case 'tari':
+      return (
+        <svg viewBox="0 0 420 124" className="w-full h-auto bg-[#181a1f] border-2 border-[#0d0e12]" role="img" aria-label="Ilustrasi Unsur Gerak Tari Ruang Tenaga Waktu">
+          {[
+            { x: 10, t: 'RUANG', d1: 'Volume gerak & level', d2: 'Pola lantai lurus/lengkung', c: '#fb7185' },
+            { x: 147, t: 'TENAGA', d1: 'Intensitas & aksen gerak', d2: 'Kuat, sedang, lembut', c: '#ffd84d' },
+            { x: 284, t: 'WAKTU', d1: 'Tempo cepat/sedang/lambat', d2: 'Ritme & durasi tarian', c: '#6ee760' },
+          ].map((el) => (
+            <g key={el.t}>
+              <rect x={el.x} y="14" width="126" height="94" fill="#252932" stroke={el.c} strokeWidth="2" />
+              <text x={el.x + 63} y="38" textAnchor="middle" fill={el.c} fontSize="10.5" fontWeight="bold">{el.t}</text>
+              <text x={el.x + 63} y="62" textAnchor="middle" fill="#f4f1ea" fontSize="9">{el.d1}</text>
+              <text x={el.x + 63} y="82" textAnchor="middle" fill="#cbd5e1" fontSize="8.5">{el.d2}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'btq':
+      return (
+        <svg viewBox="0 0 420 124" className="w-full h-auto bg-[#181a1f] border-2 border-[#0d0e12]" role="img" aria-label="Ilustrasi Makharijul Huruf dan Hukum Nun Sukun At-Tartil">
+          <rect x="10" y="12" width="196" height="98" fill="#252932" stroke="#6ee760" strokeWidth="2" />
+          <text x="108" y="34" textAnchor="middle" fill="#6ee760" fontSize="10" fontWeight="bold">5 MAKHARIJUL HURUF</text>
+          <text x="108" y="54" textAnchor="middle" fill="#f4f1ea" fontSize="9">Al-Jauf (Rongga) · Al-Halq (Tenggorokan)</text>
+          <text x="108" y="72" textAnchor="middle" fill="#f4f1ea" fontSize="9">Al-Lisan (Lidah) · Asy-Syafatain (Bibir)</text>
+          <text x="108" y="92" textAnchor="middle" fill="#ffd84d" fontSize="9">Al-Khaisyum (Pangkal Hidung / Ghunnah)</text>
+          <rect x="214" y="12" width="196" height="98" fill="#252932" stroke="#ffd84d" strokeWidth="2" />
+          <text x="312" y="34" textAnchor="middle" fill="#ffd84d" fontSize="10" fontWeight="bold">HUKUM NUN SUKUN &amp; MAD</text>
+          <text x="312" y="54" textAnchor="middle" fill="#f4f1ea" fontSize="9">Idzhar · Idgham Bi/Bila · Iqlab · Ikhfa</text>
+          <text x="312" y="72" textAnchor="middle" fill="#93c5fd" fontSize="9">Mim Sukun: Ikhfa Syafawi, Mimi, Idzhar</text>
+          <text x="312" y="92" textAnchor="middle" fill="#6ee760" fontSize="9">Mad Thabi&apos;i = 2 Harakat (1 Alif)</text>
+        </svg>
+      );
+
+    case 'aljabar':
+      return (
+        <svg viewBox="0 0 420 124" className="w-full h-auto bg-[#181a1f] border-2 border-[#0d0e12]" role="img" aria-label="Ilustrasi Unsur Bentuk Aljabar">
+          <rect x="10" y="12" width="400" height="98" fill="#252932" stroke="#60a5fa" strokeWidth="2" />
+          <text x="210" y="38" textAnchor="middle" fill="#ffd84d" fontSize="16" fontWeight="bold" fontFamily="JetBrains Mono, monospace">5x  +  3y  -  7</text>
+          <rect x="28" y="54" width="114" height="44" fill="#181a1f" stroke="#6ee760" strokeWidth="1.5" />
+          <text x="85" y="72" textAnchor="middle" fill="#6ee760" fontSize="9.5" fontWeight="bold">KOEFISIEN: 5 dan 3</text>
+          <text x="85" y="88" textAnchor="middle" fill="#f4f1ea" fontSize="8.5">Angka pengali variabel</text>
+          <rect x="153" y="54" width="114" height="44" fill="#181a1f" stroke="#60a5fa" strokeWidth="1.5" />
+          <text x="210" y="72" textAnchor="middle" fill="#93c5fd" fontSize="9.5" fontWeight="bold">VARIABEL: x dan y</text>
+          <text x="210" y="88" textAnchor="middle" fill="#f4f1ea" fontSize="8.5">Huruf peubah nilai</text>
+          <rect x="278" y="54" width="114" height="44" fill="#181a1f" stroke="#f97316" strokeWidth="1.5" />
+          <text x="335" y="72" textAnchor="middle" fill="#fdba74" fontSize="9.5" fontWeight="bold">KONSTANTA: -7</text>
+          <text x="335" y="88" textAnchor="middle" fill="#f4f1ea" fontSize="8.5">Suku tetap tanpa huruf</text>
+        </svg>
+      );
   }
 }

@@ -25,22 +25,22 @@ export const binggrisSubject: SubjectData = {
         {
           heading: '1. Greetings, Leave-Taking, and Expressions of Politeness',
           detail:
-            'Sapaan umum meliputi "Good morning" (pagi hingga pukul 12.00), "Good afternoon" (siang pukul 12.00–18.00), "Good evening" (sore/malam untuk menyapa), dan "Good night" (pamit hendak tidur). Ungkapan berpisah mencakup "Goodbye", "See you later", atau "See you tomorrow".',
+            'Sapaan umum meliputi "Good morning" (pagi hingga pukul 12.00), "Good afternoon" (siang pukul 12.00–18.00), "Good evening" (sore/malam saat bertemu atau menyapa), dan "Good night" (khusus berpamitan hendak tidur/malam). Ungkapan berpisah mencakup "Goodbye", "See you later", "See you tomorrow", serta ungkapan terima kasih dan maaf ("Thank you", "You’re welcome", "I’m sorry").',
         },
         {
-          heading: '2. Introducing Oneself and Others',
+          heading: '2. Introducing Oneself and Others (Identity & Origin)',
           detail:
-            'Memperkenalkan diri menggunakan pola: "Hello, my name is Galang. I am 13 years old. I live in Sidoarjo. My hobby is cycling." Untuk memperkenalkan teman kepada orang lain, gunakan "This is my friend, Monita. She likes reading comics."',
+            'Memperkenalkan diri menggunakan pola: "Hello, my name is Galang. I am 13 years old. I come from Kalimantan and I live in Sidoarjo. My hobby is cycling." Untuk memperkenalkan teman kepada orang lain, gunakan: "This is my friend, Monita. She likes reading comics and she is from East Java."',
         },
         {
-          heading: '3. Subject Pronouns, Possessive Adjectives, and Verb "To Be"',
+          heading: '3. Subject Pronouns, Object Pronouns, Possessive Adjectives, & To Be',
           detail:
-            'Pasangan subjek dan "to be" dalam Simple Present Tense: I → am (possessive: my), You / We / They → are (your / our / their), He / She / It → is (his / her / its). Contoh: "Galang is a student. His favorite sport is badminton."',
+            'Pasangan lengkap Pronoun dan "to be" Simple Present: I -> am (object: me, possessive: my); You -> are (you / your); We -> are (us / our); They -> are (them / their); He -> is (him / his); She -> is (her / her); It -> is (it / its). Ingat: Subject Pronoun di depan kata kerja ("I like him"), sedangkan Possessive Adjective selalu diikuti kata benda ("His favorite sport").',
         },
         {
-          heading: '4. Expressing Hobbies and Regular Activities (Simple Present)',
+          heading: '4. Simple Present Tense (+ / - / ?) & Adverbs of Frequency',
           detail:
-            'Untuk menyatakan hobi atau kebiasaan rutin gunakan Simple Present Tense. Subjek I/You/We/They memakai kata kerja dasar (verb 1), sedangkan subjek orang ketiga tunggal He/She/It menambahkan -s atau -es pada kata kerja (contoh: "She plays the guitar", "He watches movies").',
+            'Simple Present menyatakan kebiasaan/hobi. Kalimat positif (+): I/You/We/They + Verb 1 ("They play football"), sedangkan He/She/It + Verb 1 + -s/-es ("Monita reads comics", "Galang watches TV"). Kalimat negatif (-): don’t / doesn’t + Verb 1 murni tanpa -s ("She doesn’t like spicy food"). Kalimat tanya (?): Do / Does + Subjek + Verb 1? ("Does Galang cycle?"). Keterangan frekuensi: always, usually, often, sometimes, seldom, never.',
         },
       ],
       visualTables: [
@@ -59,18 +59,18 @@ export const binggrisSubject: SubjectData = {
       ],
       examples: [
         {
-          caseTitle: 'Introducing Yourself Clearly',
+          caseTitle: 'Textbook Reading: "Galang from Kalimantan" (Chapter 1)',
           exampleText:
-            '"Good morning, everyone. Let me introduce myself. My name is Andre. I am twelve years old, and I like playing futsal every Sunday."',
+            '"Hello, my name is Galang. I am from Kalimantan. I live on Jalan Sumatera. I am thirteen years old. My hobbies are fishing and cycling."',
           sasApplication:
-            'Perhatikan kesesuaian "I am", "My name is", dan "I like + verb-ing" dalam teks perkenalan.',
+            'Perhatikan kesesuaian "I am", "My name is", "My hobbies are" (jamak), serta kata benda hobi dalam teks asli English for Nusantara.',
         },
         {
-          caseTitle: 'Describing a Friend (Third Person Singular)',
+          caseTitle: 'Textbook Reading: "Monita" (Third Person Singular)',
           exampleText:
-            '"This is Ayu. She comes from East Java. She loves drawing pixel houses and usually practices every afternoon."',
+            '"This is Monita. She comes from East Java. She loves reading comics and usually practices cooking on weekends."',
           sasApplication:
-            'Subjek "She" wajib memakai akhiran -s/-es pada kata kerja Simple Present ("comes", "loves", "practices").',
+            'Subjek tunggal "She" wajib memakai akhiran -s/-es pada kata kerja Simple Present ("comes", "loves", "practices").',
         },
       ],
       goldenRuleTitle: 'Golden Rule Chapter 1: Subject-Verb Agreement (-s/-es)',
@@ -88,22 +88,22 @@ export const binggrisSubject: SubjectData = {
         {
           heading: '1. Describing Tastes and Textures of Food & Drinks',
           detail:
-            'Kosakata rasa (tastes): sweet (manis), salty (asin), sour (asam), bitter (pahit), spicy/hot (pedas), savory (gurih). Kosakata tekstur (textures): crispy/crunchy (renyah), soft (lembut), chewy (kenyal), greasy (berminyak), cold (dingin), warm (hangat).',
+            'Kosakata rasa (tastes): sweet (manis), salty (asin), sour (asam), bitter (pahit), spicy/hot (pedas), savory (gurih), plain (tawar). Kosakata tekstur (textures): crispy/crunchy (renyah), soft (lembut), chewy (kenyal), greasy/oily (berminyak), juicy (berair segar), cold (dingin), warm (hangat).',
         },
         {
-          heading: '2. Articles (a / an) and Countable vs Uncountable Nouns',
+          heading: '2. Articles (a / an), Countable vs Uncountable Nouns, & Quantifiers',
           detail:
-            'Gunakan "a" sebelum kata benda tunggal berbunyi huruf mati (a banana, a glass of iced tea) dan "an" sebelum bunyi huruf vokal (an apple, an omelet). Benda yang tidak bisa dihitung satuan langsung (rice, water, sugar, oil) tidak memakai a/an, melainkan satuan ukur seperti "a bowl of rice" atau "a spoonful of sugar".',
+            'Gunakan "a" sebelum bunyi konsonan (a banana, a glass of iced tea, a spoon) dan "an" sebelum bunyi vokal (an apple, an omelet, an hour). Benda tak terhitung (rice, water, sugar, oil, flour, salt) memakai takaran ("a bowl of rice", "a pinch of salt") serta Quantifiers: some (kalimat positif/menawarkan), any (kalimat negatif/tanya: "Do we have any sugar?"), many (benda bisa dihitung jamak), dan much (benda tak terhitung). Perhatikan bentuk jamak beraturan/tak beraturan (tomato -> tomatoes, knife -> knives).',
         },
         {
           heading: '3. Asking & Stating Likes and Dislikes',
           detail:
-            'Menanyakan kesukaan: "What is your favorite food?" atau "Do you like fried rice?" Jawaban positif: "Yes, I do. I love savory fried rice." Jawaban negatif: "No, I don’t. I don’t like spicy food." Untuk He/She gunakan "Does she like...?" dan "She doesn’t like...".',
+            'Menanyakan kesukaan: "What is your favorite food?" atau "Do you like fried rice?" Jawaban positif: "Yes, I do. I love savory fried rice." Jawaban negatif: "No, I don’t. I don’t like bitter food." Untuk subjek He/She gunakan "Does she like...?" dan "She doesn’t like...".',
         },
         {
-          heading: '4. Procedure Text: Recipes (Ingredients & Steps)',
+          heading: '4. Procedure Text: Recipes (Goal, Ingredients, Utensils, & Steps)',
           detail:
-            'Teks prosedur resep memiliki struktur: Goal/Title (judul masakan), Ingredients (bahan dan alat), dan Steps (langkah pembuatan). Ciri bahasanya menggunakan action verbs/kalimat perintah (cut, peel, fry, stir, pour) dan kata hubung urutan (first, next, then, after that, finally).',
+            'Teks prosedur resep memiliki struktur: Goal/Title (judul hidangan), Ingredients & Utensils (bahan takaran dan peralatan seperti pan, knife, spatula, stove), serta Steps (urutan langkah pembuatan). Ciri bahasanya memakai imperative action verbs Verb-1 (cut, peel, slice, mix, stir, boil, fry, pour) dan sequence connectors (first, second, next, then, after that, finally).',
         },
       ],
       visualTables: [
@@ -122,11 +122,11 @@ export const binggrisSubject: SubjectData = {
       ],
       examples: [
         {
-          caseTitle: 'Reading a Simple Recipe',
+          caseTitle: 'Textbook Reading: "Galang’s Favorite Food" (Banana Fritters & Rica-Rica Chicken)',
           exampleText:
-            '"How to Make Iced Lemon Tea: First, brew a tea bag in a cup of hot water. Next, add two teaspoons of sugar and stir well. Then, squeeze half a lemon into the tea. Finally, add some ice cubes and serve cold."',
+            '"Galang loves spicy rica-rica chicken for lunch and crunchy banana fritters (pisang goreng) for his afternoon snack, served with sweet iced tea."',
           sasApplication:
-            'Kata "brew", "add", "stir", "squeeze", dan "serve" semuanya berbentuk Verb-1 (imperative verbs) karena berada di awal langkah resep.',
+            'Pada bacaan asli English for Nusantara Chapter 2, siswa membedakan adjective rasa (spicy, sweet) dan tekstur (crunchy/crispy).',
         },
         {
           caseTitle: 'Describing Traditional Sidoarjo Food',
@@ -149,40 +149,40 @@ export const binggrisSubject: SubjectData = {
         'Chapter 3 mengajarkan nama-nama ruangan di rumah, benda-benda di setiap ruangan, preposisi tempat (in, on, under, next to, between), penggunaan "There is / There are", serta tugas kebersihan rumah.',
       numberedPoints: [
         {
-          heading: '1. Rooms and Parts of the House',
+          heading: '1. Rooms and Furniture Vocabulary at Home',
           detail:
-            'Ruangan di dalam rumah meliputi: living room (ruang tamu), bedroom (kamar tidur), kitchen (dapur), dining room (ruang makan), bathroom (kamar mandi), garage (garasi), garden/yard (halaman), dan attic/porch (loteng/teras).',
+            'Ruangan rumah: living room (sofa, coffee table, television, carpet), bedroom (bed, pillow, blanket, wardrobe/lemari pakaian, lamp), kitchen (stove, frying pan, refrigerator, sink), dining room (dining table, chairs), bathroom (sink, mirror, towel, dipper/gayung, bucket), garage (car, motorcycle, tools), serta garden/porch (teras/halaman).',
         },
         {
-          heading: '2. Using "There is" and "There are"',
+          heading: '2. Using "There is" and "There are" (+ / - / ?)',
           detail:
-            '"There is" digunakan untuk benda tunggal (singular) atau uncountable noun, contoh: "There is a sofa in the living room" dan "There is some milk in the fridge." "There are" digunakan untuk benda jamak (plural, lebih dari satu), contoh: "There are three chairs around the dining table."',
+            '"There is" digunakan untuk benda tunggal (singular) atau uncountable noun: "There is a white refrigerator in the kitchen" / "Is there a sofa?" "There are" digunakan untuk benda jamak (plural, dua atau lebih): "There are three chairs around the dining table." Bentuk negatifnya: "There isn’t..." / "There aren’t...".',
         },
         {
-          heading: '3. Prepositions of Place (Kata Depan Letak Benda)',
+          heading: '3. Prepositions of Place (Menjelaskan Posisi Benda Secara Tepat)',
           detail:
-            'Preposisi letak menjelaskan posisi benda secara akurat: in (di dalam), on (di atas menempel), under (di bawah), beside / next to (di sebelah), behind (di belakang), in front of (di depan), dan between (di antara dua benda).',
+            'Preposisi letak: in / inside (di dalam), on (menempel di atas permukaan), above / over (menggantung di atas tanpa menempel, misal wall clock above the sofa), under / underneath (di bawah), beside / next to (di sebelah), behind (di belakang), in front of (di depan), opposite / across from (berseberangan), dan between (tepat di antara dua benda).',
         },
         {
-          heading: '4. Talking about Household Chores and Imperative Signs',
+          heading: '4. Household Chores, Recycling, & Imperative Signs',
           detail:
-            'Aktivitas bersih rumah (chores): sweep the floor (menyapu lantai), mop the floor (mengepel), wash the dishes (mencuci piring), water the plants (menyiram tanaman), make the bed (merapikan tempat tidur), dan take out the trash (membuang sampah). Kalimat larangan memakai "Don’t + Verb 1" (contoh: "Don’t litter!").',
+            'Kosakata bersih rumah (chores): sweep the floor (menyapu), mop the floor (mengepel), wash the dishes (mencuci piring), wipe the table (mengelap meja), water the plants (menyiram tanaman), make the bed (merapikan tempat tidur), iron clothes (menyetrika), dan take out the trash (membuang sampah serta memilah sampah plastik bersih untuk daur ulang). Kalimat larangan memakai "Do not / Don’t + Verb 1" ("Don’t throw trash here!").',
         },
       ],
       examples: [
         {
-          caseTitle: 'Describing a Bedroom',
+          caseTitle: 'Textbook Reading: "Galang’s House" (Chapter 3)',
           exampleText:
-            '"There is a study desk next to my bed. On the desk, there are two notebooks and a lamp. Under the desk, there is a small trash bin."',
+            '"In Galang’s house, there is a living room with a brown sofa. Next to the living room, there is a dining room and a tidy kitchen."',
           sasApplication:
             'Perhatikan perbedaan "There is a..." (tunggal) vs "There are two..." (jamak) serta ketepatan "next to", "on", dan "under".',
         },
         {
-          caseTitle: 'Weekly Chores Schedule',
+          caseTitle: 'Textbook Reading: "Let’s Clean Up!" (Weekly House Chores)',
           exampleText:
             '"Every Saturday morning, Rani sweeps the living room floor and her brother washes the dishes in the kitchen."',
           sasApplication:
-            'Menghubungkan jenis pekerjaan rumah dengan ruangan yang sesuai menjadi soal pemahaman bacaan yang umum.',
+            'Menghubungkan jenis pekerjaan rumah (sweep, mop, wash, water) dengan ruangan yang sesuai menjadi soal bacaan utama Chapter 3.',
         },
       ],
       goldenRuleTitle: 'Golden Rule Chapter 3: There is vs There are & Prepositions',
@@ -302,7 +302,7 @@ export const binggrisSubject: SubjectData = {
       chapterTitle: 'Chapter 1: About Me',
       prompt:
         'Read the dialogue:\nNadia: "Good evening, Uncle. I am sleepy now. I am going to bed."\nUncle: "..., Nadia. Have a nice dream!"\nWhich leave-taking phrase correctly completes the dialogue?',
-      options: ['Good afternoon', 'Good morning', 'Good job', 'Good night'],
+      options: ['Good afternoon', 'Good morning', 'Good evening', 'Good night'],
       correctIndex: 3,
       explanation:
         '"Good night" is used in English as a farewell/leave-taking expression when someone is parting at night or going to bed.',
@@ -435,7 +435,7 @@ export const binggrisSubject: SubjectData = {
       chapterTitle: 'Chapter 2: Culinary and Me',
       prompt:
         'In a procedure text about "How to Make Fried Rice", the section that lists rice, garlic, eggs, and cooking oil is called the ....',
-      options: ['ingredients', 'goal', 'steps', 'greetings'],
+      options: ['ingredients list', 'main goal title', 'cooking steps', 'opening greeting'],
       correctIndex: 0,
       explanation:
         'In a recipe (procedure text), "Ingredients" lists all food materials required before starting the cooking steps.',
@@ -529,7 +529,7 @@ export const binggrisSubject: SubjectData = {
       chapterTitle: 'Chapter 3: Home Sweet Home',
       prompt:
         'In which room of a house do family members usually gather to cook daily meals using a stove, frying pan, and sink?',
-      options: ['living room', 'kitchen', 'bedroom', 'garage'],
+      options: ['the living room', 'the kitchen', 'the bedroom', 'the garage'],
       correctIndex: 1,
       explanation:
         'A kitchen (dapur) is the room equipped with a stove, frying pan, and sink for preparing and cooking meals.',
@@ -627,7 +627,7 @@ export const binggrisSubject: SubjectData = {
       chapterTitle: 'Chapter 3: Home Sweet Home',
       prompt:
         'Look at the sentence: "There ... a white refrigerator in the corner of our kitchen." Which verb completes the sentence?',
-      options: ['is', 'are', 'am', 'were'],
+      options: ['is standing', 'are standing', 'am standing', 'were standing'],
       correctIndex: 0,
       explanation:
         '"A white refrigerator" is a singular countable noun, so it takes the singular present verb "is".',
@@ -705,22 +705,22 @@ export const binggrisSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'English for Nusantara untuk SMP/MTs Kelas VII',
-      publisher: 'Ika Lestari Damayanti, dkk. — Kemendikbudristek (SIBI)',
-      url: 'https://buku.kemdikbud.go.id/katalog/english-for-nusantara-untuk-smpmts-kelas-vii',
+      title: 'English for Nusantara untuk SMP/MTs Kelas VII (Ika Lestari Damayanti, dkk.)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikbudristek (SIBI)',
+      url: 'https://buku.kemdikbud.go.id/',
       description: 'Buku Paket Resmi Bahasa Inggris Kelas 7 (Chapter 1 About Me, Chapter 2 Culinary and Me, Chapter 3 Home Sweet Home).',
     },
     {
-      title: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikbudristek)',
-      publisher: 'Pusat Perbukuan Kemendikbudristek',
-      url: 'https://buku.kemdikbud.go.id/',
-      description: 'Portal resmi unduhan buku siswa dan panduan guru English for Nusantara.',
+      title: 'Artikel Grammar & Kosakata Bahasa Inggris Kelas VII (Simple Present, Pronouns, Prepositions)',
+      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
+      url: 'https://www.kompas.com/skola',
+      description: 'Artikel pendamping grammar Simple Present, pronouns, procedure text recipe, dan prepositions of place.',
     },
     {
-      title: 'Cambridge Learner’s Dictionary (English Definitions & Usage)',
-      publisher: 'Cambridge University Press',
-      url: 'https://dictionary.cambridge.org/',
-      description: 'Referensi resmi makna, kelas kata, dan pelafalan kosakata bahasa Inggris baku.',
+      title: 'Portal Latihan Soal Literasi Bahasa Inggris Pusmendik',
+      publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
+      url: 'https://pusmendik.kemdikdasmen.go.id/',
+      description: 'Referensi soal literasi membaca berbasis teks dan tabel konteks Nusantara untuk persiapan SAS SMP.',
     },
   ],
 };

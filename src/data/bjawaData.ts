@@ -281,10 +281,10 @@ export const bjawaSubject: SubjectData = {
       prompt:
         'Wacanen pethikan teks wisata Jawa Timur iki!\n"Gunung Bromo dumunung ing wilayah Taman Nasional Bromo Tengger Semeru. Saben esuk para wisatawan padha nyawang srengenge mlethek kang warnane jingga sumunar ing sadhuwure segara wedhi. Hawane adhem banget nanging sesawangane tansah gawe tentreme ati."\nPethikan ukara kapindho kang nggambarake srengenge mlethek ing sadhuwure segara wedhi kasebut nuduhake struktur teks ....',
       options: [
-        'amanat crita rakyat',
-        'dheskripsi bagean obyek',
+        'amanat crita rakyat Jawa',
+        'dheskripsi bagean obyek iku',
         'idhentifikasi jeneng panggonan',
-        'dheskripsi pangajak tuku',
+        'dheskripsi pangajak tuku iku',
       ],
       correctIndex: 1,
       explanation:
@@ -608,7 +608,7 @@ export const bjawaSubject: SubjectData = {
       chapterTitle: 'Wulangan 3: Geguritan & Crita Rakyat',
       prompt:
         'Ing unsur intrinsik crita rakyat, piwulang utawa pesen moral becik kang pengin disampekake dening crita kasebut marang pamaca diarani ....',
-      options: ['alur maju', 'latar wektu', 'paraga antagonis', 'amanat crita'],
+      options: ['alur maju crita', 'latar wektu esuk', 'paraga antagonis', 'amanat crita becik'],
       correctIndex: 3,
       explanation:
         'Amanat yaiku piwulang luhur utawa nilai moral positif kang bisa dijupuk lan ditrapake dening pamaca sawise maca crita.',
@@ -727,10 +727,10 @@ export const bjawaSubject: SubjectData = {
       description: 'Rujukan resmi ejaan baku bahasa Jawa (EYD/Ejaan Bahasa Jawa) serta sastra daerah Jawa Timur.',
     },
     {
-      title: 'Kamus Bahasa Jawa Daring (SEASite / Bausastra Jawa)',
-      publisher: 'Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi',
-      url: 'https://kbbi.kemdikbud.go.id/',
-      description: 'Referensi padanan istilah baku kosakata Jawa–Indonesia dalam pembelajaran literasi.',
+      title: 'Portal Asesmen Literasi & Budaya Nusantara Pusmendik',
+      publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
+      url: 'https://pusmendik.kemdikdasmen.go.id/',
+      description: 'Referensi format soal literasi teks deskriptif, unggah-ungguh, dan sastra daerah berbasis tabel.',
     },
   ],
 };

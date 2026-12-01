@@ -12,7 +12,7 @@ export const matematikaSubject: SubjectData = {
   accentColor: '#1f4f9c',
   pixelBlockTheme: 'lapis',
   description:
-    'Modul lengkap Matematika Kelas 7 Semester Ganjil (Dicky Susanto, dkk. Kemendikbudristek): Bilangan Bulat, Bilangan Rasional, dan Rasio (Perbandingan, Skala, dan Laju Satuan).',
+    'Modul lengkap Matematika Kelas 7 Semester Ganjil (Dicky Susanto, dkk. Kemendikbudristek): Bab 1 Bilangan Bulat, Bab 2 Bilangan Rasional, Bab 3 Rasio, dan Bab 4 Bentuk Aljabar.',
   chapters: [
     {
       id: 'bab-1',
@@ -23,19 +23,19 @@ export const matematikaSubject: SubjectData = {
         'Bilangan bulat mencakup bilangan bulat negatif, nol, dan bilangan bulat positif. Penguasaan garis bilangan, aturan tanda operasi hitung, serta FPB dan KPK sangat penting untuk menyelesaikan soal cerita sehari-hari.',
       numberedPoints: [
         {
-          heading: '1. Mengenal dan Membandingkan Bilangan Bulat',
+          heading: '1. Mengenal, Membandingkan, dan Mengurutkan Bilangan Bulat',
           detail:
-            'Himpunan bilangan bulat terdiri atas bilangan bulat negatif (..., -3, -2, -1), bilangan nol (0), dan bilangan bulat positif (1, 2, 3, ...). Pada garis bilangan mendatar, makin ke kanan nilai bilangan makin besar, sedangkan makin ke kiri nilainya makin kecil (contoh: -2 > -7 karena -2 berada di sebelah kanan -7).',
+            'Himpunan bilangan bulat terdiri atas bilangan bulat negatif (..., -3, -2, -1), nol (0), dan bilangan bulat positif (1, 2, 3, ...). Pada garis bilangan mendatar, makin ke kanan nilai bilangan makin besar, sedangkan makin ke kiri nilainya makin kecil (contoh: -2 > -7 karena -2 berada di kanan -7). Bilangan bulat negatif dipakai menyatakan suhu di bawah 0°C, kedalaman laut, atau penurunan posisi.',
         },
         {
-          heading: '2. Operasi Hitung Bilangan Bulat dan Urutan Pengerjaan',
+          heading: '2. Operasi Hitung, Sifat-Sifat Operasi, & Urutan Pengerjaan',
           detail:
-            'Penjumlahan dan pengurangan mengikuti pergeseran garis bilangan: mengurangi bilangan negatif sama dengan menjumlahkan lawannya, misalnya a - (-b) = a + b. Pada perkalian/pembagian: tanda sama menghasilkan positif (+ x + = +, - x - = +), sedangkan tanda berbeda menghasilkan negatif (+ x - = -). Urutan prioritas hitung: (1) Tanda kurung, (2) Perpangkatan, (3) Kali dan Bagi dari kiri ke kanan, (4) Tambah dan Kurang dari kiri ke kanan.',
+            'Sifat operasi bilangan bulat: Komutatif (a + b = b + a; a × b = b × a), Asosiatif ((a + b) + c = a + (b + c)), Distributif (a × (b + c) = (a × b) + (a × c)), dan Identitas (+0 serta ×1). Mengurangi bilangan negatif berarti menambah lawannya: a - (-b) = a + b. Pada perkalian/pembagian: tanda sama -> positif (+); tanda beda -> negatif (-). Urutan prioritas (PEMDAS/KABATAKU): (1) Tanda kurung, (2) Pangkat dan akar (a² = a × a), (3) Kali dan Bagi dari kiri ke kanan, (4) Tambah dan Kurang dari kiri ke kanan.',
         },
         {
           heading: '3. Faktor Bilangan Bulat, FPB, dan KPK',
           detail:
-            'Faktor Persekutuan Terbesar (FPB) digunakan pada soal cerita membagi barang sama banyak ke dalam beberapa paket, sedangkan Kelipatan Persekutuan Terkecil (KPK) digunakan pada soal jadwal kejadian yang bertemu kembali secara bersamaan. Gunakan faktorisasi prima: FPB = kalikan faktor prima yang sama dengan pangkat terkecil; KPK = kalikan semua faktor prima dengan pangkat terbesar.',
+            'Faktor Persekutuan Terbesar (FPB) digunakan pada soal cerita membagi dua atau lebih jenis barang sama banyak ke dalam paket terbanyak, sedangkan Kelipatan Persekutuan Terkecil (KPK) digunakan pada soal jadwal kejadian yang bertemu kembali secara bersamaan. Gunakan pohon faktor/faktorisasi prima: FPB = kalikan faktor prima yang sama dengan pangkat terkecil; KPK = kalikan semua faktor prima dengan pangkat terbesar.',
         },
       ],
       visualTables: [
@@ -82,19 +82,19 @@ export const matematikaSubject: SubjectData = {
         'Bilangan rasional adalah bilangan yang dapat dinyatakan dalam bentuk pecahan a/b dengan a, b bilangan bulat dan b ≠ 0, termasuk pecahan biasa, campuran, desimal berakhir/berulang, dan persen.',
       numberedPoints: [
         {
-          heading: '1. Mengenal Bilangan Rasional dan Bentuk Ekuivalennya',
+          heading: '1. Mengenal Bilangan Rasional, Pecahan Campuran, Desimal, & Persen',
           detail:
-            'Setiap bilangan bulat juga merupakan bilangan rasional karena dapat ditulis sebagai a/1. Pecahan senilai diperoleh dengan mengalikan atau membagi pembilang dan penyebut dengan bilangan bukan nol yang sama, misalnya 3/4 = 0,75 = 75%.',
+            'Bilangan rasional adalah bilangan yang dapat ditulis dalam bentuk pecahan a/b dengan a, b bilangan bulat dan b ≠ 0 (termasuk bilangan bulat, pecahan biasa, pecahan campuran, desimal berakhir/berulang, dan persen). Pecahan campuran p q/r diubah ke pecahan biasa menjadi (p × r + q)/r, sedangkan pecahan senilai diperoleh dengan mengalikan atau membagi pembilang dan penyebut oleh bilangan sama bukan nol, misalnya 3/4 = 0,75 = 75%.',
         },
         {
-          heading: '2. Membandingkan dan Mengurutkan Bilangan Rasional',
+          heading: '2. Membandingkan dan Mengurutkan Bilangan Rasional (Termasuk Negatif)',
           detail:
-            'Untuk mengurutkan campuran pecahan, desimal, dan persen, ubahlah semuanya ke bentuk sejenis—paling praktis ke bentuk desimal atau persen atau menyamakan penyebut dengan KPK penyebutnya. Ingat pada garis bilangan negatif: -0,25 lebih besar daripada -0,5.',
+            'Untuk mengurutkan campuran pecahan, desimal, dan persen, ubah seluruhnya ke bentuk sejenis—paling praktis ke desimal atau persen, atau samakan penyebut memakai KPK penyebut. Untuk mencari bilangan di tengah antara dua pecahan, gunakan rata-rata (a + b) ÷ 2. Hati-hati pada bilangan negatif: makin kecil angka mutlaknya justru makin besar nilainya (-1/4 = -0,25 > -2/5 = -0,40).',
         },
         {
-          heading: '3. Operasi Hitung Bilangan Rasional',
+          heading: '3. Operasi Hitung Pecahan, Desimal, serta Aplikasi Persen & Diskon',
           detail:
-            'Penjumlahan dan pengurangan pecahan memerlukan penyebut yang sama sebelum menjumlahkan pembilang. Perkalian pecahan dilakukan langsung pembilang × pembilang per penyebut × penyebut. Pembagian pecahan a/b ÷ c/d diubah menjadi perkalian kebalikannya: a/b × d/c. Pada desimal, sejajarkan tanda koma saat menjumlahkan/mengurangkan.',
+            'Penjumlahan dan pengurangan pecahan wajib menyamakan penyebut dahulu. Perkalian pecahan: (a/b) × (c/d) = (a × c)/(b × d). Pembagian pecahan diubah menjadi perkalian kebalikannya: a/b ÷ c/d = a/b × d/c. Pada penjumlahan/pengurangan desimal, sejajarkan tanda koma. Dalam soal diskon atau bunga/pajak: Besar Diskon = Persentase × Harga Awal, sehingga Harga Bayar = Harga Awal - Diskon = (100% - Diskon%) × Harga Awal.',
         },
       ],
       examples: [
@@ -126,19 +126,19 @@ export const matematikaSubject: SubjectData = {
         'Rasio membandingkan dua besaran atau lebih dalam satuan yang sama. Pada Kelas 7 Semester 1, rasio diterapkan pada perbandingan senilai sederhana, skala peta, dan laju perubahan satuan.',
       numberedPoints: [
         {
-          heading: '1. Konsep Rasio dan Penyederhanaan',
+          heading: '1. Konsep Rasio, Penyederhanaan, & Pembagian Perbandingan',
           detail:
-            'Rasio besaran a terhadap b ditulis a : b atau a/b dengan satuan yang harus disamakan terlebih dahulu (misalnya cm dengan cm, menit dengan menit), lalu disederhanakan dengan membagi kedua bilangan oleh FPB-nya.',
+            'Rasio membandingkan dua besaran sejenis (a : b atau a/b) setelah satuannya disamakan dahulu (misalnya 1,5 m : 75 cm = 150 cm : 75 cm = 2 : 1), lalu disederhanakan dengan membagi kedua bilangan oleh FPB-nya. Untuk membagi suatu jumlah menurut rasio a : b, bagian A = [a / (a + b)] × Jumlah Total.',
         },
         {
-          heading: '2. Skala pada Peta dan Denah',
+          heading: '2. Skala pada Peta, Denah, dan Laju Perubahan Satuan (Unit Rate)',
           detail:
-            'Skala adalah perbandingan jarak pada peta (JP) terhadap jarak sebenarnya (JS) dalam satuan sentimeter: Skala = JP : JS. Oleh karena itu, JS = JP ÷ Skala dan JP = Skala × JS. Ingat konversi penting: 1 km = 100.000 cm dan 1 m = 100 cm.',
+            'Skala adalah perbandingan jarak pada peta (JP) terhadap jarak sebenarnya (JS) dalam satuan sentimeter: Skala = JP : JS, sehingga JS = JP ÷ Skala dan JP = Skala × JS (ingat 1 km = 100.000 cm dan 1 m = 100 cm). Sementara itu, laju perubahan satuan (unit rate) membandingkan dua besaran berbeda satuan per 1 unit—seperti harga per 100 ml atau km per liter—untuk menentukan pilihan paling hemat.',
         },
         {
-          heading: '3. Laju Perubahan Satuan (Unit Rate)',
+          heading: '3. Perbandingan Senilai vs Perbandingan Berbalik Nilai',
           detail:
-            'Laju perubahan satuan membandingkan dua besaran berbeda satuan per 1 unit, seperti harga per 1 kg, jarak tempuh per 1 liter bensin, atau kecepatan km per 1 jam. Laju satuan sangat membantu memilih paket belanja paling hemat atau menentukan benda tercepat.',
+            'Pada perbandingan senilai, jika besaran pertama bertambah maka besaran kedua ikut bertambah sebanding (a₁/a₂ = b₁/b₂, contoh banyak barang vs harga). Pada perbandingan berbalik nilai, jika besaran pertama bertambah justru besaran kedua berkurang dengan hasil kali tetap (a₁ × b₁ = a₂ × b₂), misalnya banyak pekerja vs lama hari pengerjaan atau jumlah ternak vs lama hari habisnya stok pakan.',
         },
       ],
       visualTables: [
@@ -174,6 +174,64 @@ export const matematikaSubject: SubjectData = {
       goldenRuleTitle: 'Kaidah Emas Bab 3: Samakan Satuan dan Cari Nilai per 1 Unit',
       goldenRuleText:
         'Pada skala, 1 km = 100.000 cm. Untuk membandingkan harga/kecepatan yang ukurannya berbeda, bagi ke laju 1 satuan (per 1 kg, per 1 liter, atau per 1 jam).',
+    },
+    {
+      id: 'bab-4',
+      number: 4,
+      title: 'Bentuk Aljabar',
+      subtitle: 'Variabel, Koefisien, Konstanta, Suku Sejenis, Substitusi Nilai, & Operasi Bentuk Aljabar',
+      summary:
+        'Bentuk aljabar menggunakan huruf (variabel) untuk mewakili nilai bilangan yang belum diketahui. Materi ini melatih menyusun model matematika, menyederhanakan suku sejenis, serta menerapkan sifat distributif dan substitusi.',
+      numberedPoints: [
+        {
+          heading: '1. Unsur Bentuk Aljabar: Variabel, Koefisien, Konstanta, dan Suku',
+          detail:
+            'Pada bentuk 6a² - 5a + 3b - 11: a dan b disebut variabel (huruf peubah bilangan belum diketahui), 6 adalah koefisien a², -5 adalah koefisien a, 3 adalah koefisien b (tanda minus di depan bilangan selalu ikut sebagai tanda koefisien), sedangkan -11 adalah konstanta (bilangan tetap tanpa variabel). Setiap bagian yang dipisahkan tanda + atau - disebut suku.',
+        },
+        {
+          heading: '2. Suku Sejenis, Penjumlahan, Pengurangan, dan Sifat Distributif',
+          detail:
+            'Suku sejenis memiliki variabel serta pangkat variabel yang sama persis (4a dan -7a sejenis, sedangkan 4a dan 4a² tidak sejenis). Hanya suku sejenis yang boleh digabung pada penjumlahan/pengurangan. Sifat distributif: a(b + c) = ab + ac dan -k(b - c) = -kb + kc. Pada perkalian dua suku sederhana: (x + p)(x + q) = x² + (p + q)x + pq.',
+        },
+        {
+          heading: '3. Substitusi Nilai Variabel, Pemodelan, & Pengenalan PLSV Dasar',
+          detail:
+            'Nilai bentuk aljabar dihitung dengan mengganti (substitusi) variabel memakai bilangan tertentu (misal untuk x = -3, nilai 2x² = 2 × (-3)² = 18). Pemodelan aljabar mempermudah masalah keliling bangun datar (K = 2 × (p + l)) dan total belanja. Jika suatu bentuk aljabar membentuk persamaan bertanda "=", seperti ax + b = c (Persamaan Linear Satu Variabel), selesaikan dengan menjaga kesetaraan kedua ruas.',
+        },
+      ],
+      visualTables: [
+        {
+          title: 'Bedah Unsur & Operasi Dasar Bentuk Aljabar (Contoh: 4x² - 6x + 9)',
+          caption: 'Panduan cepat Bab 4 Bentuk Aljabar sesuai Buku Siswa Matematika Kelas VII Kemendikbudristek.',
+          illustrationType: 'aljabar',
+          headers: ['Istilah Aljabar', 'Makna Baku', 'Contoh pada 4x² - 6x + 9'],
+          rows: [
+            ['Variabel', 'Huruf pengganti bilangan belum diketahui', 'x² dan x (huruf peubah)'],
+            ['Koefisien', 'Bilangan di depan variabel beserta tandanya', 'Koefisien x² = 4 ; koefisien x = -6'],
+            ['Konstanta', 'Bilangan tetap yang tidak memuat variabel', '+9 (berdiri sendiri tanpa huruf)'],
+            ['Suku Sejenis', 'Variabel & pangkat variabelnya sama persis', '5m dan -2m sejenis; 5m dan 5m² berbeda'],
+          ],
+        },
+      ],
+      examples: [
+        {
+          caseTitle: 'Menyederhanakan Bentuk Aljabar dengan Sifat Distributif',
+          exampleText:
+            'Sederhanakan bentuk 3(2x - 4) + 5x + 7!',
+          sasApplication:
+            'Jabarkan kurung dahulu: 6x - 12 + 5x + 7 = (6x + 5x) + (-12 + 7) = 11x - 5.',
+        },
+        {
+          caseTitle: 'Pemodelan Keliling Persegi Panjang Secara Aljabar',
+          exampleText:
+            'Sebuah kebun berbentuk persegi panjang memiliki panjang (2p + 3) m dan lebar (p - 1) m.',
+          sasApplication:
+            'Keliling = 2 × ((2p + 3) + (p - 1)) = 2(3p + 2) = 6p + 4 meter.',
+        },
+      ],
+      goldenRuleTitle: 'Kaidah Emas Bab 4: Hanya Suku Sejenis yang Bisa Digabung',
+      goldenRuleText:
+        'Hati-hati tanda minus di depan koefisien dan tanda kurung! 5x - (2x - 3) = 5x - 2x + 3 = 3x + 3. Hanya suku bervariabel dan berpangkat sama persis yang dapat dijumlahkan/dikurangkan.',
     },
   ],
   questions: [
@@ -559,16 +617,16 @@ export const matematikaSubject: SubjectData = {
       chapterId: 'bab-3',
       chapterTitle: 'Bab 3: Rasio',
       prompt:
-        'Panjang tali milik Fajar adalah 1,5 meter sedangkan panjang tali milik Gilang adalah 75 cm. Bentuk paling sederhana dari rasio panjang tali Fajar terhadap tali Gilang adalah...',
+        'Sebuah proyek perbaikan saluran air di Sidoarjo direncanakan selesai dalam 24 hari oleh 15 orang pekerja. Jika pihak kontraktor ingin pekerjaan selesai lebih cepat dalam 18 hari, berapakah banyak pekerja yang dibutuhkan seluruhnya (asumsi kecepatan kerja tiap pekerja sama)?',
       options: [
-        '1 : 50 setelah satuan disamakan sentimeter',
-        '2 : 1 setelah satuan disamakan sentimeter',
-        '1 : 2 setelah satuan disamakan sentimeter',
-        '3 : 5 setelah satuan disamakan sentimeter',
+        '18 orang pekerja berbanding lurus',
+        '20 orang pekerja sesuai berbalik nilai',
+        '12 orang pekerja dengan jam lembur',
+        '25 orang pekerja sesuai kelipatan lima',
       ],
       correctIndex: 1,
       explanation:
-        'Samakan satuan: 1,5 m = 150 cm. Rasio = 150 cm : 75 cm = 2 : 1.',
+        'Ini adalah perbandingan berbalik nilai (makin sedikit hari, pekerja harus makin banyak): Pekerja × Hari = konstan -> 15 × 24 = P × 18 -> 360 = 18P -> P = 360 ÷ 18 = 20 orang pekerja.',
     },
     {
       id: 'mat-23',
@@ -618,147 +676,146 @@ export const matematikaSubject: SubjectData = {
     {
       id: 'mat-25',
       number: 25,
-      chapterId: 'bab-3',
-      chapterTitle: 'Bab 3: Rasio',
+      chapterId: 'bab-4',
+      chapterTitle: 'Bab 4: Bentuk Aljabar',
       prompt:
-        'Jarak sebenarnya dua gerbang sekolah adalah 60 meter. Jika seorang siswa menggambar denah sekolah menggunakan skala 1 : 500, panjang jarak kedua gerbang pada denah adalah...',
+        'Diketahui bentuk aljabar 6a² - 5a + 3b - 11. Berdasarkan unsur-unsur bentuk aljabar pada buku Kemendikbudristek, nilai koefisien dari variabel a dan nilai konstantanya secara berturut-turut adalah ....',
       options: [
-        '15 cm setelah diubah ke sentimeter',
-        '10 cm setelah diubah ke sentimeter',
-        '12 cm setelah diubah ke sentimeter',
-        '20 cm setelah diubah ke sentimeter',
+        '6 dan 11 pada bentuk aljabar tersebut',
+        '5 dan -11 pada bentuk aljabar tersebut',
+        '-5 dan -11 pada bentuk aljabar tersebut',
+        '3 dan -11 pada bentuk aljabar tersebut',
       ],
       correctIndex: 2,
       explanation:
-        '60 m = 6.000 cm. Jarak pada peta = 6.000 ÷ 500 = 12 cm.',
+        'Tanda negatif ikut melekat pada suku di belakangnya: koefisien dari a adalah -5, koefisien b adalah 3, koefisien a² adalah 6, dan konstantanya adalah -11.',
     },
     {
       id: 'mat-26',
       number: 26,
-      chapterId: 'bab-3',
-      chapterTitle: 'Bab 3: Rasio',
+      chapterId: 'bab-4',
+      chapterTitle: 'Bab 4: Bentuk Aljabar',
       prompt:
-        'Rasio uang saku Ali dan Bagas adalah 3 : 5. Jika jumlah uang saku mereka berdua Rp64.000, berapakah selisih uang saku mereka?',
+        'Bentuk paling sederhana dari operasi penjumlahan dan pengurangan suku sejenis (7x - 4y + 9) - (3x - 9y + 2) adalah ....',
       options: [
-        'Rp24.000 dari perbandingan selisih keduanya',
-        'Rp12.000 dari perbandingan selisih keduanya',
-        'Rp20.000 dari perbandingan selisih keduanya',
-        'Rp16.000 dari perbandingan selisih keduanya',
+        '4x - 13y + 7 setelah kurung dibuka',
+        '10x + 5y + 11 setelah kurung dibuka',
+        '4x - 5y + 11 setelah kurung dibuka',
+        '4x + 5y + 7 setelah kurung dibuka',
       ],
       correctIndex: 3,
       explanation:
-        'Jumlah rasio = 3 + 5 = 8 bagian. Selisih rasio = 5 - 3 = 2 bagian. Selisih = (2/8) × Rp64.000 = Rp16.000.',
+        'Buka tanda kurung: 7x - 4y + 9 - 3x + 9y - 2 = (7 - 3)x + (-4 + 9)y + (9 - 2) = 4x + 5y + 7.',
     },
     {
       id: 'mat-27',
       number: 27,
-      chapterId: 'bab-3',
-      chapterTitle: 'Bab 3: Rasio',
+      chapterId: 'bab-4',
+      chapterTitle: 'Bab 4: Bentuk Aljabar',
       prompt:
-        'Sebuah sepeda motor menempuh jarak 180 km dalam waktu 3 jam dengan kecepatan tetap. Dengan laju perubahan satuan yang sama, jarak yang ditempuh dalam waktu 5 jam adalah...',
+        'Dengan menerapkan sifat distributif perkalian terhadap penjumlahan/pengurangan, hasil penyederhanaan dari 4(2p - 3) - 2(p - 5) adalah ....',
       options: [
-        '270 km dengan kelajuan 60 km/jam',
-        '300 km dengan kelajuan 60 km/jam',
-        '320 km dengan kelajuan 60 km/jam',
-        '360 km dengan kelajuan 60 km/jam',
+        '6p - 22 setelah dikalikan distributif',
+        '6p - 2 setelah dikalikan distributif',
+        '10p - 22 setelah dikalikan distributif',
+        '6p + 2 setelah dikalikan distributif',
       ],
       correctIndex: 1,
       explanation:
-        'Laju satuan = 180 km ÷ 3 jam = 60 km/jam. Dalam 5 jam = 5 × 60 = 300 km.',
+        'Jabarkan: 4(2p - 3) = 8p - 12 dan -2(p - 5) = -2p + 10. Gabungkan suku sejenis: (8p - 2p) + (-12 + 10) = 6p - 2.',
     },
     {
       id: 'mat-28',
       number: 28,
-      chapterId: 'bab-3',
-      chapterTitle: 'Bab 3: Rasio',
+      chapterId: 'bab-4',
+      chapterTitle: 'Bab 4: Bentuk Aljabar',
       prompt:
-        'Untuk membuat 15 gelas sirup manis, diperlukan 600 ml sirup pekat. Jika panitia hanya ingin membuat 25 gelas sirup dengan takaran rasa yang sama persis, banyak sirup pekat yang dibutuhkan adalah...',
+        'Jika diketahui nilai x = -3 dan y = 4, berapakah nilai dari bentuk aljabar 2x² - 3y + 5 setelah dilakukan substitusi?',
       options: [
-        '1.000 ml atau setara satu liter',
-        '900 ml atau kurang satu liter',
-        '1.200 ml atau melebihi satu liter',
-        '800 ml atau kurang satu liter',
+        '11 sebagai nilai akhir substitusi variabel',
+        '15 sebagai nilai akhir substitusi variabel',
+        '25 sebagai nilai akhir substitusi variabel',
+        '-1 sebagai nilai akhir substitusi variabel',
       ],
       correctIndex: 0,
       explanation:
-        'Takaran per 1 gelas = 600 ÷ 15 = 40 ml. Untuk 25 gelas = 25 × 40 ml = 1.000 ml (1 liter).',
+        'Substitusikan x = -3 dan y = 4: 2(-3)² - 3(4) + 5 = 2(9) - 12 + 5 = 18 - 12 + 5 = 11.',
     },
     {
       id: 'mat-29',
       number: 29,
-      chapterId: 'bab-3',
-      chapterTitle: 'Bab 3: Rasio',
+      chapterId: 'bab-4',
+      chapterTitle: 'Bab 4: Bentuk Aljabar',
       prompt:
-        'Perhatikan tabel catatan konsumsi bensin tiga jenis sepeda motor! Motor manakah yang paling hemat bahan bakar berdasarkan jarak tempuh per 1 liter?',
+        'Perhatikan tabel catatan belanja alat tulis tiga siswa di koperasi SMP Sidoarjo dalam bentuk aljabar (x = harga 1 buku tulis, y = harga 1 pensil)! Jika x = Rp4.000 dan y = Rp2.500, siapakah yang membayar total belanja paling tepat sebesar Rp25.500?',
       questionTable: {
-        title: 'Tabel Uji Konsumsi Bahan Bakar Motor',
-        subtitle: 'Data jarak tempuh dan bensin terpakai',
+        title: 'Tabel Pemodelan Aljabar Belanja Koperasi Siswa',
+        subtitle: 'x = harga 1 buku tulis (Rp4.000), y = harga 1 pensil (Rp2.500)',
         illustrationVariant: 'copper',
-        headers: ['Jenis Motor', 'Jarak Tempuh', 'Bensin Terpakai'],
+        headers: ['Nama Siswa', 'Bentuk Aljabar Belanja', 'Keterangan Barang'],
         rows: [
-          ['Motor P', '135 km', '3 liter'],
-          ['Motor Q', '210 km', '4 liter'],
-          ['Motor R', '192 km', '4 liter'],
+          ['Rina', '3x + 4y', '3 buku tulis dan 4 pensil'],
+          ['Sandi', '4x + 3y', '4 buku tulis dan 3 pensil'],
+          ['Tika', '5x + 2y + 500', '5 buku tulis, 2 pensil, plus map Rp500'],
         ],
       },
       options: [
-        'Motor R dengan jarak 48,0 km/liter',
-        'Motor P dengan jarak 45,0 km/liter',
-        'Motor Q dengan jarak 52,5 km/liter',
-        'Motor P karena bensin hanya 3 liter',
+        'Rina karena total belanjanya Rp22.000',
+        'Sandi karena total belanjanya Rp23.500',
+        'Tika karena total belanjanya Rp25.500',
+        'Rina dan Tika karena jumlahnya sama',
       ],
       correctIndex: 2,
       explanation:
-        'Laju satuan: Motor P = 135 ÷ 3 = 45 km/L; Motor Q = 210 ÷ 4 = 52,5 km/L; Motor R = 192 ÷ 4 = 48 km/L. Jadi paling hemat adalah Motor Q.',
+        'Rina = 3(4.000)+4(2.500) = 22.000; Sandi = 4(4.000)+3(2.500) = 23.500; Tika = 5(4.000)+2(2.500)+500 = 20.000+5.000+500 = Rp25.500.',
     },
     {
       id: 'mat-30',
       number: 30,
-      chapterId: 'bab-3',
-      chapterTitle: 'Bab 3: Rasio',
+      chapterId: 'bab-4',
+      chapterTitle: 'Bab 4: Bentuk Aljabar',
       prompt:
-        'Sebuah taman berbentuk persegi panjang pada gambar memiliki ukuran panjang 8 cm dan lebar 5 cm. Jika gambar dibuat dengan skala 1 : 200, berapakah luas sebenarnya taman tersebut?',
+        'Bacalah soal cerita berikut! Sebuah lapangan mini di sekolah berbentuk persegi panjang memiliki ukuran panjang (3n + 4) meter dan lebar (n + 2) meter. Berapakah keliling lapangan tersebut dinyatakan dalam bentuk aljabar paling sederhana?',
       options: [
-        '80 m² dari ukuran 16 m × 5 m',
-        '140 m² dari ukuran 14 m × 10 m',
-        '180 m² dari ukuran 18 m × 10 m',
-        '160 m² dari ukuran 16 m × 10 m',
+        '4n + 6 meter untuk satu keliling',
+        '6n + 8 meter untuk satu keliling',
+        '8n + 10 meter untuk satu keliling',
+        '8n + 12 meter untuk satu keliling',
       ],
       correctIndex: 3,
       explanation:
-        'Panjang sebenarnya = 8 × 200 cm = 1.600 cm = 16 m. Lebar sebenarnya = 5 × 200 cm = 1.000 cm = 10 m. Luas = 16 × 10 = 160 m².',
+        'Keliling persegi panjang = 2 × (panjang + lebar) = 2 × ((3n + 4) + (n + 2)) = 2 × (4n + 6) = 8n + 12 meter.',
     },
   ],
   quickReviewPoints: [
-    'Urutan prioritas hitung bilangan bulat: Tanda kurung -> Pangkat -> Kali/Bagi (kiri ke kanan) -> Tambah/Kurang (kiri ke kanan).',
-    'Ingat aturan tanda: a - (-b) = a + b; perkalian/pembagian dua tanda sama = (+), dua tanda berbeda = (-).',
-    'FPB digunakan untuk soal membagi barang sama banyak/paket terbanyak; KPK digunakan untuk jadwal bertemu bersamaan kembali.',
-    'Cara termudah membandingkan pecahan, desimal, dan persen adalah mengubah semuanya ke bentuk desimal atau persen.',
-    'Rumus skala: Skala = JP : JS dengan JP dan JS sama-sama dalam cm (1 km = 100.000 cm).',
-    'Laju satuan (unit rate) dihitung dengan membagi besaran total terhadap 1 unit (Rp/kg, km/liter, km/jam).',
+    'Bilangan bulat: Kurung -> Pangkat -> Kali/Bagi (kiri ke kanan) -> Tambah/Kurang; a - (-b) = a + b; FPB untuk membagi sama banyak, KPK untuk jadwal bertemu lagi.',
+    'Bilangan rasional: ubah ke bentuk sejenis (desimal/persen) saat membandingkan; pembagian pecahan a/b ÷ c/d = a/b × d/c.',
+    'Rasio & skala: samakan satuan (1 km = 100.000 cm); Skala = JP : JS; laju satuan dicari dengan membagi besaran terhadap 1 unit.',
+    'Bentuk aljabar: variabel (huruf), koefisien (pengali di depan variabel beserta tandanya), konstanta (bilangan tanpa huruf), serta suku sejenis.',
+    'Penjumlahan dan pengurangan bentuk aljabar hanya menggabungkan suku sejenis; sifat distributif a(b + c) = ab + ac.',
   ],
   coreRules: [
     {
-      title: 'Operasi Tanda Bilangan Bulat',
-      rule: '(+) × (+) = (+) | (-) × (-) = (+) | (+) × (-) = (-) | a - (-b) = a + b.',
+      title: 'Operasi Tanda Bilangan Bulat & Pecahan',
+      rule: '(+) × (+) = (+) | (-) × (-) = (+) | (+) × (-) = (-) | a - (-b) = a + b | a/b ÷ c/d = a/b × d/c.',
     },
     {
-      title: 'Pembagian Pecahan',
-      rule: 'a/b ÷ c/d = a/b × d/c (kalikan dengan kebalikan pecahan pembagi).',
-    },
-    {
-      title: 'Segitiga Rumus Skala',
+      title: 'Segitiga Rumus Skala & Laju Satuan',
       rule: 'Skala = JP / JS | JS = JP ÷ Skala | JP = Skala × JS (1 km = 100.000 cm).',
+    },
+    {
+      title: 'Sifat Distributif & Pengurangan Aljabar',
+      rule: 'a(b - c) = ab - ac. Bila mengurangi bentuk dalam kurung, balik seluruh tanda di dalam kurung: -(3x - 5) = -3x + 5.',
     },
   ],
   sasTips: [
     {
-      title: 'Cek Tanda Negatif pada Garis Bilangan',
-      tip: 'Jangan tertukar angka besar bertanda minus! -2 selalu lebih besar daripada -10 karena letaknya lebih kanan.',
+      title: 'Cek Tanda Negatif pada Garis Bilangan & Koefisien Aljabar',
+      tip: '-2 selalu lebih besar dari -10. Pada bentuk aljabar seperti 5x - 3y - 7, koefisien y adalah -3 (bukan 3) dan konstanta adalah -7.',
     },
     {
-      title: 'Hati-Hati Luas dari Gambar Berskala',
-      tip: 'Ubah panjang dan lebar ke ukuran sebenarnya terlebih dahulu, baru dikalikan untuk mencari luas (jangan langsung kalikan skala dengan luas gambar).',
+      title: 'Hati-Hati Mengubah Bentuk Aljabar dalam Soal Keliling/Luas',
+      tip: 'Untuk keliling persegi panjang, kalikan 2 pada jumlah (panjang + lebar) seluruhnya memakai sifat distributif agar tidak tertinggal suku konstanta.',
     },
   ],
   officialSources: [
@@ -766,19 +823,25 @@ export const matematikaSubject: SubjectData = {
       title: 'Matematika untuk SMP/MTs Kelas VII (Dicky Susanto, dkk., 2022)',
       publisher: 'Pusat Perbukuan BSKAP Kemendikbudristek (SIBI)',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Buku Siswa resmi Bab 1 Bilangan Bulat, Bab 2 Bilangan Rasional, dan Bab 3 Rasio.',
+      description: 'Buku Siswa resmi Bab 1 Bilangan Bulat, Bab 2 Bilangan Rasional, Bab 3 Rasio, dan Bab 4 Bentuk Aljabar.',
     },
     {
-      title: 'Capaian Pembelajaran Matematika Fase D',
-      publisher: 'Kurikulum Kemendikbudristek RI',
+      title: 'Portal Asesmen & Contoh Soal Numerasi AKM Pusmendik',
+      publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
+      url: 'https://pusmendik.kemdikdasmen.go.id/',
+      description: 'Rujukan latihan soal literasi-numerasi SMP berbasis cerita dan tabel setara soal SAS Sidoarjo.',
+    },
+    {
+      title: 'Capaian Pembelajaran Matematika Fase D Kurikulum Merdeka',
+      publisher: 'Badan Standar, Kurikulum, dan Asesmen Pendidikan (BSKAP)',
       url: 'https://kurikulum.kemdikbud.go.id/',
-      description: 'Acuan kompetensi numerasi, bilangan rasional, dan perbandingan proporsional SMP Kelas VII.',
+      description: 'Acuan kompetensi numerasi, bilangan rasional, perbandingan proporsional, dan aljabar SMP Kelas VII.',
     },
     {
-      title: 'Kamus Istilah Matematika & KBBI Daring',
-      publisher: 'Badan Pengembangan dan Pembinaan Bahasa',
-      url: 'https://kbbi.kemdikbud.go.id/',
-      description: 'Rujukan istilah baku rasio, skala, bilangan rasional, dan kelipatan persekutuan.',
+      title: 'Artikel Ringkasan Bilangan Bulat, Rasio, dan Bentuk Aljabar SMP',
+      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
+      url: 'https://www.kompas.com/skola',
+      description: 'Artikel penjelasan bertahap operasi bilangan bulat, pecahan, perbandingan senilai/berbalik nilai, dan aljabar.',
     },
   ],
 };

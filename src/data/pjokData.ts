@@ -321,7 +321,7 @@ export const pjokSubject: SubjectData = {
       chapterTitle: 'Bab 1: Bola Besar',
       prompt:
         'Upaya dua pemain bertahan di depan net yang melompat bersamaan sambil mengangkat kedua lengan lurus ke atas untuk menahan serangan smash lawan disebut ....',
-      options: ['servis atas', 'shooting jarak jauh', 'dribbling cepat', 'blocking (bendungan)'],
+      options: ['servis atas melambung', 'shooting jarak jauh', 'dribbling cepat maju', 'blocking (bendungan)'],
       correctIndex: 3,
       explanation:
         'Blocking (bendungan) dilakukan pemain garis depan dekat net untuk membendung laju bola hasil smash lawan.',
@@ -449,10 +449,10 @@ export const pjokSubject: SubjectData = {
       prompt:
         'Dalam permainan tenis meja, gaya memegang bet yang paling fleksibel memudahkan pemain melakukan pukulan forehand maupun backhand tanpa memutar posisi tangan adalah ....',
       options: [
-        'reverse grip',
-        'penhold grip',
-        'claw grip',
-        'shakehand grip',
+        'teknik reverse grip',
+        'teknik penhold grip',
+        'teknik claw grip',
+        'teknik shakehand grip',
       ],
       correctIndex: 3,
       explanation:
@@ -709,10 +709,10 @@ export const pjokSubject: SubjectData = {
       description: 'Sumber rujukan buku kurikulum merdeka terverifikasi pemerintah.',
     },
     {
-      title: 'Kementerian Pemuda dan Olahraga RI — Pembinaan Olahraga Prestasi & Pencak Silat',
-      publisher: 'Kemenpora Republik Indonesia',
-      url: 'https://www.kemenpora.go.id/',
-      description: 'Referensi resmi aturan cabang olahraga atletik, permainan bola, dan bela diri nasional.',
+      title: 'Portal Asesmen Literasi PJOK & Kebugaran Pusmendik',
+      publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
+      url: 'https://pusmendik.kemdikdasmen.go.id/',
+      description: 'Referensi soal literasi jasmani, tabel tes kebugaran, dan teknik permainan olahraga SMP.',
     },
   ],
 };

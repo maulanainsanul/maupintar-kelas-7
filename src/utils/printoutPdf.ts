@@ -17,6 +17,9 @@ const THEME_RGB: Record<SubjectData['pixelBlockTheme'], Rgb> = {
   terracotta: [160, 74, 52],
   quartz: [100, 108, 122],
   obsidian: [58, 48, 84],
+  prismarine: [31, 111, 120],
+  crimson: [130, 34, 56],
+  honey: [181, 108, 22],
 };
 
 const DARK_INK: Rgb = [24, 26, 31];
@@ -55,8 +58,23 @@ export function sanitizePdfText(raw: string): string {
     .replace(/\u2265/g, '>=')
     .replace(/\u03C1/g, 'rho')
     .replace(/\u0394/g, 'Delta')
+    .replace(/\u03B1/g, 'alfa')
+    .replace(/\u03B2/g, 'beta')
     .replace(/\u03A3/g, 'Sigma')
     .replace(/\u207F/g, '^n')
+    .replace(/\u2080/g, '0')
+    .replace(/\u2081/g, '1')
+    .replace(/\u2082/g, '2')
+    .replace(/\u2083/g, '3')
+    .replace(/\u2084/g, '4')
+    .replace(/[\u0100\u0101]/g, 'a')
+    .replace(/[\u012A\u012B]/g, 'i')
+    .replace(/[\u016A\u016B]/g, 'u')
+    .replace(/[\u1E24\u1E25]/g, 'h')
+    .replace(/[\u1E62\u1E63]/g, 'sh')
+    .replace(/[\u1E0C\u1E0D]/g, 'dh')
+    .replace(/[\u1E6C\u1E6D]/g, 'th')
+    .replace(/[\u1E92\u1E93]/g, 'zh')
     .replace(/\u00D7/g, 'x')
     .replace(/\u00F7/g, ':')
     .replace(/\(\s*-\s*/g, '(')
@@ -124,7 +142,7 @@ function measureChaptersHeight(
 
     const goldStr = sanitizePdfText(`${chap.goldenRuleTitle}: ${chap.goldenRuleText}`);
     const goldLines = doc.splitTextToSize(goldStr, 182) as string[];
-    y += goldLines.length * (fontPt * 0.4) + 4.2;
+    y += goldLines.length * (fontPt * 0.4) + 4.6;
   }
   return y;
 }
@@ -167,20 +185,23 @@ function renderSubjectPageOne(doc: jsPDF, subject: SubjectData, globalPage: numb
   const descLines = (doc.splitTextToSize(sanitizePdfText(subject.description), 184) as string[]).slice(0, 2);
   doc.text(descLines, 13, 31.2);
 
-  // Pick optimal font & detail cap so ALL chapters fit strictly within y <= 284
+  // Pick optimal font & detail cap so ALL chapters fit strictly within y <= 283.5
   const attempts: [number, number][] = [
     [7.4, 0],
     [7.0, 0],
     [6.7, 0],
-    [6.4, 460],
-    [6.2, 390],
-    [6.1, 320],
-    [5.9, 270],
+    [6.4, 0],
+    [6.1, 460],
+    [5.9, 360],
+    [5.6, 260],
+    [5.3, 200],
+    [5.0, 160],
+    [4.8, 125],
   ];
-  let chosenFont = 5.9;
-  let chosenCap = 270;
+  let chosenFont = 4.8;
+  let chosenCap = 125;
   for (const [f, cap] of attempts) {
-    if (measureChaptersHeight(doc, subject, f, cap) <= 284) {
+    if (measureChaptersHeight(doc, subject, f, cap) <= 283.5) {
       chosenFont = f;
       chosenCap = cap;
       break;

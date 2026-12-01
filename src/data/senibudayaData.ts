@@ -4,7 +4,7 @@ export const senibudayaSubject: SubjectData = {
   id: 'senibudaya-7',
   code: 'SBD-7',
   name: 'Seni Budaya (Seni Rupa)',
-  shortName: 'Seni Budaya',
+  shortName: 'Seni Rupa',
   grade: 'Kelas 7',
   curriculum: 'Kurikulum Merdeka',
   audioLang: 'id-ID',
@@ -478,7 +478,7 @@ export const senibudayaSubject: SubjectData = {
       chapterTitle: 'Unit 2: Mendesain Pola',
       prompt:
         'Dalam desain warna, pasangan dua warna yang saling berseberangan letaknya di dalam lingkaran warna sehingga menghasilkan kesan kontras sangat kuat (seperti merah dengan hijau) disebut warna ....',
-      options: ['monokromatik', 'komplementer', 'analogus', 'netral'],
+      options: ['warna monokromatik', 'warna komplementer', 'warna analogus', 'warna netral'],
       correctIndex: 1,
       explanation:
         'Warna komplementer adalah dua warna yang berseberangan tepat pada roda warna (misalnya merah–hijau, kuning–ungu, biru–oranye).',
@@ -660,10 +660,10 @@ export const senibudayaSubject: SubjectData = {
       description: 'Sumber rujukan buku teks resmi Kemendikbudristek Kurikulum Merdeka.',
     },
     {
-      title: 'Direktorat Kebudayaan Kemendikbud — Ragam Hias Tradisional Nusantara',
-      publisher: 'Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi',
-      url: 'https://kebudayaan.kemdikbud.go.id/',
-      description: 'Artikel resmi warisan motif ragam hias flora, fauna, dan geometris Indonesia.',
+      title: 'Portal Asesmen Literasi Seni & Budaya Pusmendik',
+      publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
+      url: 'https://pusmendik.kemdikdasmen.go.id/',
+      description: 'Referensi bentuk soal literasi seni rupa, desain pola Nusantara, dan tabel komposisi.',
     },
   ],
 };

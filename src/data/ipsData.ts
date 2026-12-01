@@ -23,24 +23,24 @@ export const ipsSubject: SubjectData = {
         'Keluarga merupakan unit sosial terkecil tempat manusia mengenal sejarah dirinya, memahami letak geografis tempat tinggal melalui lokasi absolut dan relatif, serta membaca informasi keruangan pada peta.',
       numberedPoints: [
         {
-          heading: '1. Keberadaan Diri dan Silsilah Keluarga',
+          heading: '1. Keberadaan Diri, Silsilah Keluarga, dan Letak Geografis–Geologis',
           detail:
-            'Setiap individu merupakan bagian dari sejarah keluarganya. Silsilah keluarga (bagan garis keturunan dari kakek-nenek, orang tua, hingga anak) membantu siswa memahami asal-usul, nilai budaya, dan peran tiap anggota keluarga dalam membentuk jati diri.',
+            'Silsilah keluarga (bagan garis keturunan kakek-nenek, orang tua, hingga anak) mengenalkan sejarah asal-usul diri. Secara geografis, Indonesia berada di posisi silang strategis antara Benua Asia dan Australia serta Samudra Hindia dan Pasifik, sehingga dilalui angin Muson Barat (Okt–Apr, membawa uap air -> musim hujan) dan Muson Timur (Apr–Okt -> musim kemarau). Secara geologis, Indonesia berada pada pertemuan tiga lempeng tektonik aktif (Eurasia, Indo-Australia, Pasifik) dan jalur Cincin Api Pasifik sehingga tanahnya subur sekaligus rawan gempa/gunung meletus.',
         },
         {
-          heading: '2. Lokasi Absolut dan Lokasi Relatif',
+          heading: '2. Lokasi Absolut (Astronomis), Tiga Zona Waktu, & Lokasi Relatif',
           detail:
-            'Lokasi absolut adalah letak suatu tempat berdasarkan sistem koordinat garis lintang dan garis bujur yang bersifat tetap. Indonesia berada pada letak astronomis 6° LU – 11° LS dan 95° BT – 141° BT. Sebaliknya, lokasi relatif adalah posisi suatu tempat yang dilihat dari kondisi wilayah di sekitarnya dan nilainya dapat berubah mengikuti perkembangan, misalnya rumah dekat stasiun Sidoarjo.',
+            'Lokasi absolut ditentukan sistem koordinat garis lintang dan bujur yang sifatnya tetap. Letak astronomis Indonesia: 6° LU – 11° LS (beriklim tropis) dan 95° BT – 141° BT, yang membagi wilayah menjadi tiga zona waktu berselisih masing-masing 1 jam: WIB (105° BT, Jawa termasuk Sidoarjo, Sumatra, Kalbar, Kalteng), WITA (120° BT, Bali, Kalimantan Timur/Selatan, Sulawesi, Nusa Tenggara), dan WIT (135° BT, Maluku dan Papua). Sebaliknya, lokasi relatif dilihat dari kondisi sekitar dan dapat berubah.',
         },
         {
           heading: '3. Konektivitas Antarruang dan Interaksi Wilayah',
           detail:
-            'Tidak ada wilayah yang mampu memenuhi seluruh kebutuhannya sendiri. Perbedaan potensi sumber daya mendorong terjadinya interaksi antarruang, misalnya daerah pesisir Sidoarjo mengirim hasil tambak bandeng dan udang ke wilayah perkotaan atau pegunungan yang menghasilkan sayuran.',
+            'Perbedaan potensi sumber daya mendorong interaksi antarruang (saling melengkapi/complementarity, kesempatan antara/intervening opportunity, kemudahan transfer). Contohnya, wilayah pesisir Sidoarjo mengirim hasil tambak bandeng dan udang ke wilayah pegunungan Malang/Pasuruan yang memasok sayuran segar.',
         },
         {
-          heading: '4. Komponen-Komponen Peta yang Baik',
+          heading: '4. Delapan Komponen Peta yang Baik',
           detail:
-            'Peta merupakan gambaran permukaan bumi pada bidang datar yang diperkecil dengan skala tertentu. Komponen wajib peta meliputi: Judul Peta, Skala Peta (perbandingan jarak pada peta dengan jarak sebenarnya di permukaan bumi), Orientasi Utara, Simbol Peta (titik, garis, area, warna), Garis Astronomis (lintang dan bujur), Legenda (keterangan simbol), Inset, dan Sumber/Tahun Pembuatan Peta.',
+            'Peta ialah gambaran permukaan bumi pada bidang datar yang diperkecil dengan skala. Delapan komponen wajib peta: (1) Judul Peta, (2) Skala Peta (angka maupun garis; Skala = JP : JS, ingat 1 km = 100.000 cm), (3) Orientasi Arah Utara, (4) Simbol Peta (titik kota/gunung, garis sungai/jalan, area danau/hutan, warna biru perairan & hijau dataran rendah), (5) Garis Astronomis, (6) Legenda (keterangan arti simbol), (7) Inset (peta sisipan lokasi luas), dan (8) Sumber serta Tahun Pembuatan Peta.',
         },
       ],
       visualTables: [
@@ -86,24 +86,24 @@ export const ipsSubject: SubjectData = {
         'Sebagai makhluk sosial dan makhluk ekonomi yang bermoral, manusia belajar nilai dan norma melalui proses sosialisasi, lalu berupaya memenuhi kebutuhan yang tak terbatas di tengah alat pemuas yang terbatas.',
       numberedPoints: [
         {
-          heading: '1. Hakikat Sosialisasi dan Agen Sosialisasi',
+          heading: '1. Sosialisasi, Agen Sosialisasi, & Bentuk Interaksi Sosial',
           detail:
-            'Sosialisasi adalah proses seorang individu belajar nilai, norma, kebiasaan, serta peran sosial dalam masyarakat sejak lahir hingga akhir hayat. Empat agen sosialisasi utama adalah keluarga (sosialisasi primer), sekolah (pendidikan formal), teman sebaya (peer group), dan media massa/digital.',
+            'Sosialisasi adalah proses individu mempelajari nilai dan norma melalui empat agen: keluarga (primer), sekolah (formal), teman sebaya (peer group), dan media massa. Interaksi sosial mensyaratkan kontak sosial dan komunikasi, serta terbagi dua: (a) Asosiatif (mengarah ke persatuan: Kerja Sama/gotong royong, Akomodasi/penyelesaian sengketa, Asimilasi/peleburan budaya baru, Akulturasi/perpaduan budaya tanpa menghilangkan ciri asli); (b) Disosiatif (mengarah ke pertentangan: Persaingan/kompetisi, Kontravensi/ketidaksukaan tersembunyi, dan Konflik terbuka).',
         },
         {
-          heading: '2. Empat Tingkatan Norma dalam Masyarakat',
+          heading: '2. Empat Tingkatan Norma Sosial dalam Masyarakat',
           detail:
-            'Norma adalah aturan atau kaidah yang mengatur perilaku anggota masyarakat. Tingkatan norma dari yang paling ringan ke paling berat sanksinya ialah: (1) Cara (usage) — tata cara pribadi seperti bersendawa, sanksinya teguran ringan; (2) Kebiasaan (folkways) — perbuatan berulang seperti memberi salam; (3) Tata Kelakuan (mores) — norma pengawas moral yang sanksinya berat/dikucilkan; dan (4) Adat Istiadat (customs) — aturan turun-temurun yang mengikat kuat komunitas.',
+            'Tingkatan norma dari sanksi paling ringan ke berat: (1) Cara (usage) — tata cara pribadi seperti makan mengecap, sanksi teguran ringan; (2) Kebiasaan (folkways) — perbuatan berulang seperti memberi salam saat bertamu, sanksi sindiran; (3) Tata Kelakuan (mores) — pengendali moral baik-buruk (larangan mencuri), sanksi berat/dikucilkan; dan (4) Adat Istiadat (customs) — aturan turun-temurun komunitas dengan sanksi adat tegas.',
         },
         {
-          heading: '3. Kebutuhan Manusia dan Skala Prioritas',
+          heading: '3. Kebutuhan Manusia, Alat Pemuas, dan Skala Prioritas',
           detail:
-            'Menurut tingkat kepentingannya (intensitas), kebutuhan terbagi atas: kebutuhan primer (sandang, pangan, papan), kebutuhan sekunder (pelengkap seperti sepeda atau lemari es), dan kebutuhan tersier (barang mewah). Penyusunan skala prioritas menuntut manusia mendahulukan kebutuhan paling mendesak dibanding keinginan sesaat.',
+            'Menurut intensitasnya, kebutuhan dibagi menjadi primer (pangan, sandang, papan), sekunder (pelengkap), dan tersier (barang mewah). Berdasarkan hubungannya, alat pemuas kebutuhan meliputi barang substitusi (saling menggantikan, misal nasi goreng dengan mi ayam) dan barang komplementer (saling melengkapi, misal mobil dan bensin). Penyusunan skala prioritas menuntut kita mendahulukan kebutuhan paling mendesak.',
         },
         {
-          heading: '4. Kelangkaan (Scarcity) dan Tindakan Ekonomi',
+          heading: '4. Kelangkaan (Scarcity), Tindakan, & Kegiatan Ekonomi',
           detail:
-            'Kelangkaan terjadi ketika kebutuhan manusia tidak terbatas sedangkan sumber daya pemuas kebutuhan terbatas jumlahnya. Penyebab kelangkaan meliputi keterbatasan sumber daya alam, kerusakan lingkungan akibat ulah manusia, keterbatasan kemampuan mengolah, serta pertumbuhan jumlah penduduk yang cepat.',
+            'Kelangkaan terjadi saat kebutuhan manusia tak terbatas sedangkan sumber daya terbatas (dipicu keterbatasan alam, kerusakan lingkungan, rendahnya SDM, dan lonjakan penduduk). Untuk memenuhinya, masyarakat melakukan tiga kegiatan ekonomi pokok: Produksi (menghasilkan/menambah nilai guna barang), Distribusi (menyalurkan barang dari produsen ke konsumen), dan Konsumsi (menggunakan/menghabiskan nilai guna barang) dengan mekanisme permintaan, penawaran, dan pasar.',
         },
       ],
       examples: [
@@ -135,19 +135,19 @@ export const ipsSubject: SubjectData = {
         'Manusia sejak masa praaksara hidup bergantung pada alam dan terus beradaptasi melalui perkembangan teknologi alat batu hingga logam, sehingga kini dituntut menjaga kelestarian lingkungan secara berkelanjutan.',
       numberedPoints: [
         {
-          heading: '1. Interaksi Manusia dengan Lingkungan Alam & Pelestariannya',
+          heading: '1. Interaksi Manusia dengan Lingkungan Alam & Pelestarian 3R',
           detail:
-            'Aktivitas manusia seperti industri, transportasi, dan penggunaan plastik memengaruhi kondisi udara, air, dan tanah. Upaya pelestarian sumber daya meliputi penghijauan daerah aliran sungai, pengelolaan sampah dengan prinsip 3R (Reduce, Reuse, Recycle), serta konservasi hutan mangrove di wilayah pesisir seperti pesisir timur Sidoarjo.',
+            'Aktivitas industri, transportasi, dan sampah plastik memengaruhi kualitas udara, air, dan tanah. Pelestarian sumber daya alam dilakukan melalui reboisasi daerah aliran sungai, konservasi hutan bakau (mangrove) di pesisir timur Sidoarjo guna mencegah abrasi dan menjaga habitat kepiting/udang, serta prinsip 3R: Reduce (mengurangi pemakaian sekali pakai), Reuse (memakai ulang wadah/botol), dan Recycle (mendaur ulang limbah menjadi produk baru).',
         },
         {
-          heading: '2. Pembabakan Masa Praaksara Berdasarkan Geologi dan Arkeologi',
+          heading: '2. Pembabakan Geologis dan Arkeologis Masa Praaksara Indonesia',
           detail:
-            'Masa praaksara (nirleka) adalah masa ketika manusia belum mengenal tulisan. Berdasarkan benda peninggalan arkeologis, masa praaksara dibagi menjadi Zaman Batu dan Zaman Logam. Zaman Batu meliputi Paleolitikum (batu tua/kasar, berburu dan meramu tingkat sederhana, nomaden), Mesolitikum (batu tengah, kjokkenmoddinger & abris sous roche, semi-sedenter), Neolitikum (batu muda halus seperti kapak persegi dan lonjong, bercocok tanam/food producing, menetap), dan Megalitikum (bangunan batu besar seperti menhir, dolmen, sarkofagus, dan punden berundak).',
+            'Masa praaksara (nirleka) adalah zaman sebelum manusia mengenal tulisan. Secara geologis terbagi atas Arkaekum (belum ada kehidupan), Paleozoikum (hewan kecil/ikan), Mesozoikum (zaman reptil raksasa/dinosaurus), dan Neozoikum (kuarter, muncul manusia purba seperti Meganthropus palaeojavanicus, Pithecanthropus erectus, Homo soloensis). Secara arkeologis: Paleolitikum (batu kasar, berburu-meramu, nomaden), Mesolitikum (kjokkenmoddinger kulit kerang, abris sous roche gua, semi-sedenter), Neolitikum (kapak persegi & lonjong halus, bercocok tanam/food producing, menetap), dan Megalitikum (menhir tugu pemujaan, dolmen meja sesaji, sarkofagus, punden berundak).',
         },
         {
           heading: '3. Zaman Logam (Perundagian) dan Pembangunan Berkelanjutan',
           detail:
-            'Pada masa perundagian, masyarakat Nusantara menguasai teknik mengolah perunggu dan besi dengan teknik a cire perdue (cetak lilin) dan bivalve (cetak setangkup), menghasilkan nekara, moko, dan kapak corong. Kini, pemanfaatan sumber daya alam wajib menerapkan prinsip pembangunan berkelanjutan (sustainable development), yaitu memenuhi kebutuhan generasi sekarang tanpa mengorbankan hak generasi mendatang.',
+            'Pada masa perundagian, masyarakat Nusantara menguasai teknik mengolah logam perunggu dan besi melalui teknik a cire perdue (cetakan lilin sekali pakai untuk bentuk rumit) dan bivalve (cetakan batu setangkup), menghasilkan nekara, moko, dan kapak corong. Kini, pemanfaatan sumber daya alam wajib berprinsip pembangunan berkelanjutan (sustainable development), yaitu memenuhi kebutuhan generasi sekarang tanpa mengorbankan kemampuan generasi mendatang.',
         },
       ],
       visualTables: [
@@ -348,7 +348,7 @@ export const ipsSubject: SubjectData = {
       chapterTitle: 'Bab 2: Sosialisasi & Ekonomi',
       prompt:
         'Lingkungan pertama dan utama yang menjadi agen sosialisasi primer bagi pembentukan karakter seorang anak sejak lahir adalah ....',
-      options: ['teman sebaya', 'media sosial', 'lingkungan keluarga', 'lembaga sekolah'],
+      options: ['kelompok teman sebaya', 'jaringan media sosial', 'lingkungan keluarga', 'lembaga sekolah'],
       correctIndex: 2,
       explanation:
         'Keluarga merupakan agen sosialisasi primer karena menjadi lingkungan pertama tempat anak berinteraksi dan belajar nilai dasar kehidupan.',
@@ -429,7 +429,7 @@ export const ipsSubject: SubjectData = {
       chapterTitle: 'Bab 2: Sosialisasi & Ekonomi',
       prompt:
         'Sebuah mobil dapat berfungsi maksimal apabila diisi bahan bakar yang sesuai. Hubungan antara mobil dan bahan bakar tersebut menunjukkan barang ....',
-      options: ['barang bebas', 'barang substitusi', 'barang komplementer', 'barang produksi'],
+      options: ['jenis barang bebas', 'barang substitusi', 'barang komplementer', 'jenis barang modal'],
       correctIndex: 2,
       explanation:
         'Barang komplementer adalah barang yang kegunaannya saling melengkapi satu sama lain; mobil membutuhkan bahan bakar agar bisa berjalan.',
@@ -441,7 +441,7 @@ export const ipsSubject: SubjectData = {
       chapterTitle: 'Bab 2: Sosialisasi & Ekonomi',
       prompt:
         'Apabila di kantin sekolah nasi goreng habis sehingga siswa memilih makan mi ayam sebagai penggantinya, maka nasi goreng dan mi ayam berperan sebagai ....',
-      options: ['barang illith', 'barang substitusi', 'barang komplementer', 'barang modal'],
+      options: ['jenis barang illith', 'barang substitusi', 'barang komplementer', 'jenis barang modal'],
       correctIndex: 1,
       explanation:
         'Barang substitusi adalah barang yang dapat saling menggantikan fungsi barang lain ketika barang utama tidak tersedia atau terlalu mahal.',
@@ -452,11 +452,16 @@ export const ipsSubject: SubjectData = {
       chapterId: 'bab-2',
       chapterTitle: 'Bab 2: Sosialisasi & Ekonomi',
       prompt:
-        'Agen sosialisasi yang berperan melatih siswa bekerja sama dalam kelompok teman sebaya seusia di luar kontrol langsung orang tua adalah ....',
-      options: ['pasar tradisional', 'media cetak', 'lembaga adat', 'peer group'],
+        'Bangunan Masjid Agung di beberapa daerah Jawa memadukan atap tumpang berundak khas Nusantara dengan fungsi ibadah agama Islam tanpa menghilangkan ciri arsitektur lokal. Bentuk interaksi sosial asosiatif pada contoh perpaduan budaya tersebut adalah ....',
+      options: [
+        'proses konflik sosial',
+        'proses kompetisi pasar',
+        'proses kontravensi diam',
+        'proses akulturasi budaya',
+      ],
       correctIndex: 3,
       explanation:
-        'Teman sebaya (peer group) adalah kelompok individu dengan usia relatif sama tempat remaja belajar solidaritas, kerja sama, dan pergaulan.',
+        'Akulturasi adalah perpaduan dua unsur kebudayaan berbeda yang menghasilkan budaya baru tanpa menghilangkan kepribadian budaya asli masing-masing.',
     },
     {
       id: 'ips-19',
@@ -482,7 +487,7 @@ export const ipsSubject: SubjectData = {
       chapterTitle: 'Bab 2: Sosialisasi & Ekonomi',
       prompt:
         'Aturan turun-temurun yang berlaku sangat kuat di masyarakat daerah tertentu serta memiliki sanksi tegas bagi pelanggarnya termasuk jenis norma ....',
-      options: ['cara (usage)', 'kebiasaan (folkways)', 'adat istiadat (customs)', 'mode (fashion)'],
+      options: ['norma cara (usage)', 'kebiasaan (folkways)', 'adat istiadat (customs)', 'gaya mode (fashion)'],
       correctIndex: 2,
       explanation:
         'Adat istiadat (customs) adalah aturan tata kelakuan yang menyatu kuat dengan tradisi turun-temurun suatu komunitas dan memiliki sanksi adat tegas.',
@@ -506,7 +511,7 @@ export const ipsSubject: SubjectData = {
       chapterTitle: 'Bab 3: Lingkungan & Praaksara',
       prompt:
         'Pada masa Paleolitikum (Zaman Batu Tua), pola kehidupan manusia purba untuk bertahan hidup berlangsung dengan cara berpindah-pindah tempat atau disebut ....',
-      options: ['sedenter', 'nomaden', 'urbanisasi', 'transmigrasi'],
+      options: ['menetap (sedenter)', 'berpindah (nomaden)', 'pindah kota (urbanisasi)', 'pindah pulau (transmigrasi)'],
       correctIndex: 1,
       explanation:
         'Nomaden adalah pola hidup berpindah-pindah tempat untuk mengikuti ketersediaan hewan buruan dan buah-buahan di alam.',
@@ -599,7 +604,7 @@ export const ipsSubject: SubjectData = {
       chapterTitle: 'Bab 3: Lingkungan & Praaksara',
       prompt:
         'Prinsip pengelolaan sampah dengan cara memakai kembali botol kaca atau tas kain berulang kali agar tidak menambah timbunan sampah plastik termasuk penerapan prinsip ....',
-      options: ['reuse', 'reduce', 'replace', 'burn'],
+      options: ['prinsip reuse', 'prinsip reduce', 'prinsip replace', 'membakar habis'],
       correctIndex: 0,
       explanation:
         'Reuse berarti menggunakan kembali barang yang masih layak dipakai berulang kali sehingga mengurangi jumlah timbulan sampah baru.',
@@ -677,22 +682,22 @@ export const ipsSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Ilmu Pengetahuan Sosial untuk SMP Kelas VII (Edisi Kurikulum Merdeka)',
-      publisher: 'M. Nursa’ban, Supardi, Mohammad Rizky Satria, Oktafiana — Kemendikbudristek (SIBI)',
-      url: 'https://buku.kemdikbud.go.id/katalog/ilmu-pengetahuan-sosial-untuk-smp-kelas-vii',
+      title: 'Ilmu Pengetahuan Sosial untuk SMP Kelas VII (M. Nursa’ban, Supardi, dkk.)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikbudristek (SIBI)',
+      url: 'https://buku.kemdikbud.go.id/',
       description: 'Buku Paket Resmi IPS Kelas 7 Semester 1 (Tema 01 Keluarga Awal Kehidupan & Tema 02 Keberagaman Lingkungan Sekitar).',
     },
     {
-      title: 'Portal Resmi Sistem Informasi Perbukuan Indonesia (SIBI)',
-      publisher: 'Pusat Perbukuan Kemendikbudristek RI',
-      url: 'https://buku.kemdikbud.go.id/',
-      description: 'Sumber rujukan resmi unduhan buku siswa dan buku panduan guru Kurikulum Merdeka.',
+      title: 'Artikel Geografi, Interaksi Sosial, Ekonomi, & Praaksara Kelas VII',
+      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
+      url: 'https://www.kompas.com/skola',
+      description: 'Artikel pendamping letak astronomis-geografis-geologis, angin muson, interaksi sosial asosiatif/disosiatif, kelangkaan, dan masa praaksara.',
     },
     {
-      title: 'Museum Nasional & Cagar Budaya — Koleksi Masa Praaksara',
-      publisher: 'Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi',
-      url: 'https://kebudayaan.kemdikbud.go.id/',
-      description: 'Referensi artefak resmi kapak genggam, kapak persegi, menhir, dan nekara perunggu Nusantara.',
+      title: 'Portal Asesmen Literasi Sosial & Sejarah Pusmendik',
+      publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
+      url: 'https://pusmendik.kemdikdasmen.go.id/',
+      description: 'Referensi soal literasi IPS berbasis cerita ekonomi, peta skala, dan tabel sejarah praaksara.',
     },
   ],
 };

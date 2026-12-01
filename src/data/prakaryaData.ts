@@ -247,7 +247,7 @@ export const prakaryaSubject: SubjectData = {
           ['Eceng Gondok', '[ ... X ... ]', 'Tas anyaman, keranjang, sandal'],
         ],
       },
-      options: ['Serat Biji Buah', 'Serat Akar Serabut', 'Serat Batang', 'Serat Kelopak Bunga'],
+      options: ['Serat Biji Buah', 'Serat Akar Serabut', 'Serat Batang Eceng', 'Serat Kelopak Bunga'],
       correctIndex: 2,
       explanation:
         'Bagian tumbuhan eceng gondok yang dikeringkan dan dianyam sebagai bahan baku kerajinan adalah tangkai/batangnya (serat batang).',
@@ -725,10 +725,10 @@ export const prakaryaSubject: SubjectData = {
       description: 'Buku Resmi Kemendikbudristek Prakarya Pengolahan (Bahan Pangan Buah dan Sayuran Segar).',
     },
     {
-      title: 'Portal Resmi Sistem Informasi Perbukuan Indonesia (SIBI)',
-      publisher: 'Pusat Perbukuan Kemendikbudristek',
-      url: 'https://buku.kemdikbud.go.id/',
-      description: 'Repositori nasional buku teks pelajaran Kurikulum Merdeka.',
+      title: 'Portal Asesmen Literasi Prakarya & Kewirausahaan Pusmendik',
+      publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
+      url: 'https://pusmendik.kemdikdasmen.go.id/',
+      description: 'Referensi soal literasi prosedur kerajinan serat, bahan lunak, dan pengolahan pangan SMP.',
     },
   ],
 };

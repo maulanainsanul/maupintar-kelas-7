@@ -20,6 +20,7 @@ interface LearningAssistantProps {
   activeChapter?: StudyChapter;
   examResult?: LocalExamSessionResult | null;
   triedSubjectsCount: number;
+  totalSubjectsCount: number;
   currentExamQuestionIndex?: number;
   totalExamQuestions?: number;
   onGoStudy?: (subjectId: SubjectData['id'], chapterId?: string) => void;
@@ -32,6 +33,7 @@ export function LearningAssistant({
   activeChapter,
   examResult,
   triedSubjectsCount,
+  totalSubjectsCount,
   currentExamQuestionIndex = 0,
   totalExamQuestions = 0,
   onGoStudy,
@@ -67,7 +69,7 @@ export function LearningAssistant({
           stepNumber: 'Langkah 1 dari 4',
           title: `Halo ${studentName.split(' ')[0]}! Pilih Mapel Pertamamu`,
           guide:
-            'Mulailah dari tombol "Materi Inti" pada PABP atau Bahasa Indonesia untuk memahami Kaidah Emas tiap bab sebelum memulai ujian.',
+            `Mulailah dari tombol "Materi Inti" pada mata pelajaran pilihanmu dari ${totalSubjectsCount} mapel Kelas 7 agar kamu memahami Kaidah Emas tiap bab sebelum ujian.`,
           actionTip: 'Target minimal nilai aman besok: 80 dengan 0 catatan pelanggaran.',
         };
       }
@@ -75,7 +77,7 @@ export function LearningAssistant({
         stepIndex: 2,
         stepNumber: 'Langkah Lanjutan',
         title: `Mantap, ${studentName.split(' ')[0]}! Lanjutkan Persiapanmu`,
-        guide: `Kamu sudah mencoba ${triedSubjectsCount} dari 2 mata pelajaran Kelas 7. Cek nilai terbaikmu atau ulangi materi bab yang masih terasa sulit.`,
+        guide: `Kamu sudah mencoba ${triedSubjectsCount} dari ${totalSubjectsCount} mata pelajaran Kelas 7. Cek nilai terbaikmu atau ulangi materi bab yang masih terasa sulit.`,
         actionTip: 'Klik "Materi Inti" untuk mengulas rangkuman kilat, lalu uji diri dengan Simulasi Penuh.',
       };
     }
@@ -135,6 +137,7 @@ export function LearningAssistant({
     route,
     studentName,
     triedSubjectsCount,
+    totalSubjectsCount,
     activeChapter,
     selectedSubject,
     currentExamQuestionIndex,

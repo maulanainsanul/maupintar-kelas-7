@@ -33,9 +33,9 @@ export const bindoSubject: SubjectData = {
             'Kata konkret adalah kata yang acuannya dapat diserap oleh pancaindra (misalnya kabut, pasir putih, ombak, aroma petis). Kata umum diperjelas dengan kalimat perincian yang memuat detail konkret, misalnya kalimat umum "Pantai itu indah" diperinci menjadi "Langit jingga keemasan memantul di permukaan laut tenang disertai desiran ombak kecil menyapu pasir putih". Cerapan pancaindra meliputi penglihatan (warna/bentuk), pendengaran (desiran ombak), penciuman ("aroma khas petis udang"), pengecapan ("sedapnya kuah lontong kupang"), dan perabaan.'
         },
         {
-          heading: '3. Majas Personifikasi, Kata Sapaan, dan Kaidah Peluluhan meN- (K, P, S, T)',
+          heading: '3. Majas Personifikasi, Majas Asosiasi (Simile), & Peluluhan meN- (KPST)',
           detail:
-            'Majas personifikasi mengumpamakan benda mati atau tumbuhan seolah-olah hidup dan berperilaku seperti manusia (contoh: "Angin pesisir Sidoarjo membelai lembut rambutku, sementara pohon bakau menari-nari riang"). Teks deskripsi wisata atau vlog juga sering memakai kata sapaan kepada pembaca ("Hai, teman-teman!"). Dalam tata bahasa baku, awalan meN- meluluhkan huruf awal K, P, S, T apabila huruf kedua kata dasar adalah vokal dan terdiri atas dua suku kata atau lebih (contoh: meN- + pesona -> memesona; meN- + pengaruh -> memengaruhi; meN- + tulis -> menulis). Huruf K, P, S, T TIDAK luluh jika diikuti huruf konsonan/gugus konsonan (contoh: memproses, mengkritik, mentraktir), sedangkan kata dasar bersuku satu memakai awalan menge- (mengecat, mengetik).'
+            'Majas personifikasi mengumpamakan benda mati atau tumbuhan seolah-olah hidup seperti manusia ("Angin pesisir Sidoarjo membelai lembut rambutku, pohon bakau menari-nari riang"), sedangkan majas asosiasi/simile membandingkan dua hal berbeda dengan kata pembanding langsung seperti "bagai", "laksana", atau "seperti" ("Air danau tenang laksana cermin kaca"). Perhatikan pula sinonim (persamaan makna), antonim (lawan makna), kata sapaan ("Hai, teman-teman!"), serta kaidah awalan meN-: huruf awal K, P, S, T LULUH jika diikuti vokal pada kata 2+ suku kata (memesona, memengaruhi, menulis), namun TIDAK luluh jika diikuti gugus konsonan (memproses, mengkritik, mentraktir); kata bersuku satu memakai menge- (mengecat, mengetik).'
         },
         {
           heading: '4. Kaidah EYD V: Kata Depan "di/ke/dari", Huruf Kapital Geografi, & Tanda Koma',
@@ -59,11 +59,11 @@ export const bindoSubject: SubjectData = {
       ],
       examples: [
         {
-          caseTitle: 'Penerapan Identifikasi: Pulau Lusi Sidoarjo',
+          caseTitle: 'Teks Paket Kemendikbud: "Pantan Terong yang Instagramable" & Pulau Lusi Sidoarjo',
           exampleText:
-            '"Pulau Lusi terletak di muara Sungai Porong, Kecamatan Jabon, Kabupaten Sidoarjo. Pulau wisata bahari yang terbentuk dari endapan lumpur ini menjadi destinasi ekowisata mangrove yang menawan."',
+            '"Di Bukit Pantan Terong, Takengon, kabut pagi perlahan tersibak menyapa Danau Laut Tawar; sementara di muara Sungai Porong, Kecamatan Jabon, Kabupaten Sidoarjo, Pulau Lusi membentangkan ekowisata mangrove yang menawan."',
           sasApplication:
-            'Paragraf ini memperkenalkan nama, lokasi, dan gambaran umum objek sehingga termasuk bagian Identifikasi.'
+            'Paragraf ini melukiskan objek wisata khusus beserta lokasinya (Pantan Terong di Aceh & Pulau Lusi di Sidoarjo) sehingga menempati bagian Identifikasi.'
         },
         {
           caseTitle: 'Penerapan Cerapan Pancaindra Kuliner Daerah',
@@ -116,18 +116,18 @@ export const bindoSubject: SubjectData = {
       ],
       examples: [
         {
-          caseTitle: 'Analisis Cepat Puisi Rakyat: Gurindam XII',
+          caseTitle: 'Analisis Cepat Puisi Rakyat: Gurindam Dua Belas (Raja Ali Haji)',
           exampleText:
             '"Jika hendak mengenal orang berilmu, / bertanya dan belajar tiadalah jemu."',
           sasApplication:
             'Terdiri atas 2 larik berima kembar a-a ("-mu", "-mu") dengan hubungan syarat-akibat -> termasuk Gurindam (bukan karmina).'
         },
         {
-          caseTitle: 'Identifikasi Ungkapan Keterkejutan Cerita Fantasi',
+          caseTitle: 'Bacaan Buku Paket Kemendikbud: "Bola-Bola Waktu" & "Kue-Kue Mao"',
           exampleText:
-            '"Tiba-tiba, dari dalam buku kuno bersampul emas itu memancar cahaya biru menyilaukan yang menarik tubuh Raka masuk ke sebuah lembah naga bersayap!"',
+            '"Dalam cerita Bola-Bola Waktu, Ivan terlempar ke masa depan lewat kue ajaib untuk menolong ayahnya; sedangkan dalam Kue-Kue Mao, Mao belajar percaya diri melewati ujian sihir peri bersama Piru."',
           sasApplication:
-            'Frasa "Tiba-tiba" merupakan penanda keterkejutan yang berfungsi menggerakkan peristiwa ajaib dalam alur cerita fantasi.'
+            '"Bola-Bola Waktu" mencontohkan fantasi lintas waktu & irisan; "Kue-Kue Mao" mencontohkan fantasi total dengan tokoh peri rekaan pengarang.'
         }
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 2',
@@ -153,9 +153,9 @@ export const bindoSubject: SubjectData = {
             'Struktur teks prosedur tersusun atas: (1) Judul; (2) Tujuan (pengantar umum dan manfaat kegiatan, kerap dibuka dengan kalimat interogatif/tanya untuk menarik perhatian pembaca); (3) Alat dan Bahan (memuat daftar perlengkapan beserta ukuran/kuantitas akurat seperti 200 gram atau 300 ml agar hasil praktik tepat dan tidak gagal — bagian ini BERSIFAT OPSIONAL pada prosedur cara melakukan aktivitas yang tidak membutuhkan perlengkapan khusus, misalnya peregangan otot atau menjaga posisi duduk); (4) Langkah-Langkah (tahapan urut secara kronologis); dan (5) Penutup/Simpulan (bersifat opsional, berisi ucapan selamat atau ajakan mempraktikkan).'
         },
         {
-          heading: '3. Kaidah Kebahasaan dan Teknik Pelesapan (Elipsis)',
+          heading: '3. Kaidah Kebahasaan, Kalimat Aktif–Pasif, & Teknik Pelesapan (Elipsis)',
           detail:
-            'Unsur kebahasaan teks prosedur meliputi: (a) Kalimat perintah (imperatif), yaitu kalimat berpola inversi (predikat mendahului objek) menggunakan kata kerja dasar berpartikel "-lah", "-kan", atau "-i" dan diakhiri tanda seru ("Cucilah bayam!", "Potonglah buah apel!"); (b) Kalimat anjuran dan larangan ("Sebaiknya jangan memanaskan sayur bayam berulang kali..."); (c) Konjungsi temporal (kata hubung urutan waktu: pertama, selanjutnya, kemudian, setelah itu, lalu, terakhir); (d) Kata keterangan (adverbia) cara ("secara perlahan"), alat ("menggunakan sendok kayu"), tujuan ("agar mudah dihaluskan"), serta ukuran kuantitas; dan (e) Pelesapan (elipsis), yaitu penghilangan pengulangan kata atau frasa objek/subjek yang sudah disebut pada klausa sebelumnya agar kalimat efektif dan tidak bertele-tele.'
+            'Unsur kebahasaan teks prosedur meliputi: (a) Kalimat perintah (imperatif) berpola predikat-objek menggunakan kata kerja dasar berpartikel "-lah", "-kan", atau "-i" diakhiri tanda seru ("Cucilah bayam!", "Potonglah buah apel!"); (b) Kalimat aktif-pasif serta kalimat anjuran dan larangan ("Sebaiknya jangan memanaskan bayam berulang kali")—bedakan pernyataan fakta (takaran/data terukur: "200 gram jahe") dengan opini/kesan ("rasanya paling nikmat"); (c) Konjungsi temporal urutan waktu (pertama, selanjutnya, kemudian, setelah itu, lalu, terakhir); (d) Kata keterangan (adverbia) cara ("secara perlahan"), alat ("menggunakan sendok kayu"), tujuan ("agar halus"), dan kuantitas; serta (e) Pelesapan (elipsis), yaitu menghilangkan pengulangan frasa yang sama pada kalimat majemuk agar kalimat efektif.'
         }
       ],
       visualTables: [
@@ -174,18 +174,18 @@ export const bindoSubject: SubjectData = {
       ],
       examples: [
         {
+          caseTitle: 'Bacaan Buku Paket Kemendikbud: "Tip Sehat dan Bugar" & "Tetap Rileks Saat di Kelas"',
+          exampleText:
+            '"Pada teks Tip Sehat dan Bugar pada Masa Remaja serta panduan peregangan otot Tetap Rileks Saat di Kelas, pembaca dipandu melakukan aktivitas sehat tanpa bahan masakan rumit."',
+          sasApplication:
+            'Karena memandu aktivitas fisik/kebiasaan sehat tanpa perlengkapan khusus, bagian Alat dan Bahan bersifat opsional pada teks prosedur tersebut.'
+        },
+        {
           caseTitle: 'Menyunting Kalimat dengan Pelesapan (Elipsis)',
           exampleText:
             'Sebelum disunting: "Rebuslah air di dalam panci hingga mendidih. Setelah air di dalam panci mendidih, masukkan potongan wortel ke dalam air mendidih tersebut."',
           sasApplication:
             'Sesudah pelesapan: "Rebuslah air di dalam panci hingga mendidih, lalu masukkan potongan wortel!"'
-        },
-        {
-          caseTitle: 'Mengurutkan Langkah Prosedur Acak Secara Logis',
-          exampleText:
-            'Cuci dan memarkan jahe (2) -> Rebus dalam 300 ml air selama 10 menit (4) -> Saring & tambah madu (1) -> Siap dinikmati hangat (3).',
-          sasApplication:
-            'Selalu mulai dari persiapan bahan mentah, proses pengolahan, penyaringan/penambahan pelengkap, hingga tahap penyajian.'
         }
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 3',
@@ -244,10 +244,16 @@ export const bindoSubject: SubjectData = {
       description: 'Panduan resmi huruf kapital nama geografi, tanda koma, kata depan (di, ke, dari), dan imbuhan.'
     },
     {
-      title: 'KBBI VI Daring — Kamus Besar Bahasa Indonesia',
-      publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikbudristek',
-      url: 'https://kbbi.kemdikbud.go.id/',
-      description: 'Rujukan resmi kata baku, kaidah peluluhan meN-, dan makna kata bahasa Indonesia.'
+      title: 'Portal Latihan Soal Literasi AKM Pusmendik & KBBI VI',
+      publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
+      url: 'https://pusmendik.kemdikdasmen.go.id/',
+      description: 'Rujukan latihan soal literasi membaca berbasis teks deskripsi, sastra rakyat, dan prosedur setara SAS Sidoarjo.'
+    },
+    {
+      title: 'Artikel Ringkasan Teks Deskripsi, Puisi Rakyat, Fantasi, & Prosedur',
+      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
+      url: 'https://www.kompas.com/skola',
+      description: 'Artikel pengayaan materi kebahasaan, majas, pantun/syair/gurindam, cerita fantasi, dan teks prosedur Kelas VII.'
     }
   ],
   questions: [
@@ -452,10 +458,10 @@ export const bindoSubject: SubjectData = {
       prompt:
         'Perhatikan kutipan syair berikut:\n"Wahai ananda dengarlah pesan,\nilmu dituntut janganlah bosan,\nbekal hidupmu di masa depan,\nagar selamat dalam kehidupan."\nBerdasarkan kutipan syair di atas, baris keempat menggunakan konjungsi (kata penghubung) hubungan tujuan berupa kata ....',
       options: [
-        'kata wahai',
-        'kata dalam',
-        'kata janganlah',
-        'kata agar'
+        'kata seru: wahai',
+        'kata depan: dalam',
+        'larangan: janganlah',
+        'kata tujuan: agar'
       ],
       correctIndex: 3,
       explanation:

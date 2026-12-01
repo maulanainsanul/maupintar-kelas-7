@@ -444,15 +444,21 @@ export async function fetchSubmissionsFromDriveFallback(): Promise<SubmissionRec
                       ? 'ips-7'
                       : sn.includes('informatika')
                         ? 'informatika-7'
-                        : sn.includes('seni')
-                          ? 'senibudaya-7'
-                          : sn.includes('pjok') || sn.includes('jasmani')
-                            ? 'pjok-7'
-                            : sn.includes('prakarya')
-                              ? 'prakarya-7'
-                              : sn.includes('jawa')
-                                ? 'bjawa-7'
-                                : 'pabp-7';
+                      : sn.includes('musik')
+                        ? 'senimusik-7'
+                        : sn.includes('tari')
+                          ? 'senitari-7'
+                          : sn.includes('seni')
+                            ? 'senibudaya-7'
+                            : sn.includes('pjok') || sn.includes('jasmani')
+                              ? 'pjok-7'
+                              : sn.includes('prakarya')
+                                ? 'prakarya-7'
+                                : sn.includes('jawa')
+                                  ? 'bjawa-7'
+                                  : sn.includes('btq') || sn.includes('tartil') || sn.includes('baca tulis')
+                                    ? 'btq-7'
+                                    : 'pabp-7';
           results.push({
             sessionId: r[0],
             studentName: r[1],
