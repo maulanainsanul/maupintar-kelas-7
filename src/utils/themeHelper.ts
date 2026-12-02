@@ -130,37 +130,38 @@ export function downloadPrintableStudyHtml(subject: SubjectData): void {
   <meta charset="UTF-8" />
   <title>Printout Materi ${escapeHtml(subject.name)} — MauPintar Kelas 7</title>
   <style>
-    @page { size: A4 portrait; margin: 14mm; }
-    body { font-family: Arial, Helvetica, sans-serif; color: #181a1f; line-height: 1.55; max-width: 820px; margin: 0 auto; padding: 20px; }
-    .doc-banner { border: 3px solid #181a1f; padding: 14px 18px; background: #f4f1ea; margin-bottom: 20px; }
-    .doc-banner h1 { margin: 4px 0; font-size: 22px; }
-    .doc-banner .meta { font-size: 12px; color: #3b8526; font-weight: bold; }
-    .chapter { border: 2px solid #181a1f; padding: 16px; margin-bottom: 20px; page-break-inside: avoid; }
-    .chapter-header { border-bottom: 2px solid #cfc6b2; padding-bottom: 8px; margin-bottom: 12px; }
-    .chapter-header h2 { margin: 4px 0; font-size: 18px; }
-    .kicker { font-size: 12px; color: #3b8526; font-weight: bold; }
-    .subtitle { margin: 0; font-size: 13px; color: #4a4337; }
-    .summary-box { background: #f4f1ea; border: 1px solid #9f9682; padding: 10px 12px; margin-bottom: 12px; font-size: 13px; }
-    h3 { font-size: 15px; margin: 14px 0 8px; border-bottom: 1px solid #d8d0be; padding-bottom: 4px; }
-    .point-card { border: 1px solid #c7beaa; padding: 10px 12px; margin-bottom: 8px; }
-    .point-card h4 { margin: 0 0 4px; font-size: 14px; }
-    .point-card p { margin: 0; font-size: 13px; }
-    .table-block { margin-bottom: 12px; }
-    .table-block h4 { margin: 0 0 4px; font-size: 14px; }
-    .caption { margin: 0 0 6px; font-size: 12px; color: #4a4337; }
-    table { width: 100%; border-collapse: collapse; font-size: 12px; margin-bottom: 10px; }
-    th, td { border: 1px solid #181a1f; padding: 6px 8px; text-align: left; }
-    th { background: #181a1f; color: #ffd84d; }
-    .examples-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .example-box { background: #faf7ef; border: 1px solid #b8ae97; padding: 10px; font-size: 12px; }
-    .case-title { font-weight: bold; color: #3b8526; margin-bottom: 4px; }
-    .sas-note { border-top: 1px solid #cfc6b2; padding-top: 4px; margin-top: 6px; }
-    .golden-rule { background: #181a1f; color: #f4f1ea; padding: 10px 12px; margin-top: 12px; font-size: 13px; }
+    @page { size: A4 portrait; margin: 10mm; }
+    body { font-family: Arial, Helvetica, sans-serif; color: #181a1f; font-size: 11pt; line-height: 1.0; max-width: 860px; margin: 0 auto; padding: 12px; }
+    p, li, div, span, label { font-size: 11pt; line-height: 1.0; }
+    .doc-banner { border: 2px solid #181a1f; padding: 10px 14px; background: #f4f1ea; margin-bottom: 12px; }
+    .doc-banner h1 { margin: 3px 0; font-size: 16pt; line-height: 1.1; font-weight: bold; }
+    .doc-banner .meta { font-size: 9pt; color: #3b8526; font-weight: bold; line-height: 1.0; }
+    .chapter { border: 1.5px solid #181a1f; padding: 10px; margin-bottom: 12px; page-break-inside: avoid; }
+    .chapter-header { border-bottom: 1.5px solid #cfc6b2; padding-bottom: 6px; margin-bottom: 8px; }
+    .chapter-header h2 { margin: 2px 0; font-size: 13pt; line-height: 1.1; font-weight: bold; }
+    .kicker { font-size: 9pt; color: #3b8526; font-weight: bold; line-height: 1.0; }
+    .subtitle { margin: 0; font-size: 9.5pt; color: #4a4337; line-height: 1.1; }
+    .summary-box { background: #f4f1ea; border: 1px solid #9f9682; padding: 6px 10px; margin-bottom: 8px; font-size: 11pt; line-height: 1.0; }
+    h3 { font-size: 11.5pt; margin: 8px 0 5px; border-bottom: 1px solid #d8d0be; padding-bottom: 2px; line-height: 1.1; font-weight: bold; }
+    .point-card { border: 1px solid #c7beaa; padding: 6px 8px; margin-bottom: 5px; font-size: 11pt; line-height: 1.0; }
+    .point-card h4 { margin: 0 0 2px; font-size: 11pt; font-weight: bold; line-height: 1.0; }
+    .point-card p { margin: 0; font-size: 11pt; line-height: 1.0; }
+    .table-block { margin-bottom: 10px; }
+    .table-block h4 { margin: 0 0 3px; font-size: 11.5pt; font-weight: bold; line-height: 1.1; }
+    .caption { margin: 0 0 4px; font-size: 8.5pt; color: #4a4337; line-height: 1.0; }
+    table { width: 100%; border-collapse: collapse; font-size: 11pt; line-height: 1.0; margin-bottom: 8px; }
+    th, td { border: 1px solid #181a1f; padding: 4px 6px; text-align: left; font-size: 11pt; line-height: 1.0; vertical-align: top; }
+    th { background: #181a1f; color: #ffd84d; font-size: 11pt; font-weight: bold; }
+    .examples-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .example-box { background: #faf7ef; border: 1px solid #b8ae97; padding: 6px 8px; font-size: 11pt; line-height: 1.0; }
+    .case-title { font-weight: bold; color: #3b8526; margin-bottom: 2px; font-size: 11pt; line-height: 1.0; }
+    .sas-note { border-top: 1px solid #cfc6b2; padding-top: 3px; margin-top: 4px; font-size: 11pt; line-height: 1.0; }
+    .golden-rule { background: #181a1f; color: #f4f1ea; padding: 8px 10px; margin-top: 8px; font-size: 11pt; line-height: 1.0; }
     .golden-rule strong { color: #ffd84d; }
-    .rule-item, .tip-item { border: 1px solid #c7beaa; padding: 8px 10px; margin-bottom: 6px; font-size: 13px; }
-    ul { padding-left: 18px; font-size: 13px; }
-    li { margin-bottom: 6px; }
-    .print-actions { margin-bottom: 16px; }
+    .rule-item, .tip-item { border: 1px solid #c7beaa; padding: 6px 8px; margin-bottom: 4px; font-size: 11pt; line-height: 1.0; }
+    ul { padding-left: 16px; font-size: 11pt; line-height: 1.0; margin: 4px 0; }
+    li { margin-bottom: 3px; font-size: 11pt; line-height: 1.0; }
+    .print-actions { margin-bottom: 12px; }
     @media print { .print-actions { display: none; } }
   </style>
 </head>

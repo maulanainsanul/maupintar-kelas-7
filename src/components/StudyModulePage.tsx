@@ -49,7 +49,7 @@ export function StudyModulePage({
   onBackHome,
 }: StudyModulePageProps) {
   const [viewAllChapters, setViewAllChapters] = useState(false);
-  const [contentMode, setContentMode] = useState<'all' | 'tables_only' | 'narrative_only'>('all');
+  const [contentMode, setContentMode] = useState<'all' | 'tables_only' | 'narrative_only'>('tables_only');
   const [tableCardMode, setTableCardMode] = useState<boolean>(false);
   const [printBarOpen, setPrintBarOpen] = useState(false);
   const [speakingChapterId, setSpeakingChapterId] = useState<string | null>(null);
@@ -195,34 +195,34 @@ export function StudyModulePage({
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <div className="inline-flex rounded-none border border-[#181a1f] bg-[#e3decb] p-0.5">
-              <button
-                type="button"
-                onClick={() => {
-                  playBlockSound('click', soundMuted);
-                  setContentMode('all');
-                }}
-                className={`px-2.5 py-1 text-xs font-bold transition-colors ${
-                  contentMode === 'all'
-                    ? 'bg-[#181a1f] text-[#ffd84d]'
-                    : 'text-[#3b362d] hover:bg-[#d4cdb7]'
-                }`}
-              >
-                Semua Materi
-              </button>
+            <div className="inline-flex rounded-none border-2 border-[#181a1f] bg-[#e3decb] p-0.5">
               <button
                 type="button"
                 onClick={() => {
                   playBlockSound('click', soundMuted);
                   setContentMode('tables_only');
                 }}
-                className={`px-2.5 py-1 text-xs font-bold transition-colors ${
+                className={`px-3 py-1.5 text-xs font-bold transition-colors ${
                   contentMode === 'tables_only'
                     ? 'bg-[#181a1f] text-[#ffd84d]'
                     : 'text-[#3b362d] hover:bg-[#d4cdb7]'
                 }`}
               >
-                Hanya Tabel Inti
+                Tabel Hafalan SAS (Fokus 1 Tarikan Napas)
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  playBlockSound('click', soundMuted);
+                  setContentMode('all');
+                }}
+                className={`px-3 py-1.5 text-xs font-bold transition-colors ${
+                  contentMode === 'all'
+                    ? 'bg-[#181a1f] text-[#ffd84d]'
+                    : 'text-[#3b362d] hover:bg-[#d4cdb7]'
+                }`}
+              >
+                Semua (Tabel + Uraian)
               </button>
               <button
                 type="button"
@@ -230,7 +230,7 @@ export function StudyModulePage({
                   playBlockSound('click', soundMuted);
                   setContentMode('narrative_only');
                 }}
-                className={`px-2.5 py-1 text-xs font-bold transition-colors ${
+                className={`px-3 py-1.5 text-xs font-bold transition-colors ${
                   contentMode === 'narrative_only'
                     ? 'bg-[#181a1f] text-[#ffd84d]'
                     : 'text-[#3b362d] hover:bg-[#d4cdb7]'
@@ -364,7 +364,7 @@ export function StudyModulePage({
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b-2 border-[#181a1f] pb-2">
                   <h3 className="font-mc-display text-base sm:text-lg font-bold text-[#181a1f] flex items-center gap-2">
                     <Table2 className="w-5 h-5 text-[#3b8526]" />
-                    <span>Tabel Inti Materi: Pengertian, Ciri-Ciri &amp; Penerapan</span>
+                    <span>Tabel Inti Materi SAS (Pengertian, Ciri &amp; Penerapan 1 Tarikan Napas)</span>
                   </h3>
                   <button
                     type="button"
@@ -378,8 +378,17 @@ export function StudyModulePage({
                   </button>
                 </div>
 
+                <div className="bg-[#f0ede4] border-l-4 border-[#3b8526] p-2.5 text-xs text-[#2b271f] flex items-center justify-between gap-2 no-print">
+                  <div>
+                    <span className="font-bold text-[#235715]">Standar SAS (Font 11pt · Spasi 1):</span> Rangkuman komparatif padat hafalan cepat mengacu Buku Paket Kemendikbud, Modul Pendamping Siswa, &amp; Kisi-Kisi SAS Sidoarjo tanpa bertele-tele.
+                  </div>
+                  <span className="hidden sm:inline font-mono font-bold text-[10px] bg-[#181a1f] text-[#ffd84d] px-2 py-0.5 whitespace-nowrap">
+                    BEKAL 30 SOAL SAS
+                  </span>
+                </div>
+
                 {chap.visualTables.map((vt, vIdx) => (
-                  <div key={vIdx} className="mc-panel-subtle p-4 space-y-3">
+                  <div key={vIdx} className="mc-panel-subtle p-3 sm:p-4 space-y-3">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <div>
                         <h4 className="font-mc-display text-sm sm:text-base font-bold text-[#181a1f]">
@@ -400,12 +409,12 @@ export function StudyModulePage({
                         {vt.rows.map((row, rIdx) => (
                           <div
                             key={rIdx}
-                            className="bg-white border-2 border-[#181a1f] p-3.5 space-y-2.5 shadow-sm"
+                            className="bg-white border-2 border-[#181a1f] p-3 space-y-2 shadow-sm"
                           >
-                            <div className="bg-[#181a1f] text-[#ffd84d] px-3 py-1.5 font-mc-display font-bold text-sm">
+                            <div className="bg-[#181a1f] text-[#ffd84d] px-2.5 py-1 font-mc-display font-bold text-[11pt] leading-tight">
                               {row[0] || 'Materi Pokok'}
                             </div>
-                            <div className="space-y-2 text-xs sm:text-sm">
+                            <div className="space-y-1.5 text-[11pt] leading-tight">
                               {vt.headers.slice(1).map((header, hIdx) => {
                                 const val = row[hIdx + 1];
                                 if (!val) return null;
@@ -424,7 +433,7 @@ export function StudyModulePage({
                                   <div key={hIdx} className="border-t border-[#e5decb] pt-1.5">
                                     <div className="flex items-center gap-1.5 font-bold text-[#181a1f] mb-0.5">
                                       <span
-                                        className={`px-1.5 py-0.2 text-[10px] uppercase font-mc-mono ${
+                                        className={`px-1.5 py-0.2 text-[9.5pt] uppercase font-mc-mono ${
                                           isPengertian
                                             ? 'bg-[#d8ebfa] text-[#0d548f]'
                                             : isCiri
@@ -435,7 +444,7 @@ export function StudyModulePage({
                                         {header}
                                       </span>
                                     </div>
-                                    <p className="text-[#2c2922] leading-relaxed pl-1">{val}</p>
+                                    <p className="text-[#2c2922] text-[11pt] leading-tight pl-1">{val}</p>
                                   </div>
                                 );
                               })}
@@ -444,15 +453,15 @@ export function StudyModulePage({
                         ))}
                       </div>
                     ) : (
-                      /* Mode Tabel Grid Tradisional */
+                      /* Mode Tabel Grid Tradisional: 11pt, Spasi 1 */
                       <div className="overflow-x-auto border-2 border-[#181a1f] bg-white">
-                        <table className="w-full text-left border-collapse text-xs sm:text-sm min-w-[580px]">
+                        <table className="w-full text-left border-collapse text-[11pt] leading-tight min-w-[580px]">
                           <thead>
                             <tr className="bg-[#181a1f] text-[#ffd84d] font-mc-display">
                               {vt.headers.map((col, cIdx) => (
                                 <th
                                   key={cIdx}
-                                  className="p-2.5 sm:p-3 border-r border-[#2d313b] last:border-r-0 font-bold"
+                                  className="p-2 sm:p-2.5 border-r border-[#2d313b] last:border-r-0 font-bold text-[11pt] leading-tight"
                                 >
                                   {col}
                                 </th>
@@ -468,7 +477,7 @@ export function StudyModulePage({
                                 {row.map((cell, cellIdx) => (
                                   <td
                                     key={cellIdx}
-                                    className={`p-2.5 sm:p-3 border-r border-[#e4decb] last:border-r-0 leading-relaxed align-top ${
+                                    className={`p-2 sm:p-2.5 border-r border-[#e4decb] last:border-r-0 text-[11pt] leading-tight align-top ${
                                       cellIdx === 0
                                         ? 'font-bold text-[#181a1f] bg-[#f5f1e5]'
                                         : 'text-[#2c2922]'

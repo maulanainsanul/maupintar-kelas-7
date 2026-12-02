@@ -114,56 +114,6 @@
   transform-origin: center center;
 }
 
-/* Hotbar item slot */
-.mcpe-hotbar-slot {
-  width: 38px;
-  height: 38px;
-  background-color: #8b8b8b;
-  border: 2px solid #373737;
-  box-shadow:
-    inset 2px 2px 0 #373737,
-    inset -2px -2px 0 #ffffff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  position: relative;
-  user-select: none;
-}
-
-@media (min-width: 640px) {
-  .mcpe-hotbar-slot {
-    width: 44px;
-    height: 44px;
-  }
-}
-
-.mcpe-hotbar-slot:hover {
-  background-color: #a0a0a0;
-}
-
-.mcpe-hotbar-slot.active {
-  box-shadow:
-    inset 0 0 0 3px #ffffff,
-    0 0 0 2px #000000;
-  transform: scale(1.08);
-  z-index: 10;
-}
-
-/* Item tooltip in Bedrock style */
-.mcpe-tooltip {
-  background-color: #100010;
-  border: 2px solid #280070;
-  box-shadow: inset 1px 1px 0 #4500ba, 0 4px 10px rgba(0, 0, 0, 0.8);
-  color: #ffffff;
-  font-family: 'Silkscreen', monospace;
-  font-size: 11px;
-  padding: 4px 8px;
-  border-radius: 0;
-  white-space: nowrap;
-  pointer-events: none;
-}
-
 .mc-world-scrim {
   position: fixed;
   inset: 0;
@@ -665,17 +615,19 @@
   flex-shrink: 0;
 }
 
-/* Printout styles for Materi Inti booklet */
+/* Printout styles for Materi Inti booklet: Ukuran font 11pt & Spasi 1 (Tanpa Bertele-tele) */
 @page {
   size: A4 portrait;
-  margin: 14mm;
+  margin: 10mm;
 }
 
 @media print {
   .mc-world-backdrop,
   .mc-world-scrim,
+  .mcpe-dirt-backdrop,
   header,
   footer,
+  aside,
   .no-print {
     display: none !important;
   }
@@ -684,12 +636,43 @@
   body {
     background: #ffffff !important;
     color: #111111 !important;
+    font-size: 11pt !important;
+    line-height: 1.0 !important;
   }
 
   main {
     max-width: 100% !important;
     padding: 0 !important;
     margin: 0 !important;
+    font-size: 11pt !important;
+    line-height: 1.0 !important;
+  }
+
+  p, span, li, td, th, div, label, h4 {
+    font-size: 11pt !important;
+    line-height: 1.0 !important;
+  }
+
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    font-size: 11pt !important;
+    line-height: 1.0 !important;
+    margin-bottom: 8px !important;
+  }
+
+  th, td {
+    padding: 3.5px 5px !important;
+    border: 1px solid #222222 !important;
+    font-size: 11pt !important;
+    line-height: 1.0 !important;
+    vertical-align: top !important;
+  }
+
+  th {
+    background: #f0ede6 !important;
+    color: #111111 !important;
+    font-weight: bold !important;
   }
 
   .mc-panel,
@@ -699,7 +682,9 @@
     box-shadow: none !important;
     background: #ffffff !important;
     color: #111111 !important;
-    border-color: #333333 !important;
+    border: 1px solid #444444 !important;
+    padding: 8px !important;
+    margin-bottom: 8px !important;
   }
 
   .mc-slot *,

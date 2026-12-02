@@ -20,7 +20,6 @@ import { TeacherPanel } from './components/TeacherPanel';
 import { computeCardSealDigest } from './utils/securitySeal';
 import { downloadAllSubjectsStudyPdf } from './utils/printoutPdf';
 import { playBlockSound } from './utils/sound';
-import { McpeHotbar } from './components/McpeHotbar';
 import { McpeToast, type McpeToastData } from './components/McpeToast';
 
 const LS_NAME_KEY = 'sas_mp7_student_name';
@@ -392,43 +391,6 @@ export default function App() {
           setRoute(nextRoute);
           window.scrollTo({ top: 0, behavior: 'smooth' });
         }}
-      />
-
-      <McpeHotbar
-        currentRoute={route}
-        soundMuted={soundMuted}
-        onToggleSound={() => setSoundMuted((m) => !m)}
-        onNavigate={(nextRoute) => {
-          if (examActive) return;
-          setRoute(nextRoute);
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
-        onDownloadAllMaterials={() => {
-          if (examActive) return;
-          playBlockSound('complete', soundMuted);
-          const pages = downloadAllSubjectsStudyPdf(SUBJECTS);
-          setToastData({
-            title: 'Berhasil Print Out!',
-            subtitle: `PDF seluruh 15 mapel (${pages} hal) terunduh.`,
-          });
-        }}
-        onRequestHonesty={() => {
-          if (examActive) return;
-          setHonestyModalSubjectId(selectedSubjectId);
-        }}
-        onScrollToHistory={() => {
-          const el = document.getElementById('student-history-section');
-          if (el) el.scrollIntoView({ behavior: 'smooth' });
-          else setRoute('home');
-        }}
-        onFocusStudentProfile={() => {
-          setRoute('home');
-          window.setTimeout(() => {
-            const input = document.getElementById('student-fullname-input');
-            if (input) input.focus();
-          }, 150);
-        }}
-        examActive={examActive}
       />
 
       <McpeToast toast={toastData} onClose={() => setToastData(null)} />
