@@ -12,7 +12,7 @@ export const pjokSubject: SubjectData = {
   accentColor: '#b45309',
   pixelBlockTheme: 'copper',
   description:
-    'Modul resmi PJOK Kelas 7 Semester Ganjil: Aktivitas Gerak Spesifik Permainan Bola Besar (Sepak Bola, Bola Voli, Bola Basket), Permainan Bola Kecil (Bulu Tangkis, Tenis Meja, Kasti), Atletik, dan Pencak Silat.',
+    'Modul resmi PJOK Kelas 7 TA 2026/2027 Kab. Sidoarjo sesuai Buku Edisi Revisi Kemendikdasmen (Muhajir & Ebta Heri S.): Permainan Bola Besar (Sepak Bola, Voli, Basket), Bola Kecil (Bulu Tangkis, Tenis Meja, Kasti), Atletik, dan Pencak Silat.',
   chapters: [
     {
       id: 'bab-1',
@@ -712,16 +712,22 @@ export const pjokSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Buku Panduan Guru Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SMP/MTs Kelas VII',
-      publisher: 'Muhajir & Ebta Heri Susanto — Kemendikbudristek (SIBI)',
-      url: 'https://buku.kemdikbud.go.id/katalog/buku-panduan-guru-pendidikan-jasmani-olahraga-dan-kesehatan-untuk-smpmts-kelas-vii',
-      description: 'Buku Panduan Resmi PJOK Kelas 7 Kurikulum Merdeka (Permainan Invasi, Net, Lapangan, Atletik, Bela Diri).',
+      title: 'Pendidikan Jasmani, Olahraga, dan Kesehatan SMP/MTs Kelas VII Edisi Revisi (Muhajir & Ebta Heri Susanto)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikdasmen (SIBI)',
+      url: 'https://buku.kemdikbud.go.id/',
+      description: 'Buku Panduan Resmi Edisi Revisi Terbaru TA 2026/2027 arahan Dindikbud Kab. Sidoarjo (Permainan Invasi, Net, Lapangan, Atletik, Pencak Silat, & Kebugaran).',
     },
     {
-      title: 'Portal Resmi Sistem Informasi Perbukuan Indonesia (SIBI)',
-      publisher: 'Pusat Perbukuan Kemendikbudristek',
-      url: 'https://buku.kemdikbud.go.id/',
-      description: 'Sumber rujukan buku kurikulum merdeka terverifikasi pemerintah.',
+      title: 'Rangkuman PJOK Kelas 7: Bola Besar, Bola Kecil, Atletik, & Pencak Silat',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping teknik passing sepak bola-voli-basket, grip bulu tangkis/tenis meja, start jongkok, lompat jauh, serta bela diri.',
+    },
+    {
+      title: 'Materi Lengkap Olahraga & Kebugaran Jasmani SMP',
+      publisher: 'Zenius Education Blog (zenius.net)',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel penjelasan perbedaan jalan cepat vs lari, tangkisan vs elakan pencak silat, serta komponen tes kebugaran jasmani.',
     },
     {
       title: 'Portal Asesmen Literasi PJOK & Kebugaran Pusmendik',

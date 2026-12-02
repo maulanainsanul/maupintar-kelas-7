@@ -59,7 +59,7 @@ export function HomePage({
           <div className="lg:col-span-7 flex flex-col justify-between space-y-4">
             <div>
               <p className="text-xs font-mc-mono font-bold text-[#3b8526] tracking-wide">
-                MauPintar Bimbingan Belajar · Kurikulum Merdeka
+                MauPintar Bimbingan Belajar · Kurikulum Merdeka TA 2026/2027
               </p>
               <h1 className="font-mc-display text-2xl sm:text-4xl font-bold text-[#181a1f] mt-1 leading-tight">
                 Persiapan SAS Ganjil Kelas 7 SMP
@@ -145,7 +145,7 @@ export function HomePage({
               Pilih Mata Pelajaran SAS Kelas 7
             </h2>
             <p className="text-xs text-[#d6d1c4]">
-              Disusun sesuai Buku Kemendikbudristek, Modul Pendamping &amp; Bank Soal SAS Sidoarjo
+              Disusun sesuai Buku Paket Edisi Revisi Terbaru Kemendikdasmen &amp; Arahan Dindikbud Sidoarjo 2026–2027
             </p>
           </div>
           <div className="flex flex-col items-start sm:items-end gap-1">

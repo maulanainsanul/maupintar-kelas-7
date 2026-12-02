@@ -12,7 +12,7 @@ export const informatikaSubject: SubjectData = {
   accentColor: '#37306b',
   pixelBlockTheme: 'obsidian',
   description:
-    'Modul lengkap Informatika Kelas 7 Semester Ganjil: Bab 1 Informatika & Keterampilan Generik, Bab 2 Berpikir Komputasional, Bab 3 Teknologi Informasi dan Komunikasi (TIK), & Bab 4 Sistem Komputer.',
+    'Modul lengkap Informatika Kelas 7 Semester Ganjil sesuai Buku Paket Terbaru Edisi Revisi (Maresha Caroline Wijanto, dkk., TA 2026/2027): Berpikir Komputasional, Pengolahan Data, Literasi Informasi, Keseimbangan Dunia Digital, Perkakas TIK, & Sistem Komputer.',
   chapters: [
     {
       id: 'bab-1',
@@ -38,22 +38,23 @@ export const informatikaSubject: SubjectData = {
             'Optimasi penjadwalan memilih urutan aktivitas atau kerja paralel agar total waktu tunggu paling singkat. Logika himpunan dan operator Boolean memadukan syarat: AND (bernilai benar hanya jika semua syarat benar), OR (benar jika salah satu syarat benar), dan NOT (kebalikan). Struktur data mencakup daftar (list), Tumpukan (Stack -> LIFO: Last In First Out, masuk terakhir keluar pertama), dan Antrean (Queue -> FIFO: First In First Out, masuk pertama keluar pertama).',
         },
         {
-          heading: '4. Representasi Data dan Pengenalan Sistem Bilangan',
+          heading: '4. Pengolahan Data, Satuan Ukuran Data, & Sistem Bilangan',
           detail:
-            'Komputer merepresentasikan teks, gambar, dan angka memakai sistem bilangan. Selain desimal (basis 10: 0–9), sistem bilangan terpenting ialah biner (basis 2: hanya 0 dan 1), serta pengenalan oktal (basis 8: 0–7) dan heksadesimal (basis 16: 0–9 dan A–F).',
+            'Sesuai Bab Pengolahan Data Edisi Revisi, komputer merepresentasikan teks, gambar, dan angka memakai sistem bilangan biner (basis 2: 0 dan 1), desimal (basis 10), oktal (basis 8), dan heksadesimal (basis 16). Urutan satuan kapasitas penyimpanan data dari terkecil ke terbesar: Bit (0/1) -> Byte (8 bit) -> Kilobyte (KB) -> Megabyte (MB) -> Gigabyte (GB) -> Terabyte (TB), di mana tiap naik tingkat kelipatan 1.024 (atau ~1.000).',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel 4 Pilar Berpikir Komputasional & Struktur Data (Bab 1)',
-          caption: 'Empat fondasi berpikir komputasional, perbedaan antrean (Queue) vs tumpukan (Stack), dan optimasi.',
+          title: 'Tabel Berpikir Komputasional, Struktur Data, & Satuan Data (Bab 1 Edisi Revisi)',
+          caption: 'Empat fondasi berpikir komputasional, perbedaan Stack vs Queue, optimasi, dan satuan ukuran data.',
           illustrationType: 'komputasional',
-          headers: ['Pilar / Struktur Data', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Kaidah', 'Contoh Masalah Nyata & Trik SAS'],
+          headers: ['Pilar / Struktur Data', 'Pengertian Baku (Buku Edisi Revisi)', 'Ciri-Ciri Karakteristik / Kaidah', 'Contoh Masalah Nyata & Trik SAS'],
           rows: [
             ['Dekomposisi (Decomposition)', 'Memecah masalah besar/rumit menjadi beberapa submasalah kecil', 'Tugas diuraikan agar mandiri dan fokus diselesaikan satu per satu', 'Membagi tugas pameran kelas menjadi desain, cetak, dan dekorasi stan'],
             ['Pengenalan Pola (Pattern)', 'Menemukan kesamaan, keteraturan, atau tren berulang pada data', 'Mengenali persamaan sifat untuk memprediksi solusi berikutnya', 'Menemukan selisih penambahan 4 butir pada pola manik-manik gelang'],
             ['Abstraksi (Abstraction)', 'Menyaring informasi inti yang penting dan membuang detail tak relevan', 'Hanya fokus pada unsur penentu; mengabaikan detail pengganggu', 'Membuat denah evakuasi sekolah tanpa menggambar pot bunga dan cat dinding'],
-            ['Algoritma & Struktur Data', 'Urutan langkah logis terbatas; Stack (LIFO) vs Queue (FIFO)', 'Algoritma harus jelas ujungnya; Stack = tumpukan piring; Queue = antrean kasir', 'Tumpukan piring (LIFO: terakhir masuk pertama keluar) vs loket tiket (FIFO)'],
+            ['Algoritma, Stack, & Queue', 'Urutan langkah logis; Stack (LIFO) vs Queue (FIFO)', 'Stack = tumpukan piring (terakhir masuk pertama keluar); Queue = antrean kasir', 'Penjadwalan paralel memadukan tugas independen agar durasi minimum'],
+            ['Satuan Ukuran Data', 'Ukuran kapasitas penyimpanan informasi digital komputer', 'Urutan naik: Bit -> Byte (8 bit) -> KB -> MB -> GB -> TB', 'Berkas foto 3 MB lebih besar daripada dokumen teks 500 KB'],
           ],
         },
       ],
@@ -80,76 +81,76 @@ export const informatikaSubject: SubjectData = {
     {
       id: 'bab-2',
       number: 2,
-      title: 'Teknologi Informasi dan Komunikasi (TIK)',
-      subtitle: 'Antarmuka Pengguna (GUI), Pengelolaan Folder & File, Peramban, dan Perkakas Pengolah Kata',
+      title: 'Teknologi Informasi & Komunikasi (TIK) & Literasi Informasi',
+      subtitle: 'Antarmuka GUI, Folder/Ekstensi, Surel BCC, Rumus Spreadsheet, Fakta vs Opini, & Keamanan Akun Digital',
       summary:
-        'Penguasaan TIK membantu siswa mengelola berkas digital secara tertib menggunakan antarmuka grafis (GUI), menelusuri informasi di internet secara aman dengan peramban, serta membuat dokumen dan surel profesional.',
+        'Sesuai Informatika Edisi Revisi TA 2026/2027, penguasaan TIK mencakup pengelolaan berkas digital via GUI, surel dan spreadsheet dasar, literasi informasi (membedakan data, informasi, fakta, dan opini anti-hoaks), serta keseimbangan dunia digital dengan sandi kuat dan 2FA.',
       numberedPoints: [
         {
-          heading: '1. Antarmuka Pengguna Grafis (GUI) & Etika Digital (Netiket)',
+          heading: '1. Antarmuka Grafis (GUI), Pengelolaan Folder, dan Ekstensi File',
           detail:
-            'GUI (Graphical User Interface) memudahkan pengguna berinteraksi dengan komputer lewat ikon, jendela (window), tombol, dan menu (berbeda dengan CLI berbasis teks). Di ruang digital, pelajar wajib menjaga etika (netiket): berbahasa sopan, tidak menyebarkan berita palsu (hoaks), menjaga privasi kata sandi, dan menyadari jejak digital yang bersifat permanen.',
+            'GUI (Graphical User Interface) memakai ikon, jendela, tombol, dan menu (berbeda dengan CLI berbasis teks). Folder mengelompokkan file secara hierarkis. Ekstensi baku: .docx/.odt (dokumen teks), .xlsx/.ods (spreadsheet), .pptx (presentasi), .pdf (dokumen tetap), .jpg/.png (gambar). Pintasan utama: Ctrl+C (Copy), Ctrl+X (Cut), Ctrl+V (Paste), Ctrl+Z (Undo), Ctrl+S (Save).',
         },
         {
-          heading: '2. Pengelolaan Folder Hierarkis dan Ekstensi File Standar',
+          heading: '2. Peramban, Surel (To, CC, BCC), & Rumus Dasar Spreadsheet',
           detail:
-            'File adalah berkas penyimpan data digital, sedangkan folder (direktori) adalah wadah pengelompokan file secara bertingkat agar tertata rapi. Kenali ekstensi file: .docx/.odt (pengolah kata), .xlsx/.ods (pengolah angka/spreadsheet), .pptx (presentasi), .jpg/.png (gambar), .mp3 (audio), dan .pdf (dokumen tetap portabel). Pintasan utama: Ctrl+C (Copy), Ctrl+X (Cut/pindah), Ctrl+V (Paste), Ctrl+Z (Undo), Ctrl+S (Save).',
+            'Pada surel: To (tujuan utama), CC (tembusan terbaca semua), BCC (Blind Carbon Copy — tembusan rahasia agar alamat penerima tidak bocor). Pada Excel/Calc, perpotongan kolom-baris disebut Sel (B2) dan kumpulan sel disebut Range (B2:B6). Rumus diawali "=": =SUM(range), =AVERAGE(range), =MAX(range), =MIN(range), =COUNT(range).',
         },
         {
-          heading: '3. Peramban (Web Browser), Mesin Pencari, dan Bagian Surel',
+          heading: '3. Literasi Informasi: Data vs Informasi, Fakta vs Opini, & Anti-Hoaks',
           detail:
-            'Peramban (Chrome, Firefox, Edge) ialah aplikasi pembuka halaman web, sedangkan mesin pencari menemukan situs kredibel berdasar kata kunci (pilih situs resmi pemerintah/lembaga pendidikan). Pada surel (email): To (tujuan utama), CC (tembusan terbaca semua), BCC (tembusan rahasia agar privasi alamat terjaga), Subject (judul pesan), dan Attachment (lampiran berkas).',
+            'Data adalah fakta mentah yang belum diolah (misal angka 85, 90), sedangkan Informasi adalah data yang telah diolah sehingga bermakna bagi pengambil keputusan. Pelajar wajib membedakan Fakta (dapat diverifikasi kebenarannya dengan bukti objektif) dan Opini (pendapat subjektif), serta memverifikasi sumber kredibel (.go.id / .ac.id) sebelum membagikan pesan.',
         },
         {
-          heading: '4. Pengolah Kata (Word) & Rumus Dasar Pengolah Angka (Excel/Spreadsheet)',
+          heading: '4. Keseimbangan Dunia Digital, Privasi, Kata Sandi Kuat, & 2FA',
           detail:
-            'Pengolah kata mengatur Margin/Page Setup, Font, dan Tabel. Pada pengolah angka (Excel/Calc), perpotongan kolom dan baris disebut Sel (misal B2), sedangkan kumpulan sel disebut Range (misal B2:B6). Rumus fungsi wajib diawali tanda "=": =SUM(range) menjumlahkan data, =AVERAGE(range) menghitung rata-rata, =MAX(range) mencari nilai tertinggi, =MIN(range) mencari nilai terendah, dan =COUNT(range) menghitung banyaknya sel berisi angka.',
+            'Jaga keseimbangan waktu layar (screen time) dan etika bermedia (netiket). Lindungi privasi data pribadi dengan kata sandi kuat (minimal 8–12 karakter kombinasi huruf kapital, kecil, angka, dan simbol), aktifkan Autentikasi Dua Faktor (2FA / kode OTP), serta jaga keamanan peramban dari tautan phishing.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel TIK: Antarmuka GUI, Folder, Surel, & Rumus Spreadsheet (Bab 2)',
-          caption: 'Pengertian GUI, hierarki folder, perbedaan CC vs BCC, dan rumus baku Excel =SUM, =AVERAGE.',
+          title: 'Tabel TIK, Spreadsheet, & Literasi Digital (Bab 2 Edisi Revisi)',
+          caption: 'Antarmuka GUI, Folder/Surel, Rumus Spreadsheet, Fakta vs Opini, dan Keamanan Akun 2FA.',
           illustrationType: 'komputasional',
-          headers: ['Perangkat / Konsep TIK', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Sintaks', 'Contoh Penerapan & Pembahasan SAS'],
+          headers: ['Konsep / Fitur TIK', 'Pengertian Baku (Buku Edisi Revisi)', 'Ciri-Ciri / Rumus / Aturan', 'Contoh Penerapan & Pembahasan SAS'],
           rows: [
-            ['Antarmuka Grafis (GUI)', 'Sistem interaksi pengguna lewat elemen visual (ikon, jendela, tombol, menu)', 'Ramah pengguna (user friendly); berbeda dengan CLI yang berbasis teks murni', 'Membuka folder dengan klik ganda ikon di layar desktop Windows'],
-            ['Folder & Ekstensi File', 'Folder = wadah direktori bertingkat; Ekstensi = penentu jenis aplikasi berkas', '.docx (Word), .xlsx (Excel), .pptx (Presentasi), .pdf (dokumen tetap), .png (gambar)', 'Pintasan keyboard: Ctrl+C (salin), Ctrl+X (potong), Ctrl+V (tempel), Ctrl+S (simpan)'],
-            ['Bagian Surel (To, CC, BCC)', 'Standar pengiriman surat elektronik resmi dan beretika', 'To (penerima utama), CC (tembusan terbuka), BCC (tembusan rahasia terlindung)', 'BCC digunakan mengirim pengumuman ke seluruh wali murid tanpa bocor alamat'],
-            ['Rumus Spreadsheet', 'Fungsi kalkulasi otomatis data tabel pada Excel/Calc (diawali tanda =)', '=SUM (jumlah total), =AVERAGE (rata-rata), =MAX (tertinggi), =MIN (terendah), =COUNT', '=AVERAGE(B2:B6) menghitung nilai rata-rata ulangan siswa pada sel B2 sampai B6'],
+            ['GUI & Folder Hierarkis', 'GUI = interaksi ikon/menu; Folder = wadah bertingkat penyimpan file', 'Ekstensi: .docx, .xlsx, .pptx, .pdf, .png; Ctrl+C/X/V/Z/S', 'Folder "Kelas_7" berisi subfolder mapel agar tugas tertib'],
+            ['Surel (To, CC, BCC)', 'Pengiriman surat elektronik resmi & perlindungan privasi kontak', 'To (utama), CC (tembusan terbuka), BCC (tembusan rahasia)', 'Guru memakai BCC ke 30 wali murid agar email tidak bocor'],
+            ['Rumus Spreadsheet', 'Kalkulasi otomatis data tabel di Excel/Calc (wajib awalan =)', '=SUM, =AVERAGE, =MAX, =MIN, =COUNT pada Sel/Range', '=AVERAGE(B2:B6) menghitung nilai rata-rata siswa di B2–B6'],
+            ['Literasi Info & Keamanan', 'Kemampuan memilah fakta-opini & melindungi akun digital', 'Data (mentah) vs Informasi (bermakna); Sandi kuat + 2FA/OTP', 'Kombinasi huruf-angka-simbol + OTP menjaga akun dari peretasan'],
           ],
         },
       ],
       examples: [
         {
-          caseTitle: 'Struktur Folder Proyek Sekolah',
+          caseTitle: 'Membedakan CC dan BCC serta Perlindungan Akun 2FA',
           exampleText:
-            'Di dalam folder "Kelas_7", dibuat subfolder per mapel ("IPA", "IPS", "Informatika") dengan nama file berformat "Tugas1_NamaSiswa.pdf".',
+            'Guru mengirim pengumuman ke 30 wali murid tanpa memperlihatkan alamat email satu sama lain, sementara siswa mengamankan akun belajarnya dengan sandi kombinasi dan kode OTP.',
           sasApplication:
-            'Penamaan dan pengelompokan folder hierarkis mencegah file tertukar atau hilang saat dikumpulkan.',
+            'Guru mengisi alamat penerima di kolom BCC, dan siswa menerapkan Autentikasi Dua Faktor (2FA) untuk keamanan lapis kedua.',
         },
         {
-          caseTitle: 'Membedakan CC dan BCC pada Surel',
+          caseTitle: 'Membedakan Data vs Informasi dan Fakta vs Opini',
           exampleText:
-            'Guru mengirim pengumuman ke 30 wali murid sekaligus tanpa memperlihatkan alamat surel pribadi wali murid satu sama lain.',
+            'Nilai "80, 90, 85" adalah data mentah; kalimat "Rata-rata nilai kelas VII-A adalah 85" adalah informasi faktual yang bisa dibuktikan.',
           sasApplication:
-            'Guru memasukkan seluruh alamat penerima di kolom BCC (Blind Carbon Copy) untuk menjaga privasi.',
+            'Cek tanggal terbit, penulis, dan domain resmi (.go.id/.ac.id) sebelum mempercayai atau meneruskan pesan berantai.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 2: Shortcut Dasar & Fungsi Surel',
+      goldenRuleTitle: 'Kaidah Emas Bab 2: Rumus Excel, BCC, & Keamanan 2FA',
       goldenRuleText:
-        'Ingat pintasan papan ketik utama: Ctrl+C (Salin/Copy), Ctrl+X (Potong/Cut), Ctrl+V (Tempel/Paste), Ctrl+Z (Batalkan/Undo), Ctrl+S (Simpan/Save). Pada surel, BCC menyembunyikan daftar alamat penerima lainnya.',
+        'Shortcut: Ctrl+C/X/V/Z/S. Surel rahasia = BCC. Rumus Excel wajib diawali "=". Data = mentah; Informasi = bermakna. Amankan akun dengan sandi kuat + 2FA (OTP).',
     },
     {
       id: 'bab-3',
       number: 3,
-      title: 'Sistem Komputer & Bilangan Biner',
-      subtitle: 'Perangkat Keras (Input–Process–Output–Storage), Perangkat Lunak, & Konversi Biner',
+      title: 'Sistem Komputer, Jaringan Internet, & Biner',
+      subtitle: 'Perangkat Keras (I-P-O-S), Perangkat Lunak, Jaringan LAN/WAN/TCP-IP, & Konversi Biner',
       summary:
-        'Sebuah sistem komputer bekerja berkat keterpaduan perangkat keras (hardware), perangkat lunak (software), dan pengguna (brainware), dengan seluruh data diproses di tingkat paling dasar dalam bentuk bilangan biner (0 dan 1).',
+        'Sistem komputer bekerja lewat paduan hardware, software, dan brainware dengan data berformat biner (0 dan 1), serta terhubung melalui jaringan komputer (LAN, MAN, WAN, dan internet).',
       numberedPoints: [
         {
-          heading: '1. Tiga Komponen Utama Sistem Komputer',
+          heading: '1. Tiga Komponen Utama Sistem Komputer & Siklus I-P-O-S',
           detail:
             'Komputer bekerja lewat sinergi: (1) Hardware (perangkat keras fisik), (2) Software (perangkat lunak/instruksi digital), dan (3) Brainware (manusia sebagai pengguna, operator, maupun programmer). Alur kerjanya mengikuti siklus I-P-O-S: Input -> Process -> Output -> Storage.',
         },
@@ -159,9 +160,9 @@ export const informatikaSubject: SubjectData = {
             'Hardware terdiri atas: Input Device (keyboard, mouse, scanner pemindai gambar, mikrofon, webcam); Processing Device berupa CPU/Processor berisi ALU (Arithmetic Logic Unit untuk hitung matematika & logika) dan CU (Control Unit pengendali instruksi); Output Device (monitor, printer pencetak kertas, speaker, proyektor); serta Storage Device berupa RAM (memori kerja sementara bersifat volatile/hilang saat listrik mati), ROM (memori baca permanen), dan SSD/HDD/Flashdisk (non-volatile permanen).',
         },
         {
-          heading: '3. Perangkat Lunak (Software) & Pemrograman Visual Scratch',
+          heading: '3. Software, Scratch, & Dasar Jaringan Komputer (LAN, WAN, TCP/IP)',
           detail:
-            'Software terbagi atas Sistem Operasi/OS (Windows, Linux, macOS, Android, iOS) yang mengatur hardware dan Aplikasi (Word, Excel, Chrome, Canva). Dalam pembelajaran pemrograman visual blok (Scratch), siswa mengenal Sprite (karakter/objek bergerak), Stage (panggung latar belakang/Backdrop), Costume (tampilan karakter), serta blok skrip (Motion, Looks, Events, Control) yang dirangkai secara logis.',
+            'Software terbagi atas Sistem Operasi/OS (Windows, Linux, macOS, Android, iOS) dan Aplikasi (Word, Excel, Scratch dengan blok Motion-Events-Control). Sesuai Bab 5 Edisi Revisi, jaringan komputer menghubungkan perangkat untuk berbagi data: LAN (Local Area Network dalam satu ruang/gedung sekolah), MAN (antarkota), WAN (antarnegara/benua), hingga Internet yang bekerja dengan protokol standar TCP/IP, World Wide Web (WWW), serta koneksi Wi-Fi dan tethering.',
         },
         {
           heading: '4. Pengkodean Data Komputer dengan Bilangan Biner (Bit & Byte)',
@@ -171,15 +172,15 @@ export const informatikaSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Tabel Sistem Komputer (I-P-O-S), Memori & Bilangan Biner (Bab 3)',
-          caption: 'Klasifikasi hardware input-process-output-storage, memori volatile vs non-volatile, dan konversi biner.',
+          title: 'Tabel Sistem Komputer, Jaringan Dasar, & Bilangan Biner (Bab 3 Edisi Revisi)',
+          caption: 'Klasifikasi hardware I-P-O-S, RAM vs SSD, jaringan LAN/WAN/TCP-IP, dan konversi biner.',
           illustrationType: 'hardware',
-          headers: ['Komponen Sistem Komputer', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Sifat Fisik / Logika', 'Contoh Perangkat & Konversi SAS'],
+          headers: ['Komponen Komputer & Jaringan', 'Pengertian Baku (Buku Edisi Revisi)', 'Ciri-Ciri Sifat Fisik / Logika', 'Contoh Perangkat & Konversi SAS'],
           rows: [
-            ['Siklus I-P-O-S', 'Alur pemrosesan data: Input -> Process -> Output -> Storage', 'Sinergi Hardware (fisik), Software (program), dan Brainware (manusia)', 'Scanner memasukkan gambar -> CPU memproses -> Monitor menampilkan'],
-            ['Input & Output Device', 'Input = alat masukan data/perintah; Output = alat penampil hasil pemrosesan', 'Input mengubah aksi fisik ke sinyal digital; Output mengubah data ke bentuk manusia', 'Input: Keyboard, Mouse, Mikrofon; Output: Monitor, Printer, Speaker'],
+            ['Siklus I-P-O-S & Hardware', 'Input -> Process (CPU: ALU & CU) -> Output -> Storage', 'Input: Keyboard, Scanner; Output: Monitor, Printer, Speaker', 'Scanner masukkan gambar -> CPU proses -> Monitor tampilkan'],
             ['RAM vs Penyimpan (SSD)', 'RAM = memori kerja sementara (volatile); SSD/HDD = penyimpanan permanen', 'Data RAM hilang saat listrik padam mendadak; file di SSD tetap tersimpan aman', 'Dokumen belum di-Save hilang jika listrik mati karena masih di RAM'],
-            ['Bilangan Biner (Basis 2)', 'Representasi data digital komputer yang hanya terdiri dari angka 0 dan 1', 'Tiap digit = 1 bit; 8 bit = 1 byte; konversi desimal pakai bobot (... 16, 8, 4, 2, 1)', 'Biner 10110₂ = (1×16) + (0×8) + (1×4) + (1×2) + (0×1) = 22₁₀'],
+            ['Jaringan (LAN, WAN, TCP/IP)', 'Koneksi antarperangkat komputer dan aturan komunikasi data internet', 'LAN (1 gedung/lab sekolah), WAN (cakupan global), TCP/IP (protokol alamat)', 'Komputer di lab SMP Sidoarjo terhubung satu router membentuk jaringan LAN'],
+            ['Bilangan Biner (Basis 2)', 'Representasi data digital komputer yang hanya terdiri dari angka 0 dan 1', 'Tiap digit = 1 bit; 8 bit = 1 byte; bobot posisi (... 16, 8, 4, 2, 1)', 'Biner 10110₂ = (1×16) + (0×8) + (1×4) + (1×2) + (0×1) = 22₁₀'],
           ],
         },
       ],
@@ -459,13 +460,18 @@ export const informatikaSubject: SubjectData = {
       id: 'inf-17',
       number: 17,
       chapterId: 'bab-2',
-      chapterTitle: 'Bab 2: TIK & Pengelolaan File',
+      chapterTitle: 'Bab 2: Literasi & Dunia Digital',
       prompt:
-        'Wadah khusus di dalam sistem berkas komputer yang berfungsi mengelompokkan berbagai file sejenis agar tertata rapi secara bertingkat disebut ....',
-      options: ['ekstensi file', 'folder (direktori)', 'clipboard memori', 'taskbar bawah'],
+        'Untuk menjaga keamanan akun belajar agar tidak mudah dibobol peretas sesuai materi Keseimbangan Hidup di Dunia Digital (Buku Informatika Edisi Revisi), langkah paling tepat saat membuat kata sandi dan mengamankan login adalah ....',
+      options: [
+        'memakai tanggal lahir dan menuliskannya di bio medsos',
+        'menggabungkan huruf besar-kecil-angka-simbol dan mengaktifkan 2FA',
+        'menggunakan angka berurutan "12345678" di semua akun',
+        'mematikan seluruh verifikasi kode OTP agar cepat masuk',
+      ],
       correctIndex: 1,
       explanation:
-        'Folder (atau direktori) berfungsi sebagai wadah pengelompokan file dan subfolder secara hierarkis untuk memudahkan pengelolaan data.',
+        'Kata sandi kuat harus memadukan minimal 8–12 karakter huruf besar, kecil, angka, serta simbol, lalu diperkuat dengan autentikasi dua langkah (2FA/kode OTP).',
     },
     {
       id: 'inf-18',
@@ -614,13 +620,18 @@ export const informatikaSubject: SubjectData = {
       id: 'inf-27',
       number: 27,
       chapterId: 'bab-3',
-      chapterTitle: 'Bab 3: Sistem Komputer & Biner',
+      chapterTitle: 'Bab 3: Sistem Komputer & Jaringan',
       prompt:
-        'Peralatan keluaran (output device) yang mengubah berkas dokumen digital komputer menjadi cetakan fisik di atas kertas adalah ....',
-      options: ['scanner', 'printer', 'webcam', 'joystick'],
+        'Seluruh komputer di laboratorium Informatika SMP Sidoarjo dihubungkan menggunakan kabel UTP dan satu router lokal dalam gedung sekolah yang sama sehingga dapat berbagi file dengan cepat. Jenis jaringan komputer berdasarkan cakupan wilayah tersebut adalah ....',
+      options: [
+        'WAN (Wide Area Network)',
+        'LAN (Local Area Network)',
+        'PAN (Personal Area Blu)',
+        'MAN (Metropolitan Area)',
+      ],
       correctIndex: 1,
       explanation:
-        'Printer adalah perangkat output penghasil salinan cetak (hardcopy) pada kertas, kebalikan dari scanner yang merupakan perangkat input.',
+        'LAN (Local Area Network) adalah jaringan komputer berjangkauan lokal di dalam satu ruangan, rumah, atau satu gedung sekolah.',
     },
     {
       id: 'inf-28',
@@ -675,25 +686,25 @@ export const informatikaSubject: SubjectData = {
     },
   ],
   quickReviewPoints: [
-    '4 Pilar Berpikir Komputasional: Dekomposisi (pecah masalah), Pengenalan Pola (kesamaan), Abstraksi (ambil inti), Algoritma (urutan langkah).',
-    'Struktur data: Stack / Tumpukan menggunakan LIFO (Last In First Out), sedangkan Queue / Antrean menggunakan FIFO (First In First Out).',
-    'Ekstensi file: .docx (teks/dokumen), .xlsx (angka/tabel), .pptx (presentasi), .jpg/.png (gambar), .pdf (dokumen tetap).',
-    'Bagian Surel: To (tujuan utama), CC (tembusan terbaca), BCC (tembusan rahasia), Subject (judul), Attachment (lampiran).',
-    'Komponen Sistem Komputer: Hardware (Input–Process–Output–Storage) + Software (OS & Aplikasi) + Brainware (Manusia).',
-    'RAM bersifat sementara (volatile), SSD/Harddisk bersifat permanen (non-volatile); 1 byte = 8 bit; bobot biner = ... 16 | 8 | 4 | 2 | 1.',
+    '4 Pilar Berpikir Komputasional: Dekomposisi (pecah masalah), Pengenalan Pola (kesamaan), Abstraksi (ambil inti), Algoritma (urutan langkah); Stack (LIFO) vs Queue (FIFO).',
+    'Satuan Ukuran Data (Edisi Revisi): Bit -> Byte (8 bit) -> KB -> MB -> GB -> TB; bobot konversi biner = ... 16 | 8 | 4 | 2 | 1.',
+    'Literasi Informasi & Dunia Digital (Edisi Revisi): Bedakan fakta vs opini, verifikasi sumber resmi (.go.id/.sch.id), pakai kata sandi kuat (huruf-angka-simbol) + 2FA.',
+    'Ekstensi file: .docx (teks), .xlsx (spreadsheet: =SUM, =AVERAGE, =MAX, =MIN), .pptx (presentasi), .jpg/.png (gambar), .pdf (dokumen tetap); Surel BCC sembunyikan penerima.',
+    'Sistem Komputer: Hardware (I-P-O-S: Input–Process–Output–Storage) + Software (OS & Aplikasi) + Brainware (Manusia); RAM bersifat volatile sedangkan SSD permanen.',
+    'Jaringan Komputer (Bab 5 Edisi Revisi): LAN (1 gedung/lab sekolah), MAN (antarkota), WAN (antarnegara/global), protokol internet TCP/IP.',
   ],
   coreRules: [
     {
-      title: 'Rumus Konversi Biner ke Desimal',
-      rule: 'Kalikan tiap bit dengan bobot posisi 2ⁿ dari kanan ke kiri (1, 2, 4, 8, 16, 32...), lalu jumlahkan nilai yang bitnya 1.',
+      title: 'Rumus Konversi Biner & Satuan Ukuran Data',
+      rule: 'Kalikan tiap bit dengan bobot posisi 2ⁿ (1, 2, 4, 8, 16, 32...), lalu jumlahkan nilai yang bitnya 1. Kapasitas naik: Bit -> Byte -> KB -> MB -> GB -> TB.',
     },
     {
-      title: 'Perbedaan Stack (LIFO) vs Queue (FIFO)',
-      rule: 'Tumpukan (Stack): masuk terakhir keluar pertama (LIFO). Antrean (Queue): masuk pertama keluar pertama (FIFO).',
+      title: 'Keamanan Akun & Surel Privat',
+      rule: 'Password kuat wajib kombinasi huruf besar-kecil + angka + simbol serta aktifkan 2FA. Di surel, gunakan BCC untuk menjaga privasi daftar alamat penerima.',
     },
     {
-      title: 'Siklus Sistem Komputer',
-      rule: 'Input (Keyboard/Mouse/Scanner) → Process (CPU: ALU & CU) → Output (Monitor/Printer/Speaker) → Storage (RAM/SSD).',
+      title: 'Siklus Sistem Komputer & Jaringan',
+      rule: 'Input (Keyboard/Mouse/Scanner) → Process (CPU: ALU & CU) → Output (Monitor/Printer/Speaker) → Storage (RAM/SSD); jaringan lab sekolah = LAN.',
     },
   ],
   sasTips: [
@@ -702,8 +713,8 @@ export const informatikaSubject: SubjectData = {
       tip: 'Pada soal optimasi penjadwalan, cek syarat tugas mana saja yang bisa dikerjakan bersamaan agar tidak salah menjumlahkan seluruh durasi.',
     },
     {
-      title: 'Hafal Pasangan Input dan Output yang Sering Tertukar',
-      tip: 'Scanner & Mikrofon = Input (masuk ke komputer). Printer & Speaker = Output (keluar dari komputer).',
+      title: 'Hafal Pasangan Input dan Output serta Jaringan LAN vs WAN',
+      tip: 'Scanner & Mikrofon = Input; Printer & Speaker = Output. Jaringan 1 gedung lab = LAN; jaringan luas antarbenua/internet = WAN.',
     },
     {
       title: 'Gunakan Tabel Bobot 16-8-4-2-1 untuk Soal Biner',
@@ -712,22 +723,28 @@ export const informatikaSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Informatika untuk SMP Kelas VII (Maresha Caroline Wijanto, dkk.)',
-      publisher: 'Pusat Perbukuan BSKAP Kemendikbudristek (SIBI)',
+      title: 'Informatika untuk SMP/MTs Kelas VII Edisi Revisi (Maresha Caroline Wijanto, dkk.)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikdasmen / Kemendikbudristek (SIBI)',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Buku Paket Resmi Informatika Kelas 7 Semester 1 (Berpikir Komputasional, TIK, Spreadsheet, & Sistem Komputer).',
+      description: 'Buku Paket Resmi Terbaru TA 2026/2027 di Sidoarjo (Berpikir Komputasional, Pengolahan Data, Literasi Informasi, Dunia Digital, & Perkakas TIK).',
     },
     {
-      title: 'Artikel Berpikir Komputasional, Excel Dasar, & Hardware SMP',
-      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
-      url: 'https://www.kompas.com/skola',
-      description: 'Artikel ringkasan algoritma, struktur data Stack/Queue, rumus Excel, Scratch, sistem komputer, dan bilangan biner.',
+      title: 'Rangkuman Informatika Kelas 7 Edisi Revisi: Berpikir Komputasional, TIK, & Sistem Komputer',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping 4 pilar berpikir komputasional, Stack/Queue, keamanan akun/anti-hoaks, hardware I-P-O-S, jaringan LAN/WAN, dan rumus Excel.',
+    },
+    {
+      title: 'Materi Logika Informatika SMP: Konversi Bilangan Biner, Ukuran Data, & Algoritma',
+      publisher: 'Zenius Education Blog (zenius.net)',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel latihan konversi desimal-biner (16-8-4-2-1), satuan kapasitas Bit–TB, serta literasi data dan fakta vs opini.',
     },
     {
       title: 'Portal Asesmen Literasi Digital & Komputasional Pusmendik',
       publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
       url: 'https://pusmendik.kemdikdasmen.go.id/',
-      description: 'Referensi soal berpikir komputasional, logika biner, dan kecakapan digital SMP.',
+      description: 'Referensi soal berpikir komputasional setara Bebras, literasi informasi digital, dan logika spreadsheet SMP.',
     },
   ],
 };

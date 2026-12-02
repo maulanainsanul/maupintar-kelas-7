@@ -533,7 +533,7 @@ function renderSubjectPageTwo(doc: jsPDF, subject: SubjectData, globalPage: numb
     doc.setFont('helvetica', 'bold');
     doc.setFontSize(7.2);
     doc.setTextColor(...DARK_INK);
-    doc.text('SUMBER RESMI (BUKU KEMENDIKBUDRISTEK / KEMENAG / DINAS PENDIDIKAN & ARTIKEL RUJUKAN):', 12.5, srcTop + 3.8);
+    doc.text('SUMBER RESMI TA 2026/2027 (SIBI EDISI REVISI, RUANGGURU, ZENIUS, & DINDIK SIDOARJO):', 12.5, srcTop + 3.8);
 
     let sy = srcTop + 7.5;
     doc.setFontSize(6.6);

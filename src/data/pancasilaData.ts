@@ -12,7 +12,7 @@ export const pancasilaSubject: SubjectData = {
   accentColor: '#9e2323',
   pixelBlockTheme: 'redstone',
   description:
-    'Modul resmi Pendidikan Pancasila Kelas 7 Semester Ganjil: Sejarah Kelahiran Pancasila, Penerapan Nilai-Nilai Pancasila, dan Kepatuhan terhadap Norma serta UUD NRI Tahun 1945.',
+    'Modul resmi Pendidikan Pancasila Kelas 7 TA 2026/2027 Kab. Sidoarjo sesuai Buku Edisi Revisi Kemendikdasmen (Yayat Suryatna, dkk.): Sejarah Kelahiran Pancasila, Penerapan Nilai-Nilai Pancasila, dan Kepatuhan terhadap Norma serta UUD NRI Tahun 1945.',
   chapters: [
     {
       id: 'bab-1',
@@ -786,28 +786,28 @@ export const pancasilaSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Pendidikan Pancasila untuk SMP/MTs Kelas VII (Yayat Suryatna, Ai Tin Sumartini, dkk.)',
-      publisher: 'Pusat Perbukuan BSKAP Kemendikbudristek (SIBI)',
+      title: 'Pendidikan Pancasila SMP/MTs Kelas VII Edisi Revisi (Yayat Suryatna, Ai Tin Sumartini, Devita Puspa Sari, Dwi Indah Mustiko Ningrum)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikdasmen (SIBI)',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Buku Teks Utama Kurikulum Merdeka Bab 1–3: Sejarah Kelahiran Pancasila, Penerapan Nilai Pancasila, dan Patuh Terhadap Norma.',
+      description: 'Buku Teks Utama Edisi Revisi Terbaru TA 2026/2027 arahan Dindikbud Kab. Sidoarjo (Bab 1 Sejarah Kelahiran Pancasila, Bab 2 Penerapan Nilai Pancasila, Bab 3 Patuh Terhadap Norma).',
     },
     {
       title: 'Portal Resmi Badan Pembinaan Ideologi Pancasila (BPIP RI)',
       publisher: 'BPIP Republik Indonesia',
       url: 'https://bpip.go.id/',
-      description: 'Referensi resmi sejarah perumusan Pancasila, Hari Lahir Pancasila 1 Juni, dan pengamalan nilai-nilai Pancasila.',
+      description: 'Referensi resmi sejarah sidang BPUPK, Panitia Sembilan, Piagam Jakarta, pengesahan UUD 1945 oleh PPKI, dan pengamalan sila.',
     },
     {
-      title: 'Portal Asesmen Literasi Pendidikan Pancasila Pusmendik',
-      publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
-      url: 'https://pusmendik.kemdikdasmen.go.id/',
-      description: 'Rujukan bentuk soal literasi kewarganegaraan dan tabel norma Kurikulum Merdeka Fase D.',
+      title: 'Rangkuman Pendidikan Pancasila Kelas 7: Perumusan Pancasila & Norma',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping perbandingan rumusan tokoh (Yamin, Soepomo, Soekarno), ciri-ciri 4 norma, dan contoh hak serta kewajiban.',
     },
     {
-      title: 'Artikel Edukasi Sejarah Pancasila, Norma, & UUD 1945 Kelas VII',
-      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
-      url: 'https://www.kompas.com/skola',
-      description: 'Artikel penjelasan rinci sidang BPUPK, Panitia Sembilan, PPKI, pengamalan sila, dan macam-macam norma.',
+      title: 'Materi Lengkap PPKn/Pancasila SMP & Literasi Pusmendik',
+      publisher: 'Zenius Education Blog (zenius.net)',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel penguatan logika nilai-nilai sila Pancasila, tata urutan norma hukum, dan pembahasan soal kontekstual SMP.',
     },
   ],
 };

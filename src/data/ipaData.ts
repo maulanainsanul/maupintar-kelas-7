@@ -12,7 +12,7 @@ export const ipaSubject: SubjectData = {
   accentColor: '#157b88',
   pixelBlockTheme: 'diamond',
   description:
-    'Modul lengkap IPA Kelas 7 Semester Ganjil (Victoriani Inabuy, dkk. Kemendikbudristek): Hakikat Ilmu Sains & Pengukuran, Zat & Perubahannya, Suhu Kalor Pemuaian, serta Gerak dan Gaya.',
+    'Modul lengkap IPA Kelas 7 TA 2026/2027 Kab. Sidoarjo sesuai Buku Siswa Edisi Revisi Kemendikdasmen (Victoriani Inabuy, Cece Sutia, dkk.): Hakikat Ilmu Sains & Pengukuran, Zat & Perubahannya, Suhu Kalor Pemuaian, serta Gerak dan Gaya.',
   chapters: [
     {
       id: 'bab-1',
@@ -861,28 +861,28 @@ export const ipaSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Ilmu Pengetahuan Alam untuk SMP/MTs Kelas VII (Victoriani Inabuy, dkk., 2021)',
-      publisher: 'Pusat Perbukuan BSKAP Kemendikbudristek (SIBI)',
+      title: 'Ilmu Pengetahuan Alam untuk SMP/MTs Kelas VII Edisi Revisi (Victoriani Inabuy, Cece Sutia, Okky Fajar Tri Maryana, dkk.)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikdasmen (SIBI)',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Buku Siswa resmi Bab 1 Hakikat Sains, Bab 2 Zat & Perubahannya, Bab 3 Suhu Kalor Pemuaian, dan Bab 4 Gerak & Gaya.',
+      description: 'Buku Siswa Resmi Edisi Revisi Terbaru TA 2026/2027 arahan Dindikbud Kab. Sidoarjo (Bab 1 Hakikat Sains, Bab 2 Zat & Perubahannya, Bab 3 Suhu Kalor Pemuaian, Bab 4 Gerak & Gaya).',
     },
     {
-      title: 'Capaian Pembelajaran IPA SMP Fase D',
-      publisher: 'Kurikulum Kemendikbudristek RI',
-      url: 'https://kurikulum.kemdikbud.go.id/',
-      description: 'Panduan resmi keterampilan proses sains, pengukuran, dan literasi IPA kelas VII.',
+      title: 'Rangkuman IPA Kelas 7: Pengukuran, Massa Jenis, Kalor, & Hukum Newton',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping cara baca jangka sorong/mikrometer, perubahan fisika-kimia, konversi skala termometer, pemuaian, dan GLB/Hukum Newton.',
+    },
+    {
+      title: 'Materi Lengkap Sains SMP: Metode Ilmiah, Wujud Zat, & Dinamika Gerak',
+      publisher: 'Zenius Education Blog (zenius.net)',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel penguatan variabel penelitian, azas Black/kalor laten, pemisahan campuran, dan hitungan jarak-perpindahan-gaya.',
     },
     {
       title: 'Portal Asesmen Literasi Sains & Numerasi Pusmendik',
       publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
       url: 'https://pusmendik.kemdikdasmen.go.id/',
       description: 'Rujukan soal literasi sains berbasis tabel percobaan dan cerita kontekstual SMP Kelas VII.',
-    },
-    {
-      title: 'Artikel Sains Populer: Besaran, Zat, Suhu, Kalor, & Gerak SMP',
-      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
-      url: 'https://www.kompas.com/skola',
-      description: 'Artikel pendamping untuk memperjelas metode ilmiah, pemisahan campuran, kalor laten, pemuaian, dan Hukum Newton.',
     },
   ],
 };

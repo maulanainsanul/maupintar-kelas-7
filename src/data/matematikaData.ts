@@ -12,7 +12,7 @@ export const matematikaSubject: SubjectData = {
   accentColor: '#1f4f9c',
   pixelBlockTheme: 'lapis',
   description:
-    'Modul lengkap Matematika Kelas 7 Semester Ganjil (Dicky Susanto, dkk. Kemendikbudristek): Bab 1 Bilangan Bulat, Bab 2 Bilangan Rasional, Bab 3 Rasio, dan Bab 4 Bentuk Aljabar.',
+    'Modul lengkap Matematika Kelas 7 TA 2026/2027 Kab. Sidoarjo sesuai Buku Siswa Edisi Revisi Kemendikdasmen (Dicky Susanto, Savitri Sihombing, dkk.): Bab 1 Bilangan Bulat, Bab 2 Bilangan Rasional, Bab 3 Rasio, dan Bab 4 Bentuk Aljabar.',
   chapters: [
     {
       id: 'bab-1',
@@ -833,28 +833,28 @@ export const matematikaSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Matematika untuk SMP/MTs Kelas VII (Dicky Susanto, dkk., 2022)',
-      publisher: 'Pusat Perbukuan BSKAP Kemendikbudristek (SIBI)',
+      title: 'Matematika untuk SMP/MTs Kelas VII Edisi Revisi (Dicky Susanto, Savitri Sihombing, Marianna Magdalena Radjawane, dkk.)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikdasmen (SIBI)',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Buku Siswa resmi Bab 1 Bilangan Bulat, Bab 2 Bilangan Rasional, Bab 3 Rasio, dan Bab 4 Bentuk Aljabar.',
+      description: 'Buku Siswa Resmi Edisi Revisi Terbaru TA 2026/2027 arahan Dindikbud Kab. Sidoarjo (Bab 1 Bilangan Bulat, Bab 2 Bilangan Rasional, Bab 3 Rasio, dan Bab 4 Bentuk Aljabar).',
+    },
+    {
+      title: 'Rangkuman Matematika Kelas 7: Bilangan Bulat, Pecahan, Rasio, & Aljabar',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping cara cepat operasi hitung campuran, FPB/KPK, skala peta, perbandingan senilai/berbalik nilai, serta sifat distributif aljabar.',
+    },
+    {
+      title: 'Materi Lengkap & Logika Pemodelan Matematika SMP',
+      publisher: 'Zenius Education Blog (zenius.net)',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel pemahaman konsep bilangan rasional, laju satuan, suku sejenis aljabar, dan penyelesaian PLSV dasar.',
     },
     {
       title: 'Portal Asesmen & Contoh Soal Numerasi AKM Pusmendik',
       publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
       url: 'https://pusmendik.kemdikdasmen.go.id/',
       description: 'Rujukan latihan soal literasi-numerasi SMP berbasis cerita dan tabel setara soal SAS Sidoarjo.',
-    },
-    {
-      title: 'Capaian Pembelajaran Matematika Fase D Kurikulum Merdeka',
-      publisher: 'Badan Standar, Kurikulum, dan Asesmen Pendidikan (BSKAP)',
-      url: 'https://kurikulum.kemdikbud.go.id/',
-      description: 'Acuan kompetensi numerasi, bilangan rasional, perbandingan proporsional, dan aljabar SMP Kelas VII.',
-    },
-    {
-      title: 'Artikel Ringkasan Bilangan Bulat, Rasio, dan Bentuk Aljabar SMP',
-      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
-      url: 'https://www.kompas.com/skola',
-      description: 'Artikel penjelasan bertahap operasi bilangan bulat, pecahan, perbandingan senilai/berbalik nilai, dan aljabar.',
     },
   ],
 };

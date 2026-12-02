@@ -12,7 +12,7 @@ export const prakaryaSubject: SubjectData = {
   accentColor: '#3f6212',
   pixelBlockTheme: 'moss',
   description:
-    'Modul lengkap Prakarya Kelas 7 Semester Ganjil: Bab 1 Kerajinan Bahan Serat Alam, Bab 2 Kerajinan Bahan Lunak Alam & Buatan, serta Bab 3 Pengolahan Bahan Pangan Buah dan Sayuran Segar.',
+    'Modul lengkap Prakarya Kelas 7 TA 2026/2027 Kab. Sidoarjo sesuai Buku Edisi Revisi Kemendikdasmen: Bab 1 Kerajinan Bahan Serat Alam, Bab 2 Kerajinan Bahan Lunak Alam & Buatan, serta Bab 3 Pengolahan Bahan Pangan Buah dan Sayuran Segar.',
   chapters: [
     {
       id: 'bab-1',
@@ -730,16 +730,22 @@ export const prakaryaSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Buku Panduan Guru Prakarya: Kerajinan untuk SMP/MTs Kelas VII',
-      publisher: 'Dewi Sri Handayani Nuswantari, dkk. — Kemendikbudristek (SIBI)',
-      url: 'https://buku.kemdikbud.go.id/katalog/buku-panduan-guru-prakarya-kerajinan-untuk-smpmts-kelas-vii',
-      description: 'Buku Resmi Kemendikbudristek Prakarya Kerajinan (Bahan Serat Alam & Bahan Lunak).',
+      title: 'Prakarya: Kerajinan & Pengolahan SMP/MTs Kelas VII Edisi Revisi (Dewi Sri Handayani N. & Suci Paresti, dkk.)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikdasmen (SIBI)',
+      url: 'https://buku.kemdikbud.go.id/',
+      description: 'Buku Resmi Edisi Revisi Terbaru TA 2026/2027 arahan Dindikbud Kab. Sidoarjo untuk Prakarya Kerajinan (Serat Alam & Bahan Lunak) dan Pengolahan (Buah & Sayur Segar).',
     },
     {
-      title: 'Buku Panduan Guru Prakarya: Pengolahan untuk SMP/MTs Kelas VII',
-      publisher: 'Suci Paresti, dkk. — Kemendikbudristek (SIBI)',
-      url: 'https://buku.kemdikbud.go.id/katalog/buku-panduan-guru-prakarya-pengolahan-untuk-smpmts-kelas-vii',
-      description: 'Buku Resmi Kemendikbudristek Prakarya Pengolahan (Bahan Pangan Buah dan Sayuran Segar).',
+      title: 'Rangkuman Prakarya Kelas 7: Serat Alam, Bahan Lunak, & Pengolahan Pangan',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping contoh serat tumbuhan/hewan, 5 syarat ergonomis kerajinan bahan lunak, dan teknik masak panas basah vs kering.',
+    },
+    {
+      title: 'Materi Lengkap Prakarya SMP: Anyaman, Keramik, & Pengolahan Buah Sayur',
+      publisher: 'Zenius Education Blog (zenius.net)',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel pengayaan teknik pilin/slab tanah liat, pengelompokan buah klimakterik vs non-klimakterik, serta gizi sayuran segar.',
     },
     {
       title: 'Portal Asesmen Literasi Prakarya & Kewirausahaan Pusmendik',

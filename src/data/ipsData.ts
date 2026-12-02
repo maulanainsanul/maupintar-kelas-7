@@ -12,15 +12,15 @@ export const ipsSubject: SubjectData = {
   accentColor: '#7a5230',
   pixelBlockTheme: 'oak',
   description:
-    'Modul lengkap IPS Kelas 7 Semester Ganjil: Tema 01 Keluarga Awal Kehidupan (Lokasi, Peta, Sosialisasi, Kelangkaan) & Tema 02 Keberagaman Lingkungan Sekitar (Pelestarian Alam & Masa Praaksara Indonesia).',
+    'Modul lengkap IPS Kelas 7 Semester Ganjil sesuai Buku Paket Terbaru IPS Edisi Revisi (M. Nursa’ban & Supardi, TA 2026/2027): Tema 1 Kehidupan Sosial & Kondisi Lingkungan Sekitar (Lokasi, Peta, Perubahan Iklim, Bencana, Ekonomi, Interaksi, & Ilmu Sejarah) serta Tema 2 Keberagaman Lingkungan Sekitar.',
   chapters: [
     {
       id: 'bab-1',
       number: 1,
-      title: 'Keluarga Awal Kehidupan: Lokasi & Peta',
-      subtitle: 'Silsilah Keluarga, Lokasi Absolut vs Relatif, dan Komponen Peta',
+      title: 'Tema 1: Lokasi, Peta, Perubahan Iklim, & Bencana',
+      subtitle: 'Lokasi Absolut-Relatif, Konektivitas Ruang, Peta, Perubahan Iklim, & Mitigasi Bencana',
       summary:
-        'Keluarga merupakan unit sosial terkecil tempat manusia mengenal sejarah dirinya, memahami letak geografis tempat tinggal melalui lokasi absolut dan relatif, serta membaca informasi keruangan pada peta.',
+        'Berdasarkan Buku IPS Edisi Revisi, Tema 1 diawali dengan pengenalan lokasi tempat tinggal dan konektivitas antarruang melalui peta, pemahaman dampak perubahan iklim global, serta kesiapsiagaan menghadapi potensi bencana alam di Indonesia.',
       numberedPoints: [
         {
           heading: '1. Keberadaan Diri, Silsilah Keluarga, dan Letak Geografis–Geologis',
@@ -42,18 +42,24 @@ export const ipsSubject: SubjectData = {
           detail:
             'Peta ialah gambaran permukaan bumi pada bidang datar yang diperkecil dengan skala. Delapan komponen wajib peta: (1) Judul Peta, (2) Skala Peta (angka maupun garis; Skala = JP : JS, ingat 1 km = 100.000 cm), (3) Orientasi Arah Utara, (4) Simbol Peta (titik kota/gunung, garis sungai/jalan, area danau/hutan, warna biru perairan & hijau dataran rendah), (5) Garis Astronomis, (6) Legenda (keterangan arti simbol), (7) Inset (peta sisipan lokasi luas), dan (8) Sumber serta Tahun Pembuatan Peta.',
         },
+        {
+          heading: '5. Perubahan Iklim Global (El Niño/La Niña) & Mitigasi Bencana Alam',
+          detail:
+            'Dalam Buku IPS Edisi Revisi, perubahan iklim disebabkan naiknya gas rumah kaca (CO₂, metana) yang memicu pemanasan global, kenaikan permukaan air laut (berdampak pada wilayah tambak pesisir seperti Sidoarjo), serta penyimpangan iklim El Niño (kemarau panjang/kekeringan) dan La Niña (curah hujan tinggi/banjir). Karena berada di Ring of Fire dan pertemuan 3 lempeng, Indonesia rawan gempa tektonik, letusan gunung api, tsunami, banjir, dan tanah longsor sehingga diperlukan mitigasi struktural (tanggul, bangunan tahan gempa, sabuk hijau mangrove) maupun nonstruktural (edukasi & simulasi evakuasi).',
+        },
       ],
       visualTables: [
         {
-          title: 'Tabel Pemetaan Ruang, Komponen Peta & Letak Wilayah Indonesia (Bab 1)',
-          caption: 'Lokasi absolut vs relatif, letak astronomis-geologis, komponen peta, dan rumus jarak sebenarnya.',
+          title: 'Tabel Lokasi, Peta, Perubahan Iklim, & Mitigasi Bencana (Tema 1 Edisi Revisi)',
+          caption: 'Lokasi absolut vs relatif, skala peta, dampak perubahan iklim El Niño/La Niña, dan mitigasi bencana.',
           illustrationType: 'peta',
-          headers: ['Konsep Keruangan & Peta', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Rumus', 'Contoh Nyata & Trik Ujian SAS'],
+          headers: ['Konsep Keruangan & Iklim', 'Pengertian Baku (Buku IPS Edisi Revisi)', 'Ciri-Ciri Karakteristik / Rumus', 'Contoh Nyata & Trik Ujian SAS'],
           rows: [
             ['Lokasi Absolut vs Relatif', 'Absolut berdasar koordinat lintang-bujur; Relatif berdasar patokan wilayah sekitar', 'Absolut tetap/pasti; Relatif berubah sesuai perkembangan sekitar', 'Indonesia di 6° LU–11° LS & 95°–141° BT (absolut); diapit 2 samudra (relatif)'],
             ['Letak Geologis & Zona Waktu', 'Pertemuan 3 lempeng tektonik (Eurasia, Indo-Australia, Pasifik) & Ring of Fire', 'Kaya gunung api & rawan gempa; dibagi 3 zona waktu: WIB (UTC+7), WITA (+8), WIT (+9)', 'Sidoarjo berzona waktu WIB; selisih 1 jam lebih lambat dari Bali (WITA)'],
-            ['Skala Peta (JS = JP : Skala)', 'Perbandingan jarak peta (JP) dengan jarak sebenarnya (JS) dalam satuan cm', '1 km = 100.000 cm; JS = JP × penyebut skala', 'Skala 1 : 250.000, JP = 8 cm -> JS = 8 × 2,5 km = 20 km'],
-            ['Legenda & Inset Peta', 'Legenda = keterangan arti simbol; Inset = peta kecil penunjuk lokasi luas', 'Simbol titik (kota/gunung), garis (sungai/jalan), warna hijau (dataran rendah)', 'Legenda memudahkan membaca jenis jalan dan ketinggian wilayah'],
+            ['Skala & Komponen Peta', 'Skala = JP : JS; Legenda = keterangan simbol; Inset = peta sisipan luas', '1 km = 100.000 cm; JS = JP × penyebut skala; warna hijau (dataran rendah)', 'Skala 1 : 250.000, JP = 8 cm -> JS = 8 × 2,5 km = 20 km'],
+            ['Perubahan Iklim (El Niño/La Niña)', 'Pemanasan jangka panjang akibat efek gas rumah kaca & anomali suhu laut Pasifik', 'El Niño -> kemarau panjang kering & gagal panen; La Niña -> curah hujan ekstrem', 'Naiknya suhu bumi mencairkan es kutub dan menaikkan muka laut pesisir'],
+            ['Mitigasi Bencana Alam', 'Upaya mengurangi risiko korban jiwa & harta akibat bencana alam', 'Struktural (bangunan fisik tahan gempa/tanggul) & Nonstruktural (edukasi & peta evakuasi)', 'Simulasi tanggap gempa di sekolah (berlindung di bawah meja kokoh / jauh kaca)'],
           ],
         },
       ],
@@ -80,10 +86,10 @@ export const ipsSubject: SubjectData = {
     {
       id: 'bab-2',
       number: 2,
-      title: 'Sosialisasi, Norma, dan Aktivitas Ekonomi',
-      subtitle: 'Agen Sosialisasi, Jenis Norma Sosial, Kebutuhan Manusia, dan Kelangkaan',
+      title: 'Tema 1: Interaksi Sosial, Ekonomi, & Ilmu Sejarah',
+      subtitle: 'Sosialisasi, Norma & Lembaga Sosial, Kegiatan Ekonomi, Kelangkaan, & Konsep Ilmu Sejarah',
       summary:
-        'Sebagai makhluk sosial dan makhluk ekonomi yang bermoral, manusia belajar nilai dan norma melalui proses sosialisasi, lalu berupaya memenuhi kebutuhan yang tak terbatas di tengah alat pemuas yang terbatas.',
+        'Sebagai makhluk sosial dan ekonomi bermoral, manusia berinteraksi menaati norma dan lembaga sosial, mengatur kebutuhan di tengah kelangkaan, serta memahami dirinya melalui konsep dasar ilmu sejarah (manusia, ruang, waktu).',
       numberedPoints: [
         {
           heading: '1. Sosialisasi, Agen Sosialisasi, & Bentuk Interaksi Sosial',
@@ -105,18 +111,24 @@ export const ipsSubject: SubjectData = {
           detail:
             'Kelangkaan terjadi saat kebutuhan manusia tak terbatas sedangkan sumber daya terbatas (dipicu keterbatasan alam, kerusakan lingkungan, rendahnya SDM, dan lonjakan penduduk). Untuk memenuhinya, masyarakat melakukan tiga kegiatan ekonomi pokok: Produksi (menghasilkan/menambah nilai guna barang), Distribusi (menyalurkan barang dari produsen ke konsumen), dan Konsumsi (menggunakan/menghabiskan nilai guna barang) dengan mekanisme permintaan, penawaran, dan pasar.',
         },
+        {
+          heading: '5. Konsep Dasar Ilmu Sejarah (Manusia, Ruang, Waktu, & Sumber)',
+          detail:
+            'Dalam Tema 1 IPS Edisi Revisi, ilmu sejarah mempelajari peristiwa masa lampau manusia melalui tiga unsur utama: Manusia (pelaku), Ruang (tempat terjadinya), dan Waktu (kronologi). Cara berpikir sejarah terbagi atas Diakronis (memanjang dalam waktu menelusuri urutan kronologis antarperiode) dan Sinkronis (melebar dalam ruang mengkaji mendalam satu kurun waktu tertentu). Sumber sejarah meliputi Sumber Primer (saksi langsung, prasasti, arsip asli) dan Sumber Sekunder (buku sejarah), baik berbentuk lisan, tertulis, maupun benda.',
+        },
       ],
       visualTables: [
         {
-          title: 'Tabel Sosialisasi, Interaksi Sosial, Norma, & Kebutuhan Ekonomi (Bab 2)',
-          caption: 'Pengertian sosialisasi, bentuk interaksi asosiatif-disosiatif, 4 tingkatan norma sosial, dan kelangkaan.',
+          title: 'Tabel Sosialisasi, Norma, Ekonomi, & Konsep Ilmu Sejarah (Tema 1 Edisi Revisi)',
+          caption: 'Sosialisasi, interaksi asosiatif-disosiatif, 4 norma, lembaga sosial, kelangkaan, serta konsep ilmu sejarah.',
           illustrationType: 'peta',
-          headers: ['Konsep Sosial & Ekonomi', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Tingkatan / Sanksi', 'Contoh Nyata & Trik Ujian SAS'],
+          headers: ['Konsep Sosial, Ekonomi, & Sejarah', 'Pengertian Baku (Buku IPS Edisi Revisi)', 'Ciri-Ciri Tingkatan / Sanksi / Unsur', 'Contoh Nyata & Trik Ujian SAS'],
           rows: [
             ['Sosialisasi & 4 Agen', 'Proses belajar nilai dan norma sejak masa kanak-kanak hingga dewasa', 'Keluarga (primer pertama), sekolah (formal), teman sebaya, media massa', 'Orang tua mengajarkan sopan santun dan kejujuran di rumah'],
             ['Bentuk Interaksi Sosial', 'Hubungan timbal balik antarpribadi maupun kelompok', 'Asosiatif: Kerja sama, Akomodasi, Akulturasi, Asimilasi; Disosiatif: Konflik, Kontravensi', 'Gotong royong warga (asosiatif) vs sengketa batas lahan (disosiatif)'],
-            ['4 Tingkatan Norma Sosial', 'Tingkatan kaidah masyarakat dari sanksi paling ringan ke paling berat', 'Cara (usage, teguran) -> Kebiasaan (folkways) -> Tata Kelakuan (mores) -> Adat (customs)', 'Makan mengecap (cara); mencuri (tata kelakuan); adat nikah (adat istiadat)'],
-            ['Kelangkaan & Skala Prioritas', 'Kesenjangan antara kebutuhan tak terbatas dengan alat pemuas terbatas', 'Primer (pokok), Sekunder (pelengkap), Tersier (mewah); Barang substitusi vs komplementer', 'Mendahulukan buku dan sepatu sekolah daripada membeli skin gim daring'],
+            ['4 Tingkatan Norma & Lembaga', 'Kaidah masyarakat (Usage -> Folkways -> Mores -> Customs) & 5 lembaga sosial', 'Sanksi makin berat ke Customs; lembaga: Keluarga, Agama, Ekonomi, Pendidikan, Politik', 'Makan mengecap (cara); mencuri (mores); sekolah lembaga pendidikan'],
+            ['Kelangkaan & Skala Prioritas', 'Kesenjangan kebutuhan tak terbatas dengan alat pemuas terbatas', 'Primer, Sekunder, Tersier; Substitusi (saling ganti) vs Komplementer (pelengkap)', 'Mendahulukan buku & sepatu sekolah daripada membeli skin gim daring'],
+            ['Konsep Dasar Ilmu Sejarah', 'Kajian peristiwa masa lalu berunsur Manusia, Ruang, dan Waktu', 'Diakronis (memanjang dalam waktu/kronologi) vs Sinkronis (melebar dalam ruang)', 'Sumber Primer (prasasti/saksi mata) vs Sumber Sekunder (buku sejarah)'],
           ],
         },
       ],
@@ -143,10 +155,10 @@ export const ipsSubject: SubjectData = {
     {
       id: 'bab-3',
       number: 3,
-      title: 'Keberagaman Lingkungan & Masa Praaksara',
-      subtitle: 'Pelestarian Lingkungan Alam, Zaman Batu, Zaman Logam, dan Pembangunan Berkelanjutan',
+      title: 'Tema 2: Keberagaman Lingkungan, Praaksara, & Kebutuhan',
+      subtitle: 'Pelestarian Lingkungan (3R), Masa Praaksara, Asal Leluhur, & Pembiasaan Diri dalam Kebutuhan',
       summary:
-        'Manusia sejak masa praaksara hidup bergantung pada alam dan terus beradaptasi melalui perkembangan teknologi alat batu hingga logam, sehingga kini dituntut menjaga kelestarian lingkungan secara berkelanjutan.',
+        'Sesuai Tema 2 IPS Edisi Revisi, manusia sejak masa praaksara beradaptasi dengan alam dari zaman batu hingga logam, menjaga kelestarian lingkungan berkelanjutan (3R), serta membiasakan pengelolaan kebutuhan dan literasi keuangan bijak.',
       numberedPoints: [
         {
           heading: '1. Interaksi Manusia dengan Lingkungan Alam & Pelestarian 3R',
@@ -159,9 +171,9 @@ export const ipsSubject: SubjectData = {
             'Masa praaksara (nirleka) adalah zaman sebelum manusia mengenal tulisan. Secara geologis terbagi atas Arkaekum (belum ada kehidupan), Paleozoikum (hewan kecil/ikan), Mesozoikum (zaman reptil raksasa/dinosaurus), dan Neozoikum (kuarter, muncul manusia purba seperti Meganthropus palaeojavanicus, Pithecanthropus erectus, Homo soloensis). Secara arkeologis: Paleolitikum (batu kasar, berburu-meramu, nomaden), Mesolitikum (kjokkenmoddinger kulit kerang, abris sous roche gua, semi-sedenter), Neolitikum (kapak persegi & lonjong halus, bercocok tanam/food producing, menetap), dan Megalitikum (menhir tugu pemujaan, dolmen meja sesaji, sarkofagus, punden berundak).',
         },
         {
-          heading: '3. Zaman Logam (Perundagian) dan Pembangunan Berkelanjutan',
+          heading: '3. Zaman Logam (Perundagian), Leluhur, & Pembiasaan Diri dalam Kebutuhan',
           detail:
-            'Pada masa perundagian, masyarakat Nusantara menguasai teknik mengolah logam perunggu dan besi melalui teknik a cire perdue (cetakan lilin sekali pakai untuk bentuk rumit) dan bivalve (cetakan batu setangkup), menghasilkan nekara, moko, dan kapak corong. Kini, pemanfaatan sumber daya alam wajib berprinsip pembangunan berkelanjutan (sustainable development), yaitu memenuhi kebutuhan generasi sekarang tanpa mengorbankan kemampuan generasi mendatang.',
+            'Pada masa perundagian, masyarakat Nusantara menguasai teknik mengolah logam perunggu dan besi melalui teknik a cire perdue (cetakan lilin sekali pakai untuk bentuk rumit) dan bivalve (cetakan batu setangkup), menghasilkan nekara, moko, dan kapak corong; leluhur bangsa menurut Teori Yunan datang lewat Proto Melayu (1500 SM) & Deutero Melayu (500 SM). Dalam pembiasaan diri memenuhi kebutuhan, pelajar menerapkan pembangunan berkelanjutan (memenuhi kebutuhan kini tanpa merusak masa depan) serta literasi finansial dasar (membuat anggaran, membedakan kebutuhan vs keinginan, dan menabung secara disiplin).',
         },
       ],
       visualTables: [
@@ -175,6 +187,7 @@ export const ipsSubject: SubjectData = {
             ['Mesolitikum (Batu Madya)', 'Zaman peralihan dengan tempat tinggal semi-menetap di pesisir/gua', 'Tinggal di gua payung (abris sous roche) dan meninggalkan tumpukan kerang (kjokkenmoddinger)', 'Kapak genggam Sumatera (pebble) dan lukisan cap tangan dinding gua'],
             ['Neolitikum (Batu Muda)', 'Revolusi kebudayaan: dari mencari makan menjadi memproduksi makanan', 'Food producing (bercocok tanam), beternak, menetap (sedenter) dalam perkampungan', 'Kapak persegi dan kapak lonjong yang diasah halus mengilap'],
             ['Megalitikum & Perundagian', 'Tradisi batu besar pemujaan roh dan masa kemahiran teknik tuang logam', 'Menhir (tugu), dolmen (meja sesaji), sarkofagus; teknik logam a cire perdue & bivalve', 'Nekara dan kapak corong perunggu peninggalan zaman perundagian'],
+            ['Leluhur Bangsa Indonesia', 'Teori Yunan: migrasi gelombang Proto Melayu dan Deutero Melayu ke Nusantara', 'Proto Melayu (1500 SM, Neolitikum: suku Dayak/Toraja); Deutero Melayu (500 SM, Logam: Jawa/Bugis)', 'Deutero Melayu membawa kebudayaan Dongson (perunggu) lewat jalur barat'],
           ],
         },
       ],
@@ -318,18 +331,18 @@ export const ipsSubject: SubjectData = {
       id: 'ips-8',
       number: 8,
       chapterId: 'bab-1',
-      chapterTitle: 'Bab 1: Lokasi & Peta',
+      chapterTitle: 'Bab 1: Lokasi, Iklim, & Bencana',
       prompt:
-        'Manfaat utama penyusunan bagan silsilah keluarga dalam pembelajaran awal IPS adalah membantu siswa untuk ....',
+        'Bacalah berita perubahan iklim berikut! Pada tahun tertentu terjadi anomali pemanasan suhu permukaan air laut di Samudra Pasifik bagian tengah dan timur yang menyebabkan sebagian wilayah Indonesia mengalami musim kemarau jauh lebih panjang, kekeringan lahan pertanian, dan potensi kebakaran hutan. Fenomena penyimpangan iklim tersebut dalam Buku IPS Edisi Revisi disebut ....',
       options: [
-        'mengetahui asal-usul dan sejarah keluarganya',
-        'membandingkan luas wilayah setiap provinsi',
-        'menghitung jumlah penduduk suatu kecamatan',
-        'menentukan jenis pekerjaan warga di pasar',
+        'fenomena El Niño',
+        'fenomena La Niña',
+        'angin Muson Barat',
+        'efek pasang purnama',
       ],
       correctIndex: 0,
       explanation:
-        'Silsilah keluarga merekam asal-usul garis keturunan serta menumbuhkan kesadaran sejarah dan jati diri siswa sebagai bagian dari keluarga.',
+        'El Niño adalah anomali pemanasan suhu muka laut Pasifik yang memicu kemarau panjang dan kekeringan di Indonesia, sedangkan La Niña membawa curah hujan lebat pemicu banjir.',
     },
     {
       id: 'ips-9',
@@ -428,13 +441,13 @@ export const ipsSubject: SubjectData = {
       id: 'ips-15',
       number: 15,
       chapterId: 'bab-2',
-      chapterTitle: 'Bab 2: Sosialisasi & Ekonomi',
+      chapterTitle: 'Bab 2: Sosial, Ekonomi, & Sejarah',
       prompt:
-        'Jenis kebutuhan manusia berdasarkan intensitas kegunaannya yang wajib dipenuhi terlebih dahulu demi menjaga kelangsungan hidup layak adalah ....',
-      options: ['kebutuhan primer', 'kebutuhan sekunder', 'kebutuhan tersier', 'kebutuhan mewah'],
+        'Dalam Konsep Dasar Ilmu Sejarah pada Buku IPS Edisi Revisi, cara berpikir sejarah yang mengkaji rangkaian peristiwa secara memanjang dalam dimensi waktu dengan menelusuri urutan kronologis antarperiode disebut cara berpikir ....',
+      options: ['cara berpikir diakronis', 'cara berpikir sinkronis', 'cara berpikir deduktif', 'cara berpikir ekologi'],
       correctIndex: 0,
       explanation:
-        'Kebutuhan primer (pangan, sandang, dan papan) adalah kebutuhan pokok manusia untuk mempertahankan hidupnya secara layak.',
+        'Berpikir diakronis menelusuri peristiwa secara memanjang dalam waktu (kronologis dari satu masa ke masa berikutnya), sedangkan sinkronis melebar dalam ruang pada satu kurun waktu tertentu.',
     },
     {
       id: 'ips-16',
@@ -614,14 +627,19 @@ export const ipsSubject: SubjectData = {
     {
       id: 'ips-28',
       number: 28,
-      chapterId: 'bab-3',
-      chapterTitle: 'Bab 3: Lingkungan & Praaksara',
+      chapterId: 'bab-1',
+      chapterTitle: 'Bab 1: Lokasi, Iklim, & Bencana',
       prompt:
-        'Prinsip pengelolaan sampah dengan cara memakai kembali botol kaca atau tas kain berulang kali agar tidak menambah timbunan sampah plastik termasuk penerapan prinsip ....',
-      options: ['prinsip reuse', 'prinsip reduce', 'prinsip replace', 'membakar habis'],
+        'Untuk mengurangi risiko bencana di daerah rawan gempa bumi dan pesisir, sekolah melakukan kegiatan sosialisasi jalur evakuasi, latihan simulasi tanggap darurat, serta penyuluhan siaga bencana. Upaya pengurangan risiko tersebut tergolong dalam ....',
+      options: [
+        'mitigasi nonstruktural',
+        'mitigasi struktural beton',
+        'reklamasi kawasan tambak',
+        'eksploitasi sumber mineral',
+      ],
       correctIndex: 0,
       explanation:
-        'Reuse berarti menggunakan kembali barang yang masih layak dipakai berulang kali sehingga mengurangi jumlah timbulan sampah baru.',
+        'Mitigasi nonstruktural meliputi peningkatan pengetahuan, penyuluhan, aturan tata ruang, dan simulasi jalur evakuasi; sedangkan mitigasi struktural membangun infrastruktur fisik seperti tanggul dan gedung tahan gempa.',
     },
     {
       id: 'ips-29',
@@ -659,21 +677,21 @@ export const ipsSubject: SubjectData = {
     },
   ],
   quickReviewPoints: [
-    'Lokasi absolut memakai koordinat lintang–bujur (tetap), sedangkan lokasi relatif melihat wilayah sekitarnya (dinamis).',
-    'Letak astronomis Indonesia: 6° LU – 11° LS dan 95° BT – 141° BT.',
-    'Rumus jarak peta: Jarak Sebenarnya (JS) = Jarak Peta (JP) × Penyebut Skala (lalu ubah cm ke km dibagi 100.000).',
-    'Urutan tingkatan norma dari ringan ke berat: Cara (Usage) → Kebiasaan (Folkways) → Tata Kelakuan (Mores) → Adat Istiadat (Customs).',
-    'Kelangkaan = kesenjangan kebutuhan tak terbatas dengan alat pemuas terbatas; diatasi lewat skala prioritas.',
-    'Pembabakan Praaksara: Paleolitikum (nomaden, batu kasar) → Mesolitikum (semi-sedenter, kjokkenmoddinger) → Neolitikum (menetap, bercocok tanam, kapak persegi/lonjong) → Megalitikum (menhir, dolmen) → Perundagian (logam/nekara).',
+    'Lokasi absolut memakai koordinat lintang–bujur (tetap: Indonesia 6° LU–11° LS & 95°–141° BT), sedangkan lokasi relatif melihat wilayah sekitarnya (dinamis).',
+    'Rumus jarak peta: Jarak Sebenarnya (JS) = Jarak Peta (JP) × Penyebut Skala (ubah cm ke km dibagi 100.000).',
+    'Perubahan iklim (Edisi Revisi): El Niño memicu kemarau panjang/kekeringan; La Niña memicu hujan lebat/banjir. Mitigasi terbagi struktural (fisik) & nonstruktural (edukasi/simulasi).',
+    'Urutan norma ringan ke berat: Cara (Usage) → Kebiasaan (Folkways) → Tata Kelakuan (Mores) → Adat Istiadat (Customs); Kelangkaan diatasi lewat skala prioritas.',
+    'Konsep Ilmu Sejarah (Edisi Revisi): 3 unsur (Manusia, Ruang, Waktu); Diakronis (memanjang dalam waktu) vs Sinkronis (melebar dalam ruang); Sumber Primer vs Sekunder.',
+    'Pembabakan Praaksara: Paleolitikum (nomaden, batu kasar) → Mesolitikum (semi-sedenter, kjokkenmoddinger) → Neolitikum (menetap, bercocok tanam) → Megalitikum (menhir, dolmen) → Perundagian (logam/nekara).',
   ],
   coreRules: [
     {
-      title: 'Rumus Skala Peta',
-      rule: 'Skala = Jarak pada Peta : Jarak Sebenarnya (dalam satuan cm). Untuk mencari Jarak Sebenarnya: JS = JP × Penyebut Skala.',
+      title: 'Rumus Skala Peta & Perubahan Iklim',
+      rule: 'JS = JP × Penyebut Skala (1 km = 100.000 cm). Pada iklim global: El Niño = kemarau panjang; La Niña = curah hujan berlebih.',
     },
     {
-      title: 'Empat Agen Sosialisasi',
-      rule: 'Keluarga (primer), Sekolah (formal), Teman Sebaya / Peer Group (solidaritas), dan Media Massa/Digital.',
+      title: 'Konsep Ilmu Sejarah: Diakronis vs Sinkronis',
+      rule: 'Diakronis = memanjang dalam waktu (kronologis antarzaman). Sinkronis = melebar dalam ruang (mendalam pada satu kurun waktu tertentu).',
     },
     {
       title: 'Revolusi Zaman Batu Muda (Neolitikum)',
@@ -682,8 +700,8 @@ export const ipsSubject: SubjectData = {
   ],
   sasTips: [
     {
-      title: 'Teliti Mengubah Satuan cm ke km pada Soal Peta',
-      tip: 'Ingat selalu 1 km = 100.000 cm (hilangkan 5 angka nol) saat mengubah hasil perkalian skala peta ke kilometer.',
+      title: 'Bedakan Mitigasi Struktural vs Nonstruktural',
+      tip: 'Jika soal menyebut pembangunan fisik (tanggul, bangunan tahan gempa, sabuk bakau) = Struktural. Jika menyebut edukasi, peta evakuasi, simulasi, dan perda = Nonstruktural.',
     },
     {
       title: 'Bedakan Cara (Usage) dan Tata Kelakuan (Mores)',
@@ -696,22 +714,28 @@ export const ipsSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Ilmu Pengetahuan Sosial untuk SMP Kelas VII (M. Nursa’ban, Supardi, dkk.)',
-      publisher: 'Pusat Perbukuan BSKAP Kemendikbudristek (SIBI)',
+      title: 'Ilmu Pengetahuan Sosial untuk SMP/MTs Kelas VII Edisi Revisi (M. Nursa’ban & Supardi)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikdasmen / Kemendikbudristek (SIBI)',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Buku Paket Resmi IPS Kelas 7 Semester 1 (Tema 01 Keluarga Awal Kehidupan & Tema 02 Keberagaman Lingkungan Sekitar).',
+      description: 'Buku Paket Resmi Terbaru TA 2026/2027 di Sidoarjo (Tema 1 Kehidupan Sosial & Kondisi Lingkungan Sekitar serta Tema 2 Keberagaman Lingkungan Sekitar).',
     },
     {
-      title: 'Artikel Geografi, Interaksi Sosial, Ekonomi, & Praaksara Kelas VII',
-      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
-      url: 'https://www.kompas.com/skola',
-      description: 'Artikel pendamping letak astronomis-geografis-geologis, angin muson, interaksi sosial asosiatif/disosiatif, kelangkaan, dan masa praaksara.',
+      title: 'Rangkuman IPS Kelas 7 Edisi Revisi: Lokasi, Perubahan Iklim, Bencana, & Sejarah',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping konektivitas antarruang, El Niño/La Niña, mitigasi bencana, interaksi sosial, ekonomi, dan pembabakan praaksara.',
+    },
+    {
+      title: 'Materi Lengkap IPS SMP: Peta, Ilmu Sejarah (Diakronis-Sinkronis), & Lembaga Sosial',
+      publisher: 'Zenius Education Blog (zenius.net)',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel penguatan logika skala peta, konsep manusia-ruang-waktu sejarah, norma & lembaga sosial, serta literasi keuangan pelajar.',
     },
     {
       title: 'Portal Asesmen Literasi Sosial & Sejarah Pusmendik',
       publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
       url: 'https://pusmendik.kemdikdasmen.go.id/',
-      description: 'Referensi soal literasi IPS berbasis cerita ekonomi, peta skala, dan tabel sejarah praaksara.',
+      description: 'Referensi soal literasi IPS berbasis cerita ekonomi, perubahan iklim, peta skala, dan tabel sejarah praaksara.',
     },
   ],
 };

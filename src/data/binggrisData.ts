@@ -12,7 +12,7 @@ export const binggrisSubject: SubjectData = {
   accentColor: '#6b3fa0',
   pixelBlockTheme: 'amethyst',
   description:
-    'Modul resmi English for Nusantara Kelas 7 Semester Ganjil: Chapter 1 About Me (Greetings, Self-Introduction, Hobbies), Chapter 2 Culinary and Me (Food, Texture, Recipes), & Chapter 3 Home Sweet Home (Rooms, Things at Home, Prepositions).',
+    'Modul resmi English for Nusantara Edisi Revisi Kelas 7 TA 2026/2027 arahan Dindikbud Kab. Sidoarjo: Chapter 1 About Me (Greetings, Self-Introduction, Hobbies), Chapter 2 Culinary and Me (Food, Texture, Recipes), & Chapter 3 Home Sweet Home (Rooms, Things at Home, Prepositions).',
   chapters: [
     {
       id: 'bab-1',
@@ -719,22 +719,28 @@ export const binggrisSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'English for Nusantara untuk SMP/MTs Kelas VII (Ika Lestari Damayanti, dkk.)',
-      publisher: 'Pusat Perbukuan BSKAP Kemendikbudristek (SIBI)',
+      title: 'English for Nusantara untuk SMP/MTs Kelas VII Edisi Revisi (Ika Lestari Damayanti, Yusnita Febrianti, dkk.)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikdasmen (SIBI)',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Buku Paket Resmi Bahasa Inggris Kelas 7 (Chapter 1 About Me, Chapter 2 Culinary and Me, Chapter 3 Home Sweet Home).',
+      description: 'Buku Paket Resmi Edisi Revisi Terbaru TA 2026/2027 arahan Dindikbud Kab. Sidoarjo (Chapter 1 About Me, Chapter 2 Culinary and Me, Chapter 3 Home Sweet Home).',
     },
     {
-      title: 'Artikel Grammar & Kosakata Bahasa Inggris Kelas VII (Simple Present, Pronouns, Prepositions)',
-      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
-      url: 'https://www.kompas.com/skola',
-      description: 'Artikel pendamping grammar Simple Present, pronouns, procedure text recipe, dan prepositions of place.',
+      title: 'Rangkuman Bahasa Inggris Kelas 7: Introduction, Pronouns, & Procedure Text',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping Simple Present Tense, personal/possessive pronouns, describing food & recipe, serta prepositions of place.',
+    },
+    {
+      title: 'Materi Lengkap Grammar & Vocabulary Bahasa Inggris SMP',
+      publisher: 'Zenius Education Blog (zenius.net)',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel pembahasan kalimat deskriptif ruangan rumah, imperative sentence pada resep, dan penggunaan articles a/an/the.',
     },
     {
       title: 'Portal Latihan Soal Literasi Bahasa Inggris Pusmendik',
       publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
       url: 'https://pusmendik.kemdikdasmen.go.id/',
-      description: 'Referensi soal literasi membaca berbasis teks dan tabel konteks Nusantara untuk persiapan SAS SMP.',
+      description: 'Referensi soal literasi membaca teks pendek, dialog, dan tabel konteks Nusantara untuk persiapan SAS SMP.',
     },
   ],
 };

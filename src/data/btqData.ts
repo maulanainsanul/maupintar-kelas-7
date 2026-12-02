@@ -12,7 +12,7 @@ export const btqSubject: SubjectData = {
   accentColor: '#b56c16',
   pixelBlockTheme: 'honey',
   description:
-    'Modul pendamping Muatan Lokal BTQ Kelas 7 Semester Ganjil Kabupaten Sidoarjo (Metode At-Tartil LP Ma’arif NU & Kemenag Kab. Sidoarjo): Bab 1 Makharijul Huruf & Sifat Huruf, Bab 2 Hukum Nun Sukun/Tanwin & Mim Sukun, dan Bab 3 Hukum Mad & Kaidah Menulis Huruf Sambung Hijaiyah.',
+    'Modul pendamping Muatan Lokal BTQ Kelas 7 TA 2026/2027 arahan Dindikbud & Kemenag Kab. Sidoarjo (Metode At-Tartil LP Ma’arif NU): Bab 1 Makharijul Huruf & Sifat Huruf, Bab 2 Hukum Nun Sukun/Tanwin & Mim Sukun, dan Bab 3 Hukum Mad & Kaidah Menulis Huruf Sambung Hijaiyah.',
   chapters: [
     {
       id: 'bab-1',
@@ -773,22 +773,28 @@ export const btqSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Panduan Praktis Metode At-Tartil (Jilid 1–6 & Tajwid Dasar)',
-      publisher: 'LP Ma’arif NU & Kementerian Agama Kabupaten Sidoarjo',
+      title: 'Panduan Praktis Metode At-Tartil (Jilid 1–6 & Ilmu Tajwid Dasar) — Edisi TA 2026/2027',
+      publisher: 'LP Ma’arif NU, Dindikbud & Kemenag Kabupaten Sidoarjo',
       url: 'https://pendis.kemenag.go.id/',
-      description: 'Kurikulum standar Muatan Lokal BTQ SMP/MTs Kabupaten Sidoarjo untuk makhraj, hukum nun/mim sukun, mad, dan imla’.',
+      description: 'Buku standar Muatan Lokal BTQ SMP/MTs Kabupaten Sidoarjo TA 2026/2027 untuk makharijul huruf, hukum nun/mim sukun, qalqalah, mad, dan imla’.',
     },
     {
       title: 'Qur’an Kemenag RI Daring & Ilmu Tajwid Resmi',
       publisher: 'Lajnah Pentashihan Mushaf Al-Qur’an Kemenag RI',
       url: 'https://quran.kemenag.go.id/',
-      description: 'Rujukan resmi penulisan rasm Utsmani, tanda waqaf, dan kaidah bacaan Al-Qur’an standar Indonesia.',
+      description: 'Rujukan resmi penulisan rasm Utsmani, harakat, tanda waqaf, dan kaidah bacaan Al-Qur’an standar Indonesia.',
     },
     {
-      title: 'Portal Asesmen Literasi Pusmendik Kemendikdasmen',
-      publisher: 'Pusat Asesmen Pendidikan (Pusmendik)',
-      url: 'https://pusmendik.kemdikdasmen.go.id/',
-      description: 'Referensi format evaluasi pemahaman teks keagamaan dan tabel kaidah tajwid berbasis literasi.',
+      title: 'Rangkuman Tajwid Lengkap: Hukum Nun Sukun/Tanwin, Mim Sukun, & Mad',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping pengelompokan huruf Izhar, Idgham Bighunnah/Bilaghunnah, Iqlab, Ikhfa’, Qalqalah Kubra/Sughra, dan Mad Thabi’i.',
+    },
+    {
+      title: 'Materi Baca Tulis Al-Qur’an & Asesmen Literasi (Zenius & Pusmendik)',
+      publisher: 'Zenius Education Blog & Pusmendik Kemendikdasmen',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel pendukung identifikasi Izhar Wajib, kaidah penyambungan huruf hijaiyah (imla’), serta latihan soal analisis ayat tajwid.',
     },
   ],
 };

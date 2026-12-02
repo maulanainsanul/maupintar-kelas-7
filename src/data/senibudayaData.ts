@@ -12,7 +12,7 @@ export const senibudayaSubject: SubjectData = {
   accentColor: '#9e4b2c',
   pixelBlockTheme: 'terracotta',
   description:
-    'Modul resmi Seni Budaya (Seni Rupa) Kelas 7 Semester Ganjil: Unit 1 Menggambar (Unsur Rupa Dasar, Teknik Arsiran, Komposisi Alam Benda & Grid) & Unit 2 Mendesain (Pola Organis, Pola Geometris, dan Aplikasi Desain).',
+    'Modul resmi Seni Budaya (Seni Rupa) Kelas 7 TA 2026/2027 Kab. Sidoarjo sesuai Buku Edisi Revisi Kemendikdasmen: Unit 1 Menggambar (Unsur Rupa Dasar, Teknik Arsiran, Komposisi Alam Benda & Grid) & Unit 2 Mendesain (Pola Organis, Pola Geometris, dan Aplikasi Desain).',
   chapters: [
     {
       id: 'bab-1',
@@ -648,16 +648,22 @@ export const senibudayaSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Buku Panduan Guru Seni Rupa untuk SMP Kelas VII',
-      publisher: 'Ardhana Riswarie & Vincent Albert Samoel — Kemendikbudristek (SIBI)',
-      url: 'https://buku.kemdikbud.go.id/katalog/buku-panduan-guru-seni-rupa-untuk-smp-kelas-vii',
-      description: 'Buku Panduan Resmi Seni Budaya (Seni Rupa) Kelas 7 (Unit 1 Menggambar & Unit 2 Mendesain).',
+      title: 'Seni Rupa untuk SMP/MTs Kelas VII Edisi Revisi (Ardhana Riswarie & Vincent Albert Samoel)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikdasmen (SIBI)',
+      url: 'https://buku.kemdikbud.go.id/',
+      description: 'Buku Panduan Resmi Edisi Revisi Terbaru TA 2026/2027 arahan Dindikbud Kab. Sidoarjo (Unit 1 Menggambar & Unit 2 Mendesain Ragam Hias).',
     },
     {
-      title: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikbudristek)',
-      publisher: 'Pusat Perbukuan Kemendikbudristek',
-      url: 'https://buku.kemdikbud.go.id/',
-      description: 'Sumber rujukan buku teks resmi Kemendikbudristek Kurikulum Merdeka.',
+      title: 'Rangkuman Seni Budaya Kelas 7: Unsur Rupa, Prinsip Komposisi, & Ragam Hias',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping unsur titik-garis-bidang-tekstur, teknik arsir/dussel/pointilis, serta motif organis, geometris, dan figuratif.',
+    },
+    {
+      title: 'Materi Lengkap Seni Rupa SMP: Jenis Pensil, Warna, & Pola Geometris',
+      publisher: 'Zenius Education Blog (zenius.net)',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel penguatan fungsi kode pensil H dan B, warna primer-sekunder-tersier, serta prinsip keseimbangan dalam menggambar model.',
     },
     {
       title: 'Portal Asesmen Literasi Seni & Budaya Pusmendik',

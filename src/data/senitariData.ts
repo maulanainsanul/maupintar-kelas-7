@@ -12,7 +12,7 @@ export const senitariSubject: SubjectData = {
   accentColor: '#822238',
   pixelBlockTheme: 'crimson',
   description:
-    'Modul resmi Seni Tari Kelas 7 Semester Ganjil (Non Dwishiera Cahya Anasta, dkk., Kemendikbudristek): Unit 1 Sejarah, Fungsi, & Jenis Tari Tradisional (termasuk Tari Banjar Kemuning Sidoarjo) dan Unit 2 Unsur Utama Gerak Tari (Ruang, Tenaga, Waktu, Pola Lantai, Gerak Murni vs Maknawi).',
+    'Modul resmi Seni Tari Kelas 7 TA 2026/2027 Kab. Sidoarjo sesuai Buku Edisi Revisi Kemendikdasmen (Non Dwishiera Cahya Anasta, dkk.): Unit 1 Sejarah, Fungsi, & Jenis Tari Tradisional (termasuk Tari Banjar Kemuning Sidoarjo) dan Unit 2 Unsur Utama Gerak Tari.',
   chapters: [
     {
       id: 'bab-1',
@@ -771,22 +771,28 @@ export const senitariSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Buku Panduan Guru Seni Tari untuk SMP Kelas VII',
-      publisher: 'Non Dwishiera Cahya Anasta, dkk. — Kemendikbudristek (SIBI)',
+      title: 'Seni Tari untuk SMP/MTs Kelas VII Edisi Revisi (Non Dwishiera Cahya Anasta, dkk.)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikdasmen (SIBI)',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Buku kurikulum resmi Unit 1 Sejarah & Fungsi Tari dan Unit 2 Unsur Utama & Teknik Gerak Tari.',
-    },
-    {
-      title: 'Portal Latihan Soal & Asesmen Literasi Pusmendik',
-      publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
-      url: 'https://pusmendik.kemdikdasmen.go.id/',
-      description: 'Rujukan format soal pemahaman teks dan tabel budaya Nusantara untuk evaluasi SAS SMP.',
+      description: 'Buku Kurikulum Resmi Edisi Revisi Terbaru TA 2026/2027 arahan Dindikbud Kab. Sidoarjo (Unit 1 Sejarah & Fungsi Tari dan Unit 2 Unsur Utama & Teknik Gerak Tari).',
     },
     {
       title: 'Warisan Budaya Takbenda Jawa Timur (Tari Banjar Kemuning Sidoarjo)',
       publisher: 'Dinas Pendidikan & Kebudayaan Provinsi Jawa Timur',
       url: 'https://dindik.jatimprov.go.id/',
-      description: 'Rujukan konteks seni tari tradisional Jawa Timur dan Kabupaten Sidoarjo pada Kurikulum Merdeka.',
+      description: 'Rujukan resmi konteks tari tradisional Kabupaten Sidoarjo dan Jawa Timur (Tari Banjar Kemuning & Tari Remo) pada Kurikulum Merdeka.',
+    },
+    {
+      title: 'Rangkuman Seni Tari Kelas 7: Fungsi Tari & Unsur Tenaga, Ruang, Waktu',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping klasifikasi tari upacara-hiburan-pertunjukan, level gerak, pola lantai lurus/lengkung, serta properti tari daerah.',
+    },
+    {
+      title: 'Materi Lengkap Tari Tradisional SMP & Literasi Pusmendik',
+      publisher: 'Zenius Education Blog (zenius.net)',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel penguatan analisis wiraga-wirama-wirasa, iringan internal/eksternal tari, dan contoh soal tabel budaya Nusantara.',
     },
   ],
 };

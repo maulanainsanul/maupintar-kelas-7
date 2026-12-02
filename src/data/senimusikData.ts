@@ -12,7 +12,7 @@ export const senimusikSubject: SubjectData = {
   accentColor: '#1f6f78',
   pixelBlockTheme: 'prismarine',
   description:
-    'Modul resmi Seni Musik Kelas 7 Semester Ganjil (Caecillia Hardiarini & Andre Marino Jobs, Kemendikbudristek): Bab 1 Bernyanyi Solo (Teknik Vokal & Pernapasan), Bab 2 Bermain Alat Musik Sederhana (Melodis & Ritmis), dan Bab 3 Bernyanyi Bersama (Unisono & Paduan Suara).',
+    'Modul resmi Seni Musik Kelas 7 TA 2026/2027 Kab. Sidoarjo sesuai Buku Edisi Revisi Kemendikdasmen (Caecillia Hardiarini & Andre Marino Jobs): Bab 1 Bernyanyi Solo, Bab 2 Bermain Alat Musik Sederhana, dan Bab 3 Bernyanyi Bersama.',
   chapters: [
     {
       id: 'bab-1',
@@ -771,22 +771,28 @@ export const senimusikSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Buku Panduan Guru Seni Musik untuk SMP Kelas VII',
-      publisher: 'Caecillia Hardiarini & Andre Marino Jobs — Kemendikbudristek (SIBI)',
+      title: 'Seni Musik untuk SMP/MTs Kelas VII Edisi Revisi (Caecillia Hardiarini & Andre Marino Jobs)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikdasmen (SIBI)',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Buku kurikulum resmi Bab 1 Bernyanyi Solo, Bab 2 Bermain Alat Musik Sederhana, dan Bab 3 Bernyanyi Bersama.',
+      description: 'Buku Kurikulum Resmi Edisi Revisi Terbaru TA 2026/2027 arahan Dindikbud Kab. Sidoarjo (Bab 1 Bernyanyi Solo, Bab 2 Bermain Alat Musik Sederhana, Bab 3 Bernyanyi Bersama).',
     },
     {
-      title: 'Portal Latihan Soal & Asesmen Literasi-Numerasi Pusmendik',
+      title: 'Rangkuman Seni Musik Kelas 7: Teknik Vokal, Pernapasan, & Alat Musik',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping artikulasi-intonasi-phrasering, pernapasan diafragma, pembagian instrumen ritmis-melodis-harmonis, dan unisono.',
+    },
+    {
+      title: 'Materi Lengkap Musik SMP: Notasi Angka, Tanda Birama, & Ansambel',
+      publisher: 'Zenius Education Blog (zenius.net)',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel pengayaan hitung ketukan notasi angka, paduan suara kanon/akappela, dan klasifikasi alat musik tradisional Nusantara.',
+    },
+    {
+      title: 'Portal Latihan Soal & Asesmen Literasi Seni Musik Pusmendik',
       publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
       url: 'https://pusmendik.kemdikdasmen.go.id/',
-      description: 'Referensi resmi bentuk soal literasi berbasis teks dan tabel konteks Nusantara untuk persiapan SAS SMP.',
-    },
-    {
-      title: 'Capaian Pembelajaran Seni Musik Fase D Kurikulum Merdeka',
-      publisher: 'Badan Standar, Kurikulum, dan Asesmen Pendidikan (BSKAP)',
-      url: 'https://kurikulum.kemdikbud.go.id/',
-      description: 'Acuan standar kompetensi teknik vokal, instrumen sederhana, dan sajian musik bersama Kelas VII.',
+      description: 'Referensi resmi bentuk soal literasi musik berbasis teks dan tabel konteks Nusantara untuk persiapan SAS SMP.',
     },
   ],
 };

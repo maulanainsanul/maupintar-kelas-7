@@ -12,7 +12,7 @@ export const pabpSubject: SubjectData = {
   accentColor: '#3b8526',
   pixelBlockTheme: 'emerald',
   description:
-    'Modul pendamping lengkap SAS Ganjil Kelas 7 Kabupaten Sidoarjo sesuai Buku Siswa PAI & Budi Pekerti Kemendikbudristek (Bab I–V): Al-Qur’an & Sunah, Asmaulhusna, Salat & Zikir, Sujud Sunah, serta Damaskus Pusat Peradaban Bani Umayyah.',
+    'Modul pendamping lengkap SAS Ganjil Kelas 7 TA 2026/2027 Kabupaten Sidoarjo sesuai Buku Siswa PAI & Budi Pekerti Edisi Revisi Kemendikdasmen (Bab I–V): Al-Qur’an & Sunah, Asmaulhusna, Salat & Zikir, Sujud Sunah, serta Damaskus Pusat Peradaban Bani Umayyah.',
   chapters: [
     {
       id: 'bab-1',
@@ -350,10 +350,10 @@ export const pabpSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas VII',
-      publisher: 'Rudi Ahmad Suryadi & Sumiyati — Kemendikbudristek (SIBI)',
+      title: 'Pendidikan Agama Islam dan Budi Pekerti SMP/MTs Kelas VII Edisi Revisi (Rudi Ahmad Suryadi & Sumiyati)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikdasmen (SIBI)',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Buku paket resmi PAI & Budi Pekerti Kelas 7 SMP Kurikulum Merdeka (Bab I–V).'
+      description: 'Buku Paket Resmi Edisi Revisi Terbaru TA 2026/2027 arahan Dindikbud Kab. Sidoarjo (Bab I Al-Qur’an & Hadis hingga Bab V Damaskus/Bani Umayyah).'
     },
     {
       title: 'Al-Qur’an Digital & Tafsir Resmi Kementerian Agama RI',
@@ -362,16 +362,16 @@ export const pabpSubject: SubjectData = {
       description: 'Referensi resmi teks Arab, terjemah, dan tafsir Q.S. an-Nisa’ [4]: 59, an-Nahl [16]: 64, al-‘Ankabut [29]: 45, dan ar-Ra’d [13]: 28.'
     },
     {
-      title: 'Portal Asesmen Literasi PAI Pusmendik & Pendis Kemenag',
-      publisher: 'Pusmendik Kemendikdasmen & Ditjen Pendis Kemenag RI',
-      url: 'https://pusmendik.kemdikdasmen.go.id/',
-      description: 'Referensi latihan soal literasi keagamaan berbasis teks dan tabel konteks SMP Kurikulum Merdeka.'
+      title: 'Rangkuman PAI Kelas 7: Tajwid Alif Lam, Asmaulhusna, Sujud, & Bani Umayyah',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping hukum Alif Lam Syamsiyah/Qamariyah, makna Asmaulhusna, syarat rukun salat, tata cara sujud, dan sejarah Bani Umayyah.'
     },
     {
-      title: 'Artikel Pendamping Pembelajaran PAI Kelas VII',
-      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
-      url: 'https://www.kompas.com/skola',
-      description: 'Artikel ringkasan mudah dipahami mengenai Al-Qur’an & Hadis, Asmaulhusna, salat, sujud sunah, dan Bani Umayyah.'
+      title: 'Materi Lengkap PAI SMP & Asesmen Literasi Pusmendik',
+      publisher: 'Zenius Education Blog & Pusmendik Kemendikdasmen',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel pengayaan pemahaman dalil Al-Qur’an, akhlak ikhlas/tawaduk, serta contoh latihan soal cerita & tabel PAI Kurikulum Merdeka.'
     }
   ],
   questions: [

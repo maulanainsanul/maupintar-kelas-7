@@ -10,7 +10,7 @@ const SPLASHES = [
   'MauPintar Pocket Edition!',
   '15 Mapel Lengkap Semester Ganjil!',
   'Siap Hadapi SAS Sidoarjo!',
-  'Buku Resmi Kemendikbudristek!',
+  'Buku Edisi Revisi 2026–2027!',
   '100% Anti-Cheat Terlindungi!',
   'Tabel Konsep Praktis!',
   'Download Otomatis Stempel Asli!',

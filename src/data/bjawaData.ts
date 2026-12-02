@@ -12,7 +12,7 @@ export const bjawaSubject: SubjectData = {
   accentColor: '#3f5266',
   pixelBlockTheme: 'quartz',
   description:
-    'Modul lengkap Muatan Lokal Bahasa Jawa (Jawa Timur / Sidoarjo) Kelas 7 Semester Ganjil mengacu Kirtya Basa: Wulangan 1 Teks Tanggapan Dheskriptif (Tembung Lingga & Andhahan), Wulangan 2 Crita Pengalaman & Unggah-Ungguh Basa, lan Wulangan 3 Geguritan saha Crita Rakyat.',
+    'Modul lengkap Muatan Lokal Bahasa Jawa SMP Kelas 7 Semester Ganjil Kabupaten Sidoarjo TA 2026/2027 mengacu Buku Waskito Basa Jawa (Kurikulum Merdeka) & Kirtya Basa (Dindik Jatim): Teks Dheskriptif-Narasi, Unggah-Ungguh Basa, Tembang Macapat (Piwulang), Geguritan, & Crita Rakyat.',
   chapters: [
     {
       id: 'bab-1',
@@ -135,15 +135,15 @@ export const bjawaSubject: SubjectData = {
     {
       id: 'bab-3',
       number: 3,
-      title: 'Wulangan 3: Geguritan & Crita Rakyat Jawa Timur',
-      subtitle: 'Unsur Geguritan, Teknik Maca (Wirama, Wirasa, Wiraga, Wicara), lan Amanat Crita Rakyat',
+      title: 'Wulangan 3: Tembang Piwulang, Geguritan, & Crita Rakyat',
+      subtitle: 'Tembang Macapat (Gambuh: Guru Gatra/Wilangan/Lagu), Geguritan 4W, lan Legenda Jawa Timur',
       summary:
-        'Geguritan yaiku puisi Jawa gagrag anyar kang ora kaiket dening guru gatra, guru wilangan, lan guru lagu, dene crita rakyat Jawa Timur ngemot piwulang budi pekerti luhur kang diwarisake turun-temurun.',
+        'Miturut buku Waskito Basa Jawa lan Kirtya Basa, wulangan iki ngrembug Tembang Macapat minangka piwulang luhur kang kaiket paugeran guru gatra, wilangan, lan lagu; Geguritan (puisi bebas 4W); saha Crita Rakyat Jawa Timur.',
       numberedPoints: [
         {
-          heading: '1. Pengertian lan Titikan Geguritan',
+          heading: '1. Teks Piwulang Tembang Macapat (Gambuh) vs Geguritan Bebas',
           detail:
-            'Geguritan yaiku karangan sastra Jawa kang wujud puisi bebas (gagrag anyar). Beda karo tembang macapat kang kaiket paugeran guru gatra, guru wilangan, lan guru lagu, geguritan luwih mardika nanging tetep ngutamakake pilihan tembung kang endah (diksi/purwakanthi) sarta amanat kang jero.',
+            'Ing buku Waskito Basa Jawa Kurikulum Merdeka Sidoarjo, tembang piwulang (Serat Wulangreh) nggunakake Tembang Macapat kang kaiket telung paugeran: Guru Gatra (cacahing gatra/larik saben sapada), Guru Wilangan (cacahing wanda/suku kata saben gatra), lan Guru Lagu (dhong-dhinging swara vokal pungkasan gatra). Tuladhane Tembang Gambuh nduweni paugeran: 7u, 10u, 12i, 8u, 8o (5 gatra). Kosok baline, Geguritan yaiku puisi Jawa gagrag anyar kang mardika tanpa kaiket guru gatra, wilangan, lan lagu, nanging tetep ngutamakake pilihan tembung endah (purwakanthi).',
         },
         {
           heading: '2. Patang Perangan Penting Maca Geguritan (4W)',
@@ -158,16 +158,14 @@ export const bjawaSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Paugeran Maca Geguritan (4W) & Unsur Intrinsik Crita Rakyat Jawa Timur',
-          caption: 'Materi Wulangan 3 Buku Kirtya Basa Kelas VII Dinas Pendidikan Provinsi Jawa Timur.',
+          title: 'Paugeran Tembang Macapat, Geguritan (4W), & Crita Rakyat Jawa Timur',
+          caption: 'Materi Wulangan 3 Buku Waskito Basa Jawa (Kurikulum Merdeka Sidoarjo) & Kirtya Basa Dindik Jatim.',
           illustrationType: 'unggahungguh',
-          headers: ['Bab / Unsur Sastra Jawa', 'Pangerten Baku (Kirtya Basa Jatim)', 'Ciri-Ciri & Paugeran Pokok (4W)', 'Tuladha Nyata & Pitutur Luhur SAS'],
+          headers: ['Bab / Unsur Sastra Jawa', 'Pangerten Baku (Waskito & Kirtya Basa)', 'Ciri-Ciri & Paugeran Pokok', 'Tuladha Nyata & Pitutur Luhur SAS'],
           rows: [
-            ['Wicara (Olah Vokal)', 'Kridhaning pocapan lan lafal abjad vokal/konsonan', 'Artikulasi cetha, ora groyok, beda ta/tha lan da/dha trep', 'Maca: "Dhadha manuk" kudu beda cetha karo tembung "dada"'],
-            ['Wirama (Irama & Lagu)', 'Alon-cepete lan endhek-dhuwure swara / lagu ukara', 'Tempo ora kebanteren, ngetutake dinamika lan tandha wacan', 'Nalika ukara pitakon intonasi munggah, ukara sedhih intonasi alon'],
-            ['Wirasa (Penjiwaan Rasa)', 'Pangrasa lan penjiwaan jero marang isi geguritan', 'Rasa batin salaras karo tema puisi (trenyuh, bungah, semangat)', 'Geguritan tema pahlawan diwaca swara tegas lan semangat membara'],
-            ['Wiraga (Solah Bawa)', 'Obahing awak lan ekspresi polatan rai (mimik muka)', 'Pasemon luwes ora kaku, patrap jumeneng jejeg, mripat nyebar yakin', 'Polatan rai sumringah nalika maca bait bungah, sedhih nalika prihatin'],
-            ['Crita Rakyat Sura & Baya', 'Crita fabel-legenda asal mula jeneng Kutha Surabaya', 'Kewan hiu Sura lan baya Baya rebutan mangsa ing kali & segara', 'Piwulang luhur: aja serakah, tansah netepi janji, lan njaga karukunan'],
+            ['Tembang Macapat (Gambuh)', 'Puisi tembang Jawa tradisional kang kaiket paugeran baku', 'Guru Gatra (baris), Guru Wilangan (suku kata), Guru Lagu (vokal akhir): 7u,10u,12i,8u,8o', 'Serat Wulangreh ngemot piwulang luhur supados tansah andhap asor'],
+            ['Geguritan & 4W', 'Puisi Jawa gagrag anyar bebas tanpa kaiket paugeran macapat', 'Maca nggatekake 4W: Wicara (lafal), Wirama (intonasi), Wirasa (jiwa), Wiraga (mimik)', 'Geguritan tema ibu diwaca alus (wirama) lan polatan khidmat (wiraga)'],
+            ['Crita Rakyat Sura & Baya', 'Crita fabel-legenda anonim asal mula jeneng Kutha Surabaya', 'Kewan hiu Sura lan baya Baya rebutan mangsa ing kali & segara', 'Piwulang luhur: aja serakah, tansah netepi janji, lan njaga karukunan'],
             ['Legenda Sri Tanjung', 'Crita asal-usul kutha Banyuwangi Jawa Timur', 'Patih Sidapaksa salah tampa marang kasetyane garwane Dewi Sri Tanjung', 'Piwulang luhur: aja gampang kena hasutan utawa fitnah tanpa bukti'],
           ],
         },
@@ -622,13 +620,13 @@ export const bjawaSubject: SubjectData = {
       id: 'bjw-26',
       number: 26,
       chapterId: 'bab-3',
-      chapterTitle: 'Wulangan 3: Geguritan & Crita Rakyat',
+      chapterTitle: 'Wulangan 3: Tembang Macapat & Geguritan',
       prompt:
-        'Ing unsur intrinsik crita rakyat, piwulang utawa pesen moral becik kang pengin disampekake dening crita kasebut marang pamaca diarani ....',
-      options: ['alur maju crita', 'latar wektu esuk', 'paraga antagonis', 'amanat crita becik'],
+        'Ing buku Waskito Basa Jawa Kelas VII, Tembang Macapat Gambuh ngemot piwulang luhur lan kaiket paugeran baku. Cacahing wanda (suku kata) saben sapada/larik ing tembang macapat diarani ....',
+      options: ['guru gatra tembang', 'guru lagu swara', 'purwakanthi guru', 'guru wilangan'],
       correctIndex: 3,
       explanation:
-        'Amanat yaiku piwulang luhur utawa nilai moral positif kang bisa dijupuk lan ditrapake dening pamaca sawise maca crita.',
+        'Guru wilangan yaiku cacahing wanda (suku kata) saben sagatra/larik; guru gatra = cacahing larik saben sapada; guru lagu = tibaning swara vokal pungkasan gatra.',
     },
     {
       id: 'bjw-27',
@@ -696,11 +694,10 @@ export const bjawaSubject: SubjectData = {
   ],
   quickReviewPoints: [
     'Struktur Teks Tanggapan Dheskriptif: Idhentifikasi → Klasifikasi/Dheskripsi Bagean → Dheskripsi Manfaat/Kesan.',
-    'Tembung Lingga = kata dasar (tuku, tulis, sapu); Tembung Andhahan = wis oleh wuwuhan: ater-ater (ngarep: dak-/ko-/di-/m-/n-/ny-/ng-), seselan (tengah: -in-/-um-), panambang (mburi: -i/-ake/-en).',
-    'Unggah-ungguh basa: Ngoko Lugu (kanca raket), Ngoko Alus (ngoko + krama inggil), Krama Lugu, Krama Alus (tumrap wong tuwa/guru).',
-    'Paugeran mutlak Krama Alus: Krama Inggil (dhahar, sare, tindak, kondur, mundhut) MUNG kanggo wong liya sing diajeni; kanggo awake dhewe ("kula") tetep nedha, tilem, kesah, wangsul, tumbas.',
-    'Geguritan = puisi Jawa bebas (gagrag anyar) tanpa guru gatra/wilangan/lagu.',
-    'Patang unsur maca geguritan (4W): Wicara (lafal cetha), Wirama (intonasi/jeda), Wirasa (penghayatan), Wiraga (mimik & gestur).',
+    'Tembung Lingga = kata dasar (tuku, tulis, sapu); Tembung Andhahan = oleh wuwuhan: ater-ater (dak-/ko-/di-/m-/n-/ny-/ng-), seselan (-in-/-um-), panambang (-i/-ake/-en).',
+    'Unggah-ungguh basa: Ngoko Lugu, Ngoko Alus, Krama Lugu, Krama Alus; Krama Inggil (dhahar, sare, tindak, kondur) MUNG kanggo wong liya, dudu awake dhewe ("kula").',
+    'Tembang Macapat (Waskito Basa Jawa): kaiket guru gatra (cacah larik), guru wilangan (cacah wanda/suku kata), lan guru lagu (vokal akhir); Gambuh = 7u, 10u, 12i, 8u, 8o.',
+    'Geguritan = puisi Jawa bebas (gagrag anyar) tanpa guru gatra/wilangan/lagu; maca nganggo 4W (Wicara, Wirama, Wirasa, Wiraga).',
   ],
   coreRules: [
     {
@@ -708,8 +705,8 @@ export const bjawaSubject: SubjectData = {
       rule: 'Aja nggunakake krama inggil (dhahar, sare, tindak, kondur) kanggo awak dhewe ("kula"). Trepna nedha, tilem, kesah, wangsul kanggo awak dhewe.',
     },
     {
-      title: 'Rumus Tembung Andhahan',
-      rule: 'Tembung Andhahan = Tembung Lingga + Ater-ater (awal) / Seselan (sisipan -in-, -um-) / Panambang (akhir -i, -ake, -en).',
+      title: 'Rumus Paugeran Macapat vs Geguritan',
+      rule: 'Macapat kaiket Guru Gatra (baris), Guru Wilangan (suku kata), Guru Lagu (vokal akhir). Geguritan iku puisi bebas ora kaiket paugeran kasebut.',
     },
     {
       title: 'Paugeran 4W Maca Geguritan',
@@ -723,31 +720,37 @@ export const bjawaSubject: SubjectData = {
     },
     {
       title: 'Titikake Seselan -in- lan -um- ing Soal Paramasastra',
-      tip: 'Seselan tansah manggon ing tengah sawise aksara konsonan kapisan: tulis → tinulis, tindak → tumindak, kripik/kelip → kumelip.',
+      tip: 'Seselan tansah manggon ing tengah sawise aksara konsonan kapisan: tulis → tinulis, tindak → tumindak, kelip → kumelip.',
     },
     {
       title: 'Bedakake Geguritan karo Tembang Macapat',
-      tip: 'Yen soal takon puisi Jawa bebas tanpa kaiket guru gatra/wilangan/lagu, wangsulane mesthi Geguritan.',
+      tip: 'Yen soal nyebut puisi bebas tanpa guru gatra/wilangan/lagu = Geguritan. Yen nyebut pathokan 7u, 10u, 12i, 8u, 8o = Tembang Gambuh (Macapat).',
     },
   ],
   officialSources: [
     {
-      title: 'Kirtya Basa Kanggo SMP/MTs Kelas VII (Muatan Lokal Wajib Bahasa Jawa Provinsi Jawa Timur)',
-      publisher: 'Samsul Hadi, dkk. — Dinas Pendidikan Provinsi Jawa Timur',
+      title: 'Waskito Basa Jawa SMP/MTs Kelas VII Kurikulum Merdeka (Pegangan Muatan Lokal Sidoarjo)',
+      publisher: 'Suparlan, dkk. — Rujukan Sekolah SMP Kabupaten Sidoarjo TA 2026/2027',
       url: 'https://dindik.jatimprov.go.id/',
-      description: 'Buku Paket Resmi Muatan Lokal Bahasa Jawa SMP Kelas 7 Wilayah Jawa Timur (termasuk Kabupaten Sidoarjo).',
+      description: 'Buku paket pendamping wajib Muatan Lokal Bahasa Jawa Kurikulum Merdeka SMP di Kabupaten Sidoarjo (Narasi, Unggah-Ungguh, Piwulang Macapat Gambuh, & Legenda).',
     },
     {
-      title: 'Balai Bahasa Provinsi Jawa Timur — Kamus & Pembinaan Bahasa Daerah',
-      publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikbudristek',
+      title: 'Kirtya Basa Kanggo SMP/MTs Kelas VII (Samsul Hadi, dkk.)',
+      publisher: 'Dinas Pendidikan Provinsi Jawa Timur & Balai Bahasa Jatim',
       url: 'https://balaibahasajatim.kemdikbud.go.id/',
-      description: 'Rujukan resmi ejaan baku bahasa Jawa (EYD/Ejaan Bahasa Jawa) serta sastra daerah Jawa Timur.',
+      description: 'Buku rujukan utama teks dheskriptif, paramasastra (lingga/andhahan), unggah-ungguh basa, lan geguritan Jawa Timur.',
     },
     {
-      title: 'Portal Asesmen Literasi & Budaya Nusantara Pusmendik',
-      publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
-      url: 'https://pusmendik.kemdikdasmen.go.id/',
-      description: 'Referensi format soal literasi teks deskriptif, unggah-ungguh, dan sastra daerah berbasis tabel.',
+      title: 'Rangkuman Bahasa Jawa SMP: Unggah-Ungguh, Macapat Gambuh, Seselan, & Geguritan',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping struktur teks deskripsi Jawa, guru gatra-wilangan-lagu macapat, seselan (-in-, -um-), dan perbandingan geguritan.',
+    },
+    {
+      title: 'Materi Bahasa Daerah & Literasi Nusantara (Zenius & Pusmendik)',
+      publisher: 'Zenius Education Blog & Pusmendik Kemendikdasmen',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel pendukung pemahaman paribasan, tembung saroja, basa rinengga, serta latihan soal cerita dan tabel unggah-ungguh basa.',
     },
   ],
 };

@@ -21,7 +21,7 @@ export function Footer({ onNavigate, examActive }: FooterProps) {
               SAS Pintar · MauPintar Bimbingan Belajar
             </p>
             <p className="text-xs text-[#a8a293]">
-              Khusus Kelas 7 SMP · Kurikulum Merdeka · Bank Soal Persiapan SAS Ganjil Sidoarjo
+              Khusus Kelas 7 SMP · Kurikulum Merdeka TA 2026/2027 · Buku Edisi Revisi &amp; Arahan Dindikbud Sidoarjo
             </p>
           </div>
         </div>

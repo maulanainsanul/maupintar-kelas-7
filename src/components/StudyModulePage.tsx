@@ -380,7 +380,7 @@ export function StudyModulePage({
 
                 <div className="bg-[#f0ede4] border-l-4 border-[#3b8526] p-2.5 text-xs text-[#2b271f] flex items-center justify-between gap-2 no-print">
                   <div>
-                    <span className="font-bold text-[#235715]">Standar SAS (Font 11pt · Spasi 1):</span> Rangkuman komparatif padat hafalan cepat mengacu Buku Paket Kemendikbud, Modul Pendamping Siswa, &amp; Kisi-Kisi SAS Sidoarjo tanpa bertele-tele.
+                    <span className="font-bold text-[#235715]">Standar SAS (Font 11pt · Spasi 1):</span> Rangkuman komparatif padat hafalan cepat mengacu Buku Edisi Revisi Kemendikdasmen, Modul Pendamping Siswa, &amp; Arahan Dindikbud Sidoarjo TA 2026/2027 tanpa bertele-tele.
                   </div>
                   <span className="hidden sm:inline font-mono font-bold text-[10px] bg-[#181a1f] text-[#ffd84d] px-2 py-0.5 whitespace-nowrap">
                     BEKAL 30 SOAL SAS
@@ -397,7 +397,7 @@ export function StudyModulePage({
                         <p className="text-xs sm:text-sm text-[#4a4337] mt-0.5">{vt.caption}</p>
                       </div>
                       <span className="text-[11px] font-mc-mono bg-[#181a1f] text-[#ffd84d] px-2 py-0.5 font-bold">
-                        Buku Kemendikbud &amp; Modul Guru
+                        Buku Edisi Revisi Kemendikdasmen &amp; Dindik Sidoarjo 2026–2027
                       </span>
                     </div>
 
@@ -658,12 +658,12 @@ export function StudyModulePage({
           </div>
         </div>
 
-        {/* Tautan Sumber Resmi Kemendikbud / Kemenag */}
+        {/* Tautan Sumber Resmi Kemendikbud (SIBI) & Artikel Pendamping */}
         <div className="pt-4 border-t-2 border-[#cfc6b2] space-y-3">
           <h2 className="font-mc-display text-base sm:text-lg font-bold text-[#181a1f]">
-            Sumber Resmi Kemendikbudristek &amp; Kementerian Agama RI
+            Sumber Buku Paket Kemendikbud (SIBI) &amp; Artikel Pendamping (Ruangguru, Zenius, dll.)
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
             {selectedSubject.officialSources.map((src, idx) => (
               <a
                 key={idx}

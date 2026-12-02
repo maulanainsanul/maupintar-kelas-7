@@ -12,7 +12,7 @@ export const bindoSubject: SubjectData = {
   accentColor: '#c99e18',
   pixelBlockTheme: 'gold',
   description:
-    'Modul pendamping lengkap SAS Ganjil Kelas 7 Kabupaten Sidoarjo sesuai Buku Siswa Bahasa Indonesia Kemendikbudristek (Bab I–III): Bab I Jelajah Nusantara (Teks Deskripsi), Bab II Berkelana di Dunia Imajinasi (Puisi Rakyat & Cerita Fantasi), dan Bab III Hal yang Baik bagi Tubuh (Teks Prosedur).',
+    'Modul pendamping lengkap SAS Ganjil Kelas 7 TA 2026/2027 Kab. Sidoarjo sesuai Buku Siswa Bahasa Indonesia Edisi Revisi Kemendikdasmen (Bab I–III): Bab I Jelajah Nusantara (Teks Deskripsi), Bab II Berkelana di Dunia Imajinasi (Puisi Rakyat & Cerita Fantasi), dan Bab III Hal yang Baik bagi Tubuh (Teks Prosedur).',
   chapters: [
     {
       id: 'bab-1',
@@ -233,28 +233,28 @@ export const bindoSubject: SubjectData = {
   ],
   officialSources: [
     {
-      title: 'Bahasa Indonesia untuk SMP Kelas VII (Kurikulum Merdeka)',
-      publisher: 'Rakhma Subarna, Sofie Dewayani, Cicilia Erni Setyowati — Kemendikbudristek (SIBI)',
+      title: 'Bahasa Indonesia untuk SMP/MTs Kelas VII Edisi Revisi (Eugenia Rakhma Subarna, Sofie Dewayani, Cicilia Erni Setyowati)',
+      publisher: 'Pusat Perbukuan BSKAP Kemendikdasmen (SIBI)',
       url: 'https://buku.kemdikbud.go.id/',
-      description: 'Buku paket resmi Bahasa Indonesia Kelas 7 (Bab I Jelajah Nusantara, Bab II Berkelana di Dunia Imajinasi, Bab III Hal yang Baik bagi Tubuh).'
+      description: 'Buku Paket Resmi Edisi Revisi Terbaru TA 2026/2027 arahan Dindikbud Kab. Sidoarjo (Bab I Jelajah Nusantara, Bab II Berkelana di Dunia Imajinasi, Bab III Hal yang Baik bagi Tubuh).'
     },
     {
       title: 'EYD V — Ejaan Bahasa Indonesia yang Disempurnakan Edisi Kelima',
       publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikbudristek',
       url: 'https://ejaan.kemdikbud.go.id/',
-      description: 'Panduan resmi huruf kapital nama geografi, tanda koma, kata depan (di, ke, dari), dan imbuhan.'
+      description: 'Panduan resmi huruf kapital nama geografi, tanda koma, kata depan (di, ke, dari), awalan meN-, dan pelesapan kalimat.'
     },
     {
-      title: 'Portal Latihan Soal Literasi AKM Pusmendik & KBBI VI',
-      publisher: 'Pusat Asesmen Pendidikan (Pusmendik) Kemendikdasmen',
-      url: 'https://pusmendik.kemdikdasmen.go.id/',
-      description: 'Rujukan latihan soal literasi membaca berbasis teks deskripsi, sastra rakyat, dan prosedur setara SAS Sidoarjo.'
+      title: 'Rangkuman Bahasa Indonesia Kelas 7: Teks Deskripsi, Puisi Rakyat, & Prosedur',
+      publisher: 'Ruangguru Blog (Ruangbelajar SMP)',
+      url: 'https://www.ruangguru.com/blog/',
+      description: 'Artikel pendamping struktur teks deskripsi, ciri pantun/syair/gurindam, majas asosiasi/personifikasi, cerita fantasi, dan teks prosedur.'
     },
     {
-      title: 'Artikel Ringkasan Teks Deskripsi, Puisi Rakyat, Fantasi, & Prosedur',
-      publisher: 'Kompas.com Skola (Kanal Pendidikan)',
-      url: 'https://www.kompas.com/skola',
-      description: 'Artikel pengayaan materi kebahasaan, majas, pantun/syair/gurindam, cerita fantasi, dan teks prosedur Kelas VII.'
+      title: 'Materi Kebahasaan SMP & Literasi AKM Pusmendik',
+      publisher: 'Zenius Education Blog (zenius.net)',
+      url: 'https://www.zenius.net/blog/',
+      description: 'Artikel pengayaan analisis struktur teks, kalimat inversi/ajakan, infografik gizi, serta latihan soal literasi membaca.'
     }
   ],
   questions: [
