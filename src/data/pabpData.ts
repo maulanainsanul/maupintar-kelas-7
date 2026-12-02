@@ -45,17 +45,17 @@ export const pabpSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Tabel Perbandingan Alif Lam Syamsiyyah dan Alif Lam Qamariyah',
-          caption: 'Perbedaan ciri huruf, tanda baca, pelafalan, dan contoh pada Q.S. an-Nisa’ [4]: 59 & Q.S. an-Nahl [16]: 64.',
+          title: 'Tabel Pemetaan Konsep Tajwid & Sumber Hukum Islam (Bab 1)',
+          caption: 'Pengertian resmi, ciri kaidah huruf/bacaan, dan contoh konkret ayat pada Q.S. an-Nisa: 59 & an-Nahl: 64.',
           illustrationType: 'tajwid',
-          headers: ['Aspek Pembeda', 'Alif Lam Syamsiyyah (Idgham)', 'Alif Lam Qamariyah (Izhar)'],
+          headers: ['Materi Pokok / Sumber', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri & Kaidah Khusus', 'Contoh Nyata & Trik Ujian SAS'],
           rows: [
-            ['Cara Membaca Huruf Lam', 'Dileburkan ke huruf berikutnya (bunyi "al-" hilang)', 'Dibaca terang dan jelas bunyi "al-"'],
-            ['Tanda Baca Khas', 'Huruf setelah ال bertanda tasydid (ّ)', 'Huruf Lam bertanda sukun (ْ)'],
-            ['Jumlah & Huruf (14 + 14)', 'ت ث د ذ ر ز س ش ص ض ط ظ ل ن', 'ا ب غ ح ج ك و خ ف ع ق ي م هـ'],
-            ['Contoh Bacaan Ayat', 'الرَّسُوْلَ (ar-rasuula), الشَّمْسُ (asy-syamsu)', 'الْاَمْرِ (al-amri), الْيَوْمِ (al-yaumi), الْكِتٰبَ (al-kitaaba)']
-          ]
-        }
+            ['Taat Ululamri & Pedoman', 'Kewajiban menaati ketetapan pemimpin/guru selama bukan maksiat', 'Wajib dan bersyarat; perselisihan wajib kembali ke Al-Qur’an & Sunah', 'Tata tertib sekolah wajib dipatuhi demi ketertiban bersama'],
+            ['Alif Lam Syamsiyyah (Idgham)', 'Huruf Lam melebur masuk ke huruf berikutnya (bunyi "al-" hilang)', 'Huruf setelah Alif Lam bertanda tasydid; ada 14 huruf (Ta, Tsa, Dal, Ra, Sin, dll.)', 'Ar-Rasuula, Asy-Syamsu (huruf Lam tidak dibaca terucap)'],
+            ['Alif Lam Qamariyah (Izhar)', 'Huruf Lam dibaca terang, jelas, dan bersuara "al-"', 'Huruf Lam bertanda sukun; ada 14 huruf (alif, ba, ghain, ha, jim, kaf, dll.)', 'Al-Amri, Al-Yaumil-aakhiri, Al-Kitaaba (Lam sukun dibaca jelas)'],
+            ['Fungsi Hadis / Sunah', 'Sumber hukum kedua setelah Al-Qur’an (perkataan, perbuatan, ketetapan Nabi)', 'Bayan at-Taqrir (memperkuat), at-Tafsir (merinci), at-Tasyri (menetapkan baru)', 'Hadis merinci tata cara salat = Bayan at-Tafsir'],
+          ],
+        },
       ],
       examples: [
         {
@@ -106,6 +106,20 @@ export const pabpSubject: SubjectData = {
             'Allah Swt. Maha Melihat seluruh amal perbuatan makhluk baik yang dikerjakan secara terang-terangan maupun sembunyi-sembunyi (Q.S. al-Hujurat [49]: 18). Keteladanan pelajar SMP: membiasakan sikap mawas diri (muraqabah) dan kejujuran di mana pun berada, seperti membayar pas di kantin kejujuran sekolah atau tidak menyontek saat ujian meski tanpa pengawas.'
         }
       ],
+      visualTables: [
+        {
+          title: 'Tabel Karakteristik Asmaulhusna & Pengamalan Pelajar (Bab 2)',
+          caption: 'Pengertian resmi, dalil Al-Qur’an, ciri sifat kemuliaan Allah Swt., dan contoh keteladanan siswa SMP.',
+          illustrationType: 'tajwid',
+          headers: ['Asmaulhusna', 'Pengertian & Makna (Kemendikbud)', 'Ciri-Ciri & Karakteristik Sifat', 'Contoh Perilaku Pelajar & Trik SAS'],
+          rows: [
+            ['Al-‘Alim (اَلْعَلِيْمُ)', 'Allah Swt. Maha Mengetahui segala rahasia di langit dan bumi', 'Mengetahui tanpa batas ruang dan waktu (Q.S. al-An’am: 59)', 'Semangat menuntut ilmu, gemar membaca, bersikap rendah hati'],
+            ['Al-Khabir (اَلْخَبِيْرُ)', 'Allah Swt. Mahateliti terhadap perkara halus dan niat hati', 'Mengetahui hingga lintasan batin yang tersembunyi (Q.S. at-Taubah: 16)', 'Cermat membaca soal ujian, memeriksa ulang jawaban, tidak ceroboh'],
+            ['As-Sami’ (اَلسَّمِيْعُ)', 'Allah Swt. Maha Mendengar segala suara dan bisikan makhluk', 'Mendengar seluruh doa dan bisikan tanpa perantara (Q.S. al-Baqarah: 256)', 'Menjadi pendengar nasihat yang baik, menjauhi gibah dan kata kasar'],
+            ['Al-Bashir (اَلْبَصِيْرُ)', 'Allah Swt. Maha Melihat seluruh amal perbuatan terang maupun rahasia', 'Melihat setiap gerak-gerik di alam semesta (Q.S. al-Hujurat: 18)', 'Mawas diri (muraqabah), jujur di kantin kejujuran tanpa penjaga'],
+          ],
+        },
+      ],
       examples: [
         {
           caseTitle: 'Studi Kasus Kantin Kejujuran Sekolah',
@@ -155,6 +169,20 @@ export const pabpSubject: SubjectData = {
             'Zikir berarti mengingat dan menyebut nama Allah Swt. dengan hati maupun lisan, antara lain melalui kalimat tayibah tasbih (Subhaanallaah), tahmid (Alhamdulillaah), tahlil (Laa ilaaha illallaah), takbir (Allaahu Akbar), dan istigfar (Astaghfirullaah). Allah Swt. menegaskan dalam Q.S. ar-Ra’d [13]: 28 ("Alaa bidzikrillaahi tathma’innul-quluub") bahwa dengan berzikir mengingat Allah, hati menjadi tenteram dan jauh dari kegelisahan.'
         }
       ],
+      visualTables: [
+        {
+          title: 'Tabel Fikih Ibadah Salat, Rukun, & Hakikat Zikir (Bab 3)',
+          caption: 'Pengertian fikih, ciri syarat sah vs wajib, 13 rukun salat, dan penenteram hati sesuai al-Ankabut & ar-Ra’d.',
+          illustrationType: 'sujud',
+          headers: ['Konsep Ibadah', 'Pengertian Baku Fikih Kemendikbud', 'Ciri-Ciri, Rukun & Syarat Pokok', 'Contoh Pelaksanaan & Trik SAS'],
+          rows: [
+            ['Hakikat Salat', 'Ibadah ucapan dan perbuatan diawali takbiratul ihram diakhiri salam', 'Tiang agama (‘imad ad-din); mencegah fahsya’ dan munkar (al-‘Ankabut: 45)', 'Salat lima waktu tepat waktu melatih kejujuran dan disiplin'],
+            ['Syarat Sah vs Wajib', 'Syarat sebelum salat: wajib (Islam, balig, berakal); sah (suci, tutup aurat, waktu, kiblat)', 'Jika syarat sah tidak terpenuhi, salat tidak sah dan wajib diulang', 'Berwudu dengan air suci mensucikan sebelum melaksanakan salat'],
+            ['Makmum Masbuq', 'Makmum yang datang terlambat saat imam sudah memulai salat', 'Sempat rukuk bersama imam dengan tuma’ninah = terhitung dapat rakaat', 'Tertinggal rukuk = wajib menambah rakaat usai imam mengucap salam'],
+            ['Hakikat Zikir', 'Mengingat Allah Swt. melalui lisan dan hati dengan kalimah tayibah', 'Menenteramkan batin dan menjauhkan kegelisahan jiwa (Q.S. ar-Ra’d: 28)', 'Membiasakan tasbih, tahmid, tahlil, takbir, dan istigfar sebelum ujian'],
+          ],
+        },
+      ],
       examples: [
         {
           caseTitle: 'Salat sebagai Benteng Akhlak Pelajar',
@@ -201,34 +229,16 @@ export const pabpSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Tabel Perbandingan Lengkap 3 Macam Sujud Sunah',
-          caption: 'Ringkasan perbedaan hukum, tempat pelaksanaan, jumlah sujud, sebab utama, dan bacaan doa.',
+          title: 'Tabel Perbandingan 3 Macam Sujud Sunah (Bab 4)',
+          caption: 'Pengertian, tempat pelaksanaan, jumlah sujud, sebab utama, dan bacaan doa resmi buku teks Kemendikbud.',
           illustrationType: 'sujud',
-          headers: ['Jenis Sujud', 'Tempat Pelaksanaan', 'Jumlah', 'Sebab Utama', 'Bacaan Doa'],
+          headers: ['Macam Sujud Sunah', 'Pengertian & Tempat Pelaksanaan', 'Ciri-Ciri, Jumlah & Sebab Baku', 'Bacaan Doa & Trik Kasus SAS'],
           rows: [
-            [
-              'Sujud Syukur',
-              'Hanya di LUAR salat',
-              '1 kali',
-              'Memperoleh nikmat atau selamat dari musibah',
-              'Subhaanallaahi walhamdulillaah... / Q.S. an-Naml: 19'
-            ],
-            [
-              'Sujud Sahwi',
-              'Di DALAM salat (akhir salat)',
-              '2 kali',
-              'Ragu/kurang/kelebihan rakaat, lupa sunah ab’ad',
-              'Subhaana man laa yanaamu wa laa yashuu'
-            ],
-            [
-              'Sujud Tilawah',
-              'Di DALAM atau di LUAR salat',
-              '1 kali',
-              'Membaca / mendengar 15 Ayat Sajdah (mis. al-‘Alaq: 19)',
-              'Sajada wajhiya lilladzii khalaqahuu wa shawwarahuu...'
-            ]
-          ]
-        }
+            ['Sujud Syukur', 'Sujud terima kasih kepada Allah; hanya di LUAR salat', '1 kali sujud; dilakukan saat dapat nikmat besar / lolos bahaya', 'Subhaanallaahi walhamdulillaahi... / Q.S. an-Naml: 19'],
+            ['Sujud Sahwi', 'Sujud kelalaian/keraguan; dikerjakan di DALAM salat (akhir salat)', '2 kali sujud; sebab ragu bilangan rakaat, kelebihan/kurang rakaat, lupa tasyahud awal', 'Subhaana man laa yanaamu wa laa yashuu (ambil rakaat terkecil yang yakin)'],
+            ['Sujud Tilawah', 'Sujud penghormatan ayat sajdah; di DALAM atau di LUAR salat', '1 kali sujud; saat membaca/mendengar salah satu 15 Ayat Sajdah', 'Sajada wajhiya lilladzii khalaqahuu wa shawwarahuu... (contoh: al-‘Alaq: 19)'],
+          ],
+        },
       ],
       examples: [
         {
@@ -274,17 +284,17 @@ export const pabpSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Tabel Garis Waktu & Prestasi Khalifah Bani Umayyah di Damaskus',
-          caption: 'Pemetaan tokoh, periode pemerintahan, serta terobosan penting dalam pemerintahan dan ilmu pengetahuan.',
+          title: 'Tabel Tokoh, Lembaga (Diwan), & Peradaban Bani Umayyah di Damaskus (Bab 5)',
+          caption: 'Pemetaan tokoh pendiri, periode pemerintahan, inovasi lembaga diwan, serta karya kemajuan ilmu pengetahuan.',
           illustrationType: 'umayyah',
-          headers: ['Tokoh / Khalifah', 'Periode / Peristiwa', 'Terobosan & Jasa Utama'],
+          headers: ['Tokoh / Lembaga Umayyah', 'Pengertian & Peran Sejarah', 'Ciri-Ciri Terobosan & Karakteristik', 'Contoh Hasil Karya & Pembahasan SAS'],
           rows: [
-            ['Mu’awiyah bin Abi Sufyan', 'Pendiri (41 H / 661 M)', '‘Amul Jama’ah bersama Hasan bin Ali; ibu kota di Damaskus; sistem monarki & Diwan al-Barid'],
-            ['Abdul Malik bin Marwan', '685–705 M', 'Bahasa Arab bahasa resmi administrasi negara; mencetak mata uang dinar & dirham pertama; Kubah Batu'],
-            ['Al-Walid bin Abdul Malik', '705–715 M', 'Masjid Agung Damaskus; ekspansi ke Andalusia/Spanyol (Thariq bin Ziyad) & Sind (Muhammad bin Qasim)'],
-            ['Umar bin Abdul Aziz', '717–720 M', 'Dijuluki Khulafaur Rasyidin kelima; pembukuan hadis resmi negara oleh Ibnu Syihab az-Zuhri']
-          ]
-        }
+            ['Mu’awiyah bin Abi Sufyan', 'Pendiri Dinasti Bani Umayyah di Damaskus (41 H / 661 M)', '‘Amul Jama’ah (Tahun Persatuan); mengubah sistem musyawarah ke monarki', 'Mendirikan Diwan al-Barid (pos negara) dan memindahkan ibu kota ke Damaskus'],
+            ['5 Departemen (Diwan)', 'Lembaga administrasi pemerintahan resmi negara Bani Umayyah', 'Diwan Kharaj (keuangan), Barid (pos), Jundi (militer), Rasail (surat), Khatam (stempel)', 'Diwan al-Barid bertugas mempercepat pengiriman surat dan perintah khalifah'],
+            ['Abdul Malik bin Marwan', 'Khalifah ke-5 yang memantapkan kedaulatan negara Islam', 'Arabisasi administrasi negara dan pencetakan mata uang Islam pertama', 'Mata uang dinar emas & dirham perak; membangun Kubah Batu (Dome of the Rock)'],
+            ['Umar bin Abdul Aziz', 'Khalifah adil dan zuhud yang dijuluki Khulafaur Rasyidin ke-5', 'Memerintahkan pembukuan hadis resmi pertama agar sunah terpelihara murni', 'Menginstruksikan ulama Ibnu Syihab az-Zuhri menghimpun dan membukukan hadis'],
+          ],
+        },
       ],
       examples: [
         {

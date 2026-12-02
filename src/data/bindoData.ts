@@ -45,17 +45,17 @@ export const bindoSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Tabel Panduan EYD V, Peluluhan K-P-S-T, & Struktur Teks Deskripsi',
-          caption: 'Membedakan penulisan kata depan tempat vs imbuhan pasif, kaidah luluh meN-, dan huruf kapital nama geografi.',
+          title: 'Tabel Pemetaan Konsep Teks Deskripsi & Kaidah EYD V (Bab 1)',
+          caption: 'Pengertian teks deskripsi, ciri objek khusus, cerapan pancaindra, peluluhan meN-, dan penulisan kata depan.',
           illustrationType: 'deskripsi',
-          headers: ['Kategori Kaidah', 'Aturan Baku (EYD V & Buku Paket)', 'Penulisan Benar', 'Penulisan Salah'],
+          headers: ['Kategori Kaidah Deskripsi', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri & Aturan EYD V', 'Contoh Baku & Trik Ujian SAS'],
           rows: [
-            ['Kata Depan Tempat (di, ke, dari)', 'Ditulis TERPISAH dari kata yang mengikutinya', 'di Kabupaten Sidoarjo, ke Pulau Lusi', 'diKabupaten Sidoarjo, kepulau Lusi'],
-            ['Imbuhan Pasif (di-)', 'Ditulis SERANGKAI dengan kata kerja dasar', 'dibaca, dipotong, direbus, dilihat', 'di baca, di potong, di lihat'],
-            ['Peluluhan Awalan meN- (K, P, S, T)', 'Luluh jika diikuti vokal (2+ suku); utuh jika gugus konsonan', 'memesona, memengaruhi, memproses', 'mempesona, mempengaruhi, memroses'],
-            ['Huruf Kapital Geografi', 'Kapital pada awal jenis + nama diri geografis', 'Pulau Lusi, Kecamatan Jabon, Sungai Porong', 'pulau lusi, kecamatan jabon']
-          ]
-        }
+            ['Teks Deskripsi & Struktur', 'Teks melukiskan objek tertentu agar pembaca seolah melihat dan merasakan', 'Objek khusus/spesifik; struktur: Identifikasi -> Deskripsi Bagian -> Simpulan', 'Melukiskan keindahan Pulau Lusi Sidoarjo dan Pantan Terong'],
+            ['Cerapan Pancaindra', 'Penggunaan kata konkret yang merangsang indra manusia secara nyata', 'Melibatkan penglihatan, pendengaran, penciuman, pengecapan, dan perabaan', '"Aroma petis udang gurih" (penciuman & kecap), "desir ombak" (dengar)'],
+            ['Peluluhan meN- (K-P-S-T)', 'Awalan meN- meluluhkan huruf K, P, S, T jika diikuti vokal pada kata dasar 2+ suku', 'Luluh jika fonem vokal (K-P-S-T hilang); tetap utuh jika gugus konsonan', 'meN+pesona = memesona; meN+proses = memproses (konsonan kluster)'],
+            ['Kata Depan vs Imbuhan', 'Kata depan penunjuk tempat/arah ditulis TERPISAH; awalan pasif SERANGKAI', '"di/ke/dari" pisah jika tempat; "di-" sambung jika kata kerja pasif', '"di Kabupaten Sidoarjo, ke pantai" vs "dibaca, dilihat, dipotong"'],
+          ],
+        },
       ],
       examples: [
         {
@@ -103,16 +103,17 @@ export const bindoSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Tabel Perbandingan 3 Jenis Puisi Rakyat Utama',
-          caption: 'Perbedaan jumlah baris, jumlah suku kata, pola rima akhir, dan fungsi larik pada Pantun, Syair, dan Gurindam.',
+          title: 'Tabel Karakteristik Puisi Rakyat & Cerita Fantasi (Bab 2)',
+          caption: 'Pengertian resmi, ciri jumlah larik/baris, pola rima, susunan isi, dan klasifikasi teks fantasi.',
           illustrationType: 'puisi',
-          headers: ['Jenis Puisi Rakyat', 'Jumlah Larik/Bait', 'Suku Kata/Larik', 'Pola Rima', 'Susunan & Fungsi Larik'],
+          headers: ['Jenis Puisi Rakyat & Fantasi', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Pola, Rima, & Struktur Alur', 'Contoh Teks & Pembahasan SAS'],
           rows: [
-            ['Pantun', '4 larik', '8–12 suku kata', 'a-b-a-b', 'Larik 1–2 sampiran; larik 3–4 isi/amanat'],
-            ['Syair', '4 larik', '8–14 suku kata', 'a-a-a-a', 'Keempat larik seluruhnya merupakan isi cerita/nasihat'],
-            ['Gurindam', '2 larik', '10–14 suku kata', 'a-a', 'Larik 1 syarat/sebab; larik 2 jawaban/akibat (semua isi)']
-          ]
-        }
+            ['Pantun', 'Puisi lama terikat aturan bait yang berisi nasihat atau hiburan', '4 larik/bait, 8–12 suku kata, rima silang a-b-a-b, baris 1-2 sampiran, baris 3-4 isi', 'Dua baris awal pembayang bunyi; pesan budi pekerti di dua baris akhir'],
+            ['Syair', 'Puisi lama berakar sastra Arab berisi cerita panjang atau petuah', '4 larik/bait, 8–14 suku kata, rima kembar a-a-a-a, semua larik berisi cerita utuh', 'Tidak ada sampiran; sering memakai konjungsi tujuan "supaya/agar"'],
+            ['Gurindam', 'Puisi lama dua seuntai berisi nasihat moral dan nilai agama', '2 larik/bait, 10–14 suku kata, rima a-a, baris 1 syarat/sebab, baris 2 akibat', 'Gurindam 12 karya Raja Ali Haji: "Jika hendak mengenal orang berilmu..."'],
+            ['Cerita Fantasi', 'Teks narasi fiksi imajinatif memuat keajaiban di luar kenyataan', 'Alur: Orientasi -> Komplikasi -> Resolusi; jenis: lintas waktu/sezaman & total/irisan', 'Cerita "Bola-Bola Waktu" (lintas waktu) & "Kue-Kue Mao" (fantasi total)'],
+          ],
+        },
       ],
       examples: [
         {
@@ -160,17 +161,17 @@ export const bindoSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Tabel Kebahasaan & Pelesapan (Elipsis) Teks Prosedur',
-          caption: 'Panduan penggunaan kalimat imperatif, jenis keterangan (adverbia), konjungsi temporal, dan pelesapan kalimat.',
+          title: 'Tabel Struktur & Ciri Kebahasaan Teks Prosedur (Bab 3)',
+          caption: 'Pengertian baku, ciri kalimat imperatif, jenis adverbia, konjungsi temporal, dan teknik pelesapan (elipsis).',
           illustrationType: 'prosedur',
-          headers: ['Unsur Kebahasaan', 'Fungsi dalam Teks Prosedur', 'Contoh Baku'],
+          headers: ['Unsur Teks Prosedur', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Kaidah Bahasa & Syarat', 'Contoh Kalimat Efektif & Trik SAS'],
           rows: [
-            ['Kalimat Imperatif', 'Memberikan perintah tindakan dengan partikel -lah dan tanda seru (!)', 'Cucilah bayam hingga bersih! Potonglah buah apel!'],
-            ['Keterangan Cara & Alat', 'Memperjelas cara melakukan langkah dan alat yang digunakan', '"secara perlahan" (cara) · "menggunakan sendok kayu" (alat)'],
-            ['Konjungsi Temporal', 'Menghubungkan tahapan langkah secara berurutan (kronologis)', 'pertama, selanjutnya, kemudian, setelah itu, lalu, terakhir'],
-            ['Pelesapan (Elipsis)', 'Menghilangkan pengulangan kata agar kalimat hemat tanpa ubah makna', 'Rebuslah air hingga mendidih, lalu masukkan potongan wortel!']
-          ]
-        }
+            ['Teks Prosedur & Struktur', 'Teks memandu pembaca membuat atau melakukan sesuatu secara runtut', 'Struktur: Judul, Tujuan, Alat & Bahan (opsional pada aktivitas gerak), Langkah, Penutup', 'Panduan peregangan otot kelas tidak memerlukan alat bahan khusus'],
+            ['Kalimat Imperatif', 'Kalimat perintah/instruksi tindakan yang tegas dan lugas', 'Memakai kata kerja dasar berakhiran partikel -lah, -kan, -i dan diakhiri tanda seru (!)', '"Rebuslah air hingga mendidih!", "Potonglah buah apel!"'],
+            ['Konjungsi Temporal & Adverbia', 'Kata penghubung urutan waktu dan kata keterangan pelengkap', 'Menunjukkan kronologi langkah dan keterangan alat, cara, tujuan, takaran akurat', '"Pertama, selanjutnya, kemudian", "secara perlahan", "200 gram"'],
+            ['Pelesapan (Elipsis)', 'Teknik menghilangkan kata/frasa yang berulang pada kalimat majemuk', 'Mencegah kalimat bertele-tele tanpa mengubah keutuhan maksud instruksi', '"Rebus air hingga mendidih, lalu masukkan wortel!" (kata air dilesapkan)'],
+          ],
+        },
       ],
       examples: [
         {

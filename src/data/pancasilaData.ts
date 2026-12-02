@@ -45,15 +45,15 @@ export const pancasilaSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Linimasa Perumusan dan Penetapan Pancasila',
-          caption: 'Tahapan bersejarah lahirnya dasar negara Indonesia berdasarkan Buku Siswa Kemendikbudristek.',
+          title: 'Tabel Tahapan Sejarah Kelahiran Pancasila (Bab 1)',
+          caption: 'Tahapan sidang BPUPK, Panitia Sembilan, dan PPKI beserta rumusan resmi para pendiri bangsa.',
           illustrationType: 'pancasila',
-          headers: ['Tanggal', 'Peristiwa / Lembaga', 'Tokoh Kunci', 'Hasil Utama'],
+          headers: ['Tahap Sejarah Pancasila', 'Pengertian & Lembaga Baku (Kemendikbud)', 'Ciri-Ciri Usulan & Tokoh Kunci', 'Hasil Dokumen & Penerapan Ujian SAS'],
           rows: [
-            ['29 Mei – 1 Juni 1945', 'Sidang Pertama BPUPK', 'M. Yamin, Soepomo, Ir. Soekarno', 'Usulan dasar negara dan istilah Pancasila (1 Juni)'],
-            ['22 Juni 1945', 'Rapat Panitia Sembilan', 'Ir. Soekarno, Moh. Hatta, dkk.', 'Naskah Piagam Jakarta (Jakarta Charter)'],
-            ['10 – 17 Juli 1945', 'Sidang Kedua BPUPK', 'Radjiman Wedyodiningrat, Soepomo', 'Rancangan UUD, bentuk negara, dan wilayah'],
-            ['18 Agustus 1945', 'Sidang Pertama PPKI', 'Ir. Soekarno, Drs. Moh. Hatta', 'Pengesahan UUD 1945 dan Pancasila resmi'],
+            ['Sidang I BPUPK (29 Mei–1 Juni 1945)', 'Sidang membahas dasar negara Indonesia merdeka oleh 67 anggota', 'M. Yamin (5 asas lisan/tulis), Soepomo (integralistik), Soekarno (Pancasila 1 Juni)', 'Lahir istilah "Pancasila" pada 1 Juni 1945 sebagai Hari Lahir Pancasila'],
+            ['Panitia Sembilan (22 Juni 1945)', 'Panitia kecil perumus asas dan tujuan kemerdekaan diketuai Ir. Soekarno', 'Menjembatani pandangan kelompok kebangsaan dan kelompok Islam secara musyawarah', 'Naskah Mukadimah hukum dasar: "Piagam Jakarta" (Jakarta Charter)'],
+            ['Sidang II BPUPK (10–17 Juli 1945)', 'Sidang merancang undang-undang dasar, bentuk negara, dan wilayah', 'Membahas bentuk republik, wilayah nusantara, dan rancangan batang tubuh UUD', 'Rancangan pembukaan dan pasal-pasal UUD NRI Tahun 1945 disetujui'],
+            ['Sidang I PPKI (18 Agustus 1945)', 'Sidang penetapan konstitusi dan kepemimpinan negara merdeka', '7 kata Piagam Jakarta diubah menjadi "Ketuhanan Yang Maha Esa" demi persatuan', 'Mengesahkan UUD 1945 (Pancasila resmi), memilih Presiden/Wapres, membentuk KNIP'],
           ],
         },
       ],
@@ -99,6 +99,21 @@ export const pancasilaSubject: SubjectData = {
           heading: '3. Pengamalan Sila Ketiga, Keempat, dan Kelima',
           detail:
             'Sila ke-3 (Persatuan Indonesia) tampak dari gotong royong, menjaga keutuhan NKRI, serta bangga memakai produk lokal seperti kerajinan Sidoarjo/Indonesia. Sila ke-4 (Kerakyatan...) diwujudkan lewat musyawarah mufakat, menghargai pendapat berbeda, dan melaksanakan keputusan bersama dengan lapang dada. Sila ke-5 (Keadilan Sosial...) diterapkan melalui sikap adil, gemar menabung, hidup hemat, menghargai hasil karya orang lain, dan merawat fasilitas umum.',
+        },
+      ],
+      visualTables: [
+        {
+          title: 'Tabel Pemetaan Nilai & Pengamalan Sila Pancasila (Bab 2)',
+          caption: 'Pengertian nilai baku, lambang perisai Garuda, ciri karakteristik, dan contoh nyata kehidupan pelajar.',
+          illustrationType: 'pancasila',
+          headers: ['Sila Pancasila & Lambang', 'Pengertian Nilai Baku (Kemendikbud)', 'Ciri-Ciri Karakteristik Utama', 'Contoh Pengamalan Nyata & Trik SAS'],
+          rows: [
+            ['Sila 1: Bintang Emas', 'Ketuhanan Yang Maha Esa (fondasi spiritual & moral)', 'Keyakinan kepada Tuhan YME, toleransi, tidak memaksakan agama', 'Rajin beribadah, menghormati teman yang puasa, doa bersama di kelas'],
+            ['Sila 2: Rantai Baja', 'Kemanusiaan yang Adil dan Beradab (harkat & martabat)', 'Persamaan derajat, tenggang rasa, anti-diskriminasi & anti-bullying', 'Menolong korban bencana, membela teman yang diejek, etika bermedsos'],
+            ['Sila 3: Pohon Beringin', 'Persatuan Indonesia (kesatuan di tengah keragaman)', 'Cinta tanah air, rela berkorban, bangga budaya Nusantara/Sidoarjo', 'Gotong royong kerja bakti, memakai batik, menjaga kerukunan antarsuku'],
+            ['Sila 4: Kepala Banteng', 'Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan...', 'Musyawarah mufakat, kedaulatan rakyat, menghargai suara orang lain', 'Pemilihan ketua kelas secara demokratis, menerima keputusan bersama'],
+            ['Sila 5: Padi dan Kapas', 'Keadilan Sosial bagi Seluruh Rakyat Indonesia', 'Keseimbangan hak dan kewajiban, keadilan, hidup hemat, gotong royong', 'Gemar menabung, adil membagi tugas piket, menjaga sarana sekolah'],
+          ],
         },
       ],
       examples: [
@@ -147,15 +162,15 @@ export const pancasilaSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Perbandingan Empat Norma dalam Kehidupan Bermasyarakat',
-          caption: 'Sumber, contoh perilaku, dan bentuk sanksi tiap norma sesuai Buku Paket Kemendikbudristek.',
+          title: 'Tabel Perbandingan Karakteristik Empat Norma di Indonesia (Bab 3)',
+          caption: 'Pengertian baku, sumber aturan, ciri sanksi, dan contoh kepatuhan siswa di lingkungan sosial.',
           illustrationType: 'norma',
-          headers: ['Jenis Norma', 'Sumber Aturan', 'Sanksi Pelanggaran', 'Contoh Penerapan'],
+          headers: ['Jenis Norma & Landasan', 'Pengertian Baku Sosiologi/Hukum', 'Ciri-Ciri Sumber & Sifat Sanksi', 'Contoh Pelanggaran & Solusi Kepatuhan'],
           rows: [
-            ['Norma Agama', 'Kitab suci dan wahyu Tuhan YME', 'Sanksi tidak langsung (dosa)', 'Beribadah tepat waktu dan jujur'],
-            ['Norma Kesusilaan', 'Hati nurani tiap manusia', 'Rasa bersalah, malu, menyesal', 'Tidak menyontek saat ulangan'],
-            ['Norma Kesopanan', 'Kebiasaan dan adat pergaulan', 'Teguran atau cemoohan warga', 'Mengucap permisi di depan guru'],
-            ['Norma Hukum', 'Peraturan resmi lembaga negara', 'Tegas dan memaksa (denda/penjara)', 'Memakai helm saat berkendara'],
+            ['Norma Agama', 'Aturan hidup bersumber dari wahyu Tuhan YME dalam kitab suci', 'Bersifat mutlak/abadi; sanksi tidak langsung berupa dosa di akhirat', 'Meninggalkan ibadah; patuh dengan menjalankan perintah agama'],
+            ['Norma Kesusilaan', 'Aturan moral yang lahir dari suara hati nurani manusia', 'Universal di semua manusia; sanksi batin berupa rasa malu, gelisah, sesal', 'Menyontek saat ujian; patuh dengan jujur mengerjakan sendiri'],
+            ['Norma Kesopanan', 'Tata krama pergaulan yang disepakati masyarakat daerah setempat', 'Bersifat lokal/relatif; sanksi berupa teguran, celaan, pengucilan warga', 'Berkata kasar ke orang tua/guru; patuh dengan mengucap salam & permisi'],
+            ['Norma Hukum', 'Peraturan tertulis resmi yang dibuat lembaga negara yang berwenang', 'Paling tegas, nyata, dan memaksa; sanksi berupa tilang, denda, kurungan', 'Menerobos lampu merah; patuh dengan tertib memakai helm dan patuh UU'],
           ],
         },
       ],

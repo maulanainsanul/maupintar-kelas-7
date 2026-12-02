@@ -43,12 +43,13 @@ export const prakaryaSubject: SubjectData = {
           title: 'Klasifikasi Sumber Bahan Serat Alam dan Produk Kerajinannya',
           caption: 'Referensi resmi Buku Prakarya Kerajinan Kelas VII Kemendikbudristek.',
           illustrationType: 'kerajinan',
-          headers: ['Asal Serat', 'Bagian Sumber', 'Contoh Bahan Baku', 'Produk Kerajinan Khas'],
+          headers: ['Konsep / Asal Serat', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik & Teknik', 'Contoh Produk Kerajinan & SAS'],
           rows: [
-            ['Serat Tumbuhan', 'Biji & Buah', 'Kapas, kapuk, sabut kelapa', 'Benang katun, isi bantal, keset sabut kelapa'],
-            ['Serat Tumbuhan', 'Batang & Daun', 'Eceng gondok, daun pandan, mendong', 'Tas anyaman eceng gondok, tikar pandan, topi'],
-            ['Serat Hewan', 'Stapel (Bulu)', 'Bulu domba, rambut alpaca', 'Benang wol, jaket rajut hangat, syal'],
-            ['Serat Hewan', 'Filamen (Larva)', 'Kepompong ulat sutera (Bombyx mori)', 'Kain sutera halus berkilau, selendang'],
+            ['Serat Tumbuhan Biji & Buah', 'Serat alami pembungkus biji atau serabut buah berdaging', 'Mengandung selulosa, mudah menyerap air, serat pendek-halus', 'Kapas (benang katun), sabut kelapa (keset ijuk & pot sabut Sidoarjo)'],
+            ['Serat Tumbuhan Batang & Daun', 'Serat struktural jaringan batang atau pelepah daun tanaman', 'Ulet, berongga lentur setelah dikeringkan, tahan robek', 'Eceng gondok (anyaman tas & wadah tisu), pandan/mendong (tikar)'],
+            ['Serat Hewan Stapel (Bulu)', 'Serat pendek berombak dari bulu binatang mamalia', 'Mengandung protein keratin, elastis tinggi, menghangatkan tubuh', 'Bulu domba/wol (rajutan baju hangat tebal, syal, selimut)'],
+            ['Serat Hewan Filamen (Larva)', 'Serat panjang berkesinambungan kepompong ulat sutera', 'Permukaan sangat halus berkilau, kuat, menyerap keringat', 'Kepompong Bombyx mori (kain tenun sutera halus, selendang sutera)'],
+            ['Teknik Anyam & Makrame', 'Teknik silang-menyilang vs menyimpul tali secara berulang', 'Anyam: bilah saling silang 90°; Makrame: aneka simpul manual tali', 'Anyam: keranjang bambu/pandan; Makrame: gantungan pot bunga & tas simpul'],
           ],
         },
       ],
@@ -94,6 +95,21 @@ export const prakaryaSubject: SubjectData = {
           heading: '3. Teknik Pembentukan Kerajinan Tanah Liat (Keramik) & Sabun',
           detail:
             'Empat teknik dasar kerajinan tanah liat: Teknik Pijit Tekan (pinch), Teknik Pilin (coil — memilin tanah seperti cacing lalu disusun melingkar), Teknik Lempengan (slab), Teknik Cetak (tuang/tekan), dan Teknik Putar (throwing memakai meja putar/kickwheel). Sementara bahan lunak sabun dan lilin dapat dibentuk dengan teknik mengukir (pahat) maupun mencairkan lalu mencetak.',
+        },
+      ],
+      visualTables: [
+        {
+          title: 'Klasifikasi Bahan Lunak Alam vs Buatan & 5 Prinsip Ergonomis',
+          caption: 'Pedoman Kerajinan Bahan Lunak Buku Prakarya Kemendikbudristek & SAS.',
+          illustrationType: 'kerajinan',
+          headers: ['Bahan Lunak & Asas', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik & 5 Syarat', 'Contoh Produk Kerajinan & SAS'],
+          rows: [
+            ['Bahan Lunak Alam', 'Bahan lunak langsung dari alam tanpa campuran kimia sintesis', 'Alami, mengeras setelah dikeringkan/dibakar, ramah lingkungan', 'Tanah liat (gerabah/keramik sentra Dinoyo), bubur tepung (flour clay), getah nyatu'],
+            ['Bahan Lunak Buatan', 'Bahan olahan manusia campuran zat kimia buatan sintetis', 'Praktis, warna beragam cerah, tidak perlu tungku pembakaran tinggi', 'Sabun ukir batangan, lilin parafin, gips cetak hiasan dinding, plastisin mainan'],
+            ['Kegunaan (Utility)', 'Benda kerajinan harus memiliki fungsi praktis nyata bagi pemakai', 'Bentuk dan ukuran pas sesuai fungsi wadah atau perlengkapan', 'Cangkir keramik mampu menampung teh hangat tanpa rembes atau pecah'],
+            ['Kenyamanan & Keamanan', 'Benda nyaman digenggam serta aman bebas zat beracun (safety)', 'Ergonomis, tidak licin di tangan, pewarna non-toxic, tepi tidak tajam', 'Gagang mug tanah liat pas di jari jemari dan menggunakan glasir food-grade'],
+            ['Teknik Pilin (Coil)', 'Membentuk tanah liat dengan memilin tali silinder bertumpuk', 'Dilakukan manual bertahap, tiap sambungan diratakan agar rapat', 'Membuat vas bunga atau kendi tradisional bertingkat tanpa meja putar'],
+          ],
         },
       ],
       examples: [
@@ -142,15 +158,16 @@ export const prakaryaSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Perbedaan Teknik Pengolahan Pangan Panas Basah vs Panas Kering',
+          title: 'Klasifikasi Buah & Sayur serta Perbandingan Teknik Pengolahan Pangan',
           caption: 'Materi Pengolahan Pangan Segar Buku Prakarya Kelas VII Kemendikbudristek.',
           illustrationType: 'pengolahan',
-          headers: ['Kelompok Teknik', 'Nama Teknik', 'Media Penghantar Panas', 'Contoh Hidangan Buah & Sayur'],
+          headers: ['Kelompok & Teknik Olah', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik & Suhu', 'Contoh Menu Segar & Kasus SAS'],
           rows: [
-            ['Panas Basah (Moist Heat)', 'Boiling (Merebus)', 'Air/kaldu mendidih 100°C', 'Sayur bening bayam, setup nanas manis'],
-            ['Panas Basah (Moist Heat)', 'Steaming (Mengukus)', 'Uap air panas tertutup', 'Labu siam kukus, pisang/ubi kukus sehat'],
-            ['Panas Kering (Dry Heat)', 'Deep Frying / Sautéing', 'Minyak goreng panas', 'Keripik nangka renyah, tumis kangkung'],
-            ['Panas Kering (Dry Heat)', 'Baking / Grilling', 'Udara panas oven / bara api', 'Pai apel panggang, jagung bakar manis'],
+            ['Buah Klimakterik', 'Buah yang mengalami peningkatan respirasi & pematangan setelah dipetik', 'Mengeluarkan gas etilen alami, bertambah manis dan lunak saat disimpan', 'Pisang, mangga, alpukat, pepaya (bisa dipetik tua lalu diperam matang)'],
+            ['Buah Non-Klimakterik', 'Buah yang berhenti proses pematangannya seketika setelah dipetik', 'Tidak menghasilkan peningkatan gas etilen, wajib dipetik saat sudah masak', 'Semangka, jeruk, anggur, nanas (jika dipetik muda rasa tetap masam)'],
+            ['Merebus (Boiling)', 'Memasak bahan pangan dalam cairan mendidih hingga matang', 'Suhu cairan konstan 100°C dengan gelembung udara aktif di permukaan', 'Sayur bening bayam jagung manis, setup buah nanas rempah kayu manis'],
+            ['Mengukus (Steaming)', 'Memasak bahan pangan dengan uap air panas dalam panci tertutup', 'Bahan tidak bersentuhan air rebusan, paling menjaga vitamin B & C larut air', 'Labu siam kukus lalapan, brokoli kukus segar, pisang kepok kukus'],
+            ['Menumis (Sautéing)', 'Memasak bahan pangan dengan sedikit minyak goreng dan api sedang', 'Cepat matang, sayuran tetap renyah segar, bumbu meresap sempurna', 'Tumis kangkung terasi Sidoarjo, oseng buncis wortel sehat bergizi'],
           ],
         },
       ],

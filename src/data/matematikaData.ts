@@ -40,16 +40,15 @@ export const matematikaSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Aturan Tanda Perkalian/Pembagian & Kunci Soal FPB vs KPK',
-          caption: 'Panduan cepat operasi bilangan bulat sesuai Buku Siswa Matematika Kelas VII Kemendikbudristek.',
+          title: 'Tabel Aturan Operasi Bilangan Bulat, Sifat, & FPB/KPK (Bab 1)',
+          caption: 'Aturan tanda perkalian/pembagian, sifat operasi hitung, dan kata kunci soal cerita FPB vs KPK.',
           illustrationType: 'bilangan',
-          headers: ['Konsep', 'Aturan Inti', 'Contoh Penerapan'],
+          headers: ['Materi Operasi', 'Pengertian & Rumus Baku (Kemendikbud)', 'Ciri-Ciri Sifat & Kaidah Tanda', 'Contoh Hitung & Trik Ujian SAS'],
           rows: [
-            ['Tanda Sama (× / ÷)', '(+) dengan (+) = (+) | (-) dengan (-) = (+)', '(-6) × (-4) = +24 ; (-20) ÷ (-5) = +4'],
-            ['Tanda Beda (× / ÷)', '(+) dengan (-) = (-) | (-) dengan (+) = (-)', '(-7) × 5 = -35 ; 24 ÷ (-6) = -4'],
-            ['Pengurangan Negatif', 'a - (-b) = a + b', '12 - (-8) = 12 + 8 = 20'],
-            ['Kunci FPB', 'Membagi rata sama banyak / paket terbanyak', 'FPB(24, 36) = 12 paket'],
-            ['Kunci KPK', 'Jadwal bertemu bersamaan lagi berikutnya', 'KPK(6, 8) = 24 hari lagi'],
+            ['Operasi Tambah & Kurang', 'a - (-b) = a + b ; a + (-b) = a - b', 'Pengurangan bilangan negatif setara dengan menambah lawannya', '12 - (-8) = 12 + 8 = 20 ; -4 + 11 = 7°C (suhu)'],
+            ['Kaidah Tanda Kali & Bagi', '(+) × (+) = (+) ; (-) × (-) = (+) ; tanda beda = (-)', 'Tanda sama menghasilkan bilangan positif; tanda berbeda menghasilkan negatif', '(-6) × (-4) = +24 ; 24 ÷ (-6) = -4'],
+            ['Sifat Operasi Hitung', 'Komutatif (tukar), Asosiatif (kelompok), Distributif (sebar)', 'a × (b + c) = (a × b) + (a × c); urutan: Kurung -> Kali/Bagi -> Tambah/Kurang', '15 × (20 + 4) = (15 × 20) + (15 × 4) = 360'],
+            ['Aplikasi FPB vs KPK', 'FPB membagi barang sama banyak; KPK jadwal berulang bersamaan', 'FPB: faktor prima sama pangkat terkecil; KPK: semua faktor pangkat terbesar', 'Membagi 24 kue & 36 permen = FPB = 12 paket'],
           ],
         },
       ],
@@ -95,6 +94,20 @@ export const matematikaSubject: SubjectData = {
           heading: '3. Operasi Hitung Pecahan, Desimal, serta Aplikasi Persen & Diskon',
           detail:
             'Penjumlahan dan pengurangan pecahan wajib menyamakan penyebut dahulu. Perkalian pecahan: (a/b) × (c/d) = (a × c)/(b × d). Pembagian pecahan diubah menjadi perkalian kebalikannya: a/b ÷ c/d = a/b × d/c. Pada penjumlahan/pengurangan desimal, sejajarkan tanda koma. Dalam soal diskon atau bunga/pajak: Besar Diskon = Persentase × Harga Awal, sehingga Harga Bayar = Harga Awal - Diskon = (100% - Diskon%) × Harga Awal.',
+        },
+      ],
+      visualTables: [
+        {
+          title: 'Tabel Bilangan Rasional: Pecahan, Desimal, Persen & Diskon (Bab 2)',
+          caption: 'Definisi bilangan rasional a/b, konversi bentuk, urutan bilangan, dan rumus diskon/persentase.',
+          illustrationType: 'bilangan',
+          headers: ['Konsep Bilangan Rasional', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri & Aturan Operasi Hitung', 'Contoh Hitung & Trik Ujian SAS'],
+          rows: [
+            ['Bilangan Rasional (Q)', 'Bilangan yang dapat dinyatakan dalam bentuk pecahan a/b (b ≠ 0)', 'Mencakup bilangan bulat, pecahan biasa/campuran, desimal, dan persen', '3/4 = 0,75 = 75% ; pecahan senilai dikali faktor sama'],
+            ['Mengurutkan Bilangan', 'Membandingkan nilai pecahan, desimal, dan persen', 'Ubah seluruhnya ke bentuk sejenis (desimal/persen); awas negatif', 'Urutan: 3/5 (0,60) < 5/8 (0,625) < 0,65 < 72% (0,72)'],
+            ['Operasi Hitung Pecahan', 'Perkalian (a/b) × (c/d) = (ac)/(bd); pembagian balik pecahan kedua', 'Pembagian: a/b ÷ c/d = a/b × d/c; jumlah/kurang wajib samakan penyebut', '3,5 m pita dipotong @ 1/2 m = 3,5 ÷ 0,5 = 7 potong'],
+            ['Aplikasi Persen & Diskon', 'Aritmetika diskon belanja: Diskon = % × Harga Awal', 'Harga Bayar = (100% - %Diskon) × Harga Awal', 'Baju Rp120.000 diskon 25% -> Bayar = 75% × 120.000 = Rp90.000'],
+          ],
         },
       ],
       examples: [
@@ -143,15 +156,15 @@ export const matematikaSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Rumus Rasio, Skala Peta, dan Laju Satuan',
-          caption: 'Ringkasan konsep perbandingan sesuai Bab 3 Matematika Kelas VII Kemendikbudristek.',
+          title: 'Tabel Rasio, Skala Peta, & Perbandingan Senilai-Berbalik Nilai (Bab 3)',
+          caption: 'Konsep perbandingan dua besaran sejenis, skala peta dalam cm, laju satuan, dan beda senilai vs berbalik nilai.',
           illustrationType: 'rasio',
-          headers: ['Topik', 'Rumus Dasar', 'Catatan Penting'],
+          headers: ['Topik Perbandingan', 'Pengertian & Rumus Baku (Kemendikbud)', 'Ciri-Ciri Sifat & Karakteristik Hubungan', 'Contoh Soal Nyata & Trik SAS'],
           rows: [
-            ['Rasio Sederhana', 'a : b (dibagi FPB)', 'Samakan satuan dahulu sebelum menyederhanakan'],
-            ['Skala Peta', 'Skala = JP / JS', 'JP dan JS wajib memakai satuan cm (1 km = 100.000 cm)'],
-            ['Jarak Sebenarnya', 'JS = JP × penyebut skala', 'Ubah hasil akhir dari cm ke m atau km'],
-            ['Laju Satuan', 'Total Besaran A ÷ Total Unit B', 'Contoh: Rp36.000 ÷ 3 kg = Rp12.000/kg'],
+            ['Rasio Dua Besaran', 'Perbandingan nilai dua besaran sejenis: a : b = a/b', 'Wajib menyamakan satuan dahulu sebelum disederhanakan dengan FPB', '1,5 m : 75 cm = 150 cm : 75 cm = 2 : 1'],
+            ['Skala Peta (Skala = JP : JS)', 'Perbandingan jarak pada peta (JP) terhadap jarak sebenarnya (JS)', 'JP dan JS selalu memakai cm; 1 km = 100.000 cm; JS = JP × penyebut', 'Peta 1 : 250.000, JP = 9 cm -> JS = 9 × 2,5 km = 22,5 km'],
+            ['Laju Perubahan Satuan', 'Perbandingan dua besaran berbeda satuan dihitung per 1 unit', 'Membagi total biaya dengan total kuantitas untuk mencari harga termurah', 'Rp56.000 / 4 kg = Rp14.000/kg vs Rp13.500/kg (kemasan B lebih hemat)'],
+            ['Senilai vs Berbalik Nilai', 'Senilai: a1/a2 = b1/b2; Berbalik Nilai: a1 × b1 = a2 × b2', 'Senilai makin banyak makin besar; berbalik nilai pekerja makin banyak hari berkurang', '6 pekerja selesaikan 20 hari; 8 pekerja = (6×20)/8 = 15 hari'],
           ],
         },
       ],
@@ -201,15 +214,15 @@ export const matematikaSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Bedah Unsur & Operasi Dasar Bentuk Aljabar (Contoh: 4x² - 6x + 9)',
-          caption: 'Panduan cepat Bab 4 Bentuk Aljabar sesuai Buku Siswa Matematika Kelas VII Kemendikbudristek.',
+          title: 'Tabel Unsur Aljabar, Suku Sejenis, & Sifat Distributif (Bab 4)',
+          caption: 'Unsur aljabar, syarat suku sejenis, penjabaran tanda kurung, substitusi nilai, dan pengenalan PLSV.',
           illustrationType: 'aljabar',
-          headers: ['Istilah Aljabar', 'Makna Baku', 'Contoh pada 4x² - 6x + 9'],
+          headers: ['Unsur Bentuk Aljabar', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri & Kaidah Operasi Aljabar', 'Contoh Penerapan & Pembahasan SAS'],
           rows: [
-            ['Variabel', 'Huruf pengganti bilangan belum diketahui', 'x² dan x (huruf peubah)'],
-            ['Koefisien', 'Bilangan di depan variabel beserta tandanya', 'Koefisien x² = 4 ; koefisien x = -6'],
-            ['Konstanta', 'Bilangan tetap yang tidak memuat variabel', '+9 (berdiri sendiri tanpa huruf)'],
-            ['Suku Sejenis', 'Variabel & pangkat variabelnya sama persis', '5m dan -2m sejenis; 5m dan 5m² berbeda'],
+            ['Variabel, Koefisien, Konstanta', 'Variabel = huruf peubah; Koefisien = angka di depan huruf; Konstanta = angka tanpa huruf', 'Tanda minus di depan bilangan selalu menjadi bagian koefisien', 'Pada 4x² - 6x + 9: koefisien x = -6, konstanta = +9'],
+            ['Suku Sejenis', 'Suku yang memiliki variabel dan pangkat variabel yang sama persis', 'Hanya suku sejenis yang boleh dijumlahkan atau dikurangkan', '5m dan -2m sejenis (bisa digabung = 3m); 5m dan 5m² tidak sejenis'],
+            ['Sifat Distributif Aljabar', 'Menjabarkan perkalian ke dalam kurung: a(b + c) = ab + ac', 'Tanda kurung dengan minus di depan mengubah tanda di dalam: -(x - y) = -x + y', '3(2x - 4) + 5x = 6x - 12 + 5x = 11x - 12'],
+            ['Substitusi & Pemodelan PLSV', 'Mengganti variabel dengan bilangan; ax + b = c diselesaikan dengan menjaga kesetaraan', 'Kedua ruas ditambah/dikurang/dikali/dibagi bilangan sama bukan nol', 'x = -3 -> 2x² = 2(-3)² = 18 ; 2x + 5 = 17 -> 2x = 12 -> x = 6'],
           ],
         },
       ],

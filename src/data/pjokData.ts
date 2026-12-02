@@ -40,14 +40,15 @@ export const pjokSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Gerak Spesifik Utama Tiga Cabang Permainan Bola Besar',
-          caption: 'Ringkasan teknik dasar bola besar sesuai Buku Siswa PJOK Kelas VII Kemendikbudristek.',
+          title: 'Tabel Gerak Spesifik & Peraturan 3 Cabang Bola Besar (Bab 1)',
+          caption: 'Jumlah pemain, teknik passing akurat, servis voli, dan variasi operan bola basket.',
           illustrationType: 'bolabesar',
-          headers: ['Cabang Olahraga', 'Jumlah Pemain / Regu', 'Teknik Dasar Kunci', 'Fungsi Khusus'],
+          headers: ['Cabang Olahraga Bola Besar', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Gerak Spesifik & Kaidah', 'Contoh Nyata / Kasus SAS'],
           rows: [
-            ['Sepak Bola', '11 pemain', 'Passing kaki dalam, punggung kaki, stopping', 'Operan pendek akurat vs tembakan keras'],
-            ['Bola Voli', '6 pemain', 'Servis, passing bawah, passing atas, smash', 'Passing bawah terima servis; atas umpan smash'],
-            ['Bola Basket', '5 pemain', 'Chest pass, bounce pass, overhead pass, lay-up', 'Bounce pass untuk melewati pemain jangkung'],
+            ['Sepak Bola (11 Pemain)', 'Permainan beregu menendang bola ke gawang lawan dengan sportif', 'Passing kaki bagian dalam (umpan pendek akurat); punggung kaki (tembakan keras); dahi (heading)', 'Menyundul memakai dahi depan karena tulang kuat dan arah pandang jelas'],
+            ['Bola Voli (6 Pemain)', 'Permainan memantulkan bola di atas net agar jatuh di area lawan', 'Passing bawah (lengan lurus rapat, lutut mengeper); passing atas (jari lentur di atas dahi)', 'Passing bawah menerima servis keras; passing atas mengumpan smash kawan'],
+            ['Bola Basket (5 Pemain)', 'Permainan memasukkan bola ke ring lawan dengan dribble dan passing', 'Chest pass (dada ke dada); Bounce pass (pantul lantai); Overhead pass (atas kepala)', 'Bounce pass paling ampuh melewati penjagaan lawan bertubuh tinggi jangkung'],
+            ['Dribbling & Peraturan', 'Menggiring bola dengan memantulkan ke lantai memakai satu telapak tangan', 'Dilarang membawa lari bola tanpa memantulkannya (traveling) atau membawa bola dengan dua tangan', 'Memantulkan bola secara terkontrol sambil melindungi bola dari rebutan musuh'],
           ],
         },
       ],
@@ -93,6 +94,20 @@ export const pjokSubject: SubjectData = {
           heading: '3. Gerak Spesifik Permainan Kasti',
           detail:
             'Kasti dimainkan 12 pemain per regu dengan teknik dasar melempar bola (lemparan melambung, mendatar, dan menyusur tanah), menangkap bola (melambung, mendatar, menggelinding), serta memukul bola dengan tongkat kayu ke arah kosong untuk berlari menuju tiang hinggap.',
+        },
+      ],
+      visualTables: [
+        {
+          title: 'Tabel Gerak Spesifik & Pegangan Raket Bola Kecil (Bab 2)',
+          caption: 'Pegangan grip bulu tangkis/tenis meja, jenis pukulan, dan peraturan permainan kasti.',
+          illustrationType: 'bolabesar',
+          headers: ['Cabang Olahraga Bola Kecil', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Pegangan & Gerak Kunci', 'Contoh Nyata / Trik Ujian SAS'],
+          rows: [
+            ['Bulu Tangkis (Badminton)', 'Permainan memukul kok melewati net menggunakan raket senar', 'Forehand grip (berjabat tangan huruf V); Backhand grip (jempol di sisi lebar raket)', 'Pukulan Lob melambung jauh ke belakang; Dropshot menukik tipis di dekat net'],
+            ['Tenis Meja (Pingpong)', 'Permainan memukul bola seluloid di atas meja bersekat net kecil', 'Shakehand grip (seperti jabat tangan Eropa); Penhold grip (seperti memegang pena Asia)', 'Pukulan Drive (serangan cepat topspin) dan Push (dorongan bertahan)'],
+            ['Permainan Kasti (12 Pemain)', 'Permainan beregu tradisional memukul dan menangkap bola kasti', 'Regu pemukul (berlari ke tiang hinggap) dan regu penjaga (melempar mematikan lawan)', 'Menangkap bola melambung dengan kedua telapak tangan membentuk corong'],
+            ['Teknik Melempar Bola Kasti', 'Tiga jenis lemparan bola kecil: melambung, mendatar, dan menyusur tanah', 'Lemparan melambung untuk sasaran jauh; mendatar untuk melempar pelari lawan cepat', 'Lemparan mendatar diarahkan tepat ke badan pelari di antara dua tiang hinggap'],
+          ],
         },
       ],
       examples: [
@@ -141,15 +156,15 @@ export const pjokSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Aba-Aba Start Jongkok Lari Jarak Pendek & Tahapan Lompat Jauh',
-          caption: 'Standar gerak atletik berdasarkan Buku Panduan PJOK Kelas VII Kemendikbudristek.',
+          title: 'Tabel Atletik (Start/Lompat), Pencak Silat & Kebugaran (Bab 3)',
+          caption: 'Jalan cepat vs lari sprint, aba-aba start jongkok, tahapan lompat jauh, dan kuda-kuda pencak silat.',
           illustrationType: 'atletik',
-          headers: ['Nomor Atletik', 'Tahapan / Aba-Aba', 'Posisi Tubuh Benar'],
+          headers: ['Nomor Atletik & Bela Diri', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Tahapan Gerak / Sikap', 'Contoh Nyata & Trik Ujian SAS'],
           rows: [
-            ['Lari Jarak Pendek', 'Aba-aba "Bersedia!"', 'Satu lutut di tanah, tangan di belakang garis start membentuk huruf V terbalik'],
-            ['Lari Jarak Pendek', 'Aba-aba "Siap!"', 'Lutut diangkat, pinggul naik sedikit lebih tinggi dari bahu, pandangan ke depan bawah'],
-            ['Lari Jarak Pendek', 'Aba-aba "Ya!" / Bunyi Pistol', 'Menolak kuat dari balok start dan ayunkan lengan cepat condong ke depan'],
-            ['Lompat Jauh', 'Saat Mendarat di Bak Pasir', 'Kedua kaki mendarat bersamaan, lutut ditekuk mengeper, berat badan condong ke depan'],
+            ['Jalan Cepat vs Lari Sprint', 'Jalan cepat wajib kontak tanah terus menerus; Lari ada fase melayang', 'Jalan cepat diskualifikasi jika melayang; Sprint wajib pakai Start Jongkok', 'Aba-aba "Bersedia!" (lutut di tanah); "Siap!" (pinggul naik); "Ya!" (tolak maju)'],
+            ['Lompat Jauh (4 Tahap)', 'Olahraga melompat ke bak pasir sejauh-jauhnya dengan awalan lari', 'Awalan lari cepat -> Tolakan 1 kaki terkuat -> Melayang di udara -> Mendarat 2 kaki', 'Mendarat dengan kedua kaki mengeper dan badan condong ke depan agar tidak mundur'],
+            ['Pencak Silat (Bela Diri)', 'Seni bela diri asli Nusantara mengedepankan etika dan ketangkasan raga', 'Kuda-kuda (depan/belakang/tengah); Tangkisan (kontak badan) vs Elakan (tanpa sentuh)', 'Menghindari tendangan lawan dengan memiringkan badan tanpa sentuh = Elakan'],
+            ['Komponen Kebugaran Jasmani', 'Kemampuan tubuh melakukan aktivitas tanpa kelelahan berlebih', 'Kekuatan (push-up/sit-up), Daya tahan (jogging), Kelincahan (shuttle run lari bolak-balik)', 'Lari zig-zag mengitari cone melatih kelincahan dan koordinasi kaki'],
           ],
         },
       ],

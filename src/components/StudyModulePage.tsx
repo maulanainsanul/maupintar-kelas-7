@@ -49,6 +49,8 @@ export function StudyModulePage({
   onBackHome,
 }: StudyModulePageProps) {
   const [viewAllChapters, setViewAllChapters] = useState(false);
+  const [contentMode, setContentMode] = useState<'all' | 'tables_only' | 'narrative_only'>('all');
+  const [tableCardMode, setTableCardMode] = useState<boolean>(false);
   const [printBarOpen, setPrintBarOpen] = useState(false);
   const [speakingChapterId, setSpeakingChapterId] = useState<string | null>(null);
   const speechAvailable = isSpeechSupported();
@@ -193,6 +195,51 @@ export function StudyModulePage({
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
+            <div className="inline-flex rounded-none border border-[#181a1f] bg-[#e3decb] p-0.5">
+              <button
+                type="button"
+                onClick={() => {
+                  playBlockSound('click', soundMuted);
+                  setContentMode('all');
+                }}
+                className={`px-2.5 py-1 text-xs font-bold transition-colors ${
+                  contentMode === 'all'
+                    ? 'bg-[#181a1f] text-[#ffd84d]'
+                    : 'text-[#3b362d] hover:bg-[#d4cdb7]'
+                }`}
+              >
+                Semua Materi
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  playBlockSound('click', soundMuted);
+                  setContentMode('tables_only');
+                }}
+                className={`px-2.5 py-1 text-xs font-bold transition-colors ${
+                  contentMode === 'tables_only'
+                    ? 'bg-[#181a1f] text-[#ffd84d]'
+                    : 'text-[#3b362d] hover:bg-[#d4cdb7]'
+                }`}
+              >
+                Hanya Tabel Inti
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  playBlockSound('click', soundMuted);
+                  setContentMode('narrative_only');
+                }}
+                className={`px-2.5 py-1 text-xs font-bold transition-colors ${
+                  contentMode === 'narrative_only'
+                    ? 'bg-[#181a1f] text-[#ffd84d]'
+                    : 'text-[#3b362d] hover:bg-[#d4cdb7]'
+                }`}
+              >
+                Hanya Uraian Teks
+              </button>
+            </div>
+
             <button
               type="button"
               onClick={() => {
@@ -311,76 +358,156 @@ export function StudyModulePage({
               <p className="text-sm text-[#2c2922] leading-relaxed">{chap.summary}</p>
             </section>
 
-            {/* 2. Uraian Materi Lengkap Bernomor */}
-            <section className="space-y-3">
-              <h3 className="font-mc-display text-base sm:text-lg font-bold text-[#181a1f] flex items-center gap-2">
-                <BookOpen className="w-4 h-4 text-[#3b8526]" />
-                <span>Uraian Materi Lengkap</span>
-              </h3>
-              <div className="space-y-3">
-                {chap.numberedPoints.map((pt, idx) => (
-                  <div
-                    key={idx}
-                    className="bg-white border-2 border-[#c7beaa] p-4 space-y-1.5"
-                  >
-                    <h4 className="font-bold text-sm sm:text-base text-[#181a1f]">
-                      {pt.heading}
-                    </h4>
-                    <p className="text-sm text-[#3b362d] leading-relaxed">{pt.detail}</p>
-                  </div>
-                ))}
-              </div>
-            </section>
-
-            {/* 2B. Tabel Materi Terilustrasi */}
-            {chap.visualTables && chap.visualTables.length > 0 && (
+            {/* 2. TABEL LENGKAP MATERI (Pengertian, Ciri-Ciri, Kaidah & Contoh Kasus) */}
+            {contentMode !== 'narrative_only' && chap.visualTables && chap.visualTables.length > 0 && (
               <section className="space-y-4">
-                <h3 className="font-mc-display text-base sm:text-lg font-bold text-[#181a1f] flex items-center gap-2">
-                  <Table2 className="w-4 h-4 text-[#3b8526]" />
-                  <span>Tabel &amp; Ilustrasi Visual Materi</span>
-                </h3>
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b-2 border-[#181a1f] pb-2">
+                  <h3 className="font-mc-display text-base sm:text-lg font-bold text-[#181a1f] flex items-center gap-2">
+                    <Table2 className="w-5 h-5 text-[#3b8526]" />
+                    <span>Tabel Inti Materi: Pengertian, Ciri-Ciri &amp; Penerapan</span>
+                  </h3>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playBlockSound('click', soundMuted);
+                      setTableCardMode((v) => !v);
+                    }}
+                    className="mc-btn mc-btn-stone px-2.5 py-1 text-xs no-print"
+                  >
+                    {tableCardMode ? 'Tampilkan Mode Tabel Grid' : 'Tampilkan Mode Kartu Rinci'}
+                  </button>
+                </div>
+
                 {chap.visualTables.map((vt, vIdx) => (
                   <div key={vIdx} className="mc-panel-subtle p-4 space-y-3">
-                    <div>
-                      <h4 className="font-mc-display text-sm sm:text-base font-bold text-[#181a1f]">
-                        {vt.title}
-                      </h4>
-                      <p className="text-xs sm:text-sm text-[#4a4337] mt-0.5">{vt.caption}</p>
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <div>
+                        <h4 className="font-mc-display text-sm sm:text-base font-bold text-[#181a1f]">
+                          {vt.title}
+                        </h4>
+                        <p className="text-xs sm:text-sm text-[#4a4337] mt-0.5">{vt.caption}</p>
+                      </div>
+                      <span className="text-[11px] font-mc-mono bg-[#181a1f] text-[#ffd84d] px-2 py-0.5 font-bold">
+                        Buku Kemendikbud &amp; Modul Guru
+                      </span>
                     </div>
 
                     <ChapterIllustration type={vt.illustrationType} />
 
-                    <div className="overflow-x-auto border-2 border-[#181a1f] bg-white">
-                      <table className="w-full text-left border-collapse text-xs sm:text-sm">
-                        <thead>
-                          <tr className="bg-[#181a1f] text-[#ffd84d] font-mc-display">
-                            {vt.headers.map((col, cIdx) => (
-                              <th key={cIdx} className="p-2.5 sm:p-3 border-r border-[#2d313b] last:border-r-0">
-                                {col}
-                              </th>
-                            ))}
-                          </tr>
-                        </thead>
-                        <tbody className="divide-y divide-[#d8d0be]">
-                          {vt.rows.map((row, rIdx) => (
-                            <tr key={rIdx} className={rIdx % 2 === 1 ? 'bg-[#faf7ef]' : 'bg-white'}>
-                              {row.map((cell, cellIdx) => (
-                                <td
-                                  key={cellIdx}
-                                  className={`p-2.5 sm:p-3 border-r border-[#e4decb] last:border-r-0 leading-relaxed ${
-                                    cellIdx === 0 ? 'font-bold text-[#181a1f]' : 'text-[#2c2922]'
-                                  }`}
+                    {/* Mode Kartu (Sangat Nyaman di Layar HP / Ringkas Dipahami) */}
+                    {tableCardMode ? (
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-1">
+                        {vt.rows.map((row, rIdx) => (
+                          <div
+                            key={rIdx}
+                            className="bg-white border-2 border-[#181a1f] p-3.5 space-y-2.5 shadow-sm"
+                          >
+                            <div className="bg-[#181a1f] text-[#ffd84d] px-3 py-1.5 font-mc-display font-bold text-sm">
+                              {row[0] || 'Materi Pokok'}
+                            </div>
+                            <div className="space-y-2 text-xs sm:text-sm">
+                              {vt.headers.slice(1).map((header, hIdx) => {
+                                const val = row[hIdx + 1];
+                                if (!val) return null;
+                                const isPengertian =
+                                  header.toLowerCase().includes('pengertian') ||
+                                  header.toLowerCase().includes('makna') ||
+                                  header.toLowerCase().includes('aturan') ||
+                                  hIdx === 0;
+                                const isCiri =
+                                  header.toLowerCase().includes('ciri') ||
+                                  header.toLowerCase().includes('sifat') ||
+                                  header.toLowerCase().includes('kaidah') ||
+                                  header.toLowerCase().includes('karakteristik');
+
+                                return (
+                                  <div key={hIdx} className="border-t border-[#e5decb] pt-1.5">
+                                    <div className="flex items-center gap-1.5 font-bold text-[#181a1f] mb-0.5">
+                                      <span
+                                        className={`px-1.5 py-0.2 text-[10px] uppercase font-mc-mono ${
+                                          isPengertian
+                                            ? 'bg-[#d8ebfa] text-[#0d548f]'
+                                            : isCiri
+                                            ? 'bg-[#fef2cd] text-[#936605]'
+                                            : 'bg-[#daf0d8] text-[#1c6918]'
+                                        }`}
+                                      >
+                                        {header}
+                                      </span>
+                                    </div>
+                                    <p className="text-[#2c2922] leading-relaxed pl-1">{val}</p>
+                                  </div>
+                                );
+                              })}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    ) : (
+                      /* Mode Tabel Grid Tradisional */
+                      <div className="overflow-x-auto border-2 border-[#181a1f] bg-white">
+                        <table className="w-full text-left border-collapse text-xs sm:text-sm min-w-[580px]">
+                          <thead>
+                            <tr className="bg-[#181a1f] text-[#ffd84d] font-mc-display">
+                              {vt.headers.map((col, cIdx) => (
+                                <th
+                                  key={cIdx}
+                                  className="p-2.5 sm:p-3 border-r border-[#2d313b] last:border-r-0 font-bold"
                                 >
-                                  {cell}
-                                </td>
+                                  {col}
+                                </th>
                               ))}
                             </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
+                          </thead>
+                          <tbody className="divide-y divide-[#d8d0be]">
+                            {vt.rows.map((row, rIdx) => (
+                              <tr
+                                key={rIdx}
+                                className={rIdx % 2 === 1 ? 'bg-[#faf7ef]' : 'bg-white'}
+                              >
+                                {row.map((cell, cellIdx) => (
+                                  <td
+                                    key={cellIdx}
+                                    className={`p-2.5 sm:p-3 border-r border-[#e4decb] last:border-r-0 leading-relaxed align-top ${
+                                      cellIdx === 0
+                                        ? 'font-bold text-[#181a1f] bg-[#f5f1e5]'
+                                        : 'text-[#2c2922]'
+                                    }`}
+                                  >
+                                    {cell}
+                                  </td>
+                                ))}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    )}
                   </div>
                 ))}
+              </section>
+            )}
+
+            {/* 3. Uraian Materi Lengkap (Poin-Poin Pendalaman) */}
+            {contentMode !== 'tables_only' && (
+              <section className="space-y-3">
+                <h3 className="font-mc-display text-base sm:text-lg font-bold text-[#181a1f] flex items-center gap-2">
+                  <BookOpen className="w-4 h-4 text-[#3b8526]" />
+                  <span>Uraian Materi &amp; Pendalaman Buku Teks</span>
+                </h3>
+                <div className="space-y-3">
+                  {chap.numberedPoints.map((pt, idx) => (
+                    <div
+                      key={idx}
+                      className="bg-white border-2 border-[#c7beaa] p-4 space-y-1.5"
+                    >
+                      <h4 className="font-bold text-sm sm:text-base text-[#181a1f]">
+                        {pt.heading}
+                      </h4>
+                      <p className="text-sm text-[#3b362d] leading-relaxed">{pt.detail}</p>
+                    </div>
+                  ))}
+                </div>
               </section>
             )}
 

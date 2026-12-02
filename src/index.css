@@ -37,6 +37,16 @@
     font-family: 'JetBrains Mono', monospace;
     font-variant-numeric: tabular-nums;
   }
+
+  .font-mc-pixel {
+    font-family: 'Silkscreen', 'Press Start 2P', monospace;
+    letter-spacing: 0.5px;
+  }
+
+  .font-mc-title {
+    font-family: 'Press Start 2P', 'Silkscreen', monospace;
+    line-height: 1.4;
+  }
 }
 
 /* Authentic MCPE In-Game World Background */
@@ -51,6 +61,109 @@
   image-rendering: pixelated;
 }
 
+/* Authentic MCPE Tiled Dirt Background (Classic Bedrock Menu Screen) */
+.mcpe-dirt-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background-color: #4a3425;
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(0, 0, 0, 0.42) 0%, rgba(0, 0, 0, 0.8) 100%),
+    linear-gradient(45deg, #593d2c 25%, transparent 25%),
+    linear-gradient(-45deg, #593d2c 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #593d2c 75%),
+    linear-gradient(-45deg, transparent 75%, #593d2c 75%),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.15) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.15) 50%, transparent 50%);
+  background-size: 100% 100%, 16px 16px, 16px 16px, 16px 16px, 16px 16px, 8px 8px, 8px 8px;
+  background-position: center, 0 0, 0 8px, 8px -8px, -8px 0px, 0 0, 0 0;
+}
+
+.mcpe-text-shadow {
+  text-shadow: 2px 2px 0 #181a1f;
+}
+
+.mcpe-text-shadow-sm {
+  text-shadow: 1px 1px 0 #181a1f;
+}
+
+.mcpe-text-shadow-yellow {
+  text-shadow: 2px 2px 0 #735900;
+}
+
+.mcpe-text-shadow-green {
+  text-shadow: 2px 2px 0 #1a420b;
+}
+
+@keyframes mcpeSplash {
+  0% {
+    transform: scale(1) rotate(-8deg);
+  }
+  100% {
+    transform: scale(1.12) rotate(-8deg);
+  }
+}
+
+.mcpe-splash {
+  display: inline-block;
+  color: #ffff55;
+  font-family: 'Silkscreen', 'Chakra Petch', sans-serif;
+  font-weight: 700;
+  text-shadow: 2px 2px 0 #3f3f00;
+  animation: mcpeSplash 1.1s ease-in-out infinite alternate;
+  transform-origin: center center;
+}
+
+/* Hotbar item slot */
+.mcpe-hotbar-slot {
+  width: 38px;
+  height: 38px;
+  background-color: #8b8b8b;
+  border: 2px solid #373737;
+  box-shadow:
+    inset 2px 2px 0 #373737,
+    inset -2px -2px 0 #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  user-select: none;
+}
+
+@media (min-width: 640px) {
+  .mcpe-hotbar-slot {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+.mcpe-hotbar-slot:hover {
+  background-color: #a0a0a0;
+}
+
+.mcpe-hotbar-slot.active {
+  box-shadow:
+    inset 0 0 0 3px #ffffff,
+    0 0 0 2px #000000;
+  transform: scale(1.08);
+  z-index: 10;
+}
+
+/* Item tooltip in Bedrock style */
+.mcpe-tooltip {
+  background-color: #100010;
+  border: 2px solid #280070;
+  box-shadow: inset 1px 1px 0 #4500ba, 0 4px 10px rgba(0, 0, 0, 0.8);
+  color: #ffffff;
+  font-family: 'Silkscreen', monospace;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 0;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
 .mc-world-scrim {
   position: fixed;
   inset: 0;
@@ -58,9 +171,9 @@
   background:
     linear-gradient(
       180deg,
-      rgba(16, 20, 26, 0.24) 0%,
-      rgba(16, 20, 26, 0.12) 45%,
-      rgba(16, 20, 26, 0.42) 100%
+      rgba(16, 20, 26, 0.28) 0%,
+      rgba(16, 20, 26, 0.16) 45%,
+      rgba(16, 20, 26, 0.46) 100%
     ),
     repeating-linear-gradient(
       0deg,
@@ -312,6 +425,91 @@
     inset 3px 3px 0 #ffffff,
     inset -3px -3px 0 #bfb6a2,
     0 10px 0 rgba(24, 26, 31, 0.55);
+}
+
+/* Authentic MCPE Bedrock UI Button System */
+.mcpe-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: 'Silkscreen', 'Chakra Petch', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: 0;
+  border: 2px solid #000000;
+  box-shadow: inset 2px 2px 0 #a2a2a2, inset -2px -2px 0 #2b2b2b, 0 4px 0 rgba(0, 0, 0, 0.55);
+  background: linear-gradient(180deg, #757575 0%, #525252 100%);
+  color: #f0f0f0;
+  text-shadow: 2px 2px 0 #1c1c1c;
+  cursor: pointer;
+  user-select: none;
+  transition: filter 100ms ease;
+}
+
+.mcpe-btn:hover:not(:disabled) {
+  background: linear-gradient(180deg, #8a8a8a 0%, #686868 100%);
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.mcpe-btn:active:not(:disabled) {
+  box-shadow: inset 2px 2px 0 #1f1f1f, inset -2px -2px 0 #8c8c8c;
+  background: linear-gradient(180deg, #484848 0%, #565656 100%);
+  transform: translateY(2px);
+}
+
+.mcpe-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  filter: grayscale(0.8);
+}
+
+.mcpe-btn-emerald {
+  background: linear-gradient(180deg, #489a2e 0%, #296819 100%);
+  box-shadow: inset 2px 2px 0 #7fe25f, inset -2px -2px 0 #17400d, 0 4px 0 rgba(0, 0, 0, 0.55);
+  color: #ffffff;
+  text-shadow: 2px 2px 0 #102e08;
+}
+.mcpe-btn-emerald:hover:not(:disabled) {
+  background: linear-gradient(180deg, #58b63a 0%, #347e21 100%);
+  border-color: #a6ff8c;
+}
+.mcpe-btn-emerald:active:not(:disabled) {
+  box-shadow: inset 2px 2px 0 #12330a, inset -2px -2px 0 #5fb843;
+  background: linear-gradient(180deg, #245916 0%, #2f731c 100%);
+}
+
+.mcpe-btn-gold {
+  background: linear-gradient(180deg, #ffd84d 0%, #ba8a0f 100%);
+  box-shadow: inset 2px 2px 0 #fff3ab, inset -2px -2px 0 #745204, 0 4px 0 rgba(0, 0, 0, 0.55);
+  color: #1a1608;
+  text-shadow: 1px 1px 0 #fff5b8;
+}
+.mcpe-btn-gold:hover:not(:disabled) {
+  background: linear-gradient(180deg, #ffe270 0%, #c99815 100%);
+  border-color: #ffffff;
+}
+.mcpe-btn-gold:active:not(:disabled) {
+  box-shadow: inset 2px 2px 0 #523a03, inset -2px -2px 0 #ffd84d;
+  background: linear-gradient(180deg, #996e08 0%, #b8860f 100%);
+}
+
+.mcpe-btn-redstone {
+  background: linear-gradient(180deg, #be2d2d 0%, #7d1515 100%);
+  box-shadow: inset 2px 2px 0 #f76868, inset -2px -2px 0 #460909, 0 4px 0 rgba(0, 0, 0, 0.55);
+  color: #ffffff;
+  text-shadow: 2px 2px 0 #3a0808;
+}
+.mcpe-btn-redstone:hover:not(:disabled) {
+  background: linear-gradient(180deg, #d63c3c 0%, #941b1b 100%);
+  border-color: #ffadad;
+}
+.mcpe-btn-redstone:active:not(:disabled) {
+  box-shadow: inset 2px 2px 0 #300606, inset -2px -2px 0 #ba2f2f;
+  background: linear-gradient(180deg, #621212 0%, #7d1919 100%);
 }
 
 /* 3D Block Buttons with hover specular sheen */

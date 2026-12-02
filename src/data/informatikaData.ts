@@ -45,15 +45,15 @@ export const informatikaSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Empat Fondasi Berpikir Komputasional (Computational Thinking)',
-          caption: 'Ringkasan konsep inti Bab 2 Buku Paket Informatika Kelas VII Kemendikbudristek.',
+          title: 'Tabel 4 Pilar Berpikir Komputasional & Struktur Data (Bab 1)',
+          caption: 'Empat fondasi berpikir komputasional, perbedaan antrean (Queue) vs tumpukan (Stack), dan optimasi.',
           illustrationType: 'komputasional',
-          headers: ['Fondasi', 'Pengertian Singkat', 'Contoh Penerapan Siswa'],
+          headers: ['Pilar / Struktur Data', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Kaidah', 'Contoh Masalah Nyata & Trik SAS'],
           rows: [
-            ['Dekomposisi', 'Memecah masalah besar jadi bagian kecil', 'Membagi tugas pameran kelas menjadi desain, cetak, dan stan'],
-            ['Pengenalan Pola', 'Mencari kesamaan/keteraturan berulang', 'Menemukan pola selisih +4 pada deret warna gelang manik-manik'],
-            ['Abstraksi', 'Fokus pada inti penting & buang detail tak perlu', 'Membuat denah rute terpendek ke sekolah tanpa menggambar pohon'],
-            ['Algoritma', 'Urutan langkah terstruktur dan logis', 'Menulis langkah urut memasak nasi atau menentukan rute antrean'],
+            ['Dekomposisi (Decomposition)', 'Memecah masalah besar/rumit menjadi beberapa submasalah kecil', 'Tugas diuraikan agar mandiri dan fokus diselesaikan satu per satu', 'Membagi tugas pameran kelas menjadi desain, cetak, dan dekorasi stan'],
+            ['Pengenalan Pola (Pattern)', 'Menemukan kesamaan, keteraturan, atau tren berulang pada data', 'Mengenali persamaan sifat untuk memprediksi solusi berikutnya', 'Menemukan selisih penambahan 4 butir pada pola manik-manik gelang'],
+            ['Abstraksi (Abstraction)', 'Menyaring informasi inti yang penting dan membuang detail tak relevan', 'Hanya fokus pada unsur penentu; mengabaikan detail pengganggu', 'Membuat denah evakuasi sekolah tanpa menggambar pot bunga dan cat dinding'],
+            ['Algoritma & Struktur Data', 'Urutan langkah logis terbatas; Stack (LIFO) vs Queue (FIFO)', 'Algoritma harus jelas ujungnya; Stack = tumpukan piring; Queue = antrean kasir', 'Tumpukan piring (LIFO: terakhir masuk pertama keluar) vs loket tiket (FIFO)'],
           ],
         },
       ],
@@ -104,6 +104,20 @@ export const informatikaSubject: SubjectData = {
           heading: '4. Pengolah Kata (Word) & Rumus Dasar Pengolah Angka (Excel/Spreadsheet)',
           detail:
             'Pengolah kata mengatur Margin/Page Setup, Font, dan Tabel. Pada pengolah angka (Excel/Calc), perpotongan kolom dan baris disebut Sel (misal B2), sedangkan kumpulan sel disebut Range (misal B2:B6). Rumus fungsi wajib diawali tanda "=": =SUM(range) menjumlahkan data, =AVERAGE(range) menghitung rata-rata, =MAX(range) mencari nilai tertinggi, =MIN(range) mencari nilai terendah, dan =COUNT(range) menghitung banyaknya sel berisi angka.',
+        },
+      ],
+      visualTables: [
+        {
+          title: 'Tabel TIK: Antarmuka GUI, Folder, Surel, & Rumus Spreadsheet (Bab 2)',
+          caption: 'Pengertian GUI, hierarki folder, perbedaan CC vs BCC, dan rumus baku Excel =SUM, =AVERAGE.',
+          illustrationType: 'komputasional',
+          headers: ['Perangkat / Konsep TIK', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Sintaks', 'Contoh Penerapan & Pembahasan SAS'],
+          rows: [
+            ['Antarmuka Grafis (GUI)', 'Sistem interaksi pengguna lewat elemen visual (ikon, jendela, tombol, menu)', 'Ramah pengguna (user friendly); berbeda dengan CLI yang berbasis teks murni', 'Membuka folder dengan klik ganda ikon di layar desktop Windows'],
+            ['Folder & Ekstensi File', 'Folder = wadah direktori bertingkat; Ekstensi = penentu jenis aplikasi berkas', '.docx (Word), .xlsx (Excel), .pptx (Presentasi), .pdf (dokumen tetap), .png (gambar)', 'Pintasan keyboard: Ctrl+C (salin), Ctrl+X (potong), Ctrl+V (tempel), Ctrl+S (simpan)'],
+            ['Bagian Surel (To, CC, BCC)', 'Standar pengiriman surat elektronik resmi dan beretika', 'To (penerima utama), CC (tembusan terbuka), BCC (tembusan rahasia terlindung)', 'BCC digunakan mengirim pengumuman ke seluruh wali murid tanpa bocor alamat'],
+            ['Rumus Spreadsheet', 'Fungsi kalkulasi otomatis data tabel pada Excel/Calc (diawali tanda =)', '=SUM (jumlah total), =AVERAGE (rata-rata), =MAX (tertinggi), =MIN (terendah), =COUNT', '=AVERAGE(B2:B6) menghitung nilai rata-rata ulangan siswa pada sel B2 sampai B6'],
+          ],
         },
       ],
       examples: [
@@ -157,15 +171,15 @@ export const informatikaSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Klasifikasi Perangkat Keras (Hardware) & Sistem Bilangan Biner',
-          caption: 'Kelompok perangkat keras dan nilai bobot bit biner (16, 8, 4, 2, 1) pada Informatika Kelas VII.',
+          title: 'Tabel Sistem Komputer (I-P-O-S), Memori & Bilangan Biner (Bab 3)',
+          caption: 'Klasifikasi hardware input-process-output-storage, memori volatile vs non-volatile, dan konversi biner.',
           illustrationType: 'hardware',
-          headers: ['Kelompok Hardware', 'Fungsi Utama', 'Contoh Perangkat'],
+          headers: ['Komponen Sistem Komputer', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Sifat Fisik / Logika', 'Contoh Perangkat & Konversi SAS'],
           rows: [
-            ['Input Device (Masukan)', 'Memasukkan data/perintah ke komputer', 'Keyboard, Mouse, Scanner, Mikrofon, Webcam'],
-            ['Processing Device (Pemroses)', 'Mengolah instruksi logika & aritmetika', 'CPU (Processor), GPU, Motherboard'],
-            ['Output Device (Keluaran)', 'Menampilkan hasil pengolahan data', 'Monitor, Printer, Speaker, Proyektor'],
-            ['Storage Device (Penyimpan)', 'Menyimpan data sementara atau permanen', 'RAM (sementara), SSD / HDD / Flashdisk (permanen)'],
+            ['Siklus I-P-O-S', 'Alur pemrosesan data: Input -> Process -> Output -> Storage', 'Sinergi Hardware (fisik), Software (program), dan Brainware (manusia)', 'Scanner memasukkan gambar -> CPU memproses -> Monitor menampilkan'],
+            ['Input & Output Device', 'Input = alat masukan data/perintah; Output = alat penampil hasil pemrosesan', 'Input mengubah aksi fisik ke sinyal digital; Output mengubah data ke bentuk manusia', 'Input: Keyboard, Mouse, Mikrofon; Output: Monitor, Printer, Speaker'],
+            ['RAM vs Penyimpan (SSD)', 'RAM = memori kerja sementara (volatile); SSD/HDD = penyimpanan permanen', 'Data RAM hilang saat listrik padam mendadak; file di SSD tetap tersimpan aman', 'Dokumen belum di-Save hilang jika listrik mati karena masih di RAM'],
+            ['Bilangan Biner (Basis 2)', 'Representasi data digital komputer yang hanya terdiri dari angka 0 dan 1', 'Tiap digit = 1 bit; 8 bit = 1 byte; konversi desimal pakai bobot (... 16, 8, 4, 2, 1)', 'Biner 10110₂ = (1×16) + (0×8) + (1×4) + (1×2) + (0×1) = 22₁₀'],
           ],
         },
       ],

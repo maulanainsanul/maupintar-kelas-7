@@ -20,13 +20,24 @@ import { TeacherPanel } from './components/TeacherPanel';
 import { computeCardSealDigest } from './utils/securitySeal';
 import { downloadAllSubjectsStudyPdf } from './utils/printoutPdf';
 import { playBlockSound } from './utils/sound';
+import { McpeHotbar } from './components/McpeHotbar';
+import { McpeToast, type McpeToastData } from './components/McpeToast';
 
 const LS_NAME_KEY = 'sas_mp7_student_name';
 const LS_HISTORY_KEY = 'sas_mp7_local_history';
 const LS_MUTED_KEY = 'sas_mp7_sound_muted';
+const LS_BG_THEME_KEY = 'sas_mp7_bg_theme';
 
 export default function App() {
   const [route, setRoute] = useState<AppRoute>('home');
+  const [bgTheme, setBgTheme] = useState<'world' | 'dirt'>(() => {
+    try {
+      return (localStorage.getItem(LS_BG_THEME_KEY) as 'world' | 'dirt') || 'world';
+    } catch {
+      return 'world';
+    }
+  });
+  const [toastData, setToastData] = useState<McpeToastData | null>(null);
   const [studentName, setStudentName] = useState<string>(() => {
     try {
       return localStorage.getItem(LS_NAME_KEY) || '';
@@ -85,6 +96,14 @@ export default function App() {
       // ignore
     }
   }, [soundMuted]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(LS_BG_THEME_KEY, bgTheme);
+    } catch {
+      // ignore
+    }
+  }, [bgTheme]);
 
   const saveHistoryRecord = useCallback((record: LocalExamSessionResult) => {
     setLocalHistory((prev) => {
@@ -374,6 +393,45 @@ export default function App() {
           window.scrollTo({ top: 0, behavior: 'smooth' });
         }}
       />
+
+      <McpeHotbar
+        currentRoute={route}
+        soundMuted={soundMuted}
+        onToggleSound={() => setSoundMuted((m) => !m)}
+        onNavigate={(nextRoute) => {
+          if (examActive) return;
+          setRoute(nextRoute);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }}
+        onDownloadAllMaterials={() => {
+          if (examActive) return;
+          playBlockSound('complete', soundMuted);
+          const pages = downloadAllSubjectsStudyPdf(SUBJECTS);
+          setToastData({
+            title: 'Berhasil Print Out!',
+            subtitle: `PDF seluruh 15 mapel (${pages} hal) terunduh.`,
+          });
+        }}
+        onRequestHonesty={() => {
+          if (examActive) return;
+          setHonestyModalSubjectId(selectedSubjectId);
+        }}
+        onScrollToHistory={() => {
+          const el = document.getElementById('student-history-section');
+          if (el) el.scrollIntoView({ behavior: 'smooth' });
+          else setRoute('home');
+        }}
+        onFocusStudentProfile={() => {
+          setRoute('home');
+          window.setTimeout(() => {
+            const input = document.getElementById('student-fullname-input');
+            if (input) input.focus();
+          }, 150);
+        }}
+        examActive={examActive}
+      />
+
+      <McpeToast toast={toastData} onClose={() => setToastData(null)} />
 
       {honestyModalSubjectId && (
         <HonestyModal

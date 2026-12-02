@@ -45,15 +45,15 @@ export const binggrisSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Grammar Matrix: Subject Pronouns, Possessive Adjectives & To Be',
-          caption: 'Panduan penggunaan kata ganti dan kata kerja bantu berdasarkan English for Nusantara Class VII.',
+          title: 'Tabel Grammar Matrix: Pronouns, To Be & Simple Present (Chapter 1)',
+          caption: 'Subject-Verb Agreement rules, pronouns, and sentence patterns based on English for Nusantara Grade 7.',
           illustrationType: 'english_about',
-          headers: ['Subject Pronoun', 'To Be', 'Possessive Adjective', 'Example Sentence'],
+          headers: ['Grammar Concept', 'Definition & Usage (English for Nusantara)', 'Characteristics & Form Rules', 'Example Sentence & SAS Test Focus'],
           rows: [
-            ['I', 'am', 'my', 'I am a seventh grader. My school is in Sidoarjo.'],
-            ['You / We / They', 'are', 'your / our / their', 'They are classmates. Their classroom is clean.'],
-            ['He (laki-laki)', 'is', 'his', 'He is Galang. His hobby is fishing.'],
-            ['She (perempuan)', 'is', 'her', 'She is Monita. Her favorite color is blue.'],
+            ['Subject & Object Pronoun', 'Words replacing nouns as the doer (subject) or receiver (object)', 'Subject before verb (I, you, we, they, he, she, it); Object after verb (me, him, her, us)', '"She loves reading comics and I know her well"'],
+            ['Possessive Adjective', 'Words indicating ownership; always followed immediately by a noun', 'my, your, our, their, his (male), her (female), its (thing/animal)', '"His name is Galang and her favorite color is blue"'],
+            ['To Be (Simple Present)', 'Linking verb connecting subject with noun, adjective, or origin', 'I -> am; You / We / They -> are; He / She / It -> is', '"I am thirteen years old and they are my classmates"'],
+            ['Simple Present (+ / - / ?)', 'Tense expressing daily routine, facts, and personal hobbies', 'He/She/It adds -s/-es in positive; negative uses doesn’t + Verb-1', '"Galang rides his bike to school" vs "She doesn’t like spicy food"'],
           ],
         },
       ],
@@ -108,15 +108,15 @@ export const binggrisSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Taste, Texture & Action Verbs in Procedure Text (Recipes)',
-          caption: 'Kosakata inti Chapter 2 Culinary and Me dalam buku English for Nusantara.',
+          title: 'Tabel Taste, Texture, Quantifiers & Recipe Action Verbs (Chapter 2)',
+          caption: 'Vocabulary of Indonesian cuisine, food adjectives, article rules, and procedure imperative verbs.',
           illustrationType: 'english_culinary',
-          headers: ['Category', 'English Words', 'Meaning (Indonesian)', 'Sample Use in Sentence'],
+          headers: ['Culinary Category', 'Definition & Meaning (English for Nusantara)', 'Characteristics & Grammar Usage', 'Sample Sentence & SAS Focus'],
           rows: [
-            ['Tastes', 'sweet, salty, sour, spicy, savory', 'manis, asin, asam, pedas, gurih', 'Pecel has a savory and spicy peanut sauce.'],
-            ['Textures', 'crispy, soft, chewy, juicy', 'renyah, lembut, kenyal, berair', 'Fried tempeh is crispy on the outside.'],
-            ['Action Verbs', 'slice, mix, boil, fry, pour', 'mengiris, mencampur, merebus, menggoreng, menuang', 'First, slice the onions and garlic thinly.'],
-            ['Connectors', 'first, next, then, finally', 'pertama, berikutnya, lalu, akhirnya', 'Finally, serve the banana fritters warm.'],
+            ['Food Tastes & Flavors', 'Sensations perceived on tongue: sweet, salty, sour, spicy, savory', 'Adjective describing food taste; placed before noun or after taste/is', '"Lontong Kupang tastes savory and slightly spicy"'],
+            ['Food Textures', 'Physical feel of food: crispy, crunchy, soft, chewy, greasy, juicy', 'Adjective describing mouthfeel; crunchy = renyah, chewy = kenyal', '"Fried tempeh is crispy on the outside and soft inside"'],
+            ['Articles & Quantifiers', 'Determiners for countable and uncountable food items', '"a" before consonant sound, "an" before vowel sound; some (pos) vs any (neg/?)', '"an apple", "a glass of water", "Do we have any sugar?"'],
+            ['Recipe Action Verbs', 'Imperative action verbs directing steps in cooking procedures', 'Verb-1 base form at the beginning of sentence; sequence: first, next, finally', '"First, slice the onions and stir the soup gently"'],
           ],
         },
       ],
@@ -167,6 +167,20 @@ export const binggrisSubject: SubjectData = {
           heading: '4. Household Chores, Recycling, & Imperative Signs',
           detail:
             'Kosakata bersih rumah (chores): sweep the floor (menyapu), mop the floor (mengepel), wash the dishes (mencuci piring), wipe the table (mengelap meja), water the plants (menyiram tanaman), make the bed (merapikan tempat tidur), iron clothes (menyetrika), dan take out the trash (membuang sampah serta memilah sampah plastik bersih untuk daur ulang). Kalimat larangan memakai "Do not / Don’t + Verb 1" ("Don’t throw trash here!").',
+        },
+      ],
+      visualTables: [
+        {
+          title: 'Tabel Rooms, Prepositions of Place, & House Chores (Chapter 3)',
+          caption: 'Vocabulary of rooms, preposition rules, There is vs There are, and household activities.',
+          illustrationType: 'english_about',
+          headers: ['Concept / Vocabulary', 'Definition & Meaning (English for Nusantara)', 'Characteristics & Grammar Rule', 'Example Sentence & SAS Test Focus'],
+          rows: [
+            ['Rooms & Furniture', 'Names of parts of house: living room, bedroom, kitchen, dining room', 'Identifies location of items: sofa, bed, stove, refrigerator, wardrobe', '"There is a cozy sofa in the living room and a stove in the kitchen"'],
+            ['There is vs There are', 'Phrases indicating existence of items in a place', '"There is" for singular noun (1 item); "There are" for plural nouns (2+ items)', '"There is a clock on the wall" vs "There are four chairs in the room"'],
+            ['Prepositions of Place', 'Words showing exact spatial position of objects', 'in (inside), on (surface), under (below), next to (beside), between (two things)', '"The cat sleeps under the table and the lamp is next to the bed"'],
+            ['Household Chores & Signs', 'Daily cleaning activities maintaining a healthy home', 'sweep the floor, mop, wash dishes, take out trash; prohibition: Don’t + Verb-1', '"Galang waters the plants and wipes the dining table every morning"'],
+          ],
         },
       ],
       examples: [

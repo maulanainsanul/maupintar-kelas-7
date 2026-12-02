@@ -45,15 +45,15 @@ export const ipsSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Perbandingan Lokasi Absolut, Relatif, dan Komponen Peta',
-          caption: 'Ringkasan konsep ruang dan pemetaan berdasarkan Buku Siswa IPS Kelas VII Kemendikbudristek.',
+          title: 'Tabel Pemetaan Ruang, Komponen Peta & Letak Wilayah Indonesia (Bab 1)',
+          caption: 'Lokasi absolut vs relatif, letak astronomis-geologis, komponen peta, dan rumus jarak sebenarnya.',
           illustrationType: 'peta',
-          headers: ['Konsep Geografis', 'Pengertian Baku', 'Ciri Utama', 'Contoh Penerapan'],
+          headers: ['Konsep Keruangan & Peta', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Rumus', 'Contoh Nyata & Trik Ujian SAS'],
           rows: [
-            ['Lokasi Absolut', 'Letak berdasar garis lintang & bujur', 'Tetap dan tidak berubah', 'Indonesia di 6° LU–11° LS dan 95° BT–141° BT'],
-            ['Lokasi Relatif', 'Letak berdasar wilayah di sekitarnya', 'Berubah sesuai kondisi sekitar', 'Sekolah berada di sebelah selatan Alun-alun Sidoarjo'],
-            ['Skala Peta', 'Perbandingan jarak peta dan jarak asli', 'Angka atau garis pembanding', 'Skala 1 : 100.000 (1 cm peta = 1 km sebenarnya)'],
-            ['Legenda Peta', 'Kotak keterangan seluruh simbol peta', 'Memudahkan pembaca menafsirkan', 'Garis biru berkelok menunjukkan aliran sungai'],
+            ['Lokasi Absolut vs Relatif', 'Absolut berdasar koordinat lintang-bujur; Relatif berdasar patokan wilayah sekitar', 'Absolut tetap/pasti; Relatif berubah sesuai perkembangan sekitar', 'Indonesia di 6° LU–11° LS & 95°–141° BT (absolut); diapit 2 samudra (relatif)'],
+            ['Letak Geologis & Zona Waktu', 'Pertemuan 3 lempeng tektonik (Eurasia, Indo-Australia, Pasifik) & Ring of Fire', 'Kaya gunung api & rawan gempa; dibagi 3 zona waktu: WIB (UTC+7), WITA (+8), WIT (+9)', 'Sidoarjo berzona waktu WIB; selisih 1 jam lebih lambat dari Bali (WITA)'],
+            ['Skala Peta (JS = JP : Skala)', 'Perbandingan jarak peta (JP) dengan jarak sebenarnya (JS) dalam satuan cm', '1 km = 100.000 cm; JS = JP × penyebut skala', 'Skala 1 : 250.000, JP = 8 cm -> JS = 8 × 2,5 km = 20 km'],
+            ['Legenda & Inset Peta', 'Legenda = keterangan arti simbol; Inset = peta kecil penunjuk lokasi luas', 'Simbol titik (kota/gunung), garis (sungai/jalan), warna hijau (dataran rendah)', 'Legenda memudahkan membaca jenis jalan dan ketinggian wilayah'],
           ],
         },
       ],
@@ -106,6 +106,20 @@ export const ipsSubject: SubjectData = {
             'Kelangkaan terjadi saat kebutuhan manusia tak terbatas sedangkan sumber daya terbatas (dipicu keterbatasan alam, kerusakan lingkungan, rendahnya SDM, dan lonjakan penduduk). Untuk memenuhinya, masyarakat melakukan tiga kegiatan ekonomi pokok: Produksi (menghasilkan/menambah nilai guna barang), Distribusi (menyalurkan barang dari produsen ke konsumen), dan Konsumsi (menggunakan/menghabiskan nilai guna barang) dengan mekanisme permintaan, penawaran, dan pasar.',
         },
       ],
+      visualTables: [
+        {
+          title: 'Tabel Sosialisasi, Interaksi Sosial, Norma, & Kebutuhan Ekonomi (Bab 2)',
+          caption: 'Pengertian sosialisasi, bentuk interaksi asosiatif-disosiatif, 4 tingkatan norma sosial, dan kelangkaan.',
+          illustrationType: 'peta',
+          headers: ['Konsep Sosial & Ekonomi', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Tingkatan / Sanksi', 'Contoh Nyata & Trik Ujian SAS'],
+          rows: [
+            ['Sosialisasi & 4 Agen', 'Proses belajar nilai dan norma sejak masa kanak-kanak hingga dewasa', 'Keluarga (primer pertama), sekolah (formal), teman sebaya, media massa', 'Orang tua mengajarkan sopan santun dan kejujuran di rumah'],
+            ['Bentuk Interaksi Sosial', 'Hubungan timbal balik antarpribadi maupun kelompok', 'Asosiatif: Kerja sama, Akomodasi, Akulturasi, Asimilasi; Disosiatif: Konflik, Kontravensi', 'Gotong royong warga (asosiatif) vs sengketa batas lahan (disosiatif)'],
+            ['4 Tingkatan Norma Sosial', 'Tingkatan kaidah masyarakat dari sanksi paling ringan ke paling berat', 'Cara (usage, teguran) -> Kebiasaan (folkways) -> Tata Kelakuan (mores) -> Adat (customs)', 'Makan mengecap (cara); mencuri (tata kelakuan); adat nikah (adat istiadat)'],
+            ['Kelangkaan & Skala Prioritas', 'Kesenjangan antara kebutuhan tak terbatas dengan alat pemuas terbatas', 'Primer (pokok), Sekunder (pelengkap), Tersier (mewah); Barang substitusi vs komplementer', 'Mendahulukan buku dan sepatu sekolah daripada membeli skin gim daring'],
+          ],
+        },
+      ],
       examples: [
         {
           caseTitle: 'Menyusun Skala Prioritas Pelajar',
@@ -152,15 +166,15 @@ export const ipsSubject: SubjectData = {
       ],
       visualTables: [
         {
-          title: 'Periodisasi Zaman Batu dan Zaman Logam di Indonesia',
-          caption: 'Ciri kehidupan ekonomi dan hasil budaya masa praaksara berdasarkan Buku Paket IPS Kelas VII.',
+          title: 'Tabel Pembabakan Masa Praaksara & Pelestarian Lingkungan (Bab 3)',
+          caption: 'Periodisasi arkeologis zaman batu dan logam, ciri pola hidup, revolusi neolitikum, serta prinsip 3R.',
           illustrationType: 'praaksara',
-          headers: ['Pembabakan', 'Corak Kehidupan', 'Pola Hunian', 'Hasil Budaya Khas'],
+          headers: ['Zaman / Konsep Praaksara', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Pola Hidup & Teknologi', 'Hasil Budaya & Penerapan Ujian SAS'],
           rows: [
-            ['Paleolitikum (Batu Tua)', 'Berburu & meramu sederhana (food gathering)', 'Nomaden (berpindah-pindah)', 'Kapak genggam, kapak perimbas, alat serpih'],
-            ['Mesolitikum (Batu Tengah)', 'Berburu & meramu tingkat lanjut', 'Semi-sedenter di gua pantai', 'Kjokkenmoddinger, abris sous roche, pebble'],
-            ['Neolitikum (Batu Muda)', 'Bercocok tanam (food producing)', 'Menetap (sedenter) berkelompok', 'Kapak persegi, kapak lonjong, gerabah'],
-            ['Megalitikum & Perundagian', 'Pertanian lanjut & tukar barang (barter)', 'Perkampungan teratur', 'Menhir, dolmen, punden berundak, nekara perunggu'],
+            ['Paleolitikum (Batu Tua)', 'Zaman batu kasar awal sebelum mengenal bercocok tanam', 'Berburu & meramu tingkat sederhana (food gathering), hidup berpindah (nomaden)', 'Kapak genggam, kapak perimbas, alat serpih dari batu kasar'],
+            ['Mesolitikum (Batu Madya)', 'Zaman peralihan dengan tempat tinggal semi-menetap di pesisir/gua', 'Tinggal di gua payung (abris sous roche) dan meninggalkan tumpukan kerang (kjokkenmoddinger)', 'Kapak genggam Sumatera (pebble) dan lukisan cap tangan dinding gua'],
+            ['Neolitikum (Batu Muda)', 'Revolusi kebudayaan: dari mencari makan menjadi memproduksi makanan', 'Food producing (bercocok tanam), beternak, menetap (sedenter) dalam perkampungan', 'Kapak persegi dan kapak lonjong yang diasah halus mengilap'],
+            ['Megalitikum & Perundagian', 'Tradisi batu besar pemujaan roh dan masa kemahiran teknik tuang logam', 'Menhir (tugu), dolmen (meja sesaji), sarkofagus; teknik logam a cire perdue & bivalve', 'Nekara dan kapak corong perunggu peninggalan zaman perundagian'],
           ],
         },
       ],
