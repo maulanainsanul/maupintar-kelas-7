@@ -18,43 +18,62 @@ export const informatikaSubject: SubjectData = {
       id: 'bab-1',
       number: 1,
       title: 'Informatika & Berpikir Komputasional',
-      subtitle: 'Keterampilan Generik, Algoritma, Optimasi Penjadwalan, Struktur Data, dan Representasi Data',
+      subtitle: 'Keterampilan Generik, 4 Pilar Berpikir Komputasional, Optimasi, Stack vs Queue, & Satuan Data',
       summary:
-        'Informatika mempelajari ilmu tentang pengolahan informasi dengan komputer serta membiasakan cara berpikir komputasional (computational thinking) untuk memecahkan masalah sehari-hari secara logis dan efisien.',
+        'Informatika melatih pemecahan masalah secara sistematis menggunakan 4 pilar berpikir komputasional, optimasi penjadwalan, logika himpunan Boolean, struktur data Stack vs Queue, serta pengenalan representasi dan satuan ukuran data.',
       numberedPoints: [
         {
           heading: '1. Hakikat Informatika dan Keterampilan Generik',
           detail:
-            'Informatika di era Industri 4.0 mencakup berpikir komputasional, sistem komputer, jaringan, analisis data, pemrograman, dan dampak sosial teknologi. Keterampilan generik penting dalam bekerja ialah kolaborasi tim (pembagian peran adil dan terstruktur) serta komunikasi hasil kerja secara jelas melalui infografis maupun presentasi.',
+            'Pengertian:\nBidang ilmu yang mempelajari perencanaan, pemodelan, pengolahan informasi, dan pengembangan sistem komputer.\n\nKeterampilan Generik Kerja Tim:\n1. Kolaborasi: membagi peran secara adil dan terstruktur dalam kelompok.\n2. Komunikasi Visual: memaparkan solusi secara runtut melalui infografis dan presentasi.',
         },
         {
           heading: '2. Empat Pilar Berpikir Komputasional (Computational Thinking)',
           detail:
-            'Empat fondasi berpikir komputasional: (1) Dekomposisi (memecah masalah besar menjadi submasalah kecil agar mudah diselesaikan), (2) Pengenalan Pola (menemukan kesamaan/keteraturan berulang pada data), (3) Abstraksi (menyaring inti informasi penting dan membuang detail yang tidak relevan), dan (4) Algoritma (menyusun urutan langkah logis terurut dan terbatas menuju solusi).',
+            'Empat Fondasi Utama:\n1. Dekomposisi: memecah masalah besar yang rumit menjadi submasalah kecil agar mudah dikelola.\n2. Pengenalan Pola: menemukan kesamaan, keteraturan, atau deret berulang pada data.\n3. Abstraksi: menyaring inti informasi penting dan membuang detail pengganggu yang tidak relevan.\n4. Algoritma: menyusun urutan langkah logis, terurut, dan terbatas menuju solusi.',
         },
         {
-          heading: '3. Optimasi Penjadwalan, Himpunan, & Struktur Data (Stack vs Queue)',
+          heading: '3. Optimasi Penjadwalan, Himpunan Boolean, & Struktur Data (Stack vs Queue)',
           detail:
-            'Optimasi penjadwalan memilih urutan aktivitas atau kerja paralel agar total waktu tunggu paling singkat. Logika himpunan dan operator Boolean memadukan syarat: AND (bernilai benar hanya jika semua syarat benar), OR (benar jika salah satu syarat benar), dan NOT (kebalikan). Struktur data mencakup daftar (list), Tumpukan (Stack -> LIFO: Last In First Out, masuk terakhir keluar pertama), dan Antrean (Queue -> FIFO: First In First Out, masuk pertama keluar pertama).',
+            'Logika & Optimasi:\n1. Optimasi Penjadwalan: mengatur urutan aktivitas atau tugas paralel agar total waktu tunggu paling singkat.\n2. Operator Boolean: AND (benar hanya jika semua syarat benar), OR (benar jika salah satu syarat benar), dan NOT (kebalikan).\n\nPerbedaan Stack vs Queue:\n1. Stack (Tumpukan) -> Prinsip LIFO (Last In First Out): data terakhir masuk diambil paling pertama (contoh: tumpukan piring).\n2. Queue (Antrean) -> Prinsip FIFO (First In First Out): data pertama masuk dilayani paling pertama (contoh: antrean kasir).',
         },
         {
           heading: '4. Pengolahan Data, Satuan Ukuran Data, & Sistem Bilangan',
           detail:
-            'Sesuai Bab Pengolahan Data Edisi Revisi, komputer merepresentasikan teks, gambar, dan angka memakai sistem bilangan biner (basis 2: 0 dan 1), desimal (basis 10), oktal (basis 8), dan heksadesimal (basis 16). Urutan satuan kapasitas penyimpanan data dari terkecil ke terbesar: Bit (0/1) -> Byte (8 bit) -> Kilobyte (KB) -> Megabyte (MB) -> Gigabyte (GB) -> Terabyte (TB), di mana tiap naik tingkat kelipatan 1.024 (atau ~1.000).',
+            'Sistem Bilangan Komputer:\n1. Biner (basis 2: 0 dan 1), Desimal (basis 10: 0–9), Oktal (basis 8), dan Heksadesimal (basis 16).\n\nUrutan Satuan Ukuran Penyimpanan Data (Kecil -> Besar):\n1. Bit (digit tunggal 0 atau 1).\n2. Byte (= 8 bit).\n3. Kilobyte (KB) -> Megabyte (MB) -> Gigabyte (GB) -> Terabyte (TB).\n4. Tiap naik satu tingkat bernilai kelipatan 1.024 (atau pendekatan ~1.000).',
         },
       ],
       visualTables: [
         {
           title: 'Tabel Berpikir Komputasional, Struktur Data, & Satuan Data (Bab 1 Edisi Revisi)',
-          caption: 'Empat fondasi berpikir komputasional, perbedaan Stack vs Queue, optimasi, dan satuan ukuran data.',
+          caption: 'Empat fondasi berpikir komputasional, perbedaan Stack vs Queue, logika Boolean, dan satuan ukuran data.',
           illustrationType: 'komputasional',
           headers: ['Pilar / Struktur Data', 'Pengertian Baku (Buku Edisi Revisi)', 'Ciri-Ciri Karakteristik / Kaidah', 'Contoh Masalah Nyata & Trik SAS'],
           rows: [
-            ['Dekomposisi (Decomposition)', 'Memecah masalah besar/rumit menjadi beberapa submasalah kecil', 'Tugas diuraikan agar mandiri dan fokus diselesaikan satu per satu', 'Membagi tugas pameran kelas menjadi desain, cetak, dan dekorasi stan'],
-            ['Pengenalan Pola (Pattern)', 'Menemukan kesamaan, keteraturan, atau tren berulang pada data', 'Mengenali persamaan sifat untuk memprediksi solusi berikutnya', 'Menemukan selisih penambahan 4 butir pada pola manik-manik gelang'],
-            ['Abstraksi (Abstraction)', 'Menyaring informasi inti yang penting dan membuang detail tak relevan', 'Hanya fokus pada unsur penentu; mengabaikan detail pengganggu', 'Membuat denah evakuasi sekolah tanpa menggambar pot bunga dan cat dinding'],
-            ['Algoritma, Stack, & Queue', 'Urutan langkah logis; Stack (LIFO) vs Queue (FIFO)', 'Stack = tumpukan piring (terakhir masuk pertama keluar); Queue = antrean kasir', 'Penjadwalan paralel memadukan tugas independen agar durasi minimum'],
-            ['Satuan Ukuran Data', 'Ukuran kapasitas penyimpanan informasi digital komputer', 'Urutan naik: Bit -> Byte (8 bit) -> KB -> MB -> GB -> TB', 'Berkas foto 3 MB lebih besar daripada dokumen teks 500 KB'],
+            [
+              'Dekomposisi & Pola',
+              'Pengertian:\nMemecah masalah besar (dekomposisi) dan mengenali keteraturan data (pola).',
+              'Ciri-Ciri:\n1. Dekomposisi: bagi tugas besar jadi subtugas mandiri.\n2. Pengenalan Pola: cari selisih atau pengulangan untuk memprediksi kelanjutan.',
+              'Membagi panitia pameran kelas; menebak pola manik-manik selisih +4',
+            ],
+            [
+              'Abstraksi & Algoritma',
+              'Pengertian:\nMenyaring inti informasi (abstraksi) dan menyusun langkah runtut (algoritma).',
+              'Perbedaan:\n1. Abstraksi: buang detail tak perlu agar fokus pada unsur penentu.\n2. Algoritma: instruksi logis berurutan dari awal hingga akhir.',
+              'Membuat denah evakuasi tanpa menggambar warna pot bunga',
+            ],
+            [
+              'Stack vs Queue',
+              'Pengertian:\nDua cara penyimpanan dan pengambilan antrean data di komputer.',
+              'Perbedaan Utama:\n1. Stack (LIFO): Last In First Out (terakhir masuk keluar dulu).\n2. Queue (FIFO): First In First Out (pertama masuk keluar dulu).',
+              'Tumpukan piring (Stack/LIFO) vs antrean loket tiket (Queue/FIFO)',
+            ],
+            [
+              'Satuan Ukuran Data',
+              'Pengertian:\nTingkatan kapasitas penyimpanan informasi digital komputer.',
+              'Urutan Naik:\n1. Bit -> Byte (8 bit).\n2. KB -> MB -> GB -> TB (tiap tingkat × 1.024).',
+              'Berkas foto 3 MB lebih besar daripada dokumen teks 500 KB',
+            ],
           ],
         },
       ],
@@ -64,7 +83,7 @@ export const informatikaSubject: SubjectData = {
           exampleText:
             'Tiga siswa ingin mengeprint, menjilid, dan memberi sampul tugas secara berurutan, dengan durasi tiap tahap berbeda.',
           sasApplication:
-            'Siswa dapat mengatur pekerjaan agar mesin tidak menganggur (paralelisasi tugas) sehingga total waktu penyelesaian paling singkat.',
+            'Siswa mengatur pekerjaan secara paralel tanpa membuat mesin menganggur sehingga total waktu penyelesaian paling singkat.',
         },
         {
           caseTitle: 'Pola Antrean vs Tumpukan',
@@ -74,50 +93,70 @@ export const informatikaSubject: SubjectData = {
             'Tumpukan piring menerapkan prinsip LIFO (Stack), sedangkan antrean loket menerapkan FIFO (Queue).',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 1: Bedakan Abstraksi, Dekomposisi, Pola, & Algoritma',
+      goldenRuleTitle: 'Kaidah Emas Bab 1: Bedakan 4 Pilar CT & Stack vs Queue',
       goldenRuleText:
-        'Memecah masalah = Dekomposisi; Mencari hal berulang = Pengenalan Pola; Mengambil inti penting saja = Abstraksi; Urutan langkah beraturan = Algoritma.',
+        'Aturan Utama:\n1. Memecah = Dekomposisi; Pola berulang = Pengenalan Pola; Ambil inti saja = Abstraksi; Urutan langkah = Algoritma.\n2. Stack = LIFO (tumpukan); Queue = FIFO (antrean).',
     },
     {
       id: 'bab-2',
       number: 2,
-      title: 'Teknologi Informasi & Komunikasi (TIK) & Literasi Informasi',
-      subtitle: 'Antarmuka GUI, Folder/Ekstensi, Surel BCC, Rumus Spreadsheet, Fakta vs Opini, & Keamanan Akun Digital',
+      title: 'TIK, Kolaborasi Cloud, & Literasi Digital',
+      subtitle: 'GUI, Folder/Surel BCC, Rumus Spreadsheet, Fakta vs Opini, Hak Cipta (CC), Jejak Digital & 2FA',
       summary:
-        'Sesuai Informatika Edisi Revisi TA 2026/2027, penguasaan TIK mencakup pengelolaan berkas digital via GUI, surel dan spreadsheet dasar, literasi informasi (membedakan data, informasi, fakta, dan opini anti-hoaks), serta keseimbangan dunia digital dengan sandi kuat dan 2FA.',
+        'Penguasaan TIK mencakup pengelolaan file di GUI, kolaborasi cloud & surel BCC, rumus Spreadsheet, literasi anti-hoaks (data/informasi/fakta/opini), lisensi hak cipta Creative Commons, jejak digital, serta keamanan akun 2FA.',
       numberedPoints: [
         {
-          heading: '1. Antarmuka Grafis (GUI), Pengelolaan Folder, dan Ekstensi File',
+          heading: '1. Antarmuka Grafis (GUI), Pengelolaan Folder, & Ekstensi File',
           detail:
-            'GUI (Graphical User Interface) memakai ikon, jendela, tombol, dan menu (berbeda dengan CLI berbasis teks). Folder mengelompokkan file secara hierarkis. Ekstensi baku: .docx/.odt (dokumen teks), .xlsx/.ods (spreadsheet), .pptx (presentasi), .pdf (dokumen tetap), .jpg/.png (gambar). Pintasan utama: Ctrl+C (Copy), Ctrl+X (Cut), Ctrl+V (Paste), Ctrl+Z (Undo), Ctrl+S (Save).',
+            'GUI vs CLI & Folder:\n1. GUI (Graphical User Interface): interaksi memakai ikon, tombol, dan jendela (berbeda dengan CLI berbasis ketikan teks).\n2. Folder Hierarkis: mengelompokkan berkas berdasarkan mapel atau proyek agar mudah ditemukan.\n\nEkstensi File & Shortcut Wajib:\n1. .docx (dokumen teks), .xlsx (spreadsheet), .pptx (presentasi), .pdf (dokumen tetap), .jpg/.png (gambar).\n2. Shortcut: Ctrl+C (Copy), Ctrl+X (Cut), Ctrl+V (Paste), Ctrl+Z (Undo), Ctrl+S (Save).',
         },
         {
-          heading: '2. Peramban, Surel (To, CC, BCC), & Rumus Dasar Spreadsheet',
+          heading: '2. Kolaborasi Cloud, Surel (To, CC, BCC), & Rumus Spreadsheet',
           detail:
-            'Pada surel: To (tujuan utama), CC (tembusan terbaca semua), BCC (Blind Carbon Copy — tembusan rahasia agar alamat penerima tidak bocor). Pada Excel/Calc, perpotongan kolom-baris disebut Sel (B2) dan kumpulan sel disebut Range (B2:B6). Rumus diawali "=": =SUM(range), =AVERAGE(range), =MAX(range), =MIN(range), =COUNT(range).',
+            'Surel & Kolaborasi Cloud:\n1. To (tujuan utama), CC (tembusan terlihat semua), BCC (Blind Carbon Copy — tembusan rahasia agar alamat email penerima lain tidak bocor).\n2. Kolaborasi Cloud (Google Docs/Drive): menyunting dokumen bersama secara real-time beserta pengaturan hak akses (Viewer, Commenter, Editor).\n\nRumus Dasar Spreadsheet (Wajib Awalan =):\n1. =SUM(range) -> menjumlahkan.\n2. =AVERAGE(range) -> rata-rata.\n3. =MAX(range) & =MIN(range) -> nilai tertinggi & terendah.\n4. =COUNT(range) -> menghitung jumlah sel berisi angka.',
         },
         {
-          heading: '3. Literasi Informasi: Data vs Informasi, Fakta vs Opini, & Anti-Hoaks',
+          heading: '3. Literasi Informasi, Fakta vs Opini, & Lisensi Hak Cipta (Creative Commons)',
           detail:
-            'Data adalah fakta mentah yang belum diolah (misal angka 85, 90), sedangkan Informasi adalah data yang telah diolah sehingga bermakna bagi pengambil keputusan. Pelajar wajib membedakan Fakta (dapat diverifikasi kebenarannya dengan bukti objektif) dan Opini (pendapat subjektif), serta memverifikasi sumber kredibel (.go.id / .ac.id) sebelum membagikan pesan.',
+            'Data vs Informasi & Fakta vs Opini:\n1. Data: angka/fakta mentah ("80, 90, 85"); Informasi: data terolah yang bermakna ("Rata-rata kelas 85").\n2. Fakta: objektif dan dapat dibuktikan kebenarannya; Opini: pendapat subjektif pribadi.\n3. Anti-Hoaks: periksa penulis, tanggal, serta domain kredibel (.go.id / .ac.id).\n\nEtika Hak Cipta & Creative Commons (CC):\n1. Mencantumkan sumber referensi agar terhindar dari plagiarisme.\n2. Simbol Lisensi CC: BY (wajib sebut pencipta), NC (Non-Commercial/tidak untuk dijual), ND (No Derivatives/jangan diubah), SA (Share Alike).',
         },
         {
-          heading: '4. Keseimbangan Dunia Digital, Privasi, Kata Sandi Kuat, & 2FA',
+          heading: '4. Jejak Digital, Keseimbangan Waktu Layar, Sandi Kuat, & 2FA',
           detail:
-            'Jaga keseimbangan waktu layar (screen time) dan etika bermedia (netiket). Lindungi privasi data pribadi dengan kata sandi kuat (minimal 8–12 karakter kombinasi huruf kapital, kecil, angka, dan simbol), aktifkan Autentikasi Dua Faktor (2FA / kode OTP), serta jaga keamanan peramban dari tautan phishing.',
+            'Keamanan & Kesehatan Digital:\n1. Jejak Digital (Digital Footprint): seluruh unggahan, komentar, dan riwayat aktivitas di internet yang sulit dihapus permanen.\n2. Keseimbangan Digital: atur durasi screen time dan terapkan netiket sopan santun.\n3. Kata Sandi Kuat: minimal 8–12 karakter (kombinasi huruf besar, kecil, angka, simbol) ditambah 2FA (Autentikasi Dua Faktor / kode OTP) untuk menangkal phishing.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel TIK, Spreadsheet, & Literasi Digital (Bab 2 Edisi Revisi)',
-          caption: 'Antarmuka GUI, Folder/Surel, Rumus Spreadsheet, Fakta vs Opini, dan Keamanan Akun 2FA.',
+          title: 'Tabel TIK, Spreadsheet, Lisensi CC & Keamanan Digital (Bab 2 Edisi Revisi)',
+          caption: 'Antarmuka GUI, Surel BCC, Rumus Spreadsheet, Lisensi Creative Commons, Jejak Digital, dan 2FA.',
           illustrationType: 'komputasional',
           headers: ['Konsep / Fitur TIK', 'Pengertian Baku (Buku Edisi Revisi)', 'Ciri-Ciri / Rumus / Aturan', 'Contoh Penerapan & Pembahasan SAS'],
           rows: [
-            ['GUI & Folder Hierarkis', 'GUI = interaksi ikon/menu; Folder = wadah bertingkat penyimpan file', 'Ekstensi: .docx, .xlsx, .pptx, .pdf, .png; Ctrl+C/X/V/Z/S', 'Folder "Kelas_7" berisi subfolder mapel agar tugas tertib'],
-            ['Surel (To, CC, BCC)', 'Pengiriman surat elektronik resmi & perlindungan privasi kontak', 'To (utama), CC (tembusan terbuka), BCC (tembusan rahasia)', 'Guru memakai BCC ke 30 wali murid agar email tidak bocor'],
-            ['Rumus Spreadsheet', 'Kalkulasi otomatis data tabel di Excel/Calc (wajib awalan =)', '=SUM, =AVERAGE, =MAX, =MIN, =COUNT pada Sel/Range', '=AVERAGE(B2:B6) menghitung nilai rata-rata siswa di B2–B6'],
-            ['Literasi Info & Keamanan', 'Kemampuan memilah fakta-opini & melindungi akun digital', 'Data (mentah) vs Informasi (bermakna); Sandi kuat + 2FA/OTP', 'Kombinasi huruf-angka-simbol + OTP menjaga akun dari peretasan'],
+            [
+              'GUI, Folder & Cloud',
+              'Pengertian:\nInteraksi grafis berbasis ikon, pengelolaan folder bertingkat, dan kerja sama cloud.',
+              'Aturan & Shortcut:\n1. Ekstensi: .docx, .xlsx, .pptx, .pdf, .png.\n2. Pintasan: Ctrl+C, Ctrl+X, Ctrl+V, Ctrl+Z, Ctrl+S.\n3. Akses Cloud: Viewer vs Editor.',
+              'Folder "Kelas_7" rapi per mapel; berbagi dokumen tugas dengan akses Editor',
+            ],
+            [
+              'Surel BCC & Spreadsheet',
+              'Pengertian:\nPengiriman email menjaga privasi serta kalkulasi tabel otomatis (awalan =).',
+              'Rumus & Kolom:\n1. BCC menyembunyikan daftar email penerima lain.\n2. =SUM, =AVERAGE, =MAX, =MIN, =COUNT pada Range (B2:B6).',
+              '=AVERAGE(B2:B6) menghitung nilai rata-rata dari sel B2 sampai B6',
+            ],
+            [
+              'Literasi & Hak Cipta (CC)',
+              'Pengertian:\nPemilahan fakta-opini serta aturan etika pemakaian karya digital.',
+              'Ketentuan:\n1. Data (mentah) vs Informasi (diolah); Fakta vs Opini.\n2. CC BY (sebut nama pencipta), NC (nonkomersial), SA (bagikan serupa).',
+              'Cek situs .go.id/.ac.id dan cantumkan nama penulis foto saat presentasi',
+            ],
+            [
+              'Jejak Digital & Sandi 2FA',
+              'Pengertian:\nRekam aktivitas internet permanen dan perlindungan akun berlapis.',
+              'Aturan Aman:\n1. Jejak digital aktif/pasif tersimpan permanen.\n2. Sandi kuat (8+ karakter campuran) + aktifkan 2FA/OTP.',
+              'Menjaga komentar sopan di media sosial serta menyalakan verifikasi OTP',
+            ],
           ],
         },
       ],
@@ -130,57 +169,77 @@ export const informatikaSubject: SubjectData = {
             'Guru mengisi alamat penerima di kolom BCC, dan siswa menerapkan Autentikasi Dua Faktor (2FA) untuk keamanan lapis kedua.',
         },
         {
-          caseTitle: 'Membedakan Data vs Informasi dan Fakta vs Opini',
+          caseTitle: 'Memahami Jejak Digital & Lisensi Creative Commons',
           exampleText:
-            'Nilai "80, 90, 85" adalah data mentah; kalimat "Rata-rata nilai kelas VII-A adalah 85" adalah informasi faktual yang bisa dibuktikan.',
+            'Siswa mengunduh foto berlisensi CC BY-NC untuk tugas presentasi sekolah dan mencantumkan nama fotografernya.',
           sasApplication:
-            'Cek tanggal terbit, penulis, dan domain resmi (.go.id/.ac.id) sebelum mempercayai atau meneruskan pesan berantai.',
+            'CC BY-NC mewajibkan atribusi nama pencipta (BY) dan melarang penggunaan untuk tujuan jual-beli komersial (NC).',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 2: Rumus Excel, BCC, & Keamanan 2FA',
+      goldenRuleTitle: 'Kaidah Emas Bab 2: Rumus Excel, BCC, Hak Cipta CC, & 2FA',
       goldenRuleText:
-        'Shortcut: Ctrl+C/X/V/Z/S. Surel rahasia = BCC. Rumus Excel wajib diawali "=". Data = mentah; Informasi = bermakna. Amankan akun dengan sandi kuat + 2FA (OTP).',
+        'Aturan Utama:\n1. Surel rahasia = BCC; Rumus Spreadsheet wajib diawali "=".\n2. Data = mentah; Informasi = bermakna; Hindari plagiarisme dengan lisensi CC.\n3. Amankan akun dengan sandi kuat + 2FA (OTP) dan jaga jejak digital.',
     },
     {
       id: 'bab-3',
       number: 3,
-      title: 'Sistem Komputer, Jaringan Internet, & Biner',
-      subtitle: 'Perangkat Keras (I-P-O-S), Perangkat Lunak, Jaringan LAN/WAN/TCP-IP, & Konversi Biner',
+      title: 'Sistem Komputer, Jaringan, Pemrograman Visual, & Biner',
+      subtitle: 'Hardware I-P-O-S, Software & Scratch/Flowchart, Jaringan LAN/WAN/TCP-IP, & Konversi Biner',
       summary:
-        'Sistem komputer bekerja lewat paduan hardware, software, dan brainware dengan data berformat biner (0 dan 1), serta terhubung melalui jaringan komputer (LAN, MAN, WAN, dan internet).',
+        'Sistem komputer memadukan hardware, software, dan brainware lewat siklus I-P-O-S, menjalankan algoritma dalam bentuk flowchart maupun pemrograman blok Scratch, terhubung melalui jaringan LAN/WAN/TCP-IP, dan mengolah data dalam format biner.',
       numberedPoints: [
         {
           heading: '1. Tiga Komponen Utama Sistem Komputer & Siklus I-P-O-S',
           detail:
-            'Komputer bekerja lewat sinergi: (1) Hardware (perangkat keras fisik), (2) Software (perangkat lunak/instruksi digital), dan (3) Brainware (manusia sebagai pengguna, operator, maupun programmer). Alur kerjanya mengikuti siklus I-P-O-S: Input -> Process -> Output -> Storage.',
+            'Tiga Komponen Utama:\n1. Hardware: perangkat keras fisik yang bisa dilihat dan disentuh.\n2. Software: program/instruksi digital pengendali komputer.\n3. Brainware: manusia sebagai pengguna, operator, dan programmer.\n\nSiklus Kerja Komputer (I-P-O-S):\n1. Input (masuk data) -> Process (diolah CPU) -> Output (tampil hasil) -> Storage (disimpan).',
         },
         {
           heading: '2. Klasifikasi Perangkat Keras (Input–Process–Output–Storage)',
           detail:
-            'Hardware terdiri atas: Input Device (keyboard, mouse, scanner pemindai gambar, mikrofon, webcam); Processing Device berupa CPU/Processor berisi ALU (Arithmetic Logic Unit untuk hitung matematika & logika) dan CU (Control Unit pengendali instruksi); Output Device (monitor, printer pencetak kertas, speaker, proyektor); serta Storage Device berupa RAM (memori kerja sementara bersifat volatile/hilang saat listrik mati), ROM (memori baca permanen), dan SSD/HDD/Flashdisk (non-volatile permanen).',
+            'Empat Kelompok Hardware:\n1. Input Device: keyboard, mouse, scanner (pemindai), mikrofon, webcam.\n2. Processing Device: CPU berisi ALU (hitung matematika & logika) dan CU (kendali instruksi).\n3. Output Device: monitor, printer, speaker, proyektor.\n4. Storage Device: RAM (memori kerja sementara/volatile -> hilang jika listrik mati), ROM (baca permanen), dan SSD/HDD/Flashdisk (non-volatile permanen).',
         },
         {
-          heading: '3. Software, Scratch, & Dasar Jaringan Komputer (LAN, WAN, TCP/IP)',
+          heading: '3. Flowchart, Pemrograman Visual Scratch, & Jaringan Komputer',
           detail:
-            'Software terbagi atas Sistem Operasi/OS (Windows, Linux, macOS, Android, iOS) dan Aplikasi (Word, Excel, Scratch dengan blok Motion-Events-Control). Sesuai Bab 5 Edisi Revisi, jaringan komputer menghubungkan perangkat untuk berbagi data: LAN (Local Area Network dalam satu ruang/gedung sekolah), MAN (antarkota), WAN (antarnegara/benua), hingga Internet yang bekerja dengan protokol standar TCP/IP, World Wide Web (WWW), serta koneksi Wi-Fi dan tethering.',
+            'Simbol Flowchart & Blok Scratch:\n1. Flowchart: Oval/Terminator (Mulai/Selesai), Jajar Genjang (Input/Output), Persegi Panjang (Proses), Belah Ketupat (Keputusan Ya/Tidak).\n2. Blok Scratch: Events (ketika bendera hijau diklik), Motion (gerak sprite), Looks (tampilan/teks), Control (percabangan If-Then & perulangan Repeat/Forever).\n\nJaringan Komputer & Internet:\n1. LAN (Local Area Network: 1 ruang/gedung), MAN (antarkota), WAN (antarnegara/benua).\n2. Internet bekerja dengan protokol standar TCP/IP, WWW (Web), Wi-Fi, dan tethering.',
         },
         {
           heading: '4. Pengkodean Data Komputer dengan Bilangan Biner (Bit & Byte)',
           detail:
-            'Di tingkat sirkuit elektronik, komputer mengenal dua kondisi sinyal: mati (0) dan menyala (1). Sistem bilangan basis 2 ini disebut biner. Tiap digit 0 atau 1 adalah 1 bit (binary digit), sedangkan 8 bit = 1 byte. Untuk mengubah biner ke desimal, kalikan tiap bit dengan bobot posisi dari kanan ke kiri (1, 2, 4, 8, 16, 32, ...) lalu jumlahkan yang ber-bit 1.',
+            'Cara Kerja & Konversi Biner (Basis 2):\n1. Sirkuit komputer hanya mengenal dua sinyal: mati (0) dan menyala (1).\n2. Tiap digit 0 atau 1 = 1 bit; 8 bit = 1 byte.\n3. Konversi biner ke desimal: tulis bobot pangkat 2 dari kanan ke kiri (1, 2, 4, 8, 16, 32, ...) lalu jumlahkan bobot pada posisi bit bernilai 1.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Sistem Komputer, Jaringan Dasar, & Bilangan Biner (Bab 3 Edisi Revisi)',
-          caption: 'Klasifikasi hardware I-P-O-S, RAM vs SSD, jaringan LAN/WAN/TCP-IP, dan konversi biner.',
+          title: 'Tabel Hardware I-P-O-S, Scratch/Flowchart, Jaringan, & Biner (Bab 3)',
+          caption: 'Klasifikasi hardware I-P-O-S, RAM vs SSD, simbol flowchart & blok Scratch, jaringan LAN/WAN, dan konversi biner.',
           illustrationType: 'hardware',
           headers: ['Komponen Komputer & Jaringan', 'Pengertian Baku (Buku Edisi Revisi)', 'Ciri-Ciri Sifat Fisik / Logika', 'Contoh Perangkat & Konversi SAS'],
           rows: [
-            ['Siklus I-P-O-S & Hardware', 'Input -> Process (CPU: ALU & CU) -> Output -> Storage', 'Input: Keyboard, Scanner; Output: Monitor, Printer, Speaker', 'Scanner masukkan gambar -> CPU proses -> Monitor tampilkan'],
-            ['RAM vs Penyimpan (SSD)', 'RAM = memori kerja sementara (volatile); SSD/HDD = penyimpanan permanen', 'Data RAM hilang saat listrik padam mendadak; file di SSD tetap tersimpan aman', 'Dokumen belum di-Save hilang jika listrik mati karena masih di RAM'],
-            ['Jaringan (LAN, WAN, TCP/IP)', 'Koneksi antarperangkat komputer dan aturan komunikasi data internet', 'LAN (1 gedung/lab sekolah), WAN (cakupan global), TCP/IP (protokol alamat)', 'Komputer di lab SMP Sidoarjo terhubung satu router membentuk jaringan LAN'],
-            ['Bilangan Biner (Basis 2)', 'Representasi data digital komputer yang hanya terdiri dari angka 0 dan 1', 'Tiap digit = 1 bit; 8 bit = 1 byte; bobot posisi (... 16, 8, 4, 2, 1)', 'Biner 10110₂ = (1×16) + (0×8) + (1×4) + (1×2) + (0×1) = 22₁₀'],
+            [
+              'Siklus I-P-O-S & RAM vs SSD',
+              'Pengertian:\nAlur Input -> Process -> Output -> Storage beserta fungsi memori.',
+              'Perbedaan RAM & SSD:\n1. Input: Keyboard, Scanner; Output: Monitor, Printer.\n2. RAM bersifat volatile (hilang saat mati listrik); SSD permanen.',
+              'Dokumen belum di-Save hilang saat mati lampu karena masih berada di RAM',
+            ],
+            [
+              'Flowchart & Blok Scratch',
+              'Pengertian:\nDiagram alir logika algoritma dan blok pemrograman visual berbasis drag-and-drop.',
+              'Simbol & Kategori Blok:\n1. Flowchart: Belah ketupat = keputusan (If); Persegi panjang = proses.\n2. Scratch: Events (pemicu), Motion (gerak), Control (loop/percabangan).',
+              'Blok "repeat 10" di kategori Control memutar sprite berkali-kali',
+            ],
+            [
+              'Jaringan (LAN, WAN, TCP/IP)',
+              'Pengertian:\nKoneksi antarperangkat untuk berbagi data dan aturan komunikasi internet.',
+              'Cakupan:\n1. LAN: 1 gedung/lab komputer.\n2. MAN: antarkota.\n3. WAN / Internet: global memakai protokol TCP/IP.',
+              'Komputer di lab SMP Sidoarjo terhubung satu router membentuk jaringan LAN',
+            ],
+            [
+              'Bilangan Biner (Basis 2)',
+              'Pengertian:\nSistem bilangan komputer yang hanya terdiri atas digit 0 dan 1.',
+              'Aturan Konversi:\n1. 1 digit = 1 bit; 8 bit = 1 byte.\n2. Bobot posisi dari kanan ke kiri: 1, 2, 4, 8, 16, 32.',
+              'Biner 10110₂ = (1×16) + (0×8) + (1×4) + (1×2) + (0×1) = 22₁₀',
+            ],
           ],
         },
       ],
@@ -193,16 +252,16 @@ export const informatikaSubject: SubjectData = {
             'Kalikan tiap bit dari kiri dengan bobot (16, 8, 4, 2, 1): (1×16) + (0×8) + (1×4) + (1×2) + (0×1) = 16 + 0 + 4 + 2 + 0 = 22₁₀.',
         },
         {
-          caseTitle: 'Membedakan RAM dan SSD saat Listrik Padam',
+          caseTitle: 'Membedakan RAM dan SSD serta Blok Control di Scratch',
           exampleText:
-            'Komputer mendadak mati lampu saat dokumen belum disimpan (Save).',
+            'Komputer mendadak mati lampu saat dokumen belum di-Save, sedangkan pada Scratch siswa memakai blok "forever" untuk mengulang gerak sprite.',
           sasApplication:
-            'Data yang masih berada di RAM (memori sementara/volatile) hilang, sedangkan file yang sudah disimpan ke SSD tetap aman.',
+            'Data di RAM (volatile) hilang karena belum disimpan ke SSD; blok perulangan "forever" atau "repeat" termasuk kategori Control.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 3: Siklus I-P-O-S & Bobot Biner',
+      goldenRuleTitle: 'Kaidah Emas Bab 3: Siklus I-P-O-S, Flowchart, & Bobot Biner',
       goldenRuleText:
-        'Alur kerja komputer selalu Input → Process → Output (+ Storage). Untuk mengonversi biner ke desimal, tuliskan bobot pangkat 2 dari kanan ke kiri: ... 16 | 8 | 4 | 2 | 1, lalu jumlahkan angka bobot pada posisi bit bernilai 1.',
+        'Aturan Utama:\n1. Alur komputer: Input -> Process (CPU: ALU & CU) -> Output (+ Storage); RAM hilang saat listrik mati.\n2. Bobot biner dari kanan ke kiri: ... 16 | 8 | 4 | 2 | 1 -> jumlahkan yang ber-bit 1.',
     },
   ],
   questions: [

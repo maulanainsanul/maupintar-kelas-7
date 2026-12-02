@@ -20,46 +20,65 @@ export const ipsSubject: SubjectData = {
       title: 'Tema 1: Lokasi, Peta, Perubahan Iklim, & Bencana',
       subtitle: 'Lokasi Absolut-Relatif, Konektivitas Ruang, Peta, Perubahan Iklim, & Mitigasi Bencana',
       summary:
-        'Berdasarkan Buku IPS Edisi Revisi, Tema 1 diawali dengan pengenalan lokasi tempat tinggal dan konektivitas antarruang melalui peta, pemahaman dampak perubahan iklim global, serta kesiapsiagaan menghadapi potensi bencana alam di Indonesia.',
+        'Tema 1 IPS Edisi Revisi mengenalkan lokasi tempat tinggal dan konektivitas antarruang melalui peta, pembagian tiga zona waktu, perubahan iklim global (El Niño/La Niña), serta mitigasi bencana alam di Indonesia.',
       numberedPoints: [
         {
-          heading: '1. Keberadaan Diri, Silsilah Keluarga, dan Letak Geografis–Geologis',
+          heading: '1. Keberadaan Diri, Silsilah Keluarga, & Letak Geografis–Geologis Indonesia',
           detail:
-            'Silsilah keluarga (bagan garis keturunan kakek-nenek, orang tua, hingga anak) mengenalkan sejarah asal-usul diri. Secara geografis, Indonesia berada di posisi silang strategis antara Benua Asia dan Australia serta Samudra Hindia dan Pasifik, sehingga dilalui angin Muson Barat (Okt–Apr, membawa uap air -> musim hujan) dan Muson Timur (Apr–Okt -> musim kemarau). Secara geologis, Indonesia berada pada pertemuan tiga lempeng tektonik aktif (Eurasia, Indo-Australia, Pasifik) dan jalur Cincin Api Pasifik sehingga tanahnya subur sekaligus rawan gempa/gunung meletus.',
+            'Pengertian & Letak:\n1. Silsilah Keluarga: bagan garis keturunan keluarga (kakek-nenek, orang tua, anak) untuk mengenal sejarah asal-usul diri.\n2. Letak Geografis: Indonesia di posisi silang antara Benua Asia–Australia serta Samudra Hindia–Pasifik.\n3. Dampak Angin Muson: Muson Barat (Okt–Apr -> musim hujan) dan Muson Timur (Apr–Okt -> musim kemarau).\n4. Letak Geologis: pertemuan 3 lempeng aktif (Eurasia, Indo-Australia, Pasifik) dan jalur Cincin Api Pasifik (tanah vulkanik subur sekaligus rawan gempa/gunung api).',
         },
         {
           heading: '2. Lokasi Absolut (Astronomis), Tiga Zona Waktu, & Lokasi Relatif',
           detail:
-            'Lokasi absolut ditentukan sistem koordinat garis lintang dan bujur yang sifatnya tetap. Letak astronomis Indonesia: 6° LU – 11° LS (beriklim tropis) dan 95° BT – 141° BT, yang membagi wilayah menjadi tiga zona waktu berselisih masing-masing 1 jam: WIB (105° BT, Jawa termasuk Sidoarjo, Sumatra, Kalbar, Kalteng), WITA (120° BT, Bali, Kalimantan Timur/Selatan, Sulawesi, Nusa Tenggara), dan WIT (135° BT, Maluku dan Papua). Sebaliknya, lokasi relatif dilihat dari kondisi sekitar dan dapat berubah.',
+            'Perbedaan Lokasi Absolut vs Relatif:\n1. Lokasi Absolut: berdasarkan koordinat lintang–bujur dan sifatnya TETAP. Letak astronomis Indonesia: 6° LU – 11° LS (iklim tropis) dan 95° BT – 141° BT.\n2. Lokasi Relatif: berdasarkan kondisi wilayah sekitarnya dan sifatnya DINAMIS/dapat berubah.\n\nTiga Zona Waktu Indonesia (Selisih 1 Jam):\n1. WIB (105° BT / UTC+7): Sumatra, Jawa (termasuk Sidoarjo), Kalbar, Kalteng.\n2. WITA (120° BT / UTC+8): Bali, Kaltim, Kalsel, Kaltara, Sulawesi, NTT, NTB.\n3. WIT (135° BT / UTC+9): Maluku dan Papua.',
         },
         {
-          heading: '3. Konektivitas Antarruang dan Interaksi Wilayah',
+          heading: '3. Konektivitas Antarruang & Syarat Interaksi Wilayah',
           detail:
-            'Perbedaan potensi sumber daya mendorong interaksi antarruang (saling melengkapi/complementarity, kesempatan antara/intervening opportunity, kemudahan transfer). Contohnya, wilayah pesisir Sidoarjo mengirim hasil tambak bandeng dan udang ke wilayah pegunungan Malang/Pasuruan yang memasok sayuran segar.',
+            'Tiga Syarat Interaksi Antarruang (Edward Ullman):\n1. Saling Melengkapi (Complementarity): beda potensi sumber daya (tambak bandeng Sidoarjo <-> sayuran pegunungan Malang).\n2. Kesempatan Antara (Intervening Opportunity): hadirnya wilayah ketiga yang lebih dekat/murah sehingga mengalihkan arah perdagangan.\n3. Kemudahan Transfer (Transferability): ketersediaan sarana jalan, pelabuhan, dan biaya angkut.',
         },
         {
           heading: '4. Delapan Komponen Peta yang Baik',
           detail:
-            'Peta ialah gambaran permukaan bumi pada bidang datar yang diperkecil dengan skala. Delapan komponen wajib peta: (1) Judul Peta, (2) Skala Peta (angka maupun garis; Skala = JP : JS, ingat 1 km = 100.000 cm), (3) Orientasi Arah Utara, (4) Simbol Peta (titik kota/gunung, garis sungai/jalan, area danau/hutan, warna biru perairan & hijau dataran rendah), (5) Garis Astronomis, (6) Legenda (keterangan arti simbol), (7) Inset (peta sisipan lokasi luas), dan (8) Sumber serta Tahun Pembuatan Peta.',
+            'Pengertian Peta:\nGambaran permukaan bumi pada bidang datar yang diperkecil dengan skala tertentu.\n\nDelapan Komponen Wajib Peta:\n1. Judul Peta (isi dan wilayah peta).\n2. Skala Peta (angka atau garis; Skala = JP : JS, 1 km = 100.000 cm).\n3. Orientasi Arah Utara (tanda panah arah).\n4. Simbol Peta (titik, garis, area, warna biru air & hijau dataran rendah).\n5. Garis Astronomis (lintang dan bujur).\n6. Legenda (keterangan arti seluruh simbol peta).\n7. Inset (peta kecil sisipan penunjuk lokasi lebih luas).\n8. Sumber dan Tahun Pembuatan Peta.',
         },
         {
           heading: '5. Perubahan Iklim Global (El Niño/La Niña) & Mitigasi Bencana Alam',
           detail:
-            'Dalam Buku IPS Edisi Revisi, perubahan iklim disebabkan naiknya gas rumah kaca (CO₂, metana) yang memicu pemanasan global, kenaikan permukaan air laut (berdampak pada wilayah tambak pesisir seperti Sidoarjo), serta penyimpangan iklim El Niño (kemarau panjang/kekeringan) dan La Niña (curah hujan tinggi/banjir). Karena berada di Ring of Fire dan pertemuan 3 lempeng, Indonesia rawan gempa tektonik, letusan gunung api, tsunami, banjir, dan tanah longsor sehingga diperlukan mitigasi struktural (tanggul, bangunan tahan gempa, sabuk hijau mangrove) maupun nonstruktural (edukasi & simulasi evakuasi).',
+            'Perubahan Iklim & Anomali Cuaca:\n1. Pemanasan Global: naiknya gas rumah kaca (CO₂, metana) yang memicu kenaikan muka air laut (ancaman abrasi tambak pesisir).\n2. El Niño: pemanasan suhu muka laut Pasifik menyebabkan kemarau panjang/kekeringan di Indonesia.\n3. La Niña: pendinginan suhu laut Pasifik menyebabkan curah hujan ekstrem/banjir.\n\nJenis Mitigasi Bencana Alam:\n1. Mitigasi Struktural: pembangunan fisik tanggul banjir, bangunan tahan gempa, dan sabuk hijau mangrove.\n2. Mitigasi Nonstruktural: penyusunan peta rawan bencana, edukasi siswa, serta simulasi evakuasi.',
         },
       ],
       visualTables: [
         {
           title: 'Tabel Lokasi, Peta, Perubahan Iklim, & Mitigasi Bencana (Tema 1 Edisi Revisi)',
-          caption: 'Lokasi absolut vs relatif, skala peta, dampak perubahan iklim El Niño/La Niña, dan mitigasi bencana.',
+          caption: 'Lokasi absolut vs relatif, zona waktu, komponen peta, El Niño/La Niña, dan mitigasi bencana.',
           illustrationType: 'peta',
           headers: ['Konsep Keruangan & Iklim', 'Pengertian Baku (Buku IPS Edisi Revisi)', 'Ciri-Ciri Karakteristik / Rumus', 'Contoh Nyata & Trik Ujian SAS'],
           rows: [
-            ['Lokasi Absolut vs Relatif', 'Absolut berdasar koordinat lintang-bujur; Relatif berdasar patokan wilayah sekitar', 'Absolut tetap/pasti; Relatif berubah sesuai perkembangan sekitar', 'Indonesia di 6° LU–11° LS & 95°–141° BT (absolut); diapit 2 samudra (relatif)'],
-            ['Letak Geologis & Zona Waktu', 'Pertemuan 3 lempeng tektonik (Eurasia, Indo-Australia, Pasifik) & Ring of Fire', 'Kaya gunung api & rawan gempa; dibagi 3 zona waktu: WIB (UTC+7), WITA (+8), WIT (+9)', 'Sidoarjo berzona waktu WIB; selisih 1 jam lebih lambat dari Bali (WITA)'],
-            ['Skala & Komponen Peta', 'Skala = JP : JS; Legenda = keterangan simbol; Inset = peta sisipan luas', '1 km = 100.000 cm; JS = JP × penyebut skala; warna hijau (dataran rendah)', 'Skala 1 : 250.000, JP = 8 cm -> JS = 8 × 2,5 km = 20 km'],
-            ['Perubahan Iklim (El Niño/La Niña)', 'Pemanasan jangka panjang akibat efek gas rumah kaca & anomali suhu laut Pasifik', 'El Niño -> kemarau panjang kering & gagal panen; La Niña -> curah hujan ekstrem', 'Naiknya suhu bumi mencairkan es kutub dan menaikkan muka laut pesisir'],
-            ['Mitigasi Bencana Alam', 'Upaya mengurangi risiko korban jiwa & harta akibat bencana alam', 'Struktural (bangunan fisik tahan gempa/tanggul) & Nonstruktural (edukasi & peta evakuasi)', 'Simulasi tanggap gempa di sekolah (berlindung di bawah meja kokoh / jauh kaca)'],
+            [
+              'Lokasi Absolut vs Relatif',
+              'Pengertian:\nAbsolut berdasar koordinat lintang-bujur; Relatif berdasar patokan wilayah sekitar.',
+              'Perbedaan:\n1. Absolut sifatnya tetap/pasti.\n2. Relatif sifatnya dinamis sesuai kondisi sekitar.',
+              'Indonesia 6° LU–11° LS & 95°–141° BT (absolut); diapit 2 benua (relatif)',
+            ],
+            [
+              'Letak Geologis & Zona Waktu',
+              'Pengertian:\nPertemuan 3 lempeng tektonik (Eurasia, Indo-Australia, Pasifik) & pembagian waktu.',
+              'Ciri & Zona:\n1. Jalur Ring of Fire (tanah subur namun rawan gempa/tsunami).\n2. WIB (UTC+7), WITA (+8), WIT (+9).',
+              'Sidoarjo berzona WIB; selisih 1 jam lebih lambat dari Bali (WITA)',
+            ],
+            [
+              'Skala & Komponen Peta',
+              'Pengertian:\nPerbandingan jarak peta dengan jarak sebenarnya serta unsur kelengkapan peta.',
+              'Aturan Hitung:\n1. Skala = JP : JS (1 km = 100.000 cm).\n2. JS = JP × penyebut skala.\n3. Legenda = keterangan simbol; Inset = peta sisipan.',
+              'Skala 1 : 250.000, JP = 8 cm -> JS = 8 × 2,5 km = 20 km',
+            ],
+            [
+              'Perubahan Iklim & Mitigasi',
+              'Pengertian:\nAnomali iklim global (El Niño/La Niña) serta upaya pengurangan risiko bencana.',
+              'Jenis & Perbedaan:\n1. El Niño (kemarau kering) vs La Niña (hujan ekstrem).\n2. Mitigasi Struktural (fisik/tanggul) vs Nonstruktural (edukasi/simulasi).',
+              'Sabuk mangrove pesisir Sidoarjo dan simulasi berlindung di bawah meja',
+            ],
           ],
         },
       ],
@@ -81,54 +100,73 @@ export const ipsSubject: SubjectData = {
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 1: Absolut Tetap, Relatif Berubah',
       goldenRuleText:
-        'Lokasi absolut selalu memakai koordinat lintang–bujur dan sifatnya tetap; lokasi relatif memakai patokan tempat sekitar dan sifatnya dinamis. Untuk peta, hafalkan rumus JS = Jarak Peta × Penyebut Skala (lalu ubah cm ke km dengan dibagi 100.000).',
+        'Aturan Utama:\n1. Lokasi absolut memakai lintang–bujur (tetap); relatif memakai wilayah sekitar (berubah).\n2. Rumus jarak peta: JS = JP × Penyebut Skala (bagi 100.000 untuk ubah cm ke km).\n3. El Niño = kemarau kering; La Niña = hujan lebat.',
     },
     {
       id: 'bab-2',
       number: 2,
-      title: 'Tema 1: Interaksi Sosial, Ekonomi, & Ilmu Sejarah',
-      subtitle: 'Sosialisasi, Norma & Lembaga Sosial, Kegiatan Ekonomi, Kelangkaan, & Konsep Ilmu Sejarah',
+      title: 'Tema 1: Interaksi Sosial, Lembaga, Ekonomi, & Ilmu Sejarah',
+      subtitle: 'Sosialisasi, Norma & 5 Lembaga Sosial, Pasar-Permintaan-Penawaran, Kelangkaan, & Ilmu Sejarah',
       summary:
-        'Sebagai makhluk sosial dan ekonomi bermoral, manusia berinteraksi menaati norma dan lembaga sosial, mengatur kebutuhan di tengah kelangkaan, serta memahami dirinya melalui konsep dasar ilmu sejarah (manusia, ruang, waktu).',
+        'Manusia berinteraksi melalui proses sosialisasi pembentuk kepribadian, mematuhi norma dan 5 lembaga sosial, mengatur skala prioritas serta mekanisme permintaan-penawaran pasar di tengah kelangkaan, dan memahami konsep ilmu sejarah.',
       numberedPoints: [
         {
-          heading: '1. Sosialisasi, Agen Sosialisasi, & Bentuk Interaksi Sosial',
+          heading: '1. Sosialisasi, Pembentuk Kepribadian, & Bentuk Interaksi Sosial',
           detail:
-            'Sosialisasi adalah proses individu mempelajari nilai dan norma melalui empat agen: keluarga (primer), sekolah (formal), teman sebaya (peer group), dan media massa. Interaksi sosial mensyaratkan kontak sosial dan komunikasi, serta terbagi dua: (a) Asosiatif (mengarah ke persatuan: Kerja Sama/gotong royong, Akomodasi/penyelesaian sengketa, Asimilasi/peleburan budaya baru, Akulturasi/perpaduan budaya tanpa menghilangkan ciri asli); (b) Disosiatif (mengarah ke pertentangan: Persaingan/kompetisi, Kontravensi/ketidaksukaan tersembunyi, dan Konflik terbuka).',
+            'Empat Agen Sosialisasi:\n1. Keluarga (primer/pertama), (2) Sekolah (formal), (3) Teman Sebaya (peer group), dan (4) Media Massa.\n\nEmpat Faktor Pembentuk Kepribadian:\n1. Warisan biologis (fisik/genetik), (2) Lingkungan geografis, (3) Kebudayaan masyarakat, dan (4) Pengalaman unik pribadi/kelompok.\n\nBentuk Interaksi Sosial (Syarat: Kontak Sosial & Komunikasi):\n1. Asosiatif (persatuan): Kerja sama, Akomodasi (reda konflik), Asimilasi (lebur jadi budaya baru), Akulturasi (padu budaya tanpa hilang ciri asli).\n2. Disosiatif (pertentangan): Persaingan/kompetisi, Kontravensi (tidak suka tersembunyi), Konflik terbuka.',
         },
         {
-          heading: '2. Empat Tingkatan Norma Sosial dalam Masyarakat',
+          heading: '2. Empat Tingkatan Norma & Lima Lembaga Sosial',
           detail:
-            'Tingkatan norma dari sanksi paling ringan ke berat: (1) Cara (usage) — tata cara pribadi seperti makan mengecap, sanksi teguran ringan; (2) Kebiasaan (folkways) — perbuatan berulang seperti memberi salam saat bertamu, sanksi sindiran; (3) Tata Kelakuan (mores) — pengendali moral baik-buruk (larangan mencuri), sanksi berat/dikucilkan; dan (4) Adat Istiadat (customs) — aturan turun-temurun komunitas dengan sanksi adat tegas.',
+            'Empat Tingkatan Norma (Sanksi Ringan -> Berat):\n1. Cara (Usage): tata cara pribadi (makan mengecap), sanksi teguran ringan.\n2. Kebiasaan (Folkways): perbuatan berulang (memberi salam), sanksi sindiran.\n3. Tata Kelakuan (Mores): moral baik-buruk (larangan mencuri), sanksi berat.\n4. Adat Istiadat (Customs): aturan turun-temurun komunitas, sanksi adat tegas.\n\nLima Lembaga Sosial & Fungsinya:\n1. Keluarga: fungsi reproduksi, afeksi (kasih sayang), sosialisasi primer, dan perlindungan.\n2. Agama: pedoman keyakinan spiritual, ketenangan batin, dan pengendalian moral.\n3. Pendidikan: pewarisan ilmu pengetahuan, keterampilan, dan gelar/status formal.\n4. Ekonomi: pengaturan produksi, distribusi, serta pemenuhan kebutuhan materi.\n5. Politik: menjaga ketertiban umum, merumuskan hukum/undang-undang, dan menegakkan kekuasaan.',
         },
         {
           heading: '3. Kebutuhan Manusia, Alat Pemuas, dan Skala Prioritas',
           detail:
-            'Menurut intensitasnya, kebutuhan dibagi menjadi primer (pangan, sandang, papan), sekunder (pelengkap), dan tersier (barang mewah). Berdasarkan hubungannya, alat pemuas kebutuhan meliputi barang substitusi (saling menggantikan, misal nasi goreng dengan mi ayam) dan barang komplementer (saling melengkapi, misal mobil dan bensin). Penyusunan skala prioritas menuntut kita mendahulukan kebutuhan paling mendesak.',
+            'Jenis Kebutuhan Menurut Intensitas:\n1. Primer (pokok): pangan, sandang, papan.\n2. Sekunder (pelengkap): sepatu olahraga, sepeda, gawai belajar.\n3. Tersier (mewah): perhiasan berlian, mobil sport.\n\nHubungan Alat Pemuas Kebutuhan:\n1. Barang Substitusi: saling menggantikan (nasi <-> roti/mi).\n2. Barang Komplementer: saling melengkapi (kompor <-> gas LPG).\n3. Skala Prioritas: mendahulukan kebutuhan terpenting dan paling mendesak.',
         },
         {
-          heading: '4. Kelangkaan (Scarcity), Tindakan, & Kegiatan Ekonomi',
+          heading: '4. Kelangkaan, Kegiatan Ekonomi, Permintaan-Penawaran & Jenis Pasar',
           detail:
-            'Kelangkaan terjadi saat kebutuhan manusia tak terbatas sedangkan sumber daya terbatas (dipicu keterbatasan alam, kerusakan lingkungan, rendahnya SDM, dan lonjakan penduduk). Untuk memenuhinya, masyarakat melakukan tiga kegiatan ekonomi pokok: Produksi (menghasilkan/menambah nilai guna barang), Distribusi (menyalurkan barang dari produsen ke konsumen), dan Konsumsi (menggunakan/menghabiskan nilai guna barang) dengan mekanisme permintaan, penawaran, dan pasar.',
+            'Kelangkaan (Scarcity) & Tiga Kegiatan Ekonomi:\n1. Kelangkaan: kebutuhan tak terbatas vs sumber daya terbatas.\n2. Produksi (menambah nilai guna), Distribusi (menyalurkan ke konsumen), Konsumsi (menghabiskan nilai guna).\n\nPermintaan, Penawaran, & Pasar:\n1. Hukum Permintaan: harga naik -> jumlah diminta turun (faktor: harga, pendapatan, selera, jumlah penduduk).\n2. Hukum Penawaran: harga naik -> jumlah ditawarkan naik (faktor: harga, biaya produksi, teknologi).\n3. Jenis Pasar: Pasar Konkret (penjual-pembeli bertemu langsung, misal Pasar Larangan Sidoarjo) vs Pasar Abstrak/Daring (transaksi via aplikasi tanpa tatap muka fisik).',
         },
         {
           heading: '5. Konsep Dasar Ilmu Sejarah (Manusia, Ruang, Waktu, & Sumber)',
           detail:
-            'Dalam Tema 1 IPS Edisi Revisi, ilmu sejarah mempelajari peristiwa masa lampau manusia melalui tiga unsur utama: Manusia (pelaku), Ruang (tempat terjadinya), dan Waktu (kronologi). Cara berpikir sejarah terbagi atas Diakronis (memanjang dalam waktu menelusuri urutan kronologis antarperiode) dan Sinkronis (melebar dalam ruang mengkaji mendalam satu kurun waktu tertentu). Sumber sejarah meliputi Sumber Primer (saksi langsung, prasasti, arsip asli) dan Sumber Sekunder (buku sejarah), baik berbentuk lisan, tertulis, maupun benda.',
+            'Tiga Unsur Utama Sejarah:\n1. Manusia (pelaku), (2) Ruang (lokasi kejadian), dan (3) Waktu (kronologi/periode).\n\nCara Berpikir & Sumber Sejarah:\n1. Diakronis: memanjang dalam waktu, menyusuri urutan kronologis antarperiode.\n2. Sinkronis: melebar dalam ruang, mengkaji mendalam satu kurun waktu tertentu.\n3. Sumber Primer (saksi mata langsung, prasasti, arsip asli) vs Sumber Sekunder (buku sejarah, ensiklopedia).',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Sosialisasi, Norma, Ekonomi, & Konsep Ilmu Sejarah (Tema 1 Edisi Revisi)',
-          caption: 'Sosialisasi, interaksi asosiatif-disosiatif, 4 norma, lembaga sosial, kelangkaan, serta konsep ilmu sejarah.',
+          title: 'Tabel Interaksi, 5 Lembaga Sosial, Pasar, & Ilmu Sejarah (Tema 1 Edisi Revisi)',
+          caption: 'Agen sosialisasi, 4 norma, 5 lembaga sosial, hukum permintaan-penawaran & pasar, serta konsep ilmu sejarah.',
           illustrationType: 'peta',
           headers: ['Konsep Sosial, Ekonomi, & Sejarah', 'Pengertian Baku (Buku IPS Edisi Revisi)', 'Ciri-Ciri Tingkatan / Sanksi / Unsur', 'Contoh Nyata & Trik Ujian SAS'],
           rows: [
-            ['Sosialisasi & 4 Agen', 'Proses belajar nilai dan norma sejak masa kanak-kanak hingga dewasa', 'Keluarga (primer pertama), sekolah (formal), teman sebaya, media massa', 'Orang tua mengajarkan sopan santun dan kejujuran di rumah'],
-            ['Bentuk Interaksi Sosial', 'Hubungan timbal balik antarpribadi maupun kelompok', 'Asosiatif: Kerja sama, Akomodasi, Akulturasi, Asimilasi; Disosiatif: Konflik, Kontravensi', 'Gotong royong warga (asosiatif) vs sengketa batas lahan (disosiatif)'],
-            ['4 Tingkatan Norma & Lembaga', 'Kaidah masyarakat (Usage -> Folkways -> Mores -> Customs) & 5 lembaga sosial', 'Sanksi makin berat ke Customs; lembaga: Keluarga, Agama, Ekonomi, Pendidikan, Politik', 'Makan mengecap (cara); mencuri (mores); sekolah lembaga pendidikan'],
-            ['Kelangkaan & Skala Prioritas', 'Kesenjangan kebutuhan tak terbatas dengan alat pemuas terbatas', 'Primer, Sekunder, Tersier; Substitusi (saling ganti) vs Komplementer (pelengkap)', 'Mendahulukan buku & sepatu sekolah daripada membeli skin gim daring'],
-            ['Konsep Dasar Ilmu Sejarah', 'Kajian peristiwa masa lalu berunsur Manusia, Ruang, dan Waktu', 'Diakronis (memanjang dalam waktu/kronologi) vs Sinkronis (melebar dalam ruang)', 'Sumber Primer (prasasti/saksi mata) vs Sumber Sekunder (buku sejarah)'],
+            [
+              'Sosialisasi & Interaksi',
+              'Pengertian:\nProses belajar nilai-norma dan hubungan timbal balik antarwarga.',
+              'Jenis Interaksi:\n1. Asosiatif: Kerja sama, Akomodasi, Akulturasi, Asimilasi.\n2. Disosiatif: Persaingan, Kontravensi, Konflik.',
+              'Gotong royong warga (asosiatif) vs sengketa batas lahan (disosiatif)',
+            ],
+            [
+              '4 Norma & 5 Lembaga Sosial',
+              'Pengertian:\nKaidah perilaku dan himpunan norma pengatur kebutuhan pokok masyarakat.',
+              'Urutan & Jenis:\n1. Norma: Usage -> Folkways -> Mores -> Customs.\n2. Lembaga: Keluarga, Agama, Pendidikan, Ekonomi, Politik.',
+              'Keluarga (afeksi/primer); Pendidikan (ilmu); Politik (hukum & tertib)',
+            ],
+            [
+              'Kelangkaan, Permintaan & Pasar',
+              'Pengertian:\nKesenjangan sumber daya serta pertemuan permintaan pembeli dan penawaran penjual.',
+              'Ciri Pasar & Hukum:\n1. Harga naik -> permintaan turun, penawaran naik.\n2. Pasar Konkret (tatap muka) vs Pasar Abstrak (daring/online).',
+              'Mendahulukan buku sekolah (skala prioritas); belanja via lokapasar (pasar abstrak)',
+            ],
+            [
+              'Konsep Dasar Ilmu Sejarah',
+              'Pengertian:\nKajian peristiwa masa lalu berunsur Manusia, Ruang, dan Waktu.',
+              'Perbedaan Berpikir:\n1. Diakronis: memanjang dalam waktu (kronologis).\n2. Sinkronis: melebar dalam ruang (mendalam satu waktu).\n3. Sumber: Primer (asli/prasasti) vs Sekunder (buku).',
+              'Prasasti Yupa Kutai (Sumber Primer) vs buku teks sejarah (Sumber Sekunder)',
+            ],
           ],
         },
       ],
@@ -141,53 +179,77 @@ export const ipsSubject: SubjectData = {
             'Berdasarkan prinsip ekonomi dan skala prioritas, Rafi mendahulukan buku dan sepatu sebagai kebutuhan pokok pelajar.',
         },
         {
-          caseTitle: 'Peran Sosialisasi Keluarga',
+          caseTitle: 'Membedakan Fungsi 5 Lembaga Sosial',
           exampleText:
-            'Sejak kecil, orang tua membiasakan anak berdoa sebelum makan, berkata jujur, dan merapikan kamar tidur sendiri.',
+            'Orang tua memberi kasih sayang dan menanamkan kejujuran sejak dini, sementara DPR dan pemerintah menyusun aturan lalu lintas.',
           sasApplication:
-            'Keluarga menjalankan fungsi sosialisasi primer karena menjadi lingkungan pertama pembentuk kepribadian anak.',
+            'Orang tua menjalankan fungsi Lembaga Keluarga (afeksi & sosialisasi), sedangkan pemerintah menjalankan fungsi Lembaga Politik.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 2: Urutan Sanksi Norma & Inti Kelangkaan',
+      goldenRuleTitle: 'Kaidah Emas Bab 2: Urutan Norma, 5 Lembaga, & Diakronis-Sinkronis',
       goldenRuleText:
-        'Urutan kekuatan norma dari ringan ke berat: Cara (Usage) → Kebiasaan (Folkways) → Tata Kelakuan (Mores) → Adat Istiadat (Customs). Kelangkaan selalu bermakna kesenjangan antara kebutuhan tak terbatas dan sumber daya terbatas.',
+        'Aturan Utama:\n1. Urutan sanksi norma ringan ke berat: Usage -> Folkways -> Mores -> Customs.\n2. Diakronis = memanjang dalam WAKTU; Sinkronis = melebar dalam RUANG.\n3. Sumber Primer = bukti asli zaman itu; Sekunder = tulisan ulang peneliti.',
     },
     {
       id: 'bab-3',
       number: 3,
       title: 'Tema 2: Keberagaman Lingkungan, Praaksara, & Kebutuhan',
-      subtitle: 'Pelestarian Lingkungan (3R), Masa Praaksara, Asal Leluhur, & Pembiasaan Diri dalam Kebutuhan',
+      subtitle: 'Pelestarian Lingkungan (3R), Zaman Geologis & Manusia Purba, Zaman Arkeologis, & Literasi Finansial',
       summary:
-        'Sesuai Tema 2 IPS Edisi Revisi, manusia sejak masa praaksara beradaptasi dengan alam dari zaman batu hingga logam, menjaga kelestarian lingkungan berkelanjutan (3R), serta membiasakan pengelolaan kebutuhan dan literasi keuangan bijak.',
+        'Sesuai Tema 2 IPS Edisi Revisi, siswa mempelajari pelestarian alam (3R), pembabakan geologis (4 zaman) beserta 3 jenis manusia purba Indonesia, pembabakan arkeologis batu hingga logam, asal-usul leluhur, dan literasi finansial pelajar.',
       numberedPoints: [
         {
-          heading: '1. Interaksi Manusia dengan Lingkungan Alam & Pelestarian 3R',
+          heading: '1. Pelestarian Lingkungan Hidup & Prinsip 3R',
           detail:
-            'Aktivitas industri, transportasi, dan sampah plastik memengaruhi kualitas udara, air, dan tanah. Pelestarian sumber daya alam dilakukan melalui reboisasi daerah aliran sungai, konservasi hutan bakau (mangrove) di pesisir timur Sidoarjo guna mencegah abrasi dan menjaga habitat kepiting/udang, serta prinsip 3R: Reduce (mengurangi pemakaian sekali pakai), Reuse (memakai ulang wadah/botol), dan Recycle (mendaur ulang limbah menjadi produk baru).',
+            'Upaya Konservasi Nyata:\n1. Reboisasi hulu sungai dan penanaman sabuk hijau mangrove di pesisir timur Sidoarjo untuk mencegah abrasi serta menjaga tambak bandeng/udang.\n2. Prinsip 3R:\n   - Reduce: mengurangi penggunaan plastik sekali pakai.\n   - Reuse: memakai ulang botol/wadah layak pakai.\n   - Recycle: mendaur ulang limbah menjadi kompos atau kerajinan bernilai.',
         },
         {
-          heading: '2. Pembabakan Geologis dan Arkeologis Masa Praaksara Indonesia',
+          heading: '2. Empat Zaman Geologis & Tiga Manusia Purba di Indonesia',
           detail:
-            'Masa praaksara (nirleka) adalah zaman sebelum manusia mengenal tulisan. Secara geologis terbagi atas Arkaekum (belum ada kehidupan), Paleozoikum (hewan kecil/ikan), Mesozoikum (zaman reptil raksasa/dinosaurus), dan Neozoikum (kuarter, muncul manusia purba seperti Meganthropus palaeojavanicus, Pithecanthropus erectus, Homo soloensis). Secara arkeologis: Paleolitikum (batu kasar, berburu-meramu, nomaden), Mesolitikum (kjokkenmoddinger kulit kerang, abris sous roche gua, semi-sedenter), Neolitikum (kapak persegi & lonjong halus, bercocok tanam/food producing, menetap), dan Megalitikum (menhir tugu pemujaan, dolmen meja sesaji, sarkofagus, punden berundak).',
+            'Empat Pembabakan Geologis:\n1. Arkaekum (±2,5 miliar tahun lalu): bumi masih panas membara, belum ada kehidupan.\n2. Paleozoikum (±340 juta tahun lalu): muncul makhluk bersel satu, ikan, amfibi.\n3. Mesozoikum (±140 juta tahun lalu): zaman reptil raksasa (dinosaurus).\n4. Neozoikum / Kenozoikum (±60 juta tahun lalu): terbagi Tersier dan Kuarter (mulai muncul manusia purba).\n\nTiga Manusia Purba Penting di Indonesia:\n1. Meganthropus palaeojavanicus (Sangiran): berbadan besar tegap, rahang kuat.\n2. Pithecanthropus erectus (Trinil, Ngawi oleh Eugène Dubois): manusia kera berjalan tegak.\n3. Homo soloensis / Homo wajakensis: jenis manusia purba yang lebih cerdas/modern.',
         },
         {
-          heading: '3. Zaman Logam (Perundagian), Leluhur, & Pembiasaan Diri dalam Kebutuhan',
+          heading: '3. Empat Zaman Arkeologis Batu (Paleolitikum s.d. Megalitikum)',
           detail:
-            'Pada masa perundagian, masyarakat Nusantara menguasai teknik mengolah logam perunggu dan besi melalui teknik a cire perdue (cetakan lilin sekali pakai untuk bentuk rumit) dan bivalve (cetakan batu setangkup), menghasilkan nekara, moko, dan kapak corong; leluhur bangsa menurut Teori Yunan datang lewat Proto Melayu (1500 SM) & Deutero Melayu (500 SM). Dalam pembiasaan diri memenuhi kebutuhan, pelajar menerapkan pembangunan berkelanjutan (memenuhi kebutuhan kini tanpa merusak masa depan) serta literasi finansial dasar (membuat anggaran, membedakan kebutuhan vs keinginan, dan menabung secara disiplin).',
+            'Tahapan Zaman Batu:\n1. Paleolitikum (Batu Tua): alat batu kasar (kapak genggam/perimbas), food gathering (berburu-meramu), hidup berpindah-pindah (nomaden).\n2. Mesolitikum (Batu Madya): tinggal di gua payung (abris sous roche), meninggalkan bukit kulit kerang (kjokkenmoddinger), hidup semi-sedenter.\n3. Neolitikum (Batu Muda): REVOLUSI dari food gathering menjadi food producing (bercocok tanam & beternak), menetap (sedenter), alat batu halus (kapak persegi & lonjong).\n4. Megalitikum (Batu Besar): tradisi pemujaan arwah leluhur memakai Menhir (tugu batu), Dolmen (meja sesaji), Sarkofagus (peti jenazah batu), dan Punden Berundak.',
+        },
+        {
+          heading: '4. Zaman Logam (Perundagian), Leluhur Nusantara, & Literasi Finansial',
+          detail:
+            'Zaman Logam & Asal Leluhur:\n1. Teknik tuang logam: a cire perdue (cetakan lilin sekali pakai untuk benda berhias rumit) dan bivalve (cetakan batu setangkup bisa dipakai ulang), menghasilkan nekara, moko, kapak corong.\n2. Teori Yunan (Asal Leluhur): Proto Melayu (±1500 SM bawa Neolitikum, misal Dayak/Toraja) dan Deutero Melayu (±500 SM bawa budaya logam Dongson, misal Jawa/Bugis/Melayu).\n\nPembiasaan Kebutuhan & Literasi Finansial:\n1. Pembangunan berkelanjutan: memenuhi kebutuhan kini tanpa mengorbankan hak generasi mendatang.\n2. Literasi finansial: menyusun anggaran, membedakan kebutuhan vs keinginan, dan menabung rutin.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Pembabakan Masa Praaksara & Pelestarian Lingkungan (Bab 3)',
-          caption: 'Periodisasi arkeologis zaman batu dan logam, ciri pola hidup, revolusi neolitikum, serta prinsip 3R.',
+          title: 'Tabel Zaman Geologis, Arkeologis Praaksara, & Leluhur Nusantara (Tema 2)',
+          caption: 'Periodisasi geologis, 3 manusia purba, 4 zaman batu + logam, asal leluhur, dan pelestarian lingkungan.',
           illustrationType: 'praaksara',
           headers: ['Zaman / Konsep Praaksara', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Pola Hidup & Teknologi', 'Hasil Budaya & Penerapan Ujian SAS'],
           rows: [
-            ['Paleolitikum (Batu Tua)', 'Zaman batu kasar awal sebelum mengenal bercocok tanam', 'Berburu & meramu tingkat sederhana (food gathering), hidup berpindah (nomaden)', 'Kapak genggam, kapak perimbas, alat serpih dari batu kasar'],
-            ['Mesolitikum (Batu Madya)', 'Zaman peralihan dengan tempat tinggal semi-menetap di pesisir/gua', 'Tinggal di gua payung (abris sous roche) dan meninggalkan tumpukan kerang (kjokkenmoddinger)', 'Kapak genggam Sumatera (pebble) dan lukisan cap tangan dinding gua'],
-            ['Neolitikum (Batu Muda)', 'Revolusi kebudayaan: dari mencari makan menjadi memproduksi makanan', 'Food producing (bercocok tanam), beternak, menetap (sedenter) dalam perkampungan', 'Kapak persegi dan kapak lonjong yang diasah halus mengilap'],
-            ['Megalitikum & Perundagian', 'Tradisi batu besar pemujaan roh dan masa kemahiran teknik tuang logam', 'Menhir (tugu), dolmen (meja sesaji), sarkofagus; teknik logam a cire perdue & bivalve', 'Nekara dan kapak corong perunggu peninggalan zaman perundagian'],
-            ['Leluhur Bangsa Indonesia', 'Teori Yunan: migrasi gelombang Proto Melayu dan Deutero Melayu ke Nusantara', 'Proto Melayu (1500 SM, Neolitikum: suku Dayak/Toraja); Deutero Melayu (500 SM, Logam: Jawa/Bugis)', 'Deutero Melayu membawa kebudayaan Dongson (perunggu) lewat jalur barat'],
+            [
+              '4 Zaman Geologis & Purba',
+              'Pengertian:\nPembabakan sejarah bumi berdasar lapisan batuan hingga muncul manusia purba.',
+              'Urutan Zaman:\n1. Arkaekum (belum ada hidup) -> Paleozoikum (ikan).\n2. Mesozoikum (dinosaurus) -> Neozoikum (manusia purba).\n3. Purba RI: Meganthropus, Pithecanthropus erectus, Homo.',
+              'Fosil Pithecanthropus erectus ditemukan di Trinil, Ngawi, Jawa Timur',
+            ],
+            [
+              'Paleolitikum & Mesolitikum',
+              'Pengertian:\nZaman batu kasar nomaden hingga zaman batu madya semi-menetap.',
+              'Perbedaan:\n1. Paleolitikum: batu kasar, berburu-meramu (food gathering), nomaden.\n2. Mesolitikum: gua abris sous roche & sampah kerang kjokkenmoddinger.',
+              'Kapak genggam/perimbas (Paleolitikum) vs Pebble & lukisan gua (Mesolitikum)',
+            ],
+            [
+              'Neolitikum & Megalitikum',
+              'Pengertian:\nRevolusi bercocok tanam menetap dan tradisi batu besar pemujaan leluhur.',
+              'Ciri-Ciri:\n1. Neolitikum: food producing (bercocok tanam), menetap, kapak persegi/lonjong.\n2. Megalitikum: Menhir (tugu), Dolmen (meja), Sarkofagus, Punden Berundak.',
+              'Revolusi Neolitikum mengubah manusia dari pencari ke penghasil pangan',
+            ],
+            [
+              'Perundagian & Leluhur RI',
+              'Pengertian:\nZaman kemahiran olah logam serta gelombang migrasi Proto & Deutero Melayu.',
+              'Teknik & Gelombang:\n1. Logam: a cire perdue (cetakan lilin) vs bivalve (dua tangkup).\n2. Proto Melayu (1500 SM, Neolitikum) vs Deutero Melayu (500 SM, Logam).',
+              'Nekara & kapak corong perunggu Dongson dibawa gelombang Deutero Melayu',
+            ],
           ],
         },
       ],
@@ -200,16 +262,16 @@ export const ipsSubject: SubjectData = {
             'Perubahan dari food gathering ke food producing merupakan ciri revolusioner masa Neolitikum.',
         },
         {
-          caseTitle: 'Pembangunan Berkelanjutan di Lingkungan Sekolah',
+          caseTitle: 'Pembangunan Berkelanjutan & Literasi Keuangan Sekolah',
           exampleText:
-            'Warga SMP menerapkan program pilah sampah organik menjadi kompos dan membawa botol minum guna ulang setiap hari.',
+            'Warga SMP menerapkan pilah sampah 3R, membawa botol guna ulang, serta menyisihkan uang jajan untuk tabungan kelas.',
           sasApplication:
-            'Tindakan ini mendukung prinsip Reduce dan Recycle dalam menjaga keberlanjutan lingkungan hidup.',
+            'Tindakan ini mendukung prinsip Reduce-Reuse-Recycle sekaligus literasi finansial pelajar.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 3: Lompatan Budaya Neolitikum & Makna Praaksara',
+      goldenRuleTitle: 'Kaidah Emas Bab 3: Zaman Batu, Logam, & Manusia Purba',
       goldenRuleText:
-        'Paleolitikum = batu kasar & nomaden; Mesolitikum = gua pantai (abris sous roche & sampah kerang); Neolitikum = batu halus, menetap, bercocok tanam; Megalitikum = batu besar pemujaan leluhur; Perundagian = ahli logam perunggu.',
+        'Aturan Utama:\n1. Geologis: Arkaekum -> Paleozoikum -> Mesozoikum (dinosaurus) -> Neozoikum (manusia).\n2. Arkeologis: Paleolitikum (kasar/nomaden) -> Mesolitikum (gua/kerang) -> Neolitikum (halus/bercocok tanam) -> Megalitikum (menhir/dolmen) -> Perundagian (logam).',
     },
   ],
   questions: [

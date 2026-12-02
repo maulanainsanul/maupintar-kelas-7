@@ -37,6 +37,107 @@ interface StudyModulePageProps {
   onBackHome: () => void;
 }
 
+function StructuredStudyText({
+  text,
+  dark = false,
+  compact = false,
+}: {
+  text: string;
+  dark?: boolean;
+  compact?: boolean;
+}) {
+  const lines = text.split('\n');
+  return (
+    <div className={compact ? 'space-y-0.5 text-[11pt] leading-tight' : 'space-y-1 text-[11pt] leading-snug'}>
+      {lines.map((rawLine, idx) => {
+        const line = rawLine.trim();
+        if (!line) {
+          return <div key={idx} className="h-1" aria-hidden="true" />;
+        }
+
+        // Sub-heading ending with colon, e.g., "Ciri-ciri:", "Pengertian:", "Perbedaan:"
+        if (/^[A-Za-zÀ-ÿ0-9\s/()&,'’\-+–]+:$/.test(line) && line.length <= 65) {
+          return (
+            <p
+              key={idx}
+              className={`font-bold pt-0.5 ${
+                dark ? 'text-[#ffd84d]' : 'text-[#1c4b14]'
+              }`}
+            >
+              {line}
+            </p>
+          );
+        }
+
+        // Inline label prefix like "Pengertian: ..." or "Ciri-ciri: ..."
+        const inlineLabelMatch = line.match(
+          /^(Pengertian(?:\s+[A-Za-z0-9/()]+)?|Ciri-ciri(?:\s+[A-Za-z0-9/()]+)?|Perbedaan(?:\s+[A-Za-z0-9/()]+)?|Syarat(?:\s+[A-Za-z0-9/()]+)?|Jenis(?:-jenis)?|Langkah(?:-langkah)?|Rumus(?:\s+[A-Za-z0-9/()]+)?|Contoh(?:\s+[A-Za-z0-9/()]+)?|Fungsi|Tujuan|Kaidah|Hikmah|Struktur)\s*:\s+(.+)$/i
+        );
+        if (inlineLabelMatch) {
+          return (
+            <p key={idx} className={dark ? 'text-[#f4f1ea]' : 'text-[#2c2922]'}>
+              <strong className={dark ? 'text-[#ffd84d]' : 'text-[#181a1f]'}>
+                {inlineLabelMatch[1]}:
+              </strong>{' '}
+              {inlineLabelMatch[2]}
+            </p>
+          );
+        }
+
+        // Numbered list item: "1. ...", "2. ..."
+        const numMatch = line.match(/^(\d+[.)])\s+(.+)$/);
+        if (numMatch) {
+          return (
+            <div
+              key={idx}
+              className={`flex items-start gap-1.5 pl-1 ${
+                dark ? 'text-[#f4f1ea]' : 'text-[#2c2922]'
+              }`}
+            >
+              <span
+                className={`font-mc-mono font-bold shrink-0 ${
+                  dark ? 'text-[#ffd84d]' : 'text-[#235715]'
+                }`}
+              >
+                {numMatch[1]}
+              </span>
+              <span className="flex-1">{numMatch[2]}</span>
+            </div>
+          );
+        }
+
+        // Bullet item: "- ..." or "• ..."
+        const bulletMatch = line.match(/^[-•]\s+(.+)$/);
+        if (bulletMatch) {
+          return (
+            <div
+              key={idx}
+              className={`flex items-start gap-1.5 pl-1 ${
+                dark ? 'text-[#f4f1ea]' : 'text-[#2c2922]'
+              }`}
+            >
+              <span
+                className={`font-bold shrink-0 ${
+                  dark ? 'text-[#ffd84d]' : 'text-[#3b8526]'
+                }`}
+              >
+                •
+              </span>
+              <span className="flex-1">{bulletMatch[1]}</span>
+            </div>
+          );
+        }
+
+        return (
+          <p key={idx} className={dark ? 'text-[#f4f1ea]' : 'text-[#2c2922]'}>
+            {line}
+          </p>
+        );
+      })}
+    </div>
+  );
+}
+
 export function StudyModulePage({
   subjects,
   selectedSubject,
@@ -49,7 +150,7 @@ export function StudyModulePage({
   onBackHome,
 }: StudyModulePageProps) {
   const [viewAllChapters, setViewAllChapters] = useState(false);
-  const [contentMode, setContentMode] = useState<'all' | 'tables_only' | 'narrative_only'>('tables_only');
+  const [contentMode, setContentMode] = useState<'all' | 'tables_only' | 'narrative_only'>('all');
   const [tableCardMode, setTableCardMode] = useState<boolean>(false);
   const [printBarOpen, setPrintBarOpen] = useState(false);
   const [speakingChapterId, setSpeakingChapterId] = useState<string | null>(null);
@@ -444,7 +545,9 @@ export function StudyModulePage({
                                         {header}
                                       </span>
                                     </div>
-                                    <p className="text-[#2c2922] text-[11pt] leading-tight pl-1">{val}</p>
+                                    <div className="pl-1">
+                                      <StructuredStudyText text={val} compact />
+                                    </div>
                                   </div>
                                 );
                               })}
@@ -475,16 +578,20 @@ export function StudyModulePage({
                                 className={rIdx % 2 === 1 ? 'bg-[#faf7ef]' : 'bg-white'}
                               >
                                 {row.map((cell, cellIdx) => (
-                                  <td
-                                    key={cellIdx}
-                                    className={`p-2 sm:p-2.5 border-r border-[#e4decb] last:border-r-0 text-[11pt] leading-tight align-top ${
-                                      cellIdx === 0
-                                        ? 'font-bold text-[#181a1f] bg-[#f5f1e5]'
-                                        : 'text-[#2c2922]'
-                                    }`}
-                                  >
-                                    {cell}
-                                  </td>
+                                    <td
+                                      key={cellIdx}
+                                      className={`p-2 sm:p-2.5 border-r border-[#e4decb] last:border-r-0 text-[11pt] leading-tight align-top ${
+                                        cellIdx === 0
+                                          ? 'font-bold text-[#181a1f] bg-[#f5f1e5]'
+                                          : 'text-[#2c2922]'
+                                      }`}
+                                    >
+                                      {cellIdx === 0 ? (
+                                        <span className="whitespace-pre-line">{cell}</span>
+                                      ) : (
+                                        <StructuredStudyText text={cell} compact />
+                                      )}
+                                    </td>
                                 ))}
                               </tr>
                             ))}
@@ -513,7 +620,7 @@ export function StudyModulePage({
                       <h4 className="font-bold text-sm sm:text-base text-[#181a1f]">
                         {pt.heading}
                       </h4>
-                      <p className="text-sm text-[#3b362d] leading-relaxed">{pt.detail}</p>
+                      <StructuredStudyText text={pt.detail} />
                     </div>
                   ))}
                 </div>
@@ -548,9 +655,7 @@ export function StudyModulePage({
               <p className="text-xs font-mc-mono font-bold text-[#ffd84d]">
                 {chap.goldenRuleTitle}
               </p>
-              <p className="text-sm sm:text-base text-white font-medium leading-relaxed">
-                {chap.goldenRuleText}
-              </p>
+              <StructuredStudyText text={chap.goldenRuleText} dark compact />
             </section>
           </article>
         ))}
@@ -634,7 +739,7 @@ export function StudyModulePage({
                     <p className="text-xs font-mc-mono font-bold text-[#ffd84d]">
                       {item.title}
                     </p>
-                    <p className="text-sm text-[#f4f1ea] leading-relaxed">{item.rule}</p>
+                    <StructuredStudyText text={item.rule} dark compact />
                   </div>
                 ))}
               </div>

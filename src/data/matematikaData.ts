@@ -18,37 +18,57 @@ export const matematikaSubject: SubjectData = {
       id: 'bab-1',
       number: 1,
       title: 'Bilangan Bulat',
-      subtitle: 'Membandingkan Bilangan Bulat, Operasi Hitung Campuran, FPB, dan KPK',
+      subtitle: 'Membandingkan Bilangan Bulat, Operasi Hitung Campuran, Pangkat/Akar, FPB, dan KPK',
       summary:
-        'Bilangan bulat mencakup bilangan bulat negatif, nol, dan bilangan bulat positif. Penguasaan garis bilangan, aturan tanda operasi hitung, serta FPB dan KPK sangat penting untuk menyelesaikan soal cerita sehari-hari.',
+        'Bilangan bulat mencakup bilangan bulat negatif, nol, dan bilangan bulat positif. Penguasaan garis bilangan, sifat operasi hitung, bilangan berpangkat dasar, serta FPB dan KPK sangat penting untuk menyelesaikan soal cerita sehari-hari.',
       numberedPoints: [
         {
           heading: '1. Mengenal, Membandingkan, dan Mengurutkan Bilangan Bulat',
           detail:
-            'Himpunan bilangan bulat terdiri atas bilangan bulat negatif (..., -3, -2, -1), nol (0), dan bilangan bulat positif (1, 2, 3, ...). Pada garis bilangan mendatar, makin ke kanan nilai bilangan makin besar, sedangkan makin ke kiri nilainya makin kecil (contoh: -2 > -7 karena -2 berada di kanan -7). Bilangan bulat negatif dipakai menyatakan suhu di bawah 0°C, kedalaman laut, atau penurunan posisi.',
+            'Pengertian:\nHimpunan bilangan yang terdiri atas bilangan bulat negatif (..., -3, -2, -1), nol (0), dan bilangan bulat positif (1, 2, 3, ...).\n\nAturan Garis Bilangan:\n1. Semakin ke kanan letaknya, nilai bilangan semakin besar.\n2. Semakin ke kiri letaknya, nilai bilangan semakin kecil (contoh: -2 > -7 karena -2 di sebelah kanan -7).\n3. Penggunaan negatif: suhu di bawah 0°C, kedalaman laut, dan kerugian.',
         },
         {
-          heading: '2. Operasi Hitung, Sifat-Sifat Operasi, & Urutan Pengerjaan',
+          heading: '2. Operasi Hitung, Sifat-Sifat Operasi, Pangkat/Akar, & Urutan Pengerjaan',
           detail:
-            'Sifat operasi bilangan bulat: Komutatif (a + b = b + a; a × b = b × a), Asosiatif ((a + b) + c = a + (b + c)), Distributif (a × (b + c) = (a × b) + (a × c)), dan Identitas (+0 serta ×1). Mengurangi bilangan negatif berarti menambah lawannya: a - (-b) = a + b. Pada perkalian/pembagian: tanda sama -> positif (+); tanda beda -> negatif (-). Urutan prioritas (PEMDAS/KABATAKU): (1) Tanda kurung, (2) Pangkat dan akar (a² = a × a), (3) Kali dan Bagi dari kiri ke kanan, (4) Tambah dan Kurang dari kiri ke kanan.',
+            'Sifat Operasi Bilangan Bulat:\n1. Komutatif (Pertukaran): a + b = b + a dan a × b = b × a.\n2. Asosiatif (Pengelompokan): (a + b) + c = a + (b + c).\n3. Distributif (Penyebaran): a × (b + c) = (a × b) + (a × c).\n4. Unsur Identitas: penjumlahan (+0) dan perkalian (×1).\n\nAturan Tanda, Pangkat, & Prioritas (KABATAKU):\n1. Pengurangan negatif: a - (-b) = a + b.\n2. Kaidah tanda kali/bagi: tanda sama -> (+); tanda beda -> (-).\n3. Bilangan berpangkat & akar dasar: aⁿ = perkalian berulang a sebanyak n kali (contoh: (-3)² = 9, (-3)³ = -27, √64 = 8).\n4. Urutan pengerjaan: (1) Kurung, (2) Pangkat & Akar, (3) Kali/Bagi kiri ke kanan, (4) Tambah/Kurang kiri ke kanan.',
         },
         {
           heading: '3. Faktor Bilangan Bulat, FPB, dan KPK',
           detail:
-            'Faktor Persekutuan Terbesar (FPB) digunakan pada soal cerita membagi dua atau lebih jenis barang sama banyak ke dalam paket terbanyak, sedangkan Kelipatan Persekutuan Terkecil (KPK) digunakan pada soal jadwal kejadian yang bertemu kembali secara bersamaan. Gunakan pohon faktor/faktorisasi prima: FPB = kalikan faktor prima yang sama dengan pangkat terkecil; KPK = kalikan semua faktor prima dengan pangkat terbesar.',
+            'Perbedaan FPB dan KPK:\n1. FPB (Faktor Persekutuan Terbesar): untuk soal membagi barang sama banyak ke beberapa paket terbanyak.\n2. KPK (Kelipatan Persekutuan Terkecil): untuk soal jadwal kegiatan yang bertemu bersama kembali.\n\nRumus Pohon Faktor:\n1. FPB = kalikan faktor prima yang SAMA dengan pangkat TERKECIL.\n2. KPK = kalikan SEMUA faktor prima dengan pangkat TERBESAR.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Aturan Operasi Bilangan Bulat, Sifat, & FPB/KPK (Bab 1)',
-          caption: 'Aturan tanda perkalian/pembagian, sifat operasi hitung, dan kata kunci soal cerita FPB vs KPK.',
+          title: 'Tabel Aturan Operasi Bilangan Bulat, Sifat, Pangkat, & FPB/KPK (Bab 1)',
+          caption: 'Aturan tanda operasi hitung, sifat operasi, pangkat/akar dasar, dan perbedaan soal cerita FPB vs KPK.',
           illustrationType: 'bilangan',
           headers: ['Materi Operasi', 'Pengertian & Rumus Baku (Kemendikbud)', 'Ciri-Ciri Sifat & Kaidah Tanda', 'Contoh Hitung & Trik Ujian SAS'],
           rows: [
-            ['Operasi Tambah & Kurang', 'a - (-b) = a + b ; a + (-b) = a - b', 'Pengurangan bilangan negatif setara dengan menambah lawannya', '12 - (-8) = 12 + 8 = 20 ; -4 + 11 = 7°C (suhu)'],
-            ['Kaidah Tanda Kali & Bagi', '(+) × (+) = (+) ; (-) × (-) = (+) ; tanda beda = (-)', 'Tanda sama menghasilkan bilangan positif; tanda berbeda menghasilkan negatif', '(-6) × (-4) = +24 ; 24 ÷ (-6) = -4'],
-            ['Sifat Operasi Hitung', 'Komutatif (tukar), Asosiatif (kelompok), Distributif (sebar)', 'a × (b + c) = (a × b) + (a × c); urutan: Kurung -> Kali/Bagi -> Tambah/Kurang', '15 × (20 + 4) = (15 × 20) + (15 × 4) = 360'],
-            ['Aplikasi FPB vs KPK', 'FPB membagi barang sama banyak; KPK jadwal berulang bersamaan', 'FPB: faktor prima sama pangkat terkecil; KPK: semua faktor pangkat terbesar', 'Membagi 24 kue & 36 permen = FPB = 12 paket'],
+            [
+              'Operasi Tambah & Kurang',
+              'Pengertian:\nPenjumlahan dan pengurangan pada garis bilangan.',
+              'Aturan:\n1. a - (-b) = a + b (kurang negatif jadi tambah).\n2. a + (-b) = a - b.\n3. Bergerak ke kanan (+) atau ke kiri (-).',
+              '12 - (-8) = 12 + 8 = 20 ; -4 + 11 = 7°C (suhu)',
+            ],
+            [
+              'Kaidah Tanda Kali, Bagi & Pangkat',
+              'Pengertian:\nPerkalian, pembagian, dan perpangkatan berulang bilangan bulat.',
+              'Aturan:\n1. Tanda sama (+)×(+) atau (-)×(-) hasilnya (+).\n2. Tanda beda (+)×(-) hasilnya (-).\n3. (-a) pangkat genap (+), pangkat ganjil (-).',
+              '(-6) × (-4) = +24 ; (-2)³ = -8 ; √81 = 9',
+            ],
+            [
+              'Sifat & Urutan Operasi',
+              'Pengertian:\nHukum hitung dan prioritas pengerjaan operasi campuran.',
+              'Urutan Wajib:\n1. Tanda Kurung.\n2. Pangkat & Akar.\n3. Kali & Bagi (kiri ke kanan).\n4. Tambah & Kurang (kiri ke kanan).',
+              '15 × (20 + 4) = (15 × 20) + (15 × 4) = 360',
+            ],
+            [
+              'Aplikasi FPB vs KPK',
+              'Pengertian:\nPemanfaatan faktorisasi prima dalam masalah kontekstual.',
+              'Perbedaan:\n1. FPB: membagi barang sama rata (faktor sama pangkat kecil).\n2. KPK: jadwal bersamaan lagi (semua faktor pangkat besar).',
+              'Bagi 24 kue & 36 permen -> FPB = 12 paket',
+            ],
           ],
         },
       ],
@@ -70,43 +90,63 @@ export const matematikaSubject: SubjectData = {
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 1: Prioritas Operasi & FPB/KPK',
       goldenRuleText:
-        'Kerjakan Kurung -> Kali/Bagi (kiri ke kanan) -> Tambah/Kurang (kiri ke kanan). Ingat: FPB untuk membagi sama banyak; KPK untuk kejadian bersamaan kembali.',
+        'Aturan Utama:\n1. Prioritas mutlak: Kurung -> Pangkat/Akar -> Kali/Bagi -> Tambah/Kurang (kiri ke kanan).\n2. FPB = membagi barang sama banyak; KPK = jadwal bertemu bersama kembali.',
     },
     {
       id: 'bab-2',
       number: 2,
       title: 'Bilangan Rasional',
-      subtitle: 'Pecahan, Desimal, Persen, Perbandingan Nilai, dan Operasi Bilangan Rasional',
+      subtitle: 'Rasional vs Irasional, Pecahan, Desimal, Persen, dan Aritmetika Sosial Dasar',
       summary:
-        'Bilangan rasional adalah bilangan yang dapat dinyatakan dalam bentuk pecahan a/b dengan a, b bilangan bulat dan b ≠ 0, termasuk pecahan biasa, campuran, desimal berakhir/berulang, dan persen.',
+        'Bilangan rasional dinyatakan dalam bentuk pecahan a/b (b ≠ 0), mencakup pecahan, desimal berakhir/berulang, dan persen. Penerapan di Kelas 7 juga mencakup aritmetika sosial dasar seperti diskon, untung-rugi, serta bruto-neto-tara.',
       numberedPoints: [
         {
-          heading: '1. Mengenal Bilangan Rasional, Pecahan Campuran, Desimal, & Persen',
+          heading: '1. Bilangan Rasional vs Irasional, Pecahan Campuran, Desimal, & Persen',
           detail:
-            'Bilangan rasional adalah bilangan yang dapat ditulis dalam bentuk pecahan a/b dengan a, b bilangan bulat dan b ≠ 0 (termasuk bilangan bulat, pecahan biasa, pecahan campuran, desimal berakhir/berulang, dan persen). Pecahan campuran p q/r diubah ke pecahan biasa menjadi (p × r + q)/r, sedangkan pecahan senilai diperoleh dengan mengalikan atau membagi pembilang dan penyebut oleh bilangan sama bukan nol, misalnya 3/4 = 0,75 = 75%.',
+            'Pengertian & Perbedaan:\n1. Bilangan Rasional (Q): dapat ditulis menjadi pecahan a/b dengan a, b bilangan bulat dan b ≠ 0 (contoh: -3, 3/4, 0,25, 0,333..., 75%).\n2. Bilangan Irasional: TIDAK bisa ditulis sebagai pecahan a/b, desimalnya tak berakhir dan tak berulang (contoh: √2, √3, dan π).\n\nKonversi Dasar:\n1. Campuran ke biasa: p q/r = (p × r + q)/r.\n2. Pecahan senilai: kalikan atau bagi pembilang dan penyebut dengan bilangan sama bukan nol (3/4 = 0,75 = 75%).',
         },
         {
           heading: '2. Membandingkan dan Mengurutkan Bilangan Rasional (Termasuk Negatif)',
           detail:
-            'Untuk mengurutkan campuran pecahan, desimal, dan persen, ubah seluruhnya ke bentuk sejenis—paling praktis ke desimal atau persen, atau samakan penyebut memakai KPK penyebut. Untuk mencari bilangan di tengah antara dua pecahan, gunakan rata-rata (a + b) ÷ 2. Hati-hati pada bilangan negatif: makin kecil angka mutlaknya justru makin besar nilainya (-1/4 = -0,25 > -2/5 = -0,40).',
+            'Langkah Mengurutkan:\n1. Ubah seluruh pecahan, desimal, dan persen ke satu bentuk sejenis (paling mudah ke desimal atau persen), atau samakan penyebut dengan KPK.\n2. Mencari bilangan di antara dua pecahan: gunakan nilai tengah (a + b) ÷ 2.\n3. Hati-hati tanda negatif: makin besar angkanya setelah tanda minus justru nilainya makin kecil (-1/4 = -0,25 > -2/5 = -0,40).',
         },
         {
-          heading: '3. Operasi Hitung Pecahan, Desimal, serta Aplikasi Persen & Diskon',
+          heading: '3. Operasi Pecahan & Desimal + Aritmetika Sosial (Diskon, Untung-Rugi, Bruto-Neto-Tara)',
           detail:
-            'Penjumlahan dan pengurangan pecahan wajib menyamakan penyebut dahulu. Perkalian pecahan: (a/b) × (c/d) = (a × c)/(b × d). Pembagian pecahan diubah menjadi perkalian kebalikannya: a/b ÷ c/d = a/b × d/c. Pada penjumlahan/pengurangan desimal, sejajarkan tanda koma. Dalam soal diskon atau bunga/pajak: Besar Diskon = Persentase × Harga Awal, sehingga Harga Bayar = Harga Awal - Diskon = (100% - Diskon%) × Harga Awal.',
+            'Aturan Operasi:\n1. Tambah/Kurang pecahan: wajib samakan penyebut dahulu.\n2. Kali pecahan: (a/b) × (c/d) = (ac)/(bd).\n3. Bagi pecahan: balik pecahan kedua -> (a/b) ÷ (c/d) = (a/b) × (d/c).\n4. Tambah/Kurang desimal: sejajarkan posisi tanda koma.\n\nRumus Aritmetika Sosial Dasar:\n1. Diskon: Harga Bayar = (100% - %Diskon) × Harga Awal.\n2. Untung/Rugi: %Untung = (Untung / Harga Beli) × 100% ; %Rugi = (Rugi / Harga Beli) × 100%.\n3. Kemasan Berat: Bruto (berat kotor) = Neto (berat bersih isi) + Tara (berat kemasan).',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Bilangan Rasional: Pecahan, Desimal, Persen & Diskon (Bab 2)',
-          caption: 'Definisi bilangan rasional a/b, konversi bentuk, urutan bilangan, dan rumus diskon/persentase.',
+          title: 'Tabel Bilangan Rasional, Operasi Pecahan, & Aritmetika Sosial (Bab 2)',
+          caption: 'Perbedaan rasional vs irasional, pengurutan bilangan, operasi pecahan, dan rumus diskon/untung-rugi/bruto.',
           illustrationType: 'bilangan',
           headers: ['Konsep Bilangan Rasional', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri & Aturan Operasi Hitung', 'Contoh Hitung & Trik Ujian SAS'],
           rows: [
-            ['Bilangan Rasional (Q)', 'Bilangan yang dapat dinyatakan dalam bentuk pecahan a/b (b ≠ 0)', 'Mencakup bilangan bulat, pecahan biasa/campuran, desimal, dan persen', '3/4 = 0,75 = 75% ; pecahan senilai dikali faktor sama'],
-            ['Mengurutkan Bilangan', 'Membandingkan nilai pecahan, desimal, dan persen', 'Ubah seluruhnya ke bentuk sejenis (desimal/persen); awas negatif', 'Urutan: 3/5 (0,60) < 5/8 (0,625) < 0,65 < 72% (0,72)'],
-            ['Operasi Hitung Pecahan', 'Perkalian (a/b) × (c/d) = (ac)/(bd); pembagian balik pecahan kedua', 'Pembagian: a/b ÷ c/d = a/b × d/c; jumlah/kurang wajib samakan penyebut', '3,5 m pita dipotong @ 1/2 m = 3,5 ÷ 0,5 = 7 potong'],
-            ['Aplikasi Persen & Diskon', 'Aritmetika diskon belanja: Diskon = % × Harga Awal', 'Harga Bayar = (100% - %Diskon) × Harga Awal', 'Baju Rp120.000 diskon 25% -> Bayar = 75% × 120.000 = Rp90.000'],
+            [
+              'Rasional vs Irasional',
+              'Pengertian:\nRasional (a/b, b ≠ 0) vs Irasional (tak dapat ditulis a/b).',
+              'Ciri-Ciri:\n1. Rasional: desimal berakhir (0,25) atau berulang (0,333...).\n2. Irasional: desimal acak tak henti (√2, √5, π).',
+              '3/4 dan 0,666... (Rasional) vs √2 dan π (Irasional)',
+            ],
+            [
+              'Mengurutkan Bilangan',
+              'Pengertian:\nMembandingkan nilai campuran pecahan, desimal, dan persen.',
+              'Langkah:\n1. Samakan bentuk ke desimal/persen.\n2. Awas nilai negatif: -0,25 > -0,40.',
+              'Urutan: 3/5 (0,60) < 5/8 (0,625) < 0,65 < 72%',
+            ],
+            [
+              'Operasi Hitung Pecahan',
+              'Pengertian:\nPenjumlahan, pengurangan, perkalian, dan pembagian pecahan.',
+              'Aturan:\n1. Tambah/kurang: samakan penyebut.\n2. Perkalian: pembilang × pembilang, penyebut × penyebut.\n3. Pembagian: balik pecahan kedua lalu kalikan.',
+              '3,5 m pita dipotong @ 1/2 m -> 3,5 ÷ 0,5 = 7 potong',
+            ],
+            [
+              'Diskon, Untung & Bruto-Neto',
+              'Pengertian:\nPenerapan persen dalam transaksi belanja dan berat kemasan.',
+              'Rumus:\n1. Bayar = (100% - %Diskon) × Harga Awal.\n2. %Untung = (Untung / Harga Beli) × 100%.\n3. Bruto = Neto + Tara.',
+              'Harga Rp120.000 diskon 25% -> Bayar = 75% × 120.000 = Rp90.000',
+            ],
           ],
         },
       ],
@@ -119,52 +159,72 @@ export const matematikaSubject: SubjectData = {
             'Ubah ke desimal: 3/5 = 0,60; 5/8 = 0,625; 0,65 = 0,65; 72% = 0,72. Urutannya: 3/5; 5/8; 0,65; 72%.',
         },
         {
-          caseTitle: 'Pembagian Pita Pecahan',
+          caseTitle: 'Pembagian Pita & Bruto-Neto',
           exampleText:
             'Ibu memiliki pita 3,5 meter yang dipotong menjadi bagian berukuran masing-masing 1/2 meter.',
           sasApplication:
             'Banyak potongan = 3,5 ÷ 0,5 = 7 potong pita.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 2: Ubah Bentuk Sejenis Sebelum Bandingkan',
+      goldenRuleTitle: 'Kaidah Emas Bab 2: Ubah Bentuk Sejenis & Rumus Diskon',
       goldenRuleText:
-        'Samakan bentuk ke desimal atau persen saat membandingkan campuran pecahan-desimal-persen. Saat membagi pecahan a/b ÷ c/d, balik pecahan kedua menjadi a/b × d/c.',
+        'Aturan Utama:\n1. Samakan ke desimal/persen sebelum membandingkan campuran pecahan.\n2. Membagi pecahan: a/b ÷ c/d = a/b × d/c.\n3. Bruto = Neto + Tara; Harga Bayar = (100% - %Diskon) × Harga Awal.',
     },
     {
       id: 'bab-3',
       number: 3,
       title: 'Rasio',
-      subtitle: 'Konsep Rasio, Skala Peta/Denah, dan Laju Perubahan Satuan',
+      subtitle: 'Rasio Ekuivalen, Skala Peta/Denah, Laju Satuan, dan Grafik Senilai vs Berbalik Nilai',
       summary:
-        'Rasio membandingkan dua besaran atau lebih dalam satuan yang sama. Pada Kelas 7 Semester 1, rasio diterapkan pada perbandingan senilai sederhana, skala peta, dan laju perubahan satuan.',
+        'Rasio membandingkan dua besaran dalam satuan sama maupun laju satuan. Siswa mempelajari rasio ekuivalen, skala peta, serta membedakan ciri hitungan dan grafik perbandingan senilai dengan berbalik nilai.',
       numberedPoints: [
         {
-          heading: '1. Konsep Rasio, Penyederhanaan, & Pembagian Perbandingan',
+          heading: '1. Konsep Rasio, Rasio Ekuivalen, & Pembagian Perbandingan',
           detail:
-            'Rasio membandingkan dua besaran sejenis (a : b atau a/b) setelah satuannya disamakan dahulu (misalnya 1,5 m : 75 cm = 150 cm : 75 cm = 2 : 1), lalu disederhanakan dengan membagi kedua bilangan oleh FPB-nya. Untuk membagi suatu jumlah menurut rasio a : b, bagian A = [a / (a + b)] × Jumlah Total.',
+            'Pengertian & Aturan:\n1. Rasio membandingkan dua besaran sejenis (a : b atau a/b) setelah satuannya disamakan (1,5 m : 75 cm = 150 : 75 = 2 : 1).\n2. Rasio Ekuivalen: perbandingan bernilai sama jika kedua suku dikali/dibagi bilangan sama bukan nol (2 : 3 = 4 : 6 = 10 : 15).\n3. Membagi jumlah menurut rasio a : b -> Bagian A = [a / (a + b)] × Total.',
         },
         {
           heading: '2. Skala pada Peta, Denah, dan Laju Perubahan Satuan (Unit Rate)',
           detail:
-            'Skala adalah perbandingan jarak pada peta (JP) terhadap jarak sebenarnya (JS) dalam satuan sentimeter: Skala = JP : JS, sehingga JS = JP ÷ Skala dan JP = Skala × JS (ingat 1 km = 100.000 cm dan 1 m = 100 cm). Sementara itu, laju perubahan satuan (unit rate) membandingkan dua besaran berbeda satuan per 1 unit—seperti harga per 100 ml atau km per liter—untuk menentukan pilihan paling hemat.',
+            'Rumus Skala (Wajib dalam cm):\n1. Skala = Jarak Peta (JP) : Jarak Sebenarnya (JS).\n2. JS = JP ÷ Skala ; JP = Skala × JS (ingat 1 km = 100.000 cm).\n\nLaju Perubahan Satuan (Unit Rate):\n1. Membandingkan dua besaran berbeda satuan per 1 unit (harga/kg, km/liter).\n2. Berguna menentukan kemasan belanja paling hemat.',
         },
         {
-          heading: '3. Perbandingan Senilai vs Perbandingan Berbalik Nilai',
+          heading: '3. Perbandingan Senilai vs Berbalik Nilai (Rumus & Bentuk Grafik)',
           detail:
-            'Pada perbandingan senilai, jika besaran pertama bertambah maka besaran kedua ikut bertambah sebanding (a₁/a₂ = b₁/b₂, contoh banyak barang vs harga). Pada perbandingan berbalik nilai, jika besaran pertama bertambah justru besaran kedua berkurang dengan hasil kali tetap (a₁ × b₁ = a₂ × b₂), misalnya banyak pekerja vs lama hari pengerjaan atau jumlah ternak vs lama hari habisnya stok pakan.',
+            'Perbandingan Senilai:\n1. Ciri: jika A bertambah, B ikut bertambah sebanding (y/x = konstan).\n2. Rumus: a₁ / a₂ = b₁ / b₂.\n3. Grafik: berupa garis LURUS miring ke atas melewati titik (0, 0).\n\nPerbandingan Berbalik Nilai:\n1. Ciri: jika A bertambah, B justru berkurang dengan hasil kali tetap (x × y = konstan).\n2. Rumus: a₁ × b₁ = a₂ × b₂ (banyak pekerja vs lama hari; kecepatan vs waktu).\n3. Grafik: berupa kurva MELENGKUNG menurun yang tidak pernah memotong sumbu X/Y.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Rasio, Skala Peta, & Perbandingan Senilai-Berbalik Nilai (Bab 3)',
-          caption: 'Konsep perbandingan dua besaran sejenis, skala peta dalam cm, laju satuan, dan beda senilai vs berbalik nilai.',
+          title: 'Tabel Rasio Ekuivalen, Skala Peta, & Senilai-Berbalik Nilai (Bab 3)',
+          caption: 'Konsep rasio ekuivalen, skala peta dalam cm, laju satuan, serta rumus & grafik senilai vs berbalik nilai.',
           illustrationType: 'rasio',
-          headers: ['Topik Perbandingan', 'Pengertian & Rumus Baku (Kemendikbud)', 'Ciri-Ciri Sifat & Karakteristik Hubungan', 'Contoh Soal Nyata & Trik SAS'],
+          headers: ['Topik Perbandingan', 'Pengertian & Rumus Baku (Kemendikbud)', 'Ciri-Ciri Sifat & Bentuk Grafik', 'Contoh Soal Nyata & Trik SAS'],
           rows: [
-            ['Rasio Dua Besaran', 'Perbandingan nilai dua besaran sejenis: a : b = a/b', 'Wajib menyamakan satuan dahulu sebelum disederhanakan dengan FPB', '1,5 m : 75 cm = 150 cm : 75 cm = 2 : 1'],
-            ['Skala Peta (Skala = JP : JS)', 'Perbandingan jarak pada peta (JP) terhadap jarak sebenarnya (JS)', 'JP dan JS selalu memakai cm; 1 km = 100.000 cm; JS = JP × penyebut', 'Peta 1 : 250.000, JP = 9 cm -> JS = 9 × 2,5 km = 22,5 km'],
-            ['Laju Perubahan Satuan', 'Perbandingan dua besaran berbeda satuan dihitung per 1 unit', 'Membagi total biaya dengan total kuantitas untuk mencari harga termurah', 'Rp56.000 / 4 kg = Rp14.000/kg vs Rp13.500/kg (kemasan B lebih hemat)'],
-            ['Senilai vs Berbalik Nilai', 'Senilai: a1/a2 = b1/b2; Berbalik Nilai: a1 × b1 = a2 × b2', 'Senilai makin banyak makin besar; berbalik nilai pekerja makin banyak hari berkurang', '6 pekerja selesaikan 20 hari; 8 pekerja = (6×20)/8 = 15 hari'],
+            [
+              'Rasio & Rasio Ekuivalen',
+              'Pengertian:\nPerbandingan sejenis paling sederhana dan kelipatannya yang senilai.',
+              'Aturan:\n1. Wajib samakan satuan dahulu.\n2. Sederhanakan dengan membagi FPB.\n3. Rasio ekuivalen: kalikan/bagi angka sama (2:3 = 6:9).',
+              '1,5 m : 75 cm = 150 cm : 75 cm = 2 : 1',
+            ],
+            [
+              'Skala Peta (Skala = JP : JS)',
+              'Pengertian:\nPerbandingan jarak gambar/peta (JP) dengan jarak sebenarnya (JS).',
+              'Aturan:\n1. JP dan JS wajib satuan cm.\n2. 1 km = 100.000 cm dan 1 m = 100 cm.\n3. JS = JP × angka penyebut skala.',
+              'Peta 1 : 250.000, JP = 9 cm -> JS = 9 × 2,5 km = 22,5 km',
+            ],
+            [
+              'Laju Perubahan Satuan',
+              'Pengertian:\nPerbandingan dua besaran beda satuan per 1 unit.',
+              'Cara Hitung:\n1. Bagi total biaya/jarak dengan banyak satuan.\n2. Nilai per 1 unit terkecil paling hemat (harga).',
+              'Rp56.000 / 4 kg = Rp14.000/kg vs Rp13.500/kg (B lebih hemat)',
+            ],
+            [
+              'Senilai vs Berbalik Nilai',
+              'Rumus:\nSenilai: a₁/a₂ = b₁/b₂ ; Berbalik: a₁×b₁ = a₂×b₂.',
+              'Perbedaan Grafik & Sifat:\n1. Senilai: grafik garis lurus dari (0,0); perbandingan y/x tetap.\n2. Berbalik: grafik kurva lengkung turun; hasil kali x×y tetap.',
+              '6 pekerja selesai 20 hari -> 8 pekerja = (6×20)/8 = 15 hari',
+            ],
           ],
         },
       ],
@@ -184,45 +244,65 @@ export const matematikaSubject: SubjectData = {
             'Harga satuan A = Rp14.000/kg; B = Rp13.500/kg. Jadi kemasan B lebih hemat Rp500/kg.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 3: Samakan Satuan dan Cari Nilai per 1 Unit',
+      goldenRuleTitle: 'Kaidah Emas Bab 3: Samakan Satuan, Skala cm, & Bedakan Grafik',
       goldenRuleText:
-        'Pada skala, 1 km = 100.000 cm. Untuk membandingkan harga/kecepatan yang ukurannya berbeda, bagi ke laju 1 satuan (per 1 kg, per 1 liter, atau per 1 jam).',
+        'Aturan Utama:\n1. Skala selalu memakai cm (1 km = 100.000 cm).\n2. Senilai: garis lurus lewat (0,0) dan kali silang; Berbalik nilai: kurva melengkung dan kali sejajar (a₁×b₁ = a₂×b₂).',
     },
     {
       id: 'bab-4',
       number: 4,
       title: 'Bentuk Aljabar',
-      subtitle: 'Variabel, Koefisien, Konstanta, Suku Sejenis, Substitusi Nilai, & Operasi Bentuk Aljabar',
+      subtitle: 'Unsur & Derajat Suku, Suku Sejenis, Distributif & Pemfaktoran, Substitusi, & PLSV',
       summary:
-        'Bentuk aljabar menggunakan huruf (variabel) untuk mewakili nilai bilangan yang belum diketahui. Materi ini melatih menyusun model matematika, menyederhanakan suku sejenis, serta menerapkan sifat distributif dan substitusi.',
+        'Bentuk aljabar menggunakan variabel huruf untuk memodelkan masalah nyata. Materi mencakup identifikasi unsur aljabar, derajat suku, penyederhanaan suku sejenis, sifat distributif & pemfaktorannya, substitusi, serta pengenalan PLSV.',
       numberedPoints: [
         {
-          heading: '1. Unsur Bentuk Aljabar: Variabel, Koefisien, Konstanta, dan Suku',
+          heading: '1. Unsur Bentuk Aljabar: Variabel, Koefisien, Konstanta, Suku & Derajat',
           detail:
-            'Pada bentuk 6a² - 5a + 3b - 11: a dan b disebut variabel (huruf peubah bilangan belum diketahui), 6 adalah koefisien a², -5 adalah koefisien a, 3 adalah koefisien b (tanda minus di depan bilangan selalu ikut sebagai tanda koefisien), sedangkan -11 adalah konstanta (bilangan tetap tanpa variabel). Setiap bagian yang dipisahkan tanda + atau - disebut suku.',
+            'Unsur Aljabar (contoh: 6a² - 5a + 3b - 11):\n1. Variabel: huruf peubah nilai belum diketahui (a dan b).\n2. Koefisien: angka di depan variabel beserta tandanya (koefisien a² adalah 6; koefisien a adalah -5).\n3. Konstanta: suku angka tetap tanpa variabel (-11).\n4. Suku & Derajat: bagian yang dipisah tanda + atau -; derajat suku adalah jumlah pangkat variabelnya (contoh: 3x²y berderajat 2 + 1 = 3).',
         },
         {
-          heading: '2. Suku Sejenis, Penjumlahan, Pengurangan, dan Sifat Distributif',
+          heading: '2. Suku Sejenis, Distributif, Perkalian Dua Suku, & Pemfaktoran Dasar',
           detail:
-            'Suku sejenis memiliki variabel serta pangkat variabel yang sama persis (4a dan -7a sejenis, sedangkan 4a dan 4a² tidak sejenis). Hanya suku sejenis yang boleh digabung pada penjumlahan/pengurangan. Sifat distributif: a(b + c) = ab + ac dan -k(b - c) = -kb + kc. Pada perkalian dua suku sederhana: (x + p)(x + q) = x² + (p + q)x + pq.',
+            'Aturan Penyederhanaan:\n1. Suku Sejenis: memiliki variabel dan pangkat SAMA PERSIS (4a dan -7a sejenis; 4a dan 4a² TIDAK sejenis). Hanya suku sejenis yang bisa dijumlah/kurang.\n2. Sifat Distributif: a(b + c) = ab + ac dan -k(b - c) = -kb + kc.\n3. Pemfaktoran Distributif (kebalikan): keluarkan FPB suku -> ab + ac = a(b + c), contoh 6x + 12 = 6(x + 2).\n4. Perkalian dua suku sederhana: (x + p)(x + q) = x² + (p + q)x + pq.',
         },
         {
-          heading: '3. Substitusi Nilai Variabel, Pemodelan, & Pengenalan PLSV Dasar',
+          heading: '3. Substitusi Nilai, Pemodelan, & Pengenalan Kalimat Terbuka/PLSV',
           detail:
-            'Nilai bentuk aljabar dihitung dengan mengganti (substitusi) variabel memakai bilangan tertentu (misal untuk x = -3, nilai 2x² = 2 × (-3)² = 18). Pemodelan aljabar mempermudah masalah keliling bangun datar (K = 2 × (p + l)) dan total belanja. Jika suatu bentuk aljabar membentuk persamaan bertanda "=", seperti ax + b = c (Persamaan Linear Satu Variabel), selesaikan dengan menjaga kesetaraan kedua ruas.',
+            'Substitusi & Pemodelan:\n1. Substitusi: mengganti huruf variabel dengan angka (untuk x = -3, maka 2x² = 2(-3)² = 18).\n2. Pemodelan: menyatakan keliling persegi panjang K = 2(p + l) atau total belanja dalam aljabar.\n\nKalimat Terbuka & PLSV Dasar:\n1. Kalimat Terbuka: kalimat bervariabel yang belum tentu benar/salah.\n2. PLSV (Persamaan Linear Satu Variabel): berpangkat satu dengan tanda "=", bentuk ax + b = c; selesaikan dengan menambah/mengurang/membagi kedua ruas secara setara.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Unsur Aljabar, Suku Sejenis, & Sifat Distributif (Bab 4)',
-          caption: 'Unsur aljabar, syarat suku sejenis, penjabaran tanda kurung, substitusi nilai, dan pengenalan PLSV.',
+          title: 'Tabel Unsur Aljabar, Distributif-Pemfaktoran, & PLSV (Bab 4)',
+          caption: 'Unsur aljabar, syarat suku sejenis, sifat distributif & pemfaktoran, substitusi nilai, dan PLSV.',
           illustrationType: 'aljabar',
           headers: ['Unsur Bentuk Aljabar', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri & Kaidah Operasi Aljabar', 'Contoh Penerapan & Pembahasan SAS'],
           rows: [
-            ['Variabel, Koefisien, Konstanta', 'Variabel = huruf peubah; Koefisien = angka di depan huruf; Konstanta = angka tanpa huruf', 'Tanda minus di depan bilangan selalu menjadi bagian koefisien', 'Pada 4x² - 6x + 9: koefisien x = -6, konstanta = +9'],
-            ['Suku Sejenis', 'Suku yang memiliki variabel dan pangkat variabel yang sama persis', 'Hanya suku sejenis yang boleh dijumlahkan atau dikurangkan', '5m dan -2m sejenis (bisa digabung = 3m); 5m dan 5m² tidak sejenis'],
-            ['Sifat Distributif Aljabar', 'Menjabarkan perkalian ke dalam kurung: a(b + c) = ab + ac', 'Tanda kurung dengan minus di depan mengubah tanda di dalam: -(x - y) = -x + y', '3(2x - 4) + 5x = 6x - 12 + 5x = 11x - 12'],
-            ['Substitusi & Pemodelan PLSV', 'Mengganti variabel dengan bilangan; ax + b = c diselesaikan dengan menjaga kesetaraan', 'Kedua ruas ditambah/dikurang/dikali/dibagi bilangan sama bukan nol', 'x = -3 -> 2x² = 2(-3)² = 18 ; 2x + 5 = 17 -> 2x = 12 -> x = 6'],
+            [
+              'Variabel, Koefisien, Konstanta',
+              'Pengertian:\nKomponen penyusun ekspresi aljabar beserta derajat pangkatnya.',
+              'Ciri-Ciri:\n1. Variabel: huruf (x, y, a).\n2. Koefisien: angka di depan huruf (tanda minus wajib ikut).\n3. Konstanta: angka tanpa huruf.',
+              'Pada 4x² - 6x + 9: koefisien x = -6, konstanta = +9',
+            ],
+            [
+              'Suku Sejenis',
+              'Pengertian:\nSuku dengan variabel dan pangkat variabel yang sama persis.',
+              'Aturan:\n1. Hanya suku sejenis yang boleh dijumlah/dikurang.\n2. Huruf beda atau pangkat beda tidak bisa digabung.',
+              '5m dan -2m sejenis (= 3m); 5m dan 5m² tidak sejenis',
+            ],
+            [
+              'Distributif & Pemfaktoran',
+              'Pengertian:\nPenjabaran perkalian ke kurung dan penarikan faktor sekutu.',
+              'Rumus:\n1. Distributif: a(b + c) = ab + ac ; -(x - y) = -x + y.\n2. Pemfaktoran: ab + ac = a(b + c).',
+              '3(2x - 4) + 5x = 11x - 12 ; faktor 6x + 9 = 3(2x + 3)',
+            ],
+            [
+              'Substitusi & Pengenalan PLSV',
+              'Pengertian:\nMengganti variabel dengan bilangan serta menyelesaikan persamaan ax + b = c.',
+              'Aturan:\n1. Pakai tanda kurung saat substitusi bilangan negatif.\n2. PLSV: pindah/operasikan kedua ruas dengan nilai setara.',
+              'x = -3 -> 2(-3)² = 18 ; 2x + 5 = 17 -> 2x = 12 -> x = 6',
+            ],
           ],
         },
       ],
@@ -242,9 +322,9 @@ export const matematikaSubject: SubjectData = {
             'Keliling = 2 × ((2p + 3) + (p - 1)) = 2(3p + 2) = 6p + 4 meter.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 4: Hanya Suku Sejenis yang Bisa Digabung',
+      goldenRuleTitle: 'Kaidah Emas Bab 4: Suku Sejenis, Tanda Kurung, & Pemfaktoran',
       goldenRuleText:
-        'Hati-hati tanda minus di depan koefisien dan tanda kurung! 5x - (2x - 3) = 5x - 2x + 3 = 3x + 3. Hanya suku bervariabel dan berpangkat sama persis yang dapat dijumlahkan/dikurangkan.',
+        'Aturan Utama:\n1. Hati-hati tanda minus sebelum kurung: 5x - (2x - 3) = 5x - 2x + 3 = 3x + 3.\n2. Hanya suku bervariabel dan berpangkat sama persis yang dapat digabung.\n3. Pemfaktoran membalik distributif dengan menarik FPB ke luar kurung.',
     },
   ],
   questions: [

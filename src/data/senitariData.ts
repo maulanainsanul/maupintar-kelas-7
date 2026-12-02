@@ -17,38 +17,58 @@ export const senitariSubject: SubjectData = {
     {
       id: 'bab-1',
       number: 1,
-      title: 'Sejarah, Fungsi, & Jenis Tari Tradisional Nusantara',
-      subtitle: 'Perkembangan Sejarah Tari, Tiga Fungsi Sosial Tari, dan Tari Tradisional Lokal Sidoarjo',
+      title: 'Sejarah, Fungsi, Elemen CP, & Jenis Tari Tradisional Nusantara',
+      subtitle: '4 Elemen CP Seni Tari, Perkembangan Sejarah Tari, Tiga Fungsi Sosial Tari, dan Tari Tradisional Lokal Sidoarjo',
       summary:
-        'Tari merupakan ungkapan ekspresi jiwa manusia melalui gerak tubuh berirama yang indah dan bermakna. Unit 1 mengupas perkembangan sejarah tari di Indonesia, tiga fungsi tari dalam masyarakat, serta jenis tari rakyat, klasik, dan kreasi baru.',
+        'Tari merupakan ungkapan ekspresi jiwa manusia melalui gerak tubuh berirama yang indah dan bermakna. Unit 1 mengupas 4 elemen CP Seni Tari, sejarah tari Indonesia, tiga fungsi tari, serta jenis tari rakyat, klasik, dan kreasi baru.',
       numberedPoints: [
         {
-          heading: '1. Perkembangan Sejarah Tari Nusantara Secara Singkat',
+          heading: '1. Empat Elemen Capaian Pembelajaran (CP) Seni Tari & Sejarah Tari Nusantara',
           detail:
-            'Perkembangan tari di Nusantara berawal dari: (a) Masa Prasejarah (gerak sederhana menirukan alam dan ritus pemujaan roh leluhur untuk kesuburan atau penyembuhan); (b) Masa Hindu-Buddha/Kerajaan (tari mulai terstruktur rapi dengan pakem gerak di lingkungan istana/keraton, terekam pula pada relief Candi Borobudur dan Prambanan); (c) Masa Islam & Penjajahan (tumbuh tari bernuansa dakwah, kepahlawanan, serta perpaduan budaya pesisir); hingga (d) Masa Kemerdekaan & Modern (tumbuhnya tari kreasi baru yang tetap berpijak pada akar budaya daerah).',
+            'Pengertian CP Seni Tari Fase D:\n1. Mengalami: mengamati latar belakang, fungsi, serta jenis gerak tari tradisional dari sumber langsung maupun media.\n2. Menciptakan: menyusun rangkai gerak tari berunsur ruang, tenaga, dan waktu menjadi karya tari sederhana.\n3. Merefleksikan: mengevaluasi kelebihan dan kekurangan gerak tari sendiri maupun kelompok secara santun.\n4. Berdampak: menumbuhkan rasa bangga, disiplin, dan pelestarian budaya daerah dalam kehidupan sehari-hari.\n\nPerkembangan Sejarah Tari Nusantara:\n1. Masa Prasejarah: gerak sederhana menirukan alam dan ritus pemujaan roh leluhur (kesuburan/penyembuhan).\n2. Masa Hindu-Buddha (Kerajaan): tari terstruktur dengan pakem keraton, terekam pada relief Candi Borobudur dan Prambanan.\n3. Masa Islam & Penjajahan: tumbuh tari bernuansa dakwah, kepahlawanan, serta perpaduan budaya pesisir.\n4. Masa Kemerdekaan & Modern: tumbuh tari kreasi baru yang tetap berpijak pada akar tradisi daerah.',
         },
         {
           heading: '2. Tiga Fungsi Utama Tari dalam Kehidupan Masyarakat',
           detail:
-            'Menurut Soedarsono dan buku paket Seni Tari Kelas VII, tari memiliki tiga fungsi utama: (1) Sarana Upacara/Ritual (berkaitan dengan kepercayaan adat atau keagamaan seperti Tari Bedhaya Ketawang, Tari Sanghyang, atau tari panen raya); (2) Sarana Hiburan/Pergaulan (untuk kegembiraan bersama masyarakat tanpa aturan panggung ketat, seperti Tayub atau tari pergaulan rakyat); dan (3) Seni Pertunjukan/Tontonan (digarap serius dari sisi kostum, tata cahaya, pola lantai, dan wiraga-wirama-wirasa untuk dinikmati penonton, seperti Tari Remo dan Tari Banjar Kemuning khas Sidoarjo).',
+            'Menurut Soedarsono dan buku paket Seni Tari Kelas VII Kemendikbud:\n1. Sarana Upacara (Ritual): berkaitan dengan kepercayaan adat atau keagamaan, waktu dan tempat khusus, dilengkapi sesaji (contoh: Tari Bedhaya Ketawang, Tari Sanghyang).\n2. Sarana Hiburan (Pergaulan): bertujuan kegembiraan bersama masyarakat tanpa aturan panggung ketat dan bersifat spontan (contoh: Tari Tayub Jawa Timur).\n3. Seni Pertunjukan (Tontonan): digarap artistik dari segi koreografi, kostum, tata lampu, pola lantai, dan wiraga-wirama-wirasa untuk dinikmati penonton (contoh: Tari Remo, Tari Gandrung, Tari Banjar Kemuning khas Sidoarjo).',
         },
         {
-          heading: '3. Jenis Tari Berdasarkan Pola Garapan & Jumlah Penari',
+          heading: '3. Perbedaan Jenis Tari Tradisional & Contoh Nusantara/Jatim',
           detail:
-            'Berdasarkan garapannya, tari dibagi menjadi Tari Tradisional Rakyat (tumbuh di masyarakat pedesaan dengan gerak spontan dan kostum sederhana, contoh: Tari Gandrung), Tari Tradisional Klasik (berkembang di lingkungan istana dengan aturan pakem ketat dan tata rias mewah, contoh: Tari Serimpi), dan Tari Kreasi Baru (inovasi gerak baru yang berakar tradisi, contoh: Tari Banjar Kemuning dari Sidoarjo yang terinspirasi kehidupan istri nelayan desa pesisir Banjar Kemuning, Sedati). Menurut jumlah penarinya terdapat Tari Tunggal (solo), Tari Berpasangan (duet), dan Tari Kelompok (massal).',
+            'Berdasarkan Pola Garapan:\n1. Tari Tradisional Rakyat: tumbuh di masyarakat pedesaan dengan gerak spontan, dinamis, serta kostum sederhana (contoh: Tari Gandrung Banyuwangi, Kuda Lumping).\n2. Tari Tradisional Klasik: berkembang di lingkungan istana/keraton dengan aturan pakem gerak ketat, anggun, dan tata rias mewah (contoh: Tari Serimpi, Bedhaya).\n3. Tari Kreasi Baru: inovasi gerak baru yang tetap berakar pada tradisi daerah (contoh: Tari Banjar Kemuning dari Sedati, Sidoarjo tentang ketangguhan istri nelayan).\n\nBerdasarkan Jumlah Penari:\n1. Tari Tunggal (Solo): dibawakan 1 penari (contoh: Tari Remo).\n2. Tari Berpasangan (Duet): dibawakan 2 penari saling mengisi gerak (contoh: Tari Karonsih).\n3. Tari Kelompok (Massal): dibawakan lebih dari 2 penari secara serempak atau bersahut (contoh: Tari Saman Aceh, Tari Kecak Bali).',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Fungsi & Klasifikasi Tari Tradisional Nusantara (Bab 1)',
-          caption: 'Tiga fungsi sosial tari, perbedaan tari klasik vs rakyat, dan tari kreasi tradisi Banjar Kemuning Sidoarjo.',
+          title: 'Tabel Fungsi, 4 Elemen CP, & Klasifikasi Tari Tradisional (Bab 1)',
+          caption: 'Tiga fungsi sosial tari, 4 elemen CP, perbedaan tari klasik vs rakyat, dan contoh tari Nusantara/Jatim.',
           illustrationType: 'tari',
           headers: ['Konsep Tari Tradisional', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Kaidah', 'Contoh Nyata / Kasus SAS'],
           rows: [
-            ['Fungsi Upacara / Ritual', 'Tari sakral sebagai sarana komunikasi religi dan ritus adat', 'Waktu dan tempat khusus, penari terpilih, iringan khusus, terdapat sesaji adat', 'Tari Bedhaya Ketawang (keraton), Tari Sanghyang (Bali), tari tolak bala'],
-            ['Fungsi Hiburan / Pergaulan', 'Tari untuk kegembiraan bersama masyarakat tanpa tuntutan estetika ketat', 'Spontan, luwes, akrab, penonton diajak ikut menari bersama', 'Tari Tayub Jawa Timur, tari pergaulan rakyat desa saat pesta panen'],
-            ['Fungsi Pertunjukan / Tontonan', 'Tari garapan artistik profesional yang disajikan khusus untuk dinikmati penonton', 'Koreografi matang, tata lampu, kostum artistik, wiraga-wirama-wirasa teratur', 'Tari Remo Jawa Timur dan Tari Banjar Kemuning khas Sidoarjo di festival'],
-            ['Tari Klasik vs Rakyat', 'Klasik tumbuh di istana berpola pakem; Rakyat lahir di masyarakat desa', 'Klasik: gerak anggun dan rias mewah; Rakyat: gerak sederhana, lincah, dinamis', 'Tari Serimpi (klasik istana) vs Tari Kuda Lumping / Reog (rakyat)'],
+            [
+              '4 Elemen CP Seni Tari',
+              'Pengertian:\nKompetensi utuh pembelajaran tari Kurikulum Merdeka.',
+              'Elemen:\n1. Mengalami (observasi budaya)\n2. Menciptakan (merangkai gerak)\n3. Merefleksikan (evaluasi karya)\n4. Berdampak (cinta budaya)',
+              'Siswa mengamati Tari Banjar Kemuning lalu mencipta pola lantai kelompok.',
+            ],
+            [
+              'Fungsi Upacara vs Hiburan',
+              'Pengertian:\nUpacara = sarana ritual sakral; Hiburan = sarana kegembiraan bersama.',
+              'Perbedaan:\n1. Upacara: waktu-tempat khusus, sakral, bersesaji.\n2. Hiburan: spontan, akrab, penonton boleh ikut menari.',
+              '1. Upacara: Tari Bedhaya Ketawang & Sanghyang\n2. Hiburan: Tari Tayub Jatim',
+            ],
+            [
+              'Fungsi Pertunjukan (Tontonan)',
+              'Pengertian:\nTari garapan artistik profesional khusus untuk dinikmati penonton.',
+              'Ciri-ciri:\n1. Koreografi matang & pola lantai teratur.\n2. Tata rias, busana, dan pencahayaan artistik.',
+              'Tari Remo (Jatim), Tari Banjar Kemuning (Sidoarjo), Tari Saman, Tari Kecak.',
+            ],
+            [
+              'Tari Klasik vs Rakyat vs Kreasi',
+              'Pengertian:\nKlasik = istana; Rakyat = desa; Kreasi = inovasi berakar tradisi.',
+              'Perbedaan:\n1. Klasik: pakem ketat, gerak halus anggun.\n2. Rakyat: bebas, lincah, merakyat.\n3. Kreasi: memadukan gerak tradisi & baru.',
+              '1. Klasik: Tari Serimpi\n2. Rakyat: Tari Gandrung\n3. Kreasi: Tari Banjar Kemuning',
+            ],
           ],
         },
       ],
@@ -68,9 +88,9 @@ export const senitariSubject: SubjectData = {
             'Kesakralan aturan ritual menandai fungsi upacara; orientasi keindahan artistik panggung menandai fungsi pertunjukan.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 1: 3 Fungsi Tari & Ragam Jenis Tari',
+      goldenRuleTitle: 'Kaidah Emas Bab 1: 3 Fungsi Tari, 4 Elemen CP, & Klasifikasi Tari',
       goldenRuleText:
-        'Ingat 3 Fungsi Tari: Upacara (sakral/adat), Hiburan (gembira bersama), Pertunjukan (artistik panggung). Tari Klasik = pakem istana; Tari Rakyat = merakyat bebas; Tari Banjar Kemuning = ikon kreasi tradisi Sidoarjo.',
+        'Hafal 3 Fungsi Tari:\n1. Upacara (sakral/adat)\n2. Hiburan (gembira bersama)\n3. Pertunjukan (artistik panggung).\nPerbedaan Jenis:\n1. Tari Klasik = pakem istana\n2. Tari Rakyat = spontan merakyat\n3. Tari Kreasi (Banjar Kemuning Sidoarjo) = inovasi berakar tradisi.',
     },
     {
       id: 'bab-2',
@@ -81,19 +101,19 @@ export const senitariSubject: SubjectData = {
         'Gerak tari merupakan bahan baku utama seni tari yang telah mengalami proses stilisasi (penghalusan) dan distorsi. Setiap gerak tari dibentuk oleh kesatuan unsur Ruang, Tenaga, dan Waktu.',
       numberedPoints: [
         {
-          heading: '1. Unsur Ruang (Pribadi, Umum, Level, dan Pola Lantai)',
+          heading: '1. Unsur Ruang (Pribadi, Umum, Level Gerak, & Pola Lantai)',
           detail:
-            'Ruang dalam tari mencakup ruang pribadi (jangkauan gerak penari di tempat tanpa berpindah) dan ruang umum (area panggung tempat penari berpindah posisi). Unsur ruang diwujudkan melalui Level Gerak (level tinggi seperti melompat/jinjit, level sedang seperti berdiri/membungkuk, level rendah seperti duduk bersimpuh atau berguling) serta Pola Lantai (garis imajiner lintasan penari: garis lurus/vertikal/horizontal/diagonal memberi kesan kokoh sederhana; garis lengkung/lingkaran memberi kesan lembut dinamis).',
+            'Jenis Ruang Tari:\n1. Ruang Pribadi: jangkauan gerak penari di tempat tanpa berpindah posisi.\n2. Ruang Umum: area panggung tempat penari berpindah posisi.\n\nTiga Tingkatan Level Gerak:\n1. Level Tinggi: melompat, berjinjit, atau mengangkat tubuh ke atas.\n2. Level Sedang: berdiri sejajar atau membungkuk.\n3. Level Rendah: duduk bersimpuh, jongkok rendah, atau berguling di lantai.\n\nPola Lantai (Garis Lintasan Penari):\n1. Garis Lurus (vertikal, horizontal, diagonal): memberi kesan kokoh, tegas, dan sederhana (contoh: Tari Saman).\n2. Garis Lengkung (lingkaran, angka delapan, spiral): memberi kesan luwes, lembut, dan akrab (contoh: Tari Kecak).',
         },
         {
-          heading: '2. Unsur Tenaga (Intensitas, Aksen, dan Kualitas)',
+          heading: '2. Unsur Tenaga (Intensitas, Aksen, & Kualitas)',
           detail:
-            'Tenaga mengatur seberapa kuat, lembut, atau tajamnya suatu gerakan tari. Tiga hal terkait tenaga adalah Intensitas (banyak sedikitnya tenaga yang dikeluarkan, misalnya gerak mengentakkan kaki bertenaga kuat vs gerak melambaikan selendang lembut), Aksen/Tekanan (gerak tiba-tiba dan kontras), serta Kualitas (cara penyaluran tenaga menjadi gerak patah-patah tegas atau mengalir gemulai).',
+            'Pengertian:\nTenaga mengatur seberapa kuat, lembut, atau tajamnya suatu gerakan tari.\n\nTiga Aspek Tenaga:\n1. Intensitas: banyak sedikitnya tenaga yang dikeluarkan (contoh: hentakan kaki kuat vs lambaian selendang lembut).\n2. Aksen (Tekanan): gerak tiba-tiba dan kontras untuk penekanan dramatis.\n3. Kualitas: cara penyaluran tenaga sehingga gerak tampak patah-patah tegas atau mengalir gemulai.',
         },
         {
-          heading: '3. Unsur Waktu (Tempo, Ritme, dan Durasi) serta Wiraga-Wirama-Wirasa',
+          heading: '3. Unsur Waktu (Tempo, Ritme, Durasi) & Trilogi Wiraga-Wirama-Wirasa',
           detail:
-            'Unsur waktu meliputi Tempo (cepat atau lambatnya gerak dilakukan), Ritme (ketukan ketepatan perubahan gerak dengan iringan musik), dan Durasi (lama waktu keseluruhan sajian tari). Penilaian keutuhan tari Nusantara bertumpu pada trilogi Wiraga (keterampilan gerak tubuh yang terampil), Wirama (kesesuaian gerak dengan ketukan irama/musik pengiring), dan Wirasa (penghayatan ekspresi jiwa penari).',
+            'Tiga Aspek Waktu:\n1. Tempo: cepat atau lambatnya gerakan dilakukan.\n2. Ritme: ketepatan ketukan perubahan gerak dengan iringan musik.\n3. Durasi: lama keseluruhan sajian tarian dari awal hingga akhir.\n\nTrilogi Penilaian Tari Nusantara (3W):\n1. Wiraga: keterampilan penguasaan teknik gerak raga/tubuh.\n2. Wirama: ketepatan keselarasan gerak dengan ketukan irama/musik pengiring.\n3. Wirasa: penghayatan ekspresi jiwa dan karakter tokoh oleh penari.',
         },
       ],
       visualTables: [
@@ -103,10 +123,30 @@ export const senitariSubject: SubjectData = {
           illustrationType: 'tari',
           headers: ['Unsur Gerak & Penilaian', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Kaidah', 'Contoh Nyata / Kasus SAS'],
           rows: [
-            ['Unsur Ruang & Level', 'Area gerak penari (ruang pribadi & umum) serta tinggi-rendah posisi tubuh', 'Level tinggi (jinjit/lompat), level sedang (berdiri/jongkok), level rendah (bersimpuh/duduk)', 'Penari depan duduk bersimpuh (rendah), penari belakang melompat (tinggi)'],
-            ['Pola Lantai (Floor Pattern)', 'Garis imajiner lintasan penari di atas panggung saat bergerak berpindah', 'Garis lurus (vertikal/horizontal/diagonal) kesan kokoh; lengkung/lingkaran kesan luwes', 'Tari Saman garis lurus sejajar; Tari Kecak lingkaran lengkung keakraban'],
-            ['Unsur Tenaga & Waktu', 'Tenaga = kekuatan penyaluran gerak; Waktu = tempo dan ketukan irama gerak', 'Tenaga kuat (gedrug kaki/aksen) vs lemah lembut (lambaian); tempo lambat-sedang-cepat', 'Gerakan kaki menghentak cepat mengikuti tempo pukulan kendang dinamis'],
-            ['Wiraga, Wirama, Wirasa', 'Trilogi penilaian keutuhan karya seni tari tradisional Indonesia', 'Wiraga = keterampilan raga; Wirama = ketepatan irama musik; Wirasa = penghayatan jiwa', 'Penari Remo menari gagah, tepat ketukan gending, dan memancarkan wibawa ksatria'],
+            [
+              'Unsur Ruang & Level',
+              'Pengertian:\nArea gerak penari (pribadi & umum) serta tinggi-rendah posisi tubuh.',
+              'Pembagian Level:\n1. Tinggi: melompat / berjinjit.\n2. Sedang: berdiri / membungkuk.\n3. Rendah: duduk bersimpuh / berguling.',
+              'Penari depan duduk bersimpuh (rendah), penari belakang melompat (tinggi).',
+            ],
+            [
+              'Pola Lantai (Floor Pattern)',
+              'Pengertian:\nGaris imajiner lintasan perpindahan penari di atas panggung.',
+              'Perbedaan Kesan:\n1. Garis lurus (vertikal/horizontal/diagonal): kesan kokoh & tegas.\n2. Garis lengkung (lingkaran/spiral): kesan lembut, luwes, & akrab.',
+              '1. Tari Saman: garis lurus horizontal\n2. Tari Kecak: pola lingkaran lengkung',
+            ],
+            [
+              'Unsur Tenaga & Waktu',
+              'Pengertian:\nTenaga = kekuatan penyaluran gerak; Waktu = tempo, ritme, & durasi gerak.',
+              'Aspek Kunci:\n1. Tenaga: intensitas, aksen (tekanan), kualitas.\n2. Waktu: tempo (cepat-lambat), ritme (ketukan), durasi.',
+              'Gerakan kaki menghentak cepat (tenaga kuat, tempo cepat) ikut pukulan kendang.',
+            ],
+            [
+              'Wiraga, Wirama, Wirasa',
+              'Pengertian:\nTrilogi penilaian keutuhan penampilan seni tari tradisional Indonesia.',
+              'Tiga Unsur (3W):\n1. Wiraga: keterampilan gerak tubuh.\n2. Wirama: ketepatan irama & tempo.\n3. Wirasa: penghayatan jiwa & ekspresi.',
+              'Penari Remo menari gagah (wiraga), pas ketukan gending (wirama), berwibawa (wirasa).',
+            ],
           ],
         },
       ],
@@ -128,43 +168,63 @@ export const senitariSubject: SubjectData = {
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 2: Ruang, Tenaga, Waktu & 3W',
       goldenRuleText:
-        '3 Unsur Gerak = Ruang (volume/level/pola lantai), Tenaga (kuat-lemah/aksen), Waktu (tempo/ritme). 3 Nilai Tari = Wiraga (gerak raga), Wirama (keselarasan irama), Wirasa (ekspresi/jiwa).',
+        '3 Unsur Gerak:\n1. Ruang (pribadi/umum, level tinggi-sedang-rendah, pola lantai lurus/lengkung)\n2. Tenaga (intensitas, aksen, kualitas)\n3. Waktu (tempo, ritme, durasi).\n3 Nilai Tari: 1. Wiraga (raga) 2. Wirama (irama) 3. Wirasa (ekspresi jiwa).',
     },
     {
       id: 'bab-3',
       number: 3,
-      title: 'Teknik Gerak Tari Tradisional & Nilai Budaya',
-      subtitle: 'Gerak Murni vs Gerak Maknawi, Gerak Dasar Kepala-Tangan-Badan-Kaki, dan Unsur Pendukung Tari',
+      title: 'Teknik Gerak Tari Tradisional & Unsur Pendukung Pentas',
+      subtitle: 'Gerak Murni vs Maknawi, Gerak Dasar Kepala-Tangan-Badan-Kaki, Iringan, Tata Panggung, & Tata Cahaya',
       summary:
-        'Setiap gerak tari tradisional memiliki bentuk dasar pada anggota tubuh serta perbedaan tujuan antara gerak murni (keindahan) dan gerak maknawi (berarti khusus), yang disempurnakan oleh tata rias, busana, properti, dan iringan.',
+        'Setiap gerak tari tradisional memiliki bentuk dasar pada anggota tubuh serta perbedaan tujuan antara gerak murni dan gerak maknawi, yang disempurnakan oleh tata rias, busana, properti, iringan, tata panggung, dan tata cahaya.',
       numberedPoints: [
         {
-          heading: '1. Gerak Murni vs Gerak Maknawi dan Proses Stilisasi-Distorsi',
+          heading: '1. Proses Stilisasi-Distorsi serta Gerak Murni vs Gerak Maknawi',
           detail:
-            'Gerak tari dibentuk melalui Stilisasi (gerak keseharian diperhalus atau diperindah) dan Distorsi (gerak dirombak dilebih-lebihkan agar artistik). Berdasarkan maknanya, gerak terbagi dua: (a) Gerak Murni (Pure Movement), yaitu gerak yang diciptakan semata-mata demi keindahan bentuk tanpa mengandung arti tertentu (contoh: lenggak-lenggok leher atau putaran pergelangan tangan ukel); dan (b) Gerak Maknawi (Gesture), yaitu gerak yang sudah diolah untuk melambangkan makna atau cerita tertentu (contoh: gerak ulap-ulap menengok jauh, gerak mendayung perahu, atau gerak menyembah).',
+            'Pengolahan Gerak Tari:\n1. Stilisasi: gerak keseharian diperhalus atau diperindah agar bernilai seni.\n2. Distorsi: gerak keseharian dirombak atau dilebih-lebihkan agar tampil artistik.\n\nPerbedaan Makna Gerak:\n1. Gerak Murni (Pure Movement): gerak yang digarap semata-mata demi keindahan bentuk tanpa mengandung arti tertentu (contoh: ukel memutar pergelangan tangan, lenggak-lenggok leher).\n2. Gerak Maknawi (Gesture): gerak yang telah diolah untuk melambangkan makna atau cerita tertentu (contoh: ulap-ulap menengok jauh, gerak mendayung, atau gerak sembahan).',
         },
         {
-          heading: '2. Ragam Gerak Dasar Tari Daerah (Jawa Timur/Nusantara)',
+          heading: '2. Ragam Gerak Dasar Tari Daerah (Kepala, Tangan, Badan, Kaki)',
           detail:
-            'Gerak tari terbagi menurut bagian tubuh: (a) Kepala (pacak gulu/toleh kanan-kiri tegas, anggukan); (b) Tangan (ukel memutar pergelangan, nyempurit ujung ibu jari bertemu telunjuk, ngepel, ngithing, selendang/sampur); (c) Badan (mendak menekuk lutut merendahkan pusat gravitasi, hoyog condong samping); dan (d) Kaki (tanjak posisi kuda-kuda kokoh, srisig berjalan cepat berjinjit, gedrug mengentakkan ujung telapak kaki ke lantai).',
+            'Pembagian Gerak Menurut Bagian Tubuh:\n1. Kepala: pacak gulu / tolehan kanan-kiri tegas dan anggukan.\n2. Tangan: ukel (memutar pergelangan), nyempurit (ujung ibu jari bertemu telunjuk), ngepel, ngithing, dan sabetan sampur.\n3. Badan: mendak (menekuk lutut merendahkan pusat gravitasi) dan hoyog (badan condong ke samping).\n4. Kaki: tanjak (sikap kuda-kuda kokoh), srisig (berjalan cepat sambil berjinjit), dan gedrug (mengentakkan ujung telapak kaki ke lantai).',
         },
         {
-          heading: '3. Unsur Pendukung Tari: Iringan, Tata Rias-Busana, & Properti',
+          heading: '3. Unsur Pendukung Tari: Iringan, Rias-Busana, Properti, Panggung, & Lighting',
           detail:
-            'Keindahan tari dilengkapi unsur pendukung: (1) Musik Iringan, terbagi menjadi Iringan Internal (berasal dari tubuh penari sendiri seperti tepuk tangan Tari Saman, nyanyian, atau gongseng gelang kaki Tari Remo) dan Iringan Eksternal (alat musik dari luar tubuh seperti seperangkat gamelan atau kendang); (2) Tata Rias dan Tata Busana (memperkuat karakter tokoh dan asal daerah); serta (3) Properti Tari (benda pelengkap yang dimainkan penari, seperti sampur/selendang, keris, kipas, topeng, atau tombak).',
+            'Unsur Pendukung Pertunjukan Tari:\n1. Musik Iringan:\n- Iringan Internal: bunyi berasal dari tubuh penari (tepuk tangan Tari Saman, nyanyian, atau gongseng gelang kaki Tari Remo).\n- Iringan Eksternal: bunyi berasal dari instrumen luar tubuh penari (seperangkat gamelan atau kendang).\n2. Tata Rias & Busana: memperkuat karakter tokoh (gagah/halus) dan ciri daerah asal.\n3. Properti Tari: benda pelengkap yang dimainkan penari (sampur/selendang, kipas, keris, topeng, kuda kepang).\n4. Tata Panggung (Pentas): panggung Prosenium (ditonton dari arah depan saja dengan batas bingkai) vs panggung Arena/Pendopo (ditonton melingkar dari berbagai sisi).\n5. Tata Cahaya (Lighting): mengatur terang-gelap, warna suasana (hangat/sedih/mencekam), serta fokus sorot kepada penari.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Gerak Murni vs Maknawi & Elemen Pendukung Tari (Bab 3)',
-          caption: 'Stilisasi-distorsi gerak, gerak murni vs maknawi, ragam gerak tubuh, dan iringan internal vs eksternal.',
+          title: 'Tabel Gerak Murni vs Maknawi & Elemen Pendukung Pentas Tari (Bab 3)',
+          caption: 'Stilisasi-distorsi gerak, gerak murni vs maknawi, iringan internal vs eksternal, properti, serta tata panggung & cahaya.',
           illustrationType: 'tari',
           headers: ['Konsep Gerak & Pendukung', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Kaidah', 'Contoh Nyata / Kasus SAS'],
           rows: [
-            ['Gerak Murni (Pure Movement)', 'Gerak yang digarap semata-mata demi keindahan bentuk tanpa simbol arti', 'Mengutamakan nilai artistik dan estetika visual gerak tubuh', 'Gerak ukel memutar pergelangan tangan, goyangan bahu, sabetan sampur'],
-            ['Gerak Maknawi (Gesture)', 'Gerak tubuh yang telah distilisasi untuk menyampaikan pesan atau makna cerita', 'Mengandung lambang arti: meniru aktivitas alam (mimesis) atau watak tokoh', 'Gerak ulap-ulap (melihat jauh ke laut), gerak sembahan (hormat), mendayung'],
-            ['Iringan Internal vs Eksternal', 'Internal = bunyi dari tubuh penari; Eksternal = musik dari instrumen luar', 'Internal: nyanyian penari, tepukan dada, gemerincing gongseng kaki penari', 'Tepuk dada Tari Saman & gongseng Tari Remo (internal) vs gamelan (eksternal)'],
-            ['Tata Rias, Busana, & Properti', 'Unsur visual penguat karakter tokoh dan benda pelengkap yang dimainkan', 'Rias korektif/karakter (gagah/halus); properti dimainkan tangan penari', 'Sampur (selendang), kipas, topeng, kuda kepang, keris sebagai properti tari'],
+            [
+              'Gerak Murni vs Maknawi',
+              'Pengertian:\nMurni = demi estetika bentuk; Maknawi = melambangkan arti/cerita.',
+              'Perbedaan:\n1. Gerak Murni: tidak mewakili pesan khusus.\n2. Gerak Maknawi: mengandung simbol aktivitas atau watak tokoh.',
+              '1. Murni: gerak ukel tangan & sabetan sampur.\n2. Maknawi: gerak ulap-ulap & sembahan.',
+            ],
+            [
+              'Iringan Internal vs Eksternal',
+              'Pengertian:\nInternal = suara tubuh penari; Eksternal = alat musik dari luar tubuh.',
+              'Perbedaan:\n1. Internal: tepuk tangan, nyanyian, gemerincing gongseng.\n2. Eksternal: tabuhan gamelan atau musik rekaman.',
+              'Tepuk dada Tari Saman & gongseng Tari Remo (internal) vs gamelan Jatim (eksternal).',
+            ],
+            [
+              'Tata Rias, Busana, & Properti',
+              'Pengertian:\nPenguat karakter tokoh dan benda pelengkap yang dimainkan penari.',
+              'Ciri-ciri:\n1. Rias karakter/korektif sesuai watak (gagah/lembut).\n2. Properti aktif dipegang/dimainkan saat menari.',
+              'Sampur (selendang), kipas, topeng Malangan, kuda kepang, keris.',
+            ],
+            [
+              'Tata Panggung & Tata Cahaya',
+              'Pengertian:\nRuang pentas pertunjukan tari dan pengaturan sorot lampu suasana.',
+              'Perbedaan Panggung & Fungsi Cahaya:\n1. Prosenium (satu arah depan) vs Arena/Pendopo (melingkar banyak sisi).\n2. Lighting memberi fokus penari dan membangun suasana adegan.',
+              'Tari Remo di pendopo kabupaten (arena) vs festival teater gedung (prosenium + spotlight).',
+            ],
           ],
         },
       ],
@@ -184,9 +244,9 @@ export const senitariSubject: SubjectData = {
             'Gerak ulap-ulap (memandang laut) = gerak maknawi; gerak ukel semata estetika tangan = gerak murni.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 3: Murni vs Maknawi & Iringan Internal vs Eksternal',
+      goldenRuleTitle: 'Kaidah Emas Bab 3: Murni vs Maknawi, Iringan, & Panggung',
       goldenRuleText:
-        'Gerak Murni = hanya demi keindahan (ukel); Gerak Maknawi = mengandung makna/cerita (ulap-ulap, sembah). Iringan Internal = dari tubuh penari (tepuk, suara, gongseng); Eksternal = dari alat musik luar (gamelan).',
+        'Perbedaan Utama:\n1. Gerak Murni = demi keindahan (ukel); Gerak Maknawi = mengandung arti (ulap-ulap, sembah).\n2. Iringan Internal = tubuh penari (tepuk, suara, gongseng); Eksternal = alat musik luar (gamelan).\n3. Panggung Prosenium = 1 arah depan; Panggung Arena = ditonton melingkar.',
     },
   ],
   questions: [

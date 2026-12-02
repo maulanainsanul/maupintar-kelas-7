@@ -31,6 +31,28 @@ function escapeHtml(text: string): string {
     .replace(/'/g, '&#39;');
 }
 
+function formatStructuredHtml(text: string): string {
+  return text
+    .split('\n')
+    .map((rawLine) => {
+      const line = rawLine.trim();
+      if (!line) return '<div class="gap-line"></div>';
+      if (/^[A-Za-zÀ-ÿ0-9\s/()&,'’\-+–]+:$/.test(line) && line.length <= 65) {
+        return `<div class="sub-label">${escapeHtml(line)}</div>`;
+      }
+      const numMatch = line.match(/^(\d+[.)])\s+(.+)$/);
+      if (numMatch) {
+        return `<div class="num-row"><span class="num-idx">${escapeHtml(numMatch[1])}</span><span>${escapeHtml(numMatch[2])}</span></div>`;
+      }
+      const bulletMatch = line.match(/^[-•]\s+(.+)$/);
+      if (bulletMatch) {
+        return `<div class="num-row"><span class="num-idx">&bull;</span><span>${escapeHtml(bulletMatch[1])}</span></div>`;
+      }
+      return `<div class="text-row">${escapeHtml(line)}</div>`;
+    })
+    .join('');
+}
+
 export function downloadPrintableStudyHtml(subject: SubjectData): void {
   const chaptersHtml = subject.chapters
     .map((chap) => {
@@ -39,7 +61,7 @@ export function downloadPrintableStudyHtml(subject: SubjectData): void {
           (pt) => `
           <div class="point-card">
             <h4>${escapeHtml(pt.heading)}</h4>
-            <p>${escapeHtml(pt.detail)}</p>
+            <div class="structured-body">${formatStructuredHtml(pt.detail)}</div>
           </div>`
         )
         .join('');
@@ -58,7 +80,7 @@ export function downloadPrintableStudyHtml(subject: SubjectData): void {
                 ${vt.rows
                   .map(
                     (row) =>
-                      `<tr>${row.map((cell) => `<td>${escapeHtml(cell)}</td>`).join('')}</tr>`
+                      `<tr>${row.map((cell) => `<td>${formatStructuredHtml(cell)}</td>`).join('')}</tr>`
                   )
                   .join('')}
               </tbody>
@@ -145,7 +167,12 @@ export function downloadPrintableStudyHtml(subject: SubjectData): void {
     h3 { font-size: 11.5pt; margin: 8px 0 5px; border-bottom: 1px solid #d8d0be; padding-bottom: 2px; line-height: 1.1; font-weight: bold; }
     .point-card { border: 1px solid #c7beaa; padding: 6px 8px; margin-bottom: 5px; font-size: 11pt; line-height: 1.0; }
     .point-card h4 { margin: 0 0 2px; font-size: 11pt; font-weight: bold; line-height: 1.0; }
-    .point-card p { margin: 0; font-size: 11pt; line-height: 1.0; }
+    .point-card p, .structured-body { margin: 0; font-size: 11pt; line-height: 1.0; }
+    .sub-label { font-weight: bold; color: #1c4b14; margin-top: 3px; font-size: 11pt; line-height: 1.0; }
+    .num-row { display: flex; gap: 4px; padding-left: 4px; margin-top: 1px; font-size: 11pt; line-height: 1.0; }
+    .num-idx { font-weight: bold; color: #235715; }
+    .text-row { font-size: 11pt; line-height: 1.0; }
+    .gap-line { height: 3px; }
     .table-block { margin-bottom: 10px; }
     .table-block h4 { margin: 0 0 3px; font-size: 11.5pt; font-weight: bold; line-height: 1.1; }
     .caption { margin: 0 0 4px; font-size: 8.5pt; color: #4a4337; line-height: 1.0; }

@@ -17,39 +17,58 @@ export const bjawaSubject: SubjectData = {
     {
       id: 'bab-1',
       number: 1,
-      title: 'Wulangan 1: Teks Tanggapan Dheskriptif',
-      subtitle: 'Struktur Teks Dheskriptif Panggonan Wisata, Tembung Lingga, lan Tembung Andhahan',
+      title: 'Wulangan 1: Teks Tanggapan Dheskriptif & Swara Jejeg-Miring',
+      subtitle: 'Struktur Teks Dheskriptif, Swara Jejeg lan Swara Miring, Tembung Lingga, saha Tembung Andhahan',
       summary:
         'Teks tanggapan dheskriptif yaiku teks kang nggambarake sawijining obyek, panggonan, utawa kahanan kanthi rinci satemah pamaca kaya-kaya bisa nyawang, krungu, lan ngrasakake dhewe obyek kasebut.',
       numberedPoints: [
         {
-          heading: '1. Pangerten lan Titikan Teks Tanggapan Dheskriptif',
+          heading: '1. Pangerten, Titikan, & Struktur Baku Teks Dheskriptif (Kirtya Basa VII)',
           detail:
-            'Teks tanggapan dheskriptif njlentrehake ciri-ciri fisik obyek (rupa, ukuran, swasana, warna, ambu) kanthi cetha. Ing Jawa Timur lan Sidoarjo, tuladhane nggambarake Pulo Lusi (Pulau Lumpur Sidoarjo), Candhi Pari ing Porong, Museum Mpu Tantular, utawa Gunung Bromo.',
+            'Pangerten:\nTeks tanggapan dheskriptif njlentrehake ciri fisik obyek (rupa, ukuran, swasana, warna, ambu) lumantar panca indra (tuladha: Pulo Lusi Sidoarjo, Candhi Pari Porong, Museum Mpu Tantular).\n\nStruktur Baku:\n1. Idhentifikasi: pambuka kang ngenalake jeneng, panggonan, lan gambaran umum obyek.\n2. Klasifikasi / Dheskripsi Bagean: nggambarake perincian saben bagean obyek kanthi cetha.\n3. Dheskripsi Manfaat / Kesan: panutup kang ngrembug guna utawa kesan marang obyek.',
         },
         {
-          heading: '2. Struktur Baku Teks Tanggapan Dheskriptif (Kirtya Basa VII)',
+          heading: '2. Swara Jejeg lan Swara Miring (Vokal a, i, u, e, o)',
           detail:
-            'Teks dheskriptif kaperang dadi telung bagean utama: (1) Idhentifikasi (pambuka kang ngenalake jeneng, panggonan, lan gambaran umum obyek), (2) Klasifikasi / Dheskripsi Bagean (nggambarake perincian saben bagean obyek kanthi cetha lumantar panca indra), lan (3) Dheskripsi Manfaat / Kesan (panutup kang ngrembug guna utawa kesan marang obyek).',
+            'Bedane Pocapan Vokal Basa Jawa:\n1. Swara Jejeg (Sempurna): pocapan vokal cocog karo aksara asline.\n- a jejeg (diwaca å/o): sapa, bata, wana, pira.\n- i jejeg: siji, pipi, pari, wani.\n- u jejeg: buku, turu, tuku, guru.\n- e jejeg (taling): sate, lele, kene, dhewe.\n- o jejeg: soto, loro, toko, kebo.\n2. Swara Miring (Owahi): pocapan vokal owah/miring saka aksara asline.\n- a miring: bapak, anak, pangan, jajan.\n- i miring: lading, duwit, pasir, manis.\n- u miring: warung, kalung, sarung, gunung.\n- e miring (pepet): sega, telu, kembang, seneng.\n- o miring: bolong, kopong, adhoh, kodhok.',
         },
         {
-          heading: '3. Tembung Lingga (Kata Dasar) lan Tembung Andhahan (Kata Berimbuhan)',
+          heading: '3. Tembung Lingga (Kata Dasar) & Tembung Andhahan (Kata Berimbuhan)',
           detail:
-            'Tembung lingga yaiku tembung kang durung owah saka asale (tuladha: tuku, tulis, gambar, pangan, jupuk). Tembung andhahan yaiku tembung kang wis owah saka asale amarga oleh wuwuhan (imbuhan): ater-ater (awalan: dak-, ko-, di-, m-, n-, ny-, ng-, ka-, ke-, sa-, pa-), seselan (sisipan: -um-, -in-, -el-, -er-), utawa panambang (akhiran: -i, -ake, -en, -an, -ku, -mu, -e). Tuladha: tulis + ater-ater n- → nulis; tulis + seselan -in- → tinulis; gambar + ater-ater di- + panambang -ake → digambarake.',
+            'Pangerten:\n1. Tembung Lingga: tembung kang durung owah saka asale (tuladha: tuku, tulis, gambar, pangan, jupuk).\n2. Tembung Andhahan: tembung kang wis owah saka asale amarga oleh wuwuhan (imbuhan).\n\nTelung Jinis Wuwuhan:\n1. Ater-ater (Awalan): hanuswara (m-, n-, ny-, ng-), tri purusa (dak-, ko-, di-), lan liyane (ka-, ke-, sa-, pa-). Tuladha: nulis (n + tulis).\n2. Seselan (Sisipan): -in-, -um-, -el-, -er-. Tuladha: tinulis (t + in + ulis), tumindak.\n3. Panambang (Akhiran): -i, -ake, -en, -an, -ku, -mu, -e. Tuladha: digambarake (di + gambar + ake).',
         },
       ],
       visualTables: [
         {
-          title: 'Tuladha Jinis Wuwuhan (Imbuhan) Basa Jawa ing Tembung Andhahan',
-          caption: 'Pandhuan paramasastra adhedhasar buku muatan lokal Kirtya Basa Kelas VII Dinas Pendidikan Jawa Timur.',
+          title: 'Tabel Swara Jejeg-Miring & Jinis Wuwuhan Tembung Andhahan (Bab 1)',
+          caption: 'Pandhuan paramasastra adhedhasar buku Kirtya Basa & Waskito Basa Jawa Kelas VII Jatim.',
           illustrationType: 'jawadeskripsi',
-          headers: ['Jinis Wuwuhan & Konsep', 'Pangerten Baku (Kirtya Basa Jatim)', 'Ciri-Ciri & Paugeran Paramasastra', 'Tuladha Tembung & Trik SAS'],
+          headers: ['Konsep Paramasastra', 'Pangerten Baku (Kirtya Basa Jatim)', 'Ciri-Ciri & Paugeran Paramasastra', 'Tuladha Tembung & Trik SAS'],
           rows: [
-            ['Ater-ater Hanuswara', 'Awalan swara irung (nasal) kang ngowahi tembung kriya tanduk', 'Wujud imbuhan: m-, n-, ny-, ng- manggon ing ngarep tembung', 'nulis (n + tulis), nyapu (ny + sapu), nggambar (ng + gambar)'],
-            ['Ater-ater Tri Purusa', 'Awalan sesulih purusa (wong kapisan, kapindho, katelu)', 'Wujud imbuhan: dak- (aku), ko- (kowe), di- (dheweke/kriya tanggap)', 'dakwaca (dak + waca), kokjupuk (ko + jupuk), dituku (di + tuku)'],
-            ['Seselan (Sisipan)', 'Wuwuhan kang diseselake ing satengahing tembung lingga', 'Wujud imbuhan: -in-, -um-, -el-, -er- sawise konsonan kapisan', 'tinulis (t + in + ulis), tumindak (t + um + indak), kumelip'],
-            ['Panambang (Akhiran)', 'Wuwuhan kang dipasang ing mburine tembung lingga', 'Wujud imbuhan: -i, -ake, -en, -an, -na manggon ing pungkasan', 'jupuken (jupuk + en), wacakake (waca + ake), tulisan (tulis + an)'],
-            ['Struktur Dheskripsi', 'Urutan bagean baku teks tanggapan dheskriptif', 'Kaperang dadi: Idhentifikasi → Klasifikasi/Bagean → Simpulan/Kesan', 'Candhi Pari Porong Sidoarjo digambarake bagean bata abang Majapahit'],
+            [
+              'Struktur Dheskripsi',
+              'Pangerten:\nUrutan perangan baku teks tanggapan dheskriptif.',
+              'Perangan Baku:\n1. Idhentifikasi (jeneng & lokasi)\n2. Klasifikasi / Bagean (rincian panca indra)\n3. Dheskripsi Manfaat / Kesan',
+              'Candhi Pari Porong Sidoarjo digambarake bata abang Majapahit lan tamane.',
+            ],
+            [
+              'Swara Jejeg vs Miring',
+              'Pangerten:\nSwara Jejeg = pocapan wutuh asli; Swara Miring = pocapan owah.',
+              'Bedane Tuladha:\n1. a jejeg (sapa, bata) vs a miring (bapak, mangan)\n2. i jejeg (pari) vs i miring (lading)\n3. u jejeg (turu) vs u miring (gunung)',
+              'Ukara: "Bapak (a miring) tindak menyang wana (a jejeg) nggawa lading (i miring)."',
+            ],
+            [
+              'Ater-ater Hanuswara & Tri Purusa',
+              'Pangerten:\nAwalan swara irung lan awalan sesulih purusa.',
+              'Wujud Ater-ater:\n1. Hanuswara (kriya tanduk): m-, n-, ny-, ng-\n2. Tri Purusa (tanggap/purusa): dak-, ko-, di-',
+              '1. nulis (n + tulis), nyapu (ny + sapu)\n2. dakwaca (dak + waca), dituku (di + tuku)',
+            ],
+            [
+              'Seselan & Panambang',
+              'Pangerten:\nSeselan = sisipan ing tengah; Panambang = akhiran ing mburi.',
+              'Wujud Wuwuhan:\n1. Seselan: -in-, -um-, -el-, -er-\n2. Panambang: -i, -ake, -en, -an, -na',
+              '1. tinulis (t + in + ulis), tumindak\n2. jupuken (jupuk + en), wacakake',
+            ],
           ],
         },
       ],
@@ -69,46 +88,65 @@ export const bjawaSubject: SubjectData = {
             'Tembung "nyenengake" asale saka tembung lingga "seneng" + ater-ater hanuswara "ny-" + panambang "-ake".',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 1: Struktur Dheskripsi & Lingga-Andhahan',
+      goldenRuleTitle: 'Kaidah Emas Bab 1: Struktur Dheskripsi, Swara Jejeg-Miring, & Wuwuhan',
       goldenRuleText:
-        'Struktur Teks Dheskripsi: Idhentifikasi → Klasifikasi/Dheskripsi Bagean → Dheskripsi Manfaat/Kesan. Yen nemokake ater-ater (ngarep), seselan (tengah: -in-/-um-), utawa panambang (mburi), kuwi mesthi Tembung Andhahan!',
+        'Struktur Dheskripsi:\n1. Idhentifikasi\n2. Dheskripsi Bagean\n3. Manfaat/Kesan.\nSwara: a jejeg (sapa, bata) vs a miring (bapak, anak).\nWuwuhan: ater-ater (ngarep), seselan (-in-/-um- tengah), panambang (mburi) mbentuk Tembung Andhahan!',
     },
     {
       id: 'bab-2',
       number: 2,
       title: 'Wulangan 2: Crita Pengalaman & Unggah-Ungguh Basa',
-      subtitle: 'Ngoko Lugu, Ngoko Alus, Krama Lugu, lan Krama Alus (Inggil)',
+      subtitle: 'Ngoko Lugu, Ngoko Alus, Krama Lugu, Krama Inggil, saha Kosakata Kunci Trap-Trapan',
       summary:
         'Wulangan iki ngajarake tata krama wicara (unggah-ungguh basa Jawa) nalika nyeritake pengalaman pribadi marang kanca sabaya, wong tuwa, utawa guru kanthi basa kang bener lan santun.',
       numberedPoints: [
         {
-          heading: '1. Ngoko Lugu lan Ngoko Alus',
+          heading: '1. Patang Tingkatan Unggah-Ungguh Basa Jawa',
           detail:
-            'Ngoko Lugu kabeh tembunge nganggo tembung ngoko tanpa campuran krama, digunakake kanca raket utawa wong tuwa marang bocah cilik (tuladha: "Kowe mau lunga menyang pasar tuku apa?"). Ngoko Alus nggunakake basa ngoko kacampur tembung krama inggil tumrap wong sing diajeni (ora oleh kanggo awake dhewe), digunakake marang kanca kang luwih tuwa utawa sadulur sing diajeni (tuladha: "Pakdhe arep tindak menyang Surabaya jam pira?").',
+            'Pangerten & Guna:\n1. Ngoko Lugu: kabeh tembunge ngoko tanpa campuran krama. Kanggo kanca akrab utawa wong tuwa marang bocah.\n2. Ngoko Alus: basa ngoko kacampur tembung krama inggil tumrap wong sing diajeni (sesulih "kowe" dadi "panjenengan"). Kanggo kanca luwih tuwa utawa sadulur sing diajeni.\n3. Krama Lugu (Madya): tembunge krama lugu kabeh tanpa krama inggil. Kanggo wong anyar dikenal utawa bakul marang panuku.\n4. Krama Alus (Krama Inggil): kabeh tembunge krama kacampur krama inggil tumrap wong tuwa, guru, utawa wong sing diajeni (kanggo awake dhewe tetep nganggo krama lugu/andhap).',
         },
         {
-          heading: '2. Krama Lugu lan Krama Alus (Krama Inggil)',
+          heading: '2. Daftar Kosakata Kunci: Ngoko – Krama Lugu (Kula) – Krama Inggil (Bapak/Ibu/Guru)',
           detail:
-            'Krama Lugu tembunge kabeh krama madya/lugu tanpa krama inggil, kanggo wong kang durung kulina utawa bakul marang wong tuku (tuladha: "Sampeyan badhe kesah dhateng pundi?"). Krama Alus kabeh tembunge krama dicampur krama inggil tumrap wong sing diajeni (nanging kanggo awake dhewe tetep nganggo krama lugu/andhap, tuladha: "Ibu sampun kondur saking kantor, dene kula nembe wangsul saking sekolah").',
+            'Kosakata Wajib Hapal:\n1. mangan (ngoko) → nedha (krama lugu/kula) → dhahar (krama inggil).\n2. turu (ngoko) → tilem (krama lugu/kula) → sare (krama inggil).\n3. lunga (ngoko) → kesah (krama lugu/kula) → tindak (krama inggil).\n4. mulih (ngoko) → wangsul (krama lugu/kula) → kondur (krama inggil).\n5. tuku (ngoko) → tumbas (krama lugu/kula) → mundhut (krama inggil).\n6. adus (ngoko) → adus (krama lugu/kula) → siram (krama inggil).',
         },
         {
-          heading: '3. Paugeran Penting: Tembung Krama Inggil Ora Kanggo Awake Dhewe',
+          heading: '3. Paugeran Jebakan Soal: Krama Inggil Ora Kanggo Awake Dhewe',
           detail:
-            'Kesalahan kang kerep metu ing soal ujian yaiku nggunakake tembung krama inggil (tuladha: dhahar, sare, tindak, kondur, siram, mundhut) kanggo awake dhewe ("kula"). Sing bener: kanggo wong liya sing diajeni = dhahar/sare/tindak/kondur; kanggo awake dhewe ("kula") = nedha/tilem/kesah/wangsul.',
+            'Kaidah Trapsila:\n1. Tembung Krama Inggil (dhahar, sare, tindak, kondur, siram, mundhut) MUNG kanggo ngurmati wong liya.\n2. Tumrap awake dhewe ("kula") wajib nganggo tembung krama lugu/andhap (nedha, tilem, kesah, wangsul, adus, tumbas).\n3. Tuladha bener: "Bapak sampun kondur saking kantor, dene kula nembe wangsul saking sekolah."',
         },
       ],
       visualTables: [
         {
-          title: 'Bedane Tembung Ngoko, Krama Lugu (Kanggo Dhewe), lan Krama Inggil (Kanggo Wong Tuwa/Guru)',
+          title: 'Tabel Unggah-Ungguh Basa & Daftar Kosakata Kunci Ngoko–Krama (Bab 2)',
           caption: 'Tabel unggah-ungguh basa Jawa baku adhedhasar Modul Kirtya Basa Jawa Timur.',
           illustrationType: 'unggahungguh',
-          headers: ['Tingkat Unggah-Ungguh', 'Pangerten Baku (Modul Kirtya Basa)', 'Ciri-Ciri Trap-Trapan & Subjek Bener', 'Tuladha Ukara & Trap SAS'],
+          headers: ['Tingkat / Kosakata', 'Pangerten Baku (Modul Kirtya Basa)', 'Ciri-Ciri Trap-Trapan & Subjek Bener', 'Tuladha Ukara & Trik SAS'],
           rows: [
-            ['Ngoko Lugu', 'Basa Jawa lugu tanpa kacampuran tembung krama babar pisan', 'Kanggo kanca akrab, sapadha-padha, utawa wong tuwa marang bocah', '"Kowe sesuk apa sida melu sinau kelompok ing omahe Budi?"'],
-            ['Ngoko Alus', 'Basa ngoko kacampuran tembung krama inggil kanggo ngurmati wong liya', 'Tembung sesulih kowe dadi panjenengan, kriya dadi krama inggil', '"Panjenengan mau apa wis dhahar sega rawon ing kantin sekolah?"'],
-            ['Krama Lugu (Madya)', 'Basa krama kang tembunge lugu kabeh tanpa tembung krama inggil', 'Kanggo marang wong anyar dikenal utawa bakul marang panuku', '"Sampeyan badhe kesah dhateng pundi numpak sepedha montor?"'],
-            ['Krama Alus (Inggil)', 'Basa krama alus pakurmatan dhuwur marang wong tuwa utawa guru', 'Tembung krama inggil MUNG kanggo wong liya, dudu awake dhewe', '"Bapak nembe kondur saking kantor, dene kula nembe wangsul sekolah"'],
-            ['Paugeran "Kula" vs Wong Tuwa', 'Kaidah trapsila: awake dhewe ora pareng ngurmati awake dhewe', 'Awake dhewe nganggo tembung andhap (nedha, tilem, kesah, wangsul)', '"Kula nedha sekul" (bener) vs "Kula dhahar sekul" (kliru total)'],
+            [
+              'Ngoko Lugu vs Ngoko Alus',
+              'Pengertian:\nNgoko Lugu = ngoko wutuh; Ngoko Alus = ngoko + krama inggil.',
+              'Perbedaan:\n1. Lugu: kanggo kanca akrab.\n2. Alus: kowe dadi panjenengan, kriya dadi krama inggil.',
+              '1. Lugu: "Kowe mau lunga nyang endi?"\n2. Alus: "Panjenengan mau tindak menyang endi?"',
+            ],
+            [
+              'Krama Lugu vs Krama Alus',
+              'Pengertian:\nKrama Lugu = krama tanpa krama inggil; Krama Alus = krama + krama inggil.',
+              'Perbedaan:\n1. Lugu: sampeyan + kesah/nedha.\n2. Alus: panjenengan + tindak/dhahar (kula tetep andhap).',
+              '1. Lugu: "Sampeyan badhe kesah pundi?"\n2. Alus: "Ibu dhahar, dene kula nedha."',
+            ],
+            [
+              'Kosakata Kunci 1–3',
+              'Pengertian:\nPadanan tembung mangan, turu, lan lunga.',
+              'Urutan (Ngoko / Kula / Wong Tuwa):\n1. mangan / nedha / dhahar\n2. turu / tilem / sare\n3. lunga / kesah / tindak',
+              '"Kula sampun nedha, dene Simbah nembe dhahar."',
+            ],
+            [
+              'Kosakata Kunci 4–6',
+              'Pengertian:\nPadanan tembung mulih, tuku, lan adus.',
+              'Urutan (Ngoko / Kula / Wong Tuwa):\n4. mulih / wangsul / kondur\n5. tuku / tumbas / mundhut\n6. adus / adus / siram',
+              '"Bapak mundhut buku, dene kula tumbas potlot."',
+            ],
           ],
         },
       ],
@@ -130,65 +168,85 @@ export const bjawaSubject: SubjectData = {
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 2: Kula = Andhap, Bapak/Ibu/Guru = Krama Inggil',
       goldenRuleText:
-        'Aja nganti kliru! Tembung dhahar, sare, tindak, kondur, siram, mundhut kuwi Krama Inggil kanggo wong tuwa, guru, utawa wong sing diajeni. Kanggo awake dhewe ("kula") tetep nganggo: nedha, tilem, kesah, wangsul, adus, tumbas.',
+        'Aja nganti kliru:\n1. Kanggo wong tuwa/guru (Krama Inggil): dhahar, sare, tindak, kondur, siram, mundhut.\n2. Kanggo awake dhewe/"kula" (Krama Lugu): nedha, tilem, kesah, wangsul, adus, tumbas.',
     },
     {
       id: 'bab-3',
       number: 3,
-      title: 'Wulangan 3: Tembang Piwulang, Geguritan, & Crita Rakyat',
-      subtitle: 'Tembang Macapat (Gambuh: Guru Gatra/Wilangan/Lagu), Geguritan 4W, lan Legenda Jawa Timur',
+      title: 'Wulangan 3: Macapat, Geguritan (Purwakanthi), Aksara Jawa, & Crita Rakyat',
+      subtitle: 'Tembang Gambuh, Geguritan 4W & Purwakanthi, 20 Aksara Carakan + Sandhangan Swara, lan Legenda Jatim',
       summary:
-        'Miturut buku Waskito Basa Jawa lan Kirtya Basa, wulangan iki ngrembug Tembang Macapat minangka piwulang luhur kang kaiket paugeran guru gatra, wilangan, lan lagu; Geguritan (puisi bebas 4W); saha Crita Rakyat Jawa Timur.',
+        'Miturut buku Waskito Basa Jawa lan Kirtya Basa, wulangan iki ngrembug Tembang Macapat (Gambuh), Geguritan 4W lan Purwakanthi, Aksara Jawa dasar (Carakan & Sandhangan Swara), saha Crita Rakyat Jawa Timur.',
       numberedPoints: [
         {
-          heading: '1. Teks Piwulang Tembang Macapat (Gambuh) vs Geguritan Bebas',
+          heading: '1. Tembang Macapat (Gambuh) vs Geguritan 4W & Purwakanthi',
           detail:
-            'Ing buku Waskito Basa Jawa Kurikulum Merdeka Sidoarjo, tembang piwulang (Serat Wulangreh) nggunakake Tembang Macapat kang kaiket telung paugeran: Guru Gatra (cacahing gatra/larik saben sapada), Guru Wilangan (cacahing wanda/suku kata saben gatra), lan Guru Lagu (dhong-dhinging swara vokal pungkasan gatra). Tuladhane Tembang Gambuh nduweni paugeran: 7u, 10u, 12i, 8u, 8o (5 gatra). Kosok baline, Geguritan yaiku puisi Jawa gagrag anyar kang mardika tanpa kaiket guru gatra, wilangan, lan lagu, nanging tetep ngutamakake pilihan tembung endah (purwakanthi).',
+            'Perbedaan Puisi Jawa:\n1. Tembang Macapat: puisi tembang kaiket telung paugeran: Guru Gatra (cacah larik sapada), Guru Wilangan (cacah wanda saben gatra), lan Guru Lagu (dhong-dhing vokal akhir). Paugeran Gambuh: 5 gatra = 7u, 10u, 12i, 8u, 8o.\n2. Geguritan: puisi Jawa gagrag anyar kang bebas ora kaiket guru gatra/wilangan/lagu. Maca geguritan nggatekake 4W:\n- Wicara: pocapan cetha.\n- Wirama: intonasi lan alon-cepete swara.\n- Wirasa: penghayatan isi.\n- Wiraga: ekspresi rai lan gerak awak.\n\nTelung Jinis Purwakanthi (Rima Indah):\n1. Purwakanthi Guru Swara: padha vokale (tuladha: becik ketitik, ala ketara).\n2. Purwakanthi Guru Sastra: padha konsonane (tuladha: bobot, bibit, bebet).\n3. Purwakanthi Guru Basa / Lumaksita: tembung ing pungkasan larik dibaleni ing wiwitan larik sabanjure.',
         },
         {
-          heading: '2. Patang Perangan Penting Maca Geguritan (4W)',
+          heading: '2. Aksara Jawa Dasar: 20 Carakan Legena & 5 Sandhangan Swara',
           detail:
-            'Nalika maca geguritan ing ngarep kelas, siswa kudu nggatekake: (1) Wicara (pocapan vokal lan konsonan kang cetha ora groyok), (2) Wirama (irama, alon-cepete, lan endhek-dhuwure swara/intonasi), (3) Wirasa (pangrasa utawa penghayatan isi geguritan: sedhih, bungah, semangat), lan (4) Wiraga (polatan rai/ekspresi lan obahe awak kang salaras).',
+            '20 Aksara Carakan Legena (Wutuh):\n1. ha – na – ca – ra – ka\n2. da – ta – sa – wa – la\n3. pa – dha – ja – ya – nya\n4. ma – ga – ba – tha – nga\n\nLima Sandhangan Swara (Pengowah Vokal):\n1. Wulu (◌ꦶ): ngowahi swara dadi "i" (tuladha: siji).\n2. Suku (◌ꦸ): ngowahi swara dadi "u" (tuladha: buku).\n3. Taling (ꦺ): ngowahi swara dadi "é/è" (tuladha: sate).\n4. Pepet (◌ꦼ): ngowahi swara dadi "ê" (tuladha: sega).\n5. Taling Tarung (ꦺ◌ꦴ): ngowahi swara dadi "o" (tuladha: soto).',
         },
         {
-          heading: '3. Crita Rakyat (Dongeng/Legenda) Jawa Timur lan Pitutur Luhur',
+          heading: '3. Crita Rakyat Jawa Timur (Legenda) lan Unsur Intrinsik',
           detail:
-            'Crita rakyat yaiku crita turun-temurun saka masyarakat daerah kang ora dimangerteni sapa pangarange (anonim). Tuladha crita rakyat ing Jawa Timur yaiku Asal-Usul Kutha Surabaya (Sura lan Baya), Asal-Usul Banyuwangi (Sri Tanjung), Reog Ponorogo, lan Andhe-Andhe Lumut. Saben crita ngemot unsur intrinsik (tema, paraga lan watake, latar, alur, lan amanat/piwulang becik).',
+            'Pangerten:\nCrita rakyat yaiku crita turun-temurun saka masyarakat kang ora dimangerteni sapa pangarange (anonim).\n\nTuladha & Amanat Crita Jatim:\n1. Sura lan Baya (Surabaya): ngelingake supaya tansah netepi janji lan ora serakah.\n2. Sri Tanjung (Banyuwangi): ngajarake kasetyan lan aja gampang kena fitnah tanpa bukti.\n3. Reog Ponorogo & Andhe-Andhe Lumut: ngutamakake kabecikan budi pekerti lan tanggung jawab.',
         },
       ],
       visualTables: [
         {
-          title: 'Paugeran Tembang Macapat, Geguritan (4W), & Crita Rakyat Jawa Timur',
+          title: 'Tabel Macapat, Purwakanthi, Aksara Jawa, & Crita Rakyat Jatim (Bab 3)',
           caption: 'Materi Wulangan 3 Buku Waskito Basa Jawa (Kurikulum Merdeka Sidoarjo) & Kirtya Basa Dindik Jatim.',
           illustrationType: 'unggahungguh',
           headers: ['Bab / Unsur Sastra Jawa', 'Pangerten Baku (Waskito & Kirtya Basa)', 'Ciri-Ciri & Paugeran Pokok', 'Tuladha Nyata & Pitutur Luhur SAS'],
           rows: [
-            ['Tembang Macapat (Gambuh)', 'Puisi tembang Jawa tradisional kang kaiket paugeran baku', 'Guru Gatra (baris), Guru Wilangan (suku kata), Guru Lagu (vokal akhir): 7u,10u,12i,8u,8o', 'Serat Wulangreh ngemot piwulang luhur supados tansah andhap asor'],
-            ['Geguritan & 4W', 'Puisi Jawa gagrag anyar bebas tanpa kaiket paugeran macapat', 'Maca nggatekake 4W: Wicara (lafal), Wirama (intonasi), Wirasa (jiwa), Wiraga (mimik)', 'Geguritan tema ibu diwaca alus (wirama) lan polatan khidmat (wiraga)'],
-            ['Crita Rakyat Sura & Baya', 'Crita fabel-legenda anonim asal mula jeneng Kutha Surabaya', 'Kewan hiu Sura lan baya Baya rebutan mangsa ing kali & segara', 'Piwulang luhur: aja serakah, tansah netepi janji, lan njaga karukunan'],
-            ['Legenda Sri Tanjung', 'Crita asal-usul kutha Banyuwangi Jawa Timur', 'Patih Sidapaksa salah tampa marang kasetyane garwane Dewi Sri Tanjung', 'Piwulang luhur: aja gampang kena hasutan utawa fitnah tanpa bukti'],
+            [
+              'Tembang Macapat (Gambuh)',
+              'Pengertian:\nPuisi tembang Jawa tradisional kang kaiket paugeran baku.',
+              'Telung Paugeran:\n1. Guru Gatra (larik = 5)\n2. Guru Wilangan (suku kata = 7,10,12,8,8)\n3. Guru Lagu (vokal akhir = u,u,i,u,o)',
+              'Serat Wulangreh ngemot piwulang luhur supados tansah andhap asor.',
+            ],
+            [
+              'Geguritan (4W) & Purwakanthi',
+              'Pengertian:\nPuisi bebas gagrag anyar kang ngutamakake kaendahan rima (purwakanthi).',
+              '3 Purwakanthi & 4W:\n1. Guru Swara (vokal), Sastra (konsonan), Basa (balen tembung)\n2. 4W: Wicara, Wirama, Wirasa, Wiraga',
+              '1. Guru Swara: becik ketitik, ala ketara\n2. Guru Sastra: bobot, bibit, bebet',
+            ],
+            [
+              'Aksara Jawa & Sandhangan Swara',
+              'Pengertian:\n20 aksara legena (ha-na-ca-ra-ka s.d. ma-ga-ba-tha-nga) lan sandhangan vokal.',
+              '5 Sandhangan Swara:\n1. Wulu (i)\n2. Suku (u)\n3. Taling (é)\n4. Pepet (ê)\n5. Taling Tarung (o)',
+              '"Buku siji" nganggo suku (u) lan wulu (i); "Sega soto" nganggo pepet (ê) lan taling tarung (o).',
+            ],
+            [
+              'Crita Rakyat Jawa Timur',
+              'Pengertian:\nCrita fabel/legenda anonim turun-temurun khas daerah Jawa Timur.',
+              'Unsur Intrinsik:\n1. Tema & Paraga (watak)\n2. Latar (panggonan-wektu)\n3. Alur & Amanat luhur',
+              '1. Sura & Baya (Surabaya): netepi janji\n2. Sri Tanjung (Banyuwangi): aja gampang kena fitnah',
+            ],
           ],
         },
       ],
       examples: [
         {
-          caseTitle: 'Nggatekake Wirasa Nalika Maca Geguritan Tema Ibu',
+          caseTitle: 'Nggatekake Wirasa & Purwakanthi ing Geguritan',
           exampleText:
-            'Nalika maca larik "Ibu, pangorbananmu tan bisa dakwales nganggo emas...", siswa maca kanthi swara alus, jero, lan polatan kurmat.',
+            'Ing geguritan ana larik: "Becik ketitik ala ketara, sapa nandur bakal ngundhuh." Nalika maca tema ibu, siswa maca kanthi swara alus lan polatan kurmat.',
           sasApplication:
-            'Keselarasan rasa sedhih/khidmat karo swara lan rai kasebut diarani Wirasa lan Wiraga.',
+            'Rima vokal a-a lan i-i iku Purwakanthi Guru Swara; penghayatan rasa alus iku Wirasa.',
         },
         {
-          caseTitle: 'Amanat Crita Sura lan Baya',
+          caseTitle: 'Nentokake Sandhangan Swara Aksara Jawa',
           exampleText:
-            'Iwak hiu Sura lan baya Baya padha rebutan papan golek pangan amarga padha-padha mblenjani janji wates wilayah kali lan segara.',
+            'Kanggo nulis tembung "suku", aksara sa lan ka diwenehi sandhangan swara sing padha supaya muni "u".',
           sasApplication:
-            'Amanat crita rakyat iki ngelingake supaya tansah netepi janji lan ngendhani sipat serakah kang nuwuhake pasulayan.',
+            'Sandhangan sing ngowahi aksara "a" dadi vokal "u" jenenge Suku, dene kanggo vokal "i" jenenge Wulu.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 3: Paugeran 4W Geguritan & Amanat Crita Rakyat',
+      goldenRuleTitle: 'Kaidah Emas Bab 3: Macapat, 4W, Purwakanthi, & Aksara Jawa',
       goldenRuleText:
-        'Maca geguritan kudu ngugemi 4W: Wicara (pocapan cetha), Wirama (intonasi/irama), Wirasa (penghayatan rasa), lan Wiraga (ekspresi rai & gerak awak). Geguritan iku puisi bebas ora kaiket guru gatra/wilangan/lagu.',
+        'Hafal Runtut:\n1. Geguritan 4W = Wicara, Wirama, Wirasa, Wiraga.\n2. Purwakanthi = Guru Swara (vokal), Sastra (konsonan), Basa (tembung).\n3. 5 Sandhangan Swara = Wulu (i), Suku (u), Taling (é), Pepet (ê), Taling Tarung (o).',
     },
   ],
   questions: [

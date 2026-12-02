@@ -79,7 +79,8 @@ export function sanitizePdfText(raw: string): string {
     .replace(/\u00F7/g, ':')
     .replace(/\(\s*-\s*/g, '(')
     .replace(/\(\s*\)/g, '')
-    .replace(/\s{2,}/g, ' ')
+    .replace(/[^\S\n]{2,}/g, ' ')
+    .replace(/\n{3,}/g, '\n\n')
     .trim();
 
   // Keep safe Latin-1 printable characters (32..255)
@@ -135,7 +136,8 @@ function measureChaptersHeight(
       if (detailMaxChars > 0 && detail.length > detailMaxChars) {
         detail = detail.slice(0, detailMaxChars - 3).trimEnd() + '...';
       }
-      const lineStr = sanitizePdfText(`${pt.heading}: ${detail}`);
+      const sep = detail.includes('\n') ? '\n' : ' ';
+      const lineStr = sanitizePdfText(`${pt.heading}:${sep}${detail}`);
       const wrapped = doc.splitTextToSize(lineStr, 184) as string[];
       y += wrapped.length * lineH + 1.05;
     }
@@ -238,10 +240,11 @@ function renderSubjectPageOne(doc: jsPDF, subject: SubjectData, globalPage: numb
       if (chosenCap > 0 && detail.length > chosenCap) {
         detail = detail.slice(0, chosenCap - 3).trimEnd() + '...';
       }
-      const head = sanitizePdfText(`${pt.heading}: `);
+      const hasNewline = detail.includes('\n');
+      const head = sanitizePdfText(hasNewline ? `${pt.heading}:` : `${pt.heading}: `);
       doc.setFont('helvetica', 'bold');
       doc.setFontSize(chosenFont);
-      const allLines = doc.splitTextToSize(`${head}${detail}`, 184) as string[];
+      const allLines = doc.splitTextToSize(hasNewline ? `${head}\n${detail}` : `${head}${detail}`, 184) as string[];
       // Draw line by line, bolding heading on first line
       doc.setTextColor(...DARK_INK);
       const firstLine = allLines[0] ?? '';

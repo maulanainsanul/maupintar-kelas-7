@@ -18,29 +18,29 @@ export const pancasilaSubject: SubjectData = {
       id: 'bab-1',
       number: 1,
       title: 'Sejarah Kelahiran Pancasila',
-      subtitle: 'BPUPK, Perumusan Dasar Negara, Piagam Jakarta, dan Pengesahan PPKI',
+      subtitle: 'BPUPK, Perbedaan Rumusan 3 Tokoh, Piagam Jakarta, Rengasdengklok, & Pengesahan PPKI',
       summary:
-        'Pancasila lahir melalui proses musyawarah panjang para pendiri bangsa pada sidang BPUPK hingga ditetapkan secara resmi oleh PPKI pada 18 Agustus 1945 sebagai dasar negara Indonesia merdeka.',
+        'Pancasila lahir melalui musyawarah panjang para pendiri bangsa pada Sidang BPUPK I & II, Panitia Sembilan, hingga ditetapkan resmi oleh PPKI pada 18 Agustus 1945 sebagai dasar negara Indonesia merdeka.',
       numberedPoints: [
         {
-          heading: '1. Pembentukan BPUPK (Dokuritsu Zyunbi Tyoosakai)',
+          heading: '1. Latar Belakang & Pembentukan BPUPK (Dokuritsu Zyunbi Tyoosakai)',
           detail:
-            'Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan (BPUPK) diumumkan pembentukannya oleh pemerintah Jepang pada 1 Maret 1945 dan diresmikan pada 29 April 1945 di Gedung Chuo Sangi In. Ketuanya adalah dr. K.R.T. Radjiman Wedyodiningrat dengan dua wakil ketua, yaitu Ichibangase Yosio dan R.P. Soeroso, beranggotakan 62 tokoh bangsa Indonesia serta 7 anggota istimewa dari Jepang tanpa hak suara.',
+            'Pengertian:\nBPUPK adalah badan penyelidik usaha persiapan kemerdekaan yang dibentuk pemerintah Jepang pada 1 Maret 1945 dan diresmikan 29 April 1945 di Gedung Chuo Sangi In (Jakarta).\n\nSusunan Pimpinan & Anggota:\n1. Ketua: dr. K.R.T. Radjiman Wedyodiningrat.\n2. Wakil Ketua: Ichibangase Yosio (Jepang) dan R.P. Soeroso (Indonesia).\n3. Anggota: 62 tokoh bangsa Indonesia + 7 anggota istimewa Jepang (tanpa hak suara).',
         },
         {
-          heading: '2. Sidang Pertama BPUPK (29 Mei – 1 Juni 1945) & Tiga Rumusan Tokoh',
+          heading: '2. Sidang I BPUPK (29 Mei – 1 Juni 1945) & Perbedaan 3 Rumusan Tokoh',
           detail:
-            'Sidang pertama membahas dasar negara Indonesia merdeka. Tiga tokoh menyampaikan gagasan berurutan: (a) Mohammad Yamin (29 Mei) menyampaikan 5 asas lisan (Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, Kesejahteraan Rakyat) dan 5 asas tertulis; (b) Prof. Dr. Soepomo (31 Mei) mengemukakan konsep negara integralistik (persatuan negara dengan rakyat) berisi Persatuan, Kekeluargaan, Keseimbangan Lahir Batin, Musyawarah, dan Keadilan Rakyat; (c) Ir. Soekarno (1 Juni) mengusulkan 5 sila bernama "Pancasila" (Kebangsaan Indonesia, Internasionalisme/Perikemanusiaan, Mufakat/Demokrasi, Kesejahteraan Sosial, Ketuhanan yang Berkebudayaan) yang dapat diperas menjadi Trisila dan Ekasila (Gotong Royong).',
+            '1. Moh. Yamin (29 Mei 1945):\n   Lisan: Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, Kesejahteraan Rakyat.\n   Tertulis: Ketuhanan YME, Kebangsaan Persatuan Indonesia, Rasa Kemanusiaan yang Adil dan Beradab, Kerakyatan yang Dipimpin Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan, Keadilan Sosial bagi Seluruh Rakyat Indonesia.\n2. Prof. Dr. Soepomo (31 Mei 1945):\n   Mengusulkan konsep negara integralistik (persatuan negara dengan seluruh rakyat): Persatuan, Kekeluargaan, Keseimbangan Lahir Batin, Musyawarah, dan Keadilan Rakyat.\n3. Ir. Soekarno (1 Juni 1945 — Hari Lahir Pancasila):\n   Mengusulkan 5 sila bernama "Pancasila" (Kebangsaan Indonesia, Internasionalisme/Perikemanusiaan, Mufakat/Demokrasi, Kesejahteraan Sosial, Ketuhanan yang Berkebudayaan) yang dapat diperas menjadi Trisila (Sosio-Nasionalisme, Sosio-Demokrasi, Ketuhanan) dan Ekasila (Gotong Royong).',
         },
         {
           heading: '3. Panitia Sembilan, Piagam Jakarta (22 Juni), & Sidang II BPUPK',
           detail:
-            'Panitia Sembilan yang diketuai Ir. Soekarno bersama Moh. Hatta, A.A. Maramis, Abikoesno Tjokrosoejoso, Abdul Kahar Muzakir, H. Agus Salim, Achmad Soebardjo, K.H. Wahid Hasyim, dan Muh. Yamin merumuskan naskah rancangan pembukaan hukum dasar bernama Piagam Jakarta (Jakarta Charter) pada 22 Juni 1945. Selanjutnya pada Sidang Kedua BPUPK (10–17 Juli 1945), dibentuk Panitia Perancang UUD yang merumuskan rancangan batang tubuh UUD, bentuk negara republik, dan wilayah Indonesia.',
+            'Panitia Sembilan (22 Juni 1945):\n1. Anggota: Ir. Soekarno (Ketua), Moh. Hatta, A.A. Maramis, Abikoesno Tjokrosoejoso, Abdul Kahar Muzakir, H. Agus Salim, Achmad Soebardjo, K.H. Wahid Hasyim, dan Muh. Yamin.\n2. Hasil: Naskah rancangan mukadimah hukum dasar bernama Piagam Jakarta (Jakarta Charter).\n\nSidang II BPUPK (10–17 Juli 1945):\n1. Membentuk Panitia Perancang UUD (diketuai Ir. Soekarno).\n2. Menetapkan bentuk negara Republik, wilayah Nusantara, dan rancangan batang tubuh UUD 1945.',
         },
         {
-          heading: '4. Penetapan Pancasila & Tiga Keputusan PPKI (18 Agustus 1945)',
+          heading: '4. Penetapan Pancasila & 3 Keputusan PPKI (18 Agustus 1945)',
           detail:
-            'Setelah BPUPK dibubarkan dan diganti PPKI (7 Agustus 1945), pada 18 Agustus 1945 PPKI menggelar sidang pertama dan menetapkan tiga keputusan penting: (1) mengesahkan UUD NRI Tahun 1945 dengan Pancasila resmi tercantum pada Pembukaan alinea ke-4—di mana tujuh kata sila pertama Piagam Jakarta diubah menjadi "Ketuhanan Yang Maha Esa" atas usul Drs. Moh. Hatta demi persatuan bangsa; (2) memilih Ir. Soekarno sebagai Presiden dan Drs. Moh. Hatta sebagai Wakil Presiden; serta (3) membentuk Komite Nasional Indonesia Pusat (KNIP) untuk membantu Presiden sebelum MPR/DPR terbentuk.',
+            'Setelah BPUPK bubar (7 Agustus 1945), dibentuk PPKI (Dokuritsu Zyunbi Inkai) dan terjadi Proklamasi 17 Agustus 1945. Keesokannya pada 18 Agustus 1945, PPKI menetapkan:\n1. Mengesahkan UUD NRI Tahun 1945 dengan Pancasila di Pembukaan alinea ke-4 (tujuh kata Piagam Jakarta diubah menjadi "Ketuhanan Yang Maha Esa" atas usul Drs. Moh. Hatta demi persatuan bangsa).\n2. Memilih Ir. Soekarno sebagai Presiden dan Drs. Moh. Hatta sebagai Wakil Presiden.\n3. Membentuk Komite Nasional Indonesia Pusat (KNIP) untuk membantu Presiden sebelum MPR/DPR terbentuk.\n\nSikap Teladan Pendiri Bangsa:\nMengutamakan persatuan nasional, musyawarah mufakat, toleransi, dan rela berkorban di atas kepentingan golongan.',
         },
       ],
       visualTables: [
@@ -48,12 +48,12 @@ export const pancasilaSubject: SubjectData = {
           title: 'Tabel Tahapan Sejarah Kelahiran Pancasila (Bab 1)',
           caption: 'Tahapan sidang BPUPK, Panitia Sembilan, dan PPKI beserta rumusan resmi para pendiri bangsa.',
           illustrationType: 'pancasila',
-          headers: ['Tahap Sejarah Pancasila', 'Pengertian & Lembaga Baku (Kemendikbud)', 'Ciri-Ciri Usulan & Tokoh Kunci', 'Hasil Dokumen & Penerapan Ujian SAS'],
+          headers: ['Tahap Sejarah Pancasila', 'Pengertian & Lembaga Baku (Kemendikdasmen)', 'Ciri-Ciri Usulan & Tokoh Kunci', 'Hasil Dokumen & Penerapan SAS'],
           rows: [
-            ['Sidang I BPUPK (29 Mei–1 Juni 1945)', 'Sidang membahas dasar negara Indonesia merdeka oleh 67 anggota', 'M. Yamin (5 asas lisan/tulis), Soepomo (integralistik), Soekarno (Pancasila 1 Juni)', 'Lahir istilah "Pancasila" pada 1 Juni 1945 sebagai Hari Lahir Pancasila'],
-            ['Panitia Sembilan (22 Juni 1945)', 'Panitia kecil perumus asas dan tujuan kemerdekaan diketuai Ir. Soekarno', 'Menjembatani pandangan kelompok kebangsaan dan kelompok Islam secara musyawarah', 'Naskah Mukadimah hukum dasar: "Piagam Jakarta" (Jakarta Charter)'],
-            ['Sidang II BPUPK (10–17 Juli 1945)', 'Sidang merancang undang-undang dasar, bentuk negara, dan wilayah', 'Membahas bentuk republik, wilayah nusantara, dan rancangan batang tubuh UUD', 'Rancangan pembukaan dan pasal-pasal UUD NRI Tahun 1945 disetujui'],
-            ['Sidang I PPKI (18 Agustus 1945)', 'Sidang penetapan konstitusi dan kepemimpinan negara merdeka', '7 kata Piagam Jakarta diubah menjadi "Ketuhanan Yang Maha Esa" demi persatuan', 'Mengesahkan UUD 1945 (Pancasila resmi), memilih Presiden/Wapres, membentuk KNIP'],
+            ['Sidang I BPUPK (29 Mei–1 Juni 1945)', 'Pengertian:\nSidang merumuskan dasar negara oleh 62+7 anggota.', 'Tokoh:\n1. M. Yamin (29 Mei).\n2. Soepomo (31 Mei, integralistik).\n3. Soekarno (1 Juni, Pancasila).', '1 Juni 1945 diperingati sebagai Hari Lahir Pancasila.'],
+            ['Panitia Sembilan (22 Juni 1945)', 'Pengertian:\nPanitia kecil perumus asas kemerdekaan (diketuai Soekarno).', 'Ciri-ciri:\nMenjembatani aspirasi golongan kebangsaan dan Islam secara musyawarah.', 'Lahir naskah mukadimah bernama Piagam Jakarta (Jakarta Charter).'],
+            ['Sidang II BPUPK (10–17 Juli 1945)', 'Pengertian:\nSidang merancang batang tubuh UUD, bentuk negara, dan wilayah.', 'Ciri-ciri:\nMenyepakati bentuk negara kesatuan Republik Indonesia.', 'Rancangan pembukaan dan pasal-pasal UUD NRI 1945 disetujui.'],
+            ['Sidang I PPKI (18 Agustus 1945)', 'Pengertian:\nSidang penetapan konstitusi dan pemimpin negara merdeka.', 'Perubahan:\n7 kata Piagam Jakarta diganti menjadi "Ketuhanan Yang Maha Esa".', '1. Sah UUD 1945 & Pancasila.\n2. Pilih Presiden/Wapres.\n3. Bentuk KNIP.'],
           ],
         },
       ],
@@ -75,30 +75,30 @@ export const pancasilaSubject: SubjectData = {
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 1: Tiga Tanggal Kunci Pancasila',
       goldenRuleText:
-        'Ingat tiga tonggak utama: 1 Juni 1945 (pidato Ir. Soekarno mengusulkan nama Pancasila), 22 Juni 1945 (Piagam Jakarta oleh Panitia Sembilan), dan 18 Agustus 1945 (pengesahan resmi UUD 1945 & Pancasila oleh PPKI).',
+        '1. 1 Juni 1945: Pidato Ir. Soekarno mengusulkan nama Pancasila.\n2. 22 Juni 1945: Piagam Jakarta oleh Panitia Sembilan.\n3. 18 Agustus 1945: Pengesahan resmi UUD 1945 & Pancasila oleh PPKI.',
     },
     {
       id: 'bab-2',
       number: 2,
       title: 'Penerapan Nilai-Nilai Pancasila',
-      subtitle: 'Kedudukan Pancasila sebagai Dasar Negara, Pandangan Hidup, dan Pengamalan Sila 1–5',
+      subtitle: 'Kedudukan Pancasila (Dasar Negara, Pandangan Hidup, Ideologi), Garuda Pancasila, & Pengamalan Sila 1–5',
       summary:
-        'Pancasila bukan sekadar teks hafalan, melainkan pedoman sikap dan perbuatan sehari-hari di lingkungan keluarga, sekolah, masyarakat, serta ruang digital.',
+        'Pancasila menjadi dasar penyelenggaraan negara, pandangan hidup bangsa, dan pedoman perilaku pelajar di keluarga, sekolah, masyarakat, bernegara, serta ruang digital.',
       numberedPoints: [
         {
-          heading: '1. Pancasila sebagai Dasar Negara, Pandangan Hidup, & Lambang Negara',
+          heading: '1. Tiga Kedudukan Pancasila & Makna Lambang Garuda Pancasila',
           detail:
-            'Sebagai dasar negara, Pancasila menjadi landasan penyelenggaraan negara dan sumber dari segala sumber hukum. Sebagai pandangan hidup bangsa (way of life), Pancasila menuntun perilaku warga agar rukun dan bermartabat. Lambang negara Garuda Pancasila memuat jumlah bulu bermakna proklamasi (17 sayap, 8 ekor, 19 pangkal ekor, 45 leher), semboyan Bhinneka Tunggal Ika, serta perisai bersimbol Bintang (Sila 1), Rantai Baja persegi-bulat (Sila 2), Pohon Beringin (Sila 3), Kepala Banteng (Sila 4), dan Padi Kapas (Sila 5).',
+            'Perbedaan 3 Kedudukan Pancasila:\n1. Dasar Negara: landasan menyelenggarakan negara dan sumber dari segala sumber hukum Indonesia.\n2. Pandangan Hidup Bangsa (Way of Life): petunjuk arah perilaku warga agar rukun dan bermartabat.\n3. Ideologi Nasional: cita-cita luhur dan pemersatu bangsa yang majemuk.\n\nMakna Garuda Pancasila:\n1. Jumlah bulu melambangkan Proklamasi 17-8-1945: 17 helai sayap, 8 ekor, 19 pangkal ekor, 45 leher.\n2. Simbol Perisai: Bintang (Sila 1), Rantai Baja persegi-bulat (Sila 2), Pohon Beringin (Sila 3), Kepala Banteng (Sila 4), Padi dan Kapas (Sila 5).\n3. Pita Semboyan: Bhinneka Tunggal Ika (berbeda-beda tetapi tetap satu jua).',
         },
         {
-          heading: '2. Pengamalan Sila Pertama dan Sila Kedua (Termasuk Ruang Digital)',
+          heading: '2. Pengamalan Sila 1 dan Sila 2 (Keluarga, Sekolah, & Ruang Digital)',
           detail:
-            'Sila ke-1 (Ketuhanan Yang Maha Esa) diwujudkan dengan rajin beribadah sesuai agama masing-masing, tidak memaksakan keyakinan, dan menghormati teman yang beribadah. Sila ke-2 (Kemanusiaan yang Adil dan Beradab) diwujudkan melalui empati, menolong korban bencana, mengakui persamaan derajat manusia, serta menolak perundungan (bullying) baik di sekolah maupun di media sosial (berkomentar santun dan anti-ujaran kebencian).',
+            'Sila ke-1 (Ketuhanan Yang Maha Esa):\n1. Rajin beribadah sesuai agama dan kepercayaan masing-masing.\n2. Saling menghormati kebebasan beragama (toleransi) dan tidak memaksakan agama.\n\nSila ke-2 (Kemanusiaan yang Adil dan Beradab):\n1. Mengakui persamaan derajat manusia tanpa membedakan suku/status.\n2. Berempati menolong korban bencana dan teman yang kesusahan.\n3. Menolak perundungan (bullying) baik di sekolah maupun ujaran kebencian di media sosial.',
         },
         {
-          heading: '3. Pengamalan Sila Ketiga, Keempat, dan Kelima',
+          heading: '3. Pengamalan Sila 3, Sila 4, dan Sila 5',
           detail:
-            'Sila ke-3 (Persatuan Indonesia) tampak dari gotong royong, menjaga keutuhan NKRI, serta bangga memakai produk lokal seperti kerajinan Sidoarjo/Indonesia. Sila ke-4 (Kerakyatan...) diwujudkan lewat musyawarah mufakat, menghargai pendapat berbeda, dan melaksanakan keputusan bersama dengan lapang dada. Sila ke-5 (Keadilan Sosial...) diterapkan melalui sikap adil, gemar menabung, hidup hemat, menghargai hasil karya orang lain, dan merawat fasilitas umum.',
+            'Sila ke-3 (Persatuan Indonesia):\n1. Gotong royong membersihkan lingkungan sekolah/kampung.\n2. Cinta tanah air dan bangga memakai produk lokal (seperti batik dan kerajinan Sidoarjo).\n\nSila ke-4 (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan...):\n1. Menyelesaikan masalah dengan musyawarah mufakat.\n2. Tidak memaksakan kehendak dan melaksanakan keputusan bersama dengan lapang dada.\n\nSila ke-5 (Keadilan Sosial bagi Seluruh Rakyat Indonesia):\n1. Bersikap adil, menjaga keseimbangan hak dan kewajiban.\n2. Hidup hemat, rajin menabung, menghargai karya orang lain, dan merawat fasilitas umum.',
         },
       ],
       visualTables: [
@@ -106,13 +106,13 @@ export const pancasilaSubject: SubjectData = {
           title: 'Tabel Pemetaan Nilai & Pengamalan Sila Pancasila (Bab 2)',
           caption: 'Pengertian nilai baku, lambang perisai Garuda, ciri karakteristik, dan contoh nyata kehidupan pelajar.',
           illustrationType: 'pancasila',
-          headers: ['Sila Pancasila & Lambang', 'Pengertian Nilai Baku (Kemendikbud)', 'Ciri-Ciri Karakteristik Utama', 'Contoh Pengamalan Nyata & Trik SAS'],
+          headers: ['Sila Pancasila & Lambang', 'Pengertian Nilai Baku (Kemendikdasmen)', 'Ciri-Ciri Karakteristik Utama', 'Contoh Pengamalan Nyata & Trik SAS'],
           rows: [
-            ['Sila 1: Bintang Emas', 'Ketuhanan Yang Maha Esa (fondasi spiritual & moral)', 'Keyakinan kepada Tuhan YME, toleransi, tidak memaksakan agama', 'Rajin beribadah, menghormati teman yang puasa, doa bersama di kelas'],
-            ['Sila 2: Rantai Baja', 'Kemanusiaan yang Adil dan Beradab (harkat & martabat)', 'Persamaan derajat, tenggang rasa, anti-diskriminasi & anti-bullying', 'Menolong korban bencana, membela teman yang diejek, etika bermedsos'],
-            ['Sila 3: Pohon Beringin', 'Persatuan Indonesia (kesatuan di tengah keragaman)', 'Cinta tanah air, rela berkorban, bangga budaya Nusantara/Sidoarjo', 'Gotong royong kerja bakti, memakai batik, menjaga kerukunan antarsuku'],
-            ['Sila 4: Kepala Banteng', 'Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan...', 'Musyawarah mufakat, kedaulatan rakyat, menghargai suara orang lain', 'Pemilihan ketua kelas secara demokratis, menerima keputusan bersama'],
-            ['Sila 5: Padi dan Kapas', 'Keadilan Sosial bagi Seluruh Rakyat Indonesia', 'Keseimbangan hak dan kewajiban, keadilan, hidup hemat, gotong royong', 'Gemar menabung, adil membagi tugas piket, menjaga sarana sekolah'],
+            ['Sila 1: Bintang Emas', 'Pengertian:\nKetuhanan Yang Maha Esa (fondasi spiritual & moral bangsa).', 'Ciri-ciri:\n1. Beriman kepada Tuhan YME.\n2. Toleransi & tidak memaksakan keyakinan.', 'Berdoa sebelum belajar, menghormati teman yang sedang berpuasa.'],
+            ['Sila 2: Rantai Baja', 'Pengertian:\nKemanusiaan yang Adil dan Beradab (harkat & martabat manusia).', 'Ciri-ciri:\n1. Persamaan derajat.\n2. Tenggang rasa, anti-diskriminasi & anti-bullying.', 'Menolong korban bencana, bersikap santun dan anti-hoaks di media sosial.'],
+            ['Sila 3: Pohon Beringin', 'Pengertian:\nPersatuan Indonesia (kesatuan dalam keberagaman NKRI).', 'Ciri-ciri:\n1. Cinta tanah air & rela berkorban.\n2. Bangga budaya & produk Nusantara.', 'Kerja bakti kelas, memakai batik Nusantara/Sidoarjo saat hari batik.'],
+            ['Sila 4: Kepala Banteng', 'Pengertian:\nKerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan.', 'Ciri-ciri:\n1. Musyawarah mufakat.\n2. Menghargai pendapat orang lain & hasil rapat.', 'Pemilihan ketua OSIS/kelas demokratis, menerima keputusan rapat.'],
+            ['Sila 5: Padi dan Kapas', 'Pengertian:\nKeadilan Sosial bagi Seluruh Rakyat Indonesia.', 'Ciri-ciri:\n1. Seimbang hak dan kewajiban.\n2. Adil, hidup hemat, menghargai karya orang lain.', 'Membagi tugas piket adil, rajin menabung, menjaga kebersihan taman sekolah.'],
           ],
         },
       ],
@@ -134,30 +134,35 @@ export const pancasilaSubject: SubjectData = {
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 2: Kunci Membedakan Pengamalan Sila 1–5',
       goldenRuleText:
-        'Sila 1 = iman & toleransi beragama; Sila 2 = kemanusiaan & anti-perundungan; Sila 3 = cinta tanah air & persatuan; Sila 4 = musyawarah & menghargai pendapat; Sila 5 = adil, hemat, & peduli kesejahteraan bersama.',
+        '1. Sila 1: Iman & toleransi agama.\n2. Sila 2: Kemanusiaan, empati & anti-perundungan.\n3. Sila 3: Cinta tanah air & persatuan.\n4. Sila 4: Musyawarah & hormati pendapat.\n5. Sila 5: Adil, hemat & jaga fasilitas umum.',
     },
     {
       id: 'bab-3',
       number: 3,
-      title: 'Patuh Terhadap Norma',
-      subtitle: 'Hakikat Norma, Empat Jenis Norma, Hak dan Kewajiban, serta Kepatuhan pada UUD 1945',
+      title: 'Patuh Terhadap Norma & UUD NRI Tahun 1945',
+      subtitle: 'Hakikat & 4 Jenis Norma, Keadilan, Tata Urutan Peraturan Perundang-undangan, & Hak-Kewajiban UUD 1945',
       summary:
-        'Norma adalah kaidah atau aturan hidup bermasyarakat yang berisi perintah dan larangan agar tercipta ketertiban, keamanan, dan keadilan bersama.',
+        'Norma adalah aturan hidup bermasyarakat agar tercipta ketertiban dan keadilan. Bab III membahas 4 norma di Indonesia, hierarki peraturan perundang-undangan, serta hak dan kewajiban warga dalam UUD NRI Tahun 1945.',
       numberedPoints: [
         {
-          heading: '1. Pengertian dan Fungsi Norma dalam Masyarakat',
+          heading: '1. Pengertian, Fungsi Norma, & Konsep Manusia Zoon Politikon',
           detail:
-            'Menurut Aristoteles, manusia adalah zoon politikon (makhluk yang selalu hidup bermasyarakat dan berinteraksi). Agar kehidupan bersama berjalan tertib, damai, dan tidak terjadi benturan kepentingan, dibutuhkan norma sebagai pedoman bertingkah laku, pengendali sosial, pemberi arah keadilan, dan pelindung hak setiap warga.',
+            'Pengertian:\nNorma adalah kaidah atau aturan hidup bermasyarakat berisi perintah dan larangan. Menurut Aristoteles, manusia adalah zoon politikon (makhluk yang selalu hidup bermasyarakat).\n\n4 Fungsi Utama Norma:\n1. Pedoman bertingkah laku yang baik.\n2. Pengendali sosial agar tidak terjadi benturan kepentingan.\n3. Penjaga ketertiban, keamanan, dan kedamaian masyarakat.\n4. Pelindung hak dan keadilan setiap warga negara.',
         },
         {
-          heading: '2. Empat Macam Norma di Indonesia (Sumber, Sanksi, & Contoh)',
+          heading: '2. Perbedaan Empat Jenis Norma di Indonesia (Sumber & Sanksi)',
           detail:
-            'Empat jenis norma meliputi: (a) Norma Agama bersumber dari kitab suci dan wahyu Tuhan Yang Maha Esa dengan sanksi tidak langsung berupa dosa; (b) Norma Kesusilaan bersumber dari suara hati nurani manusia dengan sanksi batin berupa penyesalan, gelisah, dan rasa malu; (c) Norma Kesopanan bersumber dari adat pergaulan/tata krama masyarakat setempat dengan sanksi teguran, celaan, atau pengucilan sosial; (d) Norma Hukum bersumber dari peraturan tertulis lembaga berwenang negara (UUD 1945, UU, Perda) dengan sanksi paling tegas, nyata, dan memaksa (tilang, denda, kurungan/penjara).',
+            '1. Norma Agama:\n   Sumber: Wahyu Tuhan YME dalam kitab suci.\n   Sanksi: Tidak langsung berupa dosa di akhirat.\n2. Norma Kesusilaan:\n   Sumber: Suara hati nurani manusia.\n   Sanksi: Batin berupa penyesalan, gelisah, dan rasa malu.\n3. Norma Kesopanan:\n   Sumber: Adat pergaulan/tata krama masyarakat setempat (relatif).\n   Sanksi: Teguran, celaan, atau pengucilan sosial.\n4. Norma Hukum:\n   Sumber: Peraturan tertulis resmi lembaga negara berwenang (UUD 1945, UU, Perda).\n   Sanksi: Paling tegas, nyata, dan memaksa di dunia (tilang, denda, kurungan/penjara).',
         },
         {
-          heading: '3. Keseimbangan Hak, Kewajiban, & Pasal Kunci UUD NRI Tahun 1945',
+          heading: '3. Tata Urutan Peraturan Perundang-undangan (UU No. 12 Tahun 2011)',
           detail:
-            'UUD NRI Tahun 1945 merupakan hukum dasar tertulis tertinggi di Indonesia. Hak (sesuatu yang layak diterima) dan kewajiban (sesuatu yang wajib ditunaikan) diatur seimbang dalam UUD 1945: Pasal 27 ayat (1) tentang persamaan kedudukan di depan hukum dan pemerintahan; Pasal 28E dan 29 ayat (2) tentang kebebasan memeluk agama dan beribadah; Pasal 30 ayat (1) tentang hak dan kewajiban bela negara; serta Pasal 31 ayat (1)–(2) tentang hak mendapat pendidikan dan kewajiban mengikuti pendidikan dasar. Wujud kepatuhan pelajar: belajar tekun, mematuhi tata tertib sekolah, menjaga lingkungan, serta tertib berlalu lintas.',
+            'Hierarki Hukum Indonesia dari Tertinggi hingga Terbawah (Peraturan di bawah tidak boleh bertentangan dengan peraturan di atasnya):\n1. UUD Negara Republik Indonesia Tahun 1945 (Hukum Dasar Tertulis Tertinggi).\n2. Ketetapan MPR (Tap MPR).\n3. Undang-Undang (UU) / Peraturan Pemerintah Pengganti Undang-Undang (Perppu).\n4. Peraturan Pemerintah (PP).\n5. Peraturan Presiden (Perpres).\n6. Peraturan Daerah (Perda) Provinsi.\n7. Peraturan Daerah (Perda) Kabupaten/Kota.',
+        },
+        {
+          heading: '4. Keseimbangan Hak, Kewajiban, & Pasal Kunci UUD NRI 1945',
+          detail:
+            'Pengertian:\nHak adalah segala sesuatu yang layak diterima secara sah, sedangkan Kewajiban adalah beban tugas yang harus dilaksanakan terlebih dahulu dengan penuh tanggung jawab.\n\nPasal Kunci UUD NRI Tahun 1945:\n1. Pasal 27 ayat (1): Persamaan kedudukan di dalam hukum dan pemerintahan.\n2. Pasal 28E & 29 ayat (2): Kebebasan memeluk agama dan beribadah menurut kepercayaannya.\n3. Pasal 30 ayat (1): Hak dan kewajiban ikut serta dalam usaha pertahanan dan keamanan negara.\n4. Pasal 31 ayat (1)–(2): Hak mendapat pendidikan dan kewajiban mengikuti pendidikan dasar.',
         },
       ],
       visualTables: [
@@ -165,12 +170,12 @@ export const pancasilaSubject: SubjectData = {
           title: 'Tabel Perbandingan Karakteristik Empat Norma di Indonesia (Bab 3)',
           caption: 'Pengertian baku, sumber aturan, ciri sanksi, dan contoh kepatuhan siswa di lingkungan sosial.',
           illustrationType: 'norma',
-          headers: ['Jenis Norma & Landasan', 'Pengertian Baku Sosiologi/Hukum', 'Ciri-Ciri Sumber & Sifat Sanksi', 'Contoh Pelanggaran & Solusi Kepatuhan'],
+          headers: ['Jenis Norma & Landasan', 'Pengertian Baku (Kemendikdasmen)', 'Ciri-Ciri Sumber & Sifat Sanksi', 'Contoh Pelanggaran & Kepatuhan SAS'],
           rows: [
-            ['Norma Agama', 'Aturan hidup bersumber dari wahyu Tuhan YME dalam kitab suci', 'Bersifat mutlak/abadi; sanksi tidak langsung berupa dosa di akhirat', 'Meninggalkan ibadah; patuh dengan menjalankan perintah agama'],
-            ['Norma Kesusilaan', 'Aturan moral yang lahir dari suara hati nurani manusia', 'Universal di semua manusia; sanksi batin berupa rasa malu, gelisah, sesal', 'Menyontek saat ujian; patuh dengan jujur mengerjakan sendiri'],
-            ['Norma Kesopanan', 'Tata krama pergaulan yang disepakati masyarakat daerah setempat', 'Bersifat lokal/relatif; sanksi berupa teguran, celaan, pengucilan warga', 'Berkata kasar ke orang tua/guru; patuh dengan mengucap salam & permisi'],
-            ['Norma Hukum', 'Peraturan tertulis resmi yang dibuat lembaga negara yang berwenang', 'Paling tegas, nyata, dan memaksa; sanksi berupa tilang, denda, kurungan', 'Menerobos lampu merah; patuh dengan tertib memakai helm dan patuh UU'],
+            ['Norma Agama', 'Pengertian:\nAturan hidup bersumber dari wahyu Tuhan YME dalam kitab suci.', 'Ciri-ciri:\n1. Bersifat mutlak dan abadi.\n2. Sanksi tidak langsung (dosa).', 'Meninggalkan ibadah (langgar) vs rajin beribadah tepat waktu (patuh).'],
+            ['Norma Kesusilaan', 'Pengertian:\nAturan moral yang lahir dari suara hati nurani manusia.', 'Ciri-ciri:\n1. Bersifat universal.\n2. Sanksi batin: malu, gelisah, menyesal.', 'Menyontek saat ulangan (langgar) vs jujur mengerjakan sendiri (patuh).'],
+            ['Norma Kesopanan', 'Pengertian:\nTata krama pergaulan yang disepakati masyarakat setempat.', 'Ciri-ciri:\n1. Bersifat lokal/relatif.\n2. Sanksi: teguran, celaan, pengucilan.', 'Berkata kasar ke guru (langgar) vs mengucap salam & permisi (patuh).'],
+            ['Norma Hukum', 'Pengertian:\nPeraturan tertulis resmi buatan lembaga negara berwenang.', 'Ciri-ciri:\n1. Paling tegas, nyata, memaksa.\n2. Sanksi: tilang, denda, penjara.', 'Menerobos lampu merah (langgar) vs memakai helm & patuh UU (patuh).'],
           ],
         },
       ],
@@ -190,9 +195,9 @@ export const pancasilaSubject: SubjectData = {
             'Perilaku jujur bersumber dari suara hati nurani (kesusilaan) sekaligus ajaran kebaikan (norma agama).',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 3: Ciri Pembeda Norma Hukum',
+      goldenRuleTitle: 'Kaidah Emas Bab 3: Ciri Pembeda Norma Hukum & Hierarki',
       goldenRuleText:
-        'Hanya Norma Hukum yang dibuat resmi oleh lembaga negara berwenang serta memiliki sanksi paling tegas, nyata, dan bersifat memaksa di dunia (tilang, denda, kurungan/penjara).',
+        '1. Hanya Norma Hukum dibuat resmi oleh negara dengan sanksi nyata dan memaksa di dunia.\n2. Hukum dasar tertulis tertinggi adalah UUD NRI Tahun 1945 (UU No. 12/2011).\n3. Tunaikan kewajiban sebelum menuntut hak.',
     },
   ],
   questions: [

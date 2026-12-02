@@ -17,39 +17,58 @@ export const btqSubject: SubjectData = {
     {
       id: 'bab-1',
       number: 1,
-      title: 'Makharijul Huruf Hijaiyah & Kaidah Tartil',
-      subtitle: 'Lima Tempat Keluar Huruf (Al-Jauf, Al-Halq, Al-Lisan, Asy-Syafatan, Al-Khaisyum) dan Kesempurnaan Harakat',
+      title: 'Makharijul Huruf, Sifatul Huruf Dasar, & Kaidah Tartil',
+      subtitle: 'Lima Tempat Keluar Huruf, Sifatul Huruf Berlawanan, dan Kesempurnaan Qalqalah',
       summary:
-        'Metode At-Tartil yang digunakan secara luas di SMP Kabupaten Sidoarjo menekankan pembacaan Al-Qur’an secara tartil (perlahan, fasih, sesuai makhraj dan tajwid) dengan mengenali lima wilayah utama keluarnya huruf hijaiyah.',
+        'Metode At-Tartil yang digunakan di SMP Kabupaten Sidoarjo menekankan pembacaan Al-Qur’an secara tartil (perlahan, fasih, sesuai makhraj, sifat huruf, dan tajwid) berdasarkan lima wilayah keluarnya huruf hijaiyah.',
       numberedPoints: [
         {
           heading: '1. Lima Tempat Utama Keluarnya Huruf (Makharijul Huruf)',
           detail:
-            'Menurut Imam Ibnul Jazari dalam metode At-Tartil, huruf hijaiyah keluar dari lima tempat pokok: (1) Al-Jauf (rongga mulut dan tenggorokan) untuk tiga huruf mad alif, wau sukun setelah dhammah, dan ya’ sukun setelah kasrah; (2) Al-Halq (tenggorokan), terbagi tiga: pangkal tenggorokan (hamzah, ha’), tengah tenggorokan (’ain, ha kecil), dan ujung tenggorokan (ghain, kha’); (3) Al-Lisan (lidah) sebagai tempat terbanyak meliputi 18 huruf seperti qaf, kaf, jim, syin, ya’, dhad, lam, nun, ra’, tha’, dal, ta’, shad, sin, zai, zha’, dzal, tsa’; (4) Asy-Syafatan (dua bibir) untuk fa’, mim, ba’, dan wau; serta (5) Al-Khaisyum (pangkal hidung) khusus bunyi dengung/ghunnah pada nun bertasydid, mim bertasydid, idgham bighunnah, ikhfa’, dan iqlab.',
+            'Menurut Imam Ibnul Jazari dalam metode At-Tartil, huruf hijaiyah keluar dari 5 tempat pokok:\n1. Al-Jauf (rongga mulut & tenggorokan): untuk tiga huruf mad (Alif setelah fathah, Wau sukun setelah dhammah, Ya’ sukun setelah kasrah).\n2. Al-Halq (tenggorokan), terbagi 3 tingkat:\n- Pangkal tenggorokan: Hamzah, Ha’ besar.\n- Tengah tenggorokan: ’Ain, Ha kecil.\n- Ujung tenggorokan: Ghain, Kha’.\n3. Al-Lisan (lidah): tempat terbanyak meliputi 18 huruf (Qaf, Kaf, Jim, Syin, Ya’, Dhad, Lam, Nun, Ra’, Tha’, Dal, Ta’, Shad, Sin, Zai, Zha’, Dzal, Tsa’).\n4. Asy-Syafatan (dua bibir): untuk 4 huruf (Fa’, Mim, Ba’, Wau).\n5. Al-Khaisyum (pangkal hidung): khusus bunyi dengung/ghunnah pada Nun/Mim bertasydid, Idgham Bighunnah, Ikhfa’, dan Iqlab.',
         },
         {
-          heading: '2. Perbedaan Makhraj Huruf yang Berdekatan (Mutasyabihat Bunyi)',
+          heading: '2. Sifatul Huruf Dasar & Perbedaan Huruf Mirip (Mutasyabihat)',
           detail:
-            'Kesalahan umum pembaca Al-Qur’an di kelas VII adalah tertukarnya bunyi huruf yang mirip: ’ain (tengah tenggorokan jernih) dengan hamzah/alif; ha kecil (tengah tenggorokan bersih tanpa desis tebal) dengan ha’ besar (pangkal tenggorokan) dan kha’ (ujung tenggorokan agak menggesek); serta tsa’ (ujung lidah menempel ujung gigi seri atas) dengan sin (desis tipis di belakang gigi seri bawah) dan syin (tengah lidah menyebar bunyi lebar).',
+            'Pasangan Sifatul Huruf Berlawanan:\n1. Hams (napas berhembus ringan saat sukun: fa-hatstsa-syakhshun sakat) vs Jahr (napas tertahan).\n2. Syiddah (suara tertahan/putus: a-ji-da qaththin bakat) vs Rakhawah (suara mengalir).\n3. Isti’la (pangkal lidah naik, bunyi tebal/tafkhim: khusha dhaghthin qizh) vs Istifal (pangkal lidah turun, bunyi tipis/tarqiq).\n\nPerbedaan Huruf Serupa:\n1. ’Ain (tengah tenggorokan jernih) vs Hamzah/Alif.\n2. Ha kecil (tengah tenggorokan bersih) vs Ha’ besar (pangkal) vs Kha’ (ujung menggesek).\n3. Tsa’ (ujung lidah di gigi atas) vs Sin (desis tipis gigi bawah) vs Syin (tengah lidah menyebar).',
         },
         {
-          heading: '3. Kaidah Membaca Tartil dan Qalqalah Dasar',
+          heading: '3. Kaidah Membaca Tartil dan Pembagian Qalqalah',
           detail:
-            'Membaca tartil sesuai QS. Al-Muzzammil ayat 4 berarti membaca dengan tenang, tidak terburu-buru, membedakan panjang-pendek (mad 2 harakat vs 1 harakat biasa), serta memantulkan lima huruf Qalqalah (baju di toko: Ba’, Jim, Dal, Tha’, Qaf) bila berharakat sukun di tengah kata (Qalqalah Sughra, pantulan ringan) maupun ketika waqaf di akhir bacaan (Qalqalah Kubra, pantulan lebih jelas).',
+            'Pengertian Tartil (QS. Al-Muzzammil: 4):\nmembaca Al-Qur’an dengan tenang, pelan, tepat makhraj, serta konsisten panjang-pendek.\n\nLima Huruf Qalqalah (Baju di Toko = Ba’, Jim, Dal, Tha’, Qaf):\n1. Qalqalah Sughra (kecil): huruf qalqalah bersukun asli di tengah kata atau tengah bacaan; dibaca memantul ringan (contoh: yadkhulun, abtar).\n2. Qalqalah Kubra (besar): huruf qalqalah mati karena waqaf di akhir bacaan; dibaca memantul lebih jelas dan mantap (contoh: Qul huwallahu ahad).',
         },
       ],
       visualTables: [
         {
-          title: 'Lima Wilayah Makharijul Huruf (Pedoman Metode At-Tartil Sidoarjo)',
-          caption: 'Klasifikasi tempat keluarnya 28 huruf hijaiyah agar pelafalan fasih sesuai makhraj.',
+          title: 'Tabel 5 Wilayah Makharijul Huruf & Sifatul Huruf Dasar (Bab 1)',
+          caption: 'Klasifikasi tempat keluar dan sifat huruf hijaiyah sesuai pedoman Metode At-Tartil Sidoarjo.',
           illustrationType: 'btq',
-          headers: ['Wilayah Makhraj & Kaidah', 'Pengertian Baku (Metode At-Tartil)', 'Ciri-Ciri Letak Alat Ucap & Sifat', 'Contoh Huruf/Lafal & Trik SAS'],
+          headers: ['Wilayah Makhraj & Sifat', 'Pengertian Baku (Metode At-Tartil)', 'Ciri-Ciri Letak Alat Ucap & Kaidah', 'Contoh Huruf/Lafal & Trik SAS'],
           rows: [
-            ['Al-Jauf (Rongga Terbuka)', 'Tempat keluar suara panjang dari rongga mulut & rongga tenggorokan', 'Makhraj muqaddar (tanpa titik sentuh kaku), udara mengalir lepas lancar', 'Alif mati setelah fathah, Wau sukun setelah dhammah, Ya sukun kasrah'],
-            ['Al-Halq (Tenggorokan)', 'Tempat keluar huruf dari 3 tingkatan tenggorokan leher', 'Pangkal leher bawah (Hamzah, Ha’), Tengah (’Ain, Ha), Ujung atas (Ghain, Kha’)', 'Lafal "Alhamdu" (Ha tengah) jernih beda dengan "Huwa" (Ha’ pangkal)'],
-            ['Al-Lisan (Lidah)', 'Tempat keluarnya 18 huruf hijaiyah terbanyak di rongga mulut', 'Melibatkan pangkal lidah, tengah lidah, tepi gigi geraham, hingga ujung lidah', 'Qaf, Kaf (pangkal); Jim, Syin, Ya (tengah); Dhad (tepi); Nun, Ra, Ta (ujung)'],
-            ['Asy-Syafatan (Dua Bibir)', 'Tempat keluarnya 4 huruf yang melibatkan bibir atas dan bawah', 'Bibir bawah ketemu gigi seri atas (Fa’), merapatkan kedua bibir (Ba’, Mim, Wau)', 'Lafal "Ab-ta", "Am-ma", "Fa-laa" (pantulan ba’ dan getaran bibir makhraj)'],
-            ['Al-Khaisyum (Pangkal Hidung)', 'Rongga pangkal hidung tempat keluarnya bunyi sengau dengung (ghunnah)', 'Hanya mengeluarkan bunyi dengung sempurna minimal 2 ketukan harakat', 'Nun/Mim bertasydid ("Inna", "Tsumma"), Idgham Bighunnah, Ikhfa, dan Iqlab'],
+            [
+              'Al-Jauf & Al-Halq',
+              'Pengertian:\nAl-Jauf = rongga terbuka; Al-Halq = tiga tingkatan tenggorokan.',
+              'Pembagian:\n1. Jauf: Alif, Wau sukun, Ya sukun (huruf mad).\n2. Halq: Pangkal (ء، هـ), Tengah (ع، ح), Ujung (غ، خ).',
+              '"Alhamdu" (Ha tengah jernih) beda dengan "Huwa" (Ha’ pangkal).',
+            ],
+            [
+              'Al-Lisan & Asy-Syafatan',
+              'Pengertian:\nAl-Lisan = 18 huruf lidah; Asy-Syafatan = 4 huruf dua bibir.',
+              'Pembagian:\n1. Lisan: Qaf-Kaf (pangkal) hingga Tsa’-Sin (ujung).\n2. Syafatan: Fa’ (bibir bawah+gigi atas) & Ba’-Mim-Wau (dua bibir).',
+              'Lafal "Ab-ta", "Am-ma", "Fa-laa" melatih ketepatan dua bibir.',
+            ],
+            [
+              'Al-Khaisyum (Pangkal Hidung)',
+              'Pengertian:\nRongga hidung tempat keluarnya bunyi dengung (ghunnah).',
+              'Ciri-ciri:\n1. Suara keluar lewat hidung bukan mulut.\n2. Durasi dengung ditahan 2–3 harakat.',
+              'Nun/Mim bertasydid ("Inna", "Tsumma"), Idgham Bighunnah, Ikhfa, Iqlab.',
+            ],
+            [
+              'Sifatul Huruf & Qalqalah',
+              'Pengertian:\nKarakter bunyi saat huruf keluar (napas, aliran suara, tebal-tipis, pantulan).',
+              'Pasangan & Jenis:\n1. Hams (bernapas) vs Jahr (tertahan)\n2. Isti’la (tebal) vs Istifal (tipis)\n3. Qalqalah (Ba’, Jim, Dal, Tha’, Qaf): Sughra vs Kubra',
+              'Qalqalah Sughra (tengah kata: "yakhluq") vs Kubra (waqaf: "ahad").',
+            ],
           ],
         },
       ],
@@ -69,56 +88,81 @@ export const btqSubject: SubjectData = {
             'Huruf Dal mati karena waqaf di akhir ayat memantul jelas sebagai Qalqalah Kubra.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 1: 5 Makhraj & 5 Huruf Qalqalah',
+      goldenRuleTitle: 'Kaidah Emas Bab 1: 5 Makhraj, Sifat Huruf, & 5 Qalqalah',
       goldenRuleText:
-        'Hafal 5 Makhraj: Jauf (rongga mulut), Halq (tenggorokan: 6 huruf), Lisan (lidah: 18 huruf), Syafatan (dua bibir: Ba’, Mim, Wau, Fa’), Khaisyum (pangkal hidung: dengung). Qalqalah = Ba’, Jim, Dal, Tha’, Qaf.',
+        'Hafal 5 Makhraj:\n1. Al-Jauf (rongga mulut)\n2. Al-Halq (tenggorokan: 6 huruf)\n3. Al-Lisan (lidah: 18 huruf)\n4. Asy-Syafatan (dua bibir: Fa’, Ba’, Mim, Wau)\n5. Al-Khaisyum (hidung: dengung).\nHuruf Qalqalah = Ba’, Jim, Dal, Tha’, Qaf; Sifat Tebal = Isti’la.',
     },
     {
       id: 'bab-2',
       number: 2,
-      title: 'Hukum Nun Sukun/Tanwin & Mim Sukun (At-Tartil)',
-      subtitle: 'Lima Hukum Nun Mati/Tanwin (Izhar, Idgham Bighunnah, Idgham Bilaghunnah, Iqlab, Ikhfa’) & Tiga Hukum Mim Mati',
+      title: 'Hukum Ghunnah Musyaddadah, Nun Sukun/Tanwin, & Mim Sukun',
+      subtitle: 'Ghunnah Tasydid, Lima Hukum Nun Mati/Tanwin, Pengecualian Izhar Wajib, & Tiga Hukum Mim Mati',
       summary:
-        'Penguasaan hukum pertemuan Nun Sukun (n mati) atau Tanwin (-an, -in, -un) serta Mim Sukun (m mati) dengan huruf berikutnya adalah materi inti tajwid BTQ Kelas 7 untuk membaca Al-Qur’an tanpa salah dengung.',
+        'Penguasaan hukum Ghunnah Musyaddadah, pertemuan Nun Sukun atau Tanwin, serta Mim Sukun dengan huruf hijaiyah berikutnya adalah materi inti tajwid BTQ Kelas 7 untuk membaca Al-Qur’an tanpa salah dengung.',
       numberedPoints: [
         {
-          heading: '1. Lima Hukum Nun Sukun / Tanwin (Apabila Bertemu Huruf Hijaiyah)',
+          heading: '1. Lima Hukum Nun Sukun / Tanwin (Bertemu Huruf Hijaiyah)',
           detail:
-            '(1) Izhar Halqi (dibaca jelas tanpa dengung): jika bertemu 6 huruf tenggorokan (Hamzah, Ha’, ’Ain, Ha kecil, Ghain, Kha’), contoh: "man amana", "’alimun hakim". (2) Idgham Bighunnah (dimasukkan sambil berdengung 2 harakat): jika bertemu 4 huruf Yanmu (Ya’, Nun, Mim, Wau) di dua kata berbeda, contoh: "min malin", "khairay yarah". (3) Idgham Bilaghunnah (dimasukkan jelas tanpa dengung): jika bertemu 2 huruf (Lam, Ra’), contoh: "mil ladunka", "ghafurur rahim". (4) Iqlab (bunyi Nun/Tanwin berubah menjadi Mim sambil berdengung): jika bertemu 1 huruf yaitu Ba’, contoh: "mim ba’di", "sami’um bashir". (5) Ikhfa’ Haqiqi (dibaca samar berdengung antara jelas dan lebur): jika bertemu 15 huruf sisa (Ta’, Tsa’, Jim, Dal, Dzal, Zai, Sin, Syin, Shad, Dhad, Tha’, Zha’, Fa’, Qaf, Kaf), contoh: "min syarri".',
+            'Pembagian 5 Hukum Nun Mati/Tanwin:\n1. Izhar Halqi (dibaca jelas tanpa dengung): bertemu 6 huruf tenggorokan (Hamzah, Ha’, ’Ain, Ha kecil, Ghain, Kha’), contoh: "man amana".\n2. Idgham Bighunnah (dimasukkan + dengung 2 harakat): bertemu 4 huruf Yanmu (Ya’, Nun, Mim, Wau) pada 2 kata terpisah, contoh: "min malin".\n3. Idgham Bilaghunnah (dimasukkan tanpa dengung): bertemu 2 huruf (Lam, Ra’), contoh: "mil ladunka".\n4. Iqlab (bunyi Nun berubah menjadi Mim + dengung): bertemu 1 huruf Ba’, contoh: "mim ba’di".\n5. Ikhfa’ Haqiqi (samar berdengung): bertemu 15 huruf sisa (Ta’, Tsa’, Jim, Dal, Dzal, Zai, Sin, Syin, Shad, Dhad, Tha’, Zha’, Fa’, Qaf, Kaf), contoh: "min syarri".',
         },
         {
-          heading: '2. Pengecualian Izhar Wajib (Izhar Mutlaq)',
+          heading: '2. Pengecualian Izhar Wajib (Mutlaq) & Ghunnah Musyaddadah',
           detail:
-            'Apabila Nun Sukun bertemu langsung dengan salah satu huruf Ya’ atau Wau DALAM SATU KATA (tidak terpisah dua kata), hukumnya BUKAN Idgham Bighunnah, melainkan Izhar Wajib / Mutlaq (dibaca jelas tanpa melebur). Hanya ada empat kata dalam Al-Qur’an: Ad-Dunya, Bun-yanun, Qin-wanun, dan Shin-wanun.',
+            'Hukum Izhar Wajib (Mutlaq):\n1. Terjadi jika Nun Sukun bertemu huruf Ya’ atau Wau DALAM SATU KATA.\n2. Wajib dibaca jelas TIDAK melebur.\n3. Hanya ada 4 kata dalam Al-Qur’an: Ad-Dunya, Bun-yanun, Qin-wanun, dan Shin-wanun.\n\nHukum Ghunnah Musyaddadah:\n1. Terjadi apabila terdapat huruf Nun bertasydid (نّ) atau Mim bertasydid (مّ).\n2. Cara membaca: wajib ditahan berdengung jelas dari pangkal hidung (Al-Khaisyum) selama 2–3 harakat (contoh: "Inna", "Tsumma", "’Amma").',
         },
         {
           heading: '3. Tiga Hukum Mim Sukun (Mim Mati)',
           detail:
-            'Apabila Mim Sukun (m mati) bertemu huruf hijaiyah, berlaku 3 hukum: (1) Ikhfa’ Syafawi (samar di bibir sambil berdengung 2 harakat): bila Mim Sukun bertemu Ba’, contoh: "tarmihim bihijaratin"; (2) Idgham Mimi / Idgham Mutamatsilain (lebur berdengung): bila Mim Sukun bertemu huruf Mim berharakat, contoh: "lahum ma yasyau"; dan (3) Izhar Syafawi (dibaca jelas di bibir tanpa dengung): bila Mim Sukun bertemu 26 huruf hijaiyah selain Mim dan Ba’, contoh: "lakum dinukum", "alaihim ghairil".',
+            'Pembagian 3 Hukum Mim Sukun:\n1. Ikhfa’ Syafawi (samar di bibir + dengung 2 harakat): apabila Mim Sukun bertemu Ba’, contoh: "tarmihim bihijaratin".\n2. Idgham Mimi / Mutamatsilain (lebur + dengung 2 harakat): apabila Mim Sukun bertemu Mim berharakat, contoh: "lahum ma yasyau".\n3. Izhar Syafawi (jelas di bibir tanpa dengung): apabila Mim Sukun bertemu 26 huruf selain Ba’ dan Mim, contoh: "lakum dinukum".',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Lengkap Hukum Nun Sukun/Tanwin & Hukum Mim Sukun',
+          title: 'Tabel Lengkap Hukum Ghunnah, Nun Sukun/Tanwin, & Mim Sukun (Bab 2)',
           caption: 'Ringkasan tajwid utama Metode At-Tartil SMP Kelas VII Sidoarjo.',
           illustrationType: 'btq',
-          headers: ['Hukum Nun / Mim Mati', 'Pengertian Baku (Metode At-Tartil)', 'Ciri-Ciri Huruf Pertemuan & Dengung', 'Contoh Lafal Ayat & Trik SAS'],
+          headers: ['Hukum Tajwid', 'Pengertian Baku (Metode At-Tartil)', 'Ciri-Ciri Huruf Pertemuan & Dengung', 'Contoh Lafal Ayat & Trik SAS'],
           rows: [
-            ['Izhar Halqi', 'Nun sukun/tanwin bertemu 6 huruf halaqi dibaca jelas tanpa sengau', 'Tidak boleh ditahan, bunyi n/tanwin bersih tegas 1 harakat biasa', 'Man amana, min khauf, sami’un ’alim (QS. Al-Quraisy / Al-Baqarah)'],
-            ['Idgham Bighunnah', 'Nun sukun/tanwin melebur ke huruf sesudahnya disertai dengung', 'Bertemu 4 huruf Yanmu (Ya, Nun, Mim, Wau) pada 2 kata berbeda, tahan 2 harakat', 'Man yaqulu, hudan lil muttaqin (ingat wajib 2 kata terpisah)'],
-            ['Izhar Wajib (Mutlaq)', 'Pengecualian khusus: Nun sukun bertemu Ya/Wau DALAM 1 KATA', 'Hanya ada 4 kata dalam Al-Qur’an: wajib dibaca jelas TIDAK MELEBUR', 'Ad-Dunya, Bun-yanun, Qin-wanun, Shin-wanun (trik soal SAS jebakan)'],
-            ['Idgham Bilaghunnah & Iqlab', 'Melebur tanpa dengung (Lam, Ra’) vs bunyi Nun berubah Mim berdengung (Ba’)', 'Lam/Ra’ tanpa dengung; Ba’ menempel bibir dengan dengung lembut 2 harakat', 'Mil ladunka, ghafurur rahim (Bilaghunnah) · Mim ba’di (Iqlab)'],
-            ['Ikhfa’ Haqiqi & Mim Mati', 'Samar berdengung (15 huruf ikhfa’) & 3 hukum Mim Sukun', 'Ikhfa’ 15 huruf; Mim sukun: Ba’ (Ikhfa Syafawi), Mim (Idgham Mimi), 26 huruf (Izhar)', 'Min syarri, kuntum · Tarmihim bihijarah, lahum ma, lakum dinukum'],
+            [
+              'Ghunnah Musyaddadah',
+              'Pengertian:\nHukum bacaan dengung wajib pada huruf bertasydid tertentu.',
+              'Ciri-ciri:\n1. Huruf Nun bertasydid (نّ) atau Mim bertasydid (مّ).\n2. Ditahan berdengung lewat hidung 2–3 ketukan harakat.',
+              'Inna, Tsumma, ’Amma yatasa’alun (QS. An-Naba’ / Al-Kautsar).',
+            ],
+            [
+              'Izhar Halqi vs Izhar Wajib',
+              'Pengertian:\nIzhar = bacaan jelas tanpa dengung maupun lebur.',
+              'Perbedaan:\n1. Izhar Halqi: bertemu 6 huruf tenggorokan.\n2. Izhar Wajib: Nun bertemu Ya/Wau DALAM 1 KATA.',
+              '1. Halqi: Man amana, ’Alimun hakim\n2. Wajib (4 kata): Ad-Dunya, Bun-yanun, Qin-wanun, Shin-wanun',
+            ],
+            [
+              'Idgham Bighunnah vs Bilaghunnah',
+              'Pengertian:\nMeleburkan Nun mati/tanwin ke huruf sesudahnya.',
+              'Perbedaan:\n1. Bighunnah: 4 huruf Yanmu (Ya, Nun, Mim, Wau) + dengung 2 harakat.\n2. Bilaghunnah: 2 huruf (Lam, Ra’) + tanpa dengung.',
+              '1. Bighunnah: Man yaqulu, Min malin\n2. Bilaghunnah: Mil ladunka, Ghafurur rahim',
+            ],
+            [
+              'Iqlab & Ikhfa’ Haqiqi',
+              'Pengertian:\nIqlab = ganti bunyi jadi Mim; Ikhfa = baca samar berdengung.',
+              'Perbedaan:\n1. Iqlab: bertemu 1 huruf Ba’.\n2. Ikhfa’: bertemu 15 huruf sisa selain huruf izhar, idgham, dan ba’.',
+              '1. Iqlab: Mim ba’di, Sami’um bashir\n2. Ikhfa’: Min syarri, Kuntum',
+            ],
+            [
+              'Tiga Hukum Mim Sukun',
+              'Pengertian:\nHukum bacaan apabila Mim sukun bertemu huruf hijaiyah.',
+              'Pembagian 3 Hukum:\n1. Ikhfa’ Syafawi (ketemu Ba’): samar + dengung\n2. Idgham Mimi (ketemu Mim): lebur + dengung\n3. Izhar Syafawi (26 huruf lain): jelas tanpa dengung',
+              'Tarmihim bihijarah (Ikhfa), Lahum ma (Idgham), Lakum dinukum (Izhar).',
+            ],
           ],
         },
       ],
       examples: [
         {
-          caseTitle: 'Identifikasi Hukum Iqlab dalam Ayat Pendek',
+          caseTitle: 'Identifikasi Hukum Iqlab & Ghunnah dalam Ayat Pendek',
           exampleText:
-            'Pada QS. Al-Humazah/Al-Bayyinah terdapat bacaan "mim ba’di ma ja’athumul bayyinah".',
+            'Pada QS. Al-Kautsar terdapat lafal "Inna a’thaina" dan pada QS. Al-Bayyinah terdapat bacaan "mim ba’di ma ja’athumul bayyinah".',
           sasApplication:
-            'Nun Sukun bertemu huruf Ba’ sehingga suara "n" berubah menempel ke bibir menjadi suara "mim" berdengung (Iqlab).',
+            'Nun bertasydid pada "Inna" dibaca dengung 2–3 harakat (Ghunnah Musyaddadah); Nun Sukun bertemu Ba’ pada "mim ba’di" berubah menjadi suara Mim berdengung (Iqlab).',
         },
         {
           caseTitle: 'Perbedaan Idgham Bighunnah vs Izhar Wajib',
@@ -128,68 +172,87 @@ export const btqSubject: SubjectData = {
             'Karena satu kata, tidak boleh dibaca melebur "Ad-Duyya", melainkan wajib jelas "Ad-Dunya" (Izhar Wajib).',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 2: Kunci Cepat 5 Nun Mati & 3 Mim Mati',
+      goldenRuleTitle: 'Kaidah Emas Bab 2: Ghunnah, 5 Nun Mati, & 3 Mim Mati',
       goldenRuleText:
-        'Nun mati: 6 Tenggorokan = Izhar; Yanmu = Idgham Bighunnah (kecuali 1 kata Ad-Dunya); Lam/Ra’ = Idgham Bilaghunnah; Ba’ = Iqlab; 15 Sisa = Ikhfa’. Mim mati: ketemu Ba’ = Ikhfa’ Syafawi; ketemu Mim = Idgham Mimi; ketemu lainnya = Izhar Syafawi.',
+        'Hafal Runtut:\n1. Ghunnah = Nun/Mim tasydid (dengung 2–3 harakat).\n2. Nun Mati: 6 Halq (Izhar), Yanmu (Bighunnah, kecuali 1 kata Ad-Dunya), Lam/Ra’ (Bilaghunnah), Ba’ (Iqlab), 15 Sisa (Ikhfa’).\n3. Mim Mati: Ba’ = Ikhfa’ Syafawi, Mim = Idgham Mimi, Lainnya = Izhar Syafawi.',
     },
     {
       id: 'bab-3',
       number: 3,
-      title: 'Hukum Mad Dasar & Kaidah Penulisan Huruf Sambung Hijaiyah',
-      subtitle: 'Mad Thabi’i (2 Harakat), Mad Wajib/Jaiz/Aridh Lissukun, serta Huruf Sambung Kanan-Kiri vs Kanan Saja',
+      title: 'Hukum Mad, Tanda Waqaf Al-Qur’an, & Kaidah Huruf Sambung',
+      subtitle: 'Mad Thabi’i, Wajib, Jaiz, Aridh, Iwadh, Badal, Enam Tanda Waqaf, serta Huruf Sambung Kanan-Kiri vs Tolak Kiri',
       summary:
-        'Bagian menulis Al-Qur’an (Imla’/Khat) dan bacaan panjang (Mad) dalam BTQ Kelas VII mengajarkan ketepatan durasi harakat mad serta pemisahan kelompok huruf yang dapat disambung ke kiri dengan huruf yang hanya menyambung dari kanan.',
+        'Materi BTQ Kelas VII mengajarkan ketepatan durasi harakat mad, adab berhenti pada enam tanda waqaf Al-Qur’an, serta pemisahan kelompok huruf yang bisa disambung ke kiri dengan enam huruf yang hanya menyambung dari kanan.',
       numberedPoints: [
         {
-          heading: '1. Mad Thabi’i (Mad Asli) dan Tiga Syaratnya',
+          heading: '1. Mad Thabi’i, Wajib Muttashil, Jaiz Munfashil, Aridh, Iwadh, & Badal',
           detail:
-            'Mad secara bahasa berarti memanjangkan. Mad Thabi’i dibaca panjang tepat 2 harakat (1 alif), terjadi bila: (a) Fathah diikuti Alif mati ("qala"), (b) Kasrah diikuti Ya’ sukun ("qila"), atau (c) Dhammah diikuti Wau sukun ("yaqulu"), tanpa diikuti hamzah atau sukun setelahnya.',
+            'Pembagian Hukum Mad:\n1. Mad Thabi’i (Asli): fathah+Alif, kasrah+Ya’ sukun, dhammah+Wau sukun (panjang 2 harakat, contoh: qala, qila, yaqulu).\n2. Mad Wajib Muttashil: Mad Thabi’i bertemu Hamzah DALAM SATU KATA (panjang 4–5 harakat, contoh: ja’a, as-sama’u).\n3. Mad Jaiz Munfashil: Mad Thabi’i bertemu Hamzah DI KATA BERBEDA (panjang 2, 4, atau 5 harakat, contoh: inna a’thaina).\n4. Mad Aridh Lissukun: Mad Thabi’i sebelum huruf akhir yang diwaqafkan (panjang 2, 4, atau 6 harakat, contoh: Al-’Alamiin).\n5. Mad Iwadh: berhenti (waqaf) pada huruf berharakat tanwin fathah (-an) selain Ta’ Marbuthah; tanwin diganti bacaan panjang 2 harakat (contoh: ’aliiman → ’aliimaa).\n6. Mad Badal: dua huruf hamzah bertemu lalu hamzah kedua diganti huruf mad, panjang 2 harakat (contoh: aamana, uutu, iimaanan).',
         },
         {
-          heading: '2. Mad Far’i Dasar: Wajib Muttashil, Jaiz Munfashil, & Aridh Lissukun',
+          heading: '2. Enam Tanda Waqaf Utama dalam Al-Qur’an',
           detail:
-            'Apabila Mad Thabi’i bertemu huruf Hamzah dalam satu kata (ditandai bendera lengkung panjang di atas huruf mad), hukumnya Mad Wajib Muttashil (panjang 4–5 harakat, contoh: "ja’a", "as-sama’u"). Bila Mad Thabi’i bertemu Hamzah pada kata berikutnya yang terpisah, hukumnya Mad Jaiz Munfashil (panjang 2, 4, atau 5 harakat, contoh: "bima unzila", "inna a’thaina"). Apabila Mad Thabi’i berada sebelum huruf terakhir yang dihentikan (waqaf), hukumnya Mad Aridh Lissukun (boleh dibaca 2, 4, atau 6 harakat, contoh waqaf "Al-’Alamiin", "Ar-Rahiim").',
+            'Kaidah Berhenti (Waqaf) & Lanjut (Washal):\n1. Waqaf Lazim (م): WAJIB berhenti sempurna agar arti ayat tidak rusak.\n2. Waqaf Mamnu’ / Laa Washal (لا): DILARANG berhenti di tengah bacaan; wajib disambung.\n3. Waqaf Jaiz (ج): BOLEH berhenti atau boleh terus (sama kuat).\n4. Waqaf Al-Waqfu Aula (قلى): DIUTAMAKAN berhenti, meski boleh terus.\n5. Waqaf Al-Washlu Aula (صلى): DIUTAMAKAN terus/lanjut, meski boleh berhenti.\n6. Waqaf Mu’anaqah (∴ ... ∴): terdapat sepasang titik tiga; WAJIB berhenti di salah satu tanda saja (tidak boleh berhenti di keduanya).',
         },
         {
           heading: '3. Kaidah Menulis Arab: Huruf Sambung Kanan-Kiri vs 6 Huruf Tolak Kiri',
           detail:
-            'Penulisan aksara Arab dimulai dari KANAN ke KIRI. Dari 28 huruf hijaiyah, sebanyak 22 huruf dapat disambung baik dari sisi kanan maupun sisi kiri (berubah bentuk awal, tengah, dan akhir, seperti Ba’, Ta’, Jim, Sin, ’Ain, Kaf, Lam, Mim, Nun, Ha’, Ya’). Sementara itu terdapat 6 HURUF KHUSUS yang hanya bisa disambung dari sebelah kanan tetapi TIDAK BISA menyambung ke huruf sebelah kirinya: Alif, Dal, Dzal, Ra’, Zai, dan Wau (ditambah Ta’ Marbuthah di akhir kata).',
+            'Aturan Khat / Imla’:\n1. Penulisan aksara Arab dimulai dari KANAN ke KIRI.\n2. Sebanyak 22 huruf hijaiyah bisa menyambung ke kanan maupun ke kiri (berubah bentuk awal, tengah, akhir).\n3. Terdapat 6 HURUF KHUSUS TOLAK KIRI (hanya bisa disambung dari kanan, TIDAK BISA menyambung ke kiri): Alif (ا), Dal (د), Dzal (ذ), Ra’ (ر), Zai (ز), dan Wau (و) ditambah Ta’ Marbuthah (ة) di akhir kata.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Hukum Mad Dasar & Kaidah Menyambung Huruf Hijaiyah',
-          caption: 'Panduan bacaan panjang dan penulisan sambung aksara Arab metode At-Tartil Sidoarjo.',
+          title: 'Tabel Hukum Mad, 6 Tanda Waqaf, & Kaidah Huruf Sambung (Bab 3)',
+          caption: 'Panduan bacaan panjang, tanda berhenti Al-Qur’an, dan penulisan sambung metode At-Tartil Sidoarjo.',
           illustrationType: 'btq',
-          headers: ['Hukum Mad & Penulisan', 'Pengertian Baku (Metode At-Tartil)', 'Ciri-Ciri Syarat Panjang & Sambung', 'Contoh Lafal / Kata & Trik SAS'],
+          headers: ['Hukum Mad / Waqaf / Khat', 'Pengertian Baku (Metode At-Tartil)', 'Ciri-Ciri Syarat & Panjang Harakat', 'Contoh Lafal / Kata & Trik SAS'],
           rows: [
-            ['Mad Thabi’i (Mad Asli)', 'Bacaan panjang alami 2 harakat karena huruf mad tanpa sebab hamzah/sukun', 'Fathah diikuti Alif, Kasrah diikuti Ya sukun, Dhammah diikuti Wau sukun', 'Qo-la, Qi-la, Ya-qu-lu (durasi tepat 2 ketukan harakat / 1 alif)'],
-            ['Mad Wajib Muttashil', 'Mad thabi’i bertemu hamzah bersambung DALAM SATU KATA', 'Tanda garis alis bergelombang tebal, wajib dipanjangkan 4–5 harakat', 'Ja’a, As-Sama’u, Su’a (wajib panjang saat washal maupun waqaf)'],
-            ['Mad Jaiz Munfashil', 'Mad thabi’i di akhir kata bertemu hamzah di AWAL KATA BERIKUTNYA', 'Kata terpisah dua, boleh dibaca panjang 2, 4, atau 5 ketukan harakat', 'Bima unzila, Inna a’thainaakal kautsar, ya ayyuhalladzina amanu'],
-            ['Mad Aridh Lissukun', 'Mad thabi’i sebelum huruf hijaiyah terakhir yang diwaqafkan (mati)', 'Boleh dibaca luwes 2, 4, atau 6 harakat penuh saat berhenti akhir ayat', 'Al-’Alamiin, Ar-Rahiim, Ya’lamuun, Din (di akhir setiap ayat Al-Fatihah)'],
-            ['6 Huruf Tolak Kiri (Khat)', 'Enam huruf hijaiyah yang TIDAK DAPAT MENYAMBUNG ke huruf kirinya', 'Hanya bisa menerima sambungan dari kanan; huruf berikutnya wajib mulai baru', 'Alif (ا), Dal (د), Dzal (ذ), Ra (ر), Zai (ز), Wau (و) + Ta Marbuthah'],
+            [
+              'Mad Thabi’i, Iwadh, & Badal',
+              'Pengertian:\nTiga mad dasar berdurasi tepat 2 harakat (1 alif).',
+              'Syarat Masing-Masing:\n1. Thabi’i: fathah+alif, kasrah+ya, dhammah+wau\n2. Iwadh: waqaf pada tanwin fathah (-an)\n3. Badal: hamzah berharakat dipanjangkan 2 harakat',
+              '1. Thabi’i: Qo-la, Qi-la\n2. Iwadh: ’Aliimaa (waqaf)\n3. Badal: Aamana, Iimaanan',
+            ],
+            [
+              'Wajib Muttashil, Jaiz, & Aridh',
+              'Pengertian:\nMad cabang akibat pertemuan hamzah atau waqaf di akhir ayat.',
+              'Perbedaan Panjang:\n1. Wajib (1 kata + hamzah): 4–5 harakat\n2. Jaiz (beda kata + hamzah): 2, 4, atau 5 harakat\n3. Aridh (waqaf akhir): 2, 4, atau 6 harakat',
+              '1. Wajib: Ja’a, As-Sama’u\n2. Jaiz: Inna a’thaina\n3. Aridh: Al-’Alamiin, Ar-Rahiim',
+            ],
+            [
+              '6 Tanda Waqaf Al-Qur’an',
+              'Pengertian:\nRambu berhenti atau melanjutkan napas saat membaca ayat suci.',
+              'Arti Tanda:\n1. م = Wajib berhenti\n2. لا = Dilarang berhenti\n3. ج = Boleh berhenti/lanjut\n4. قلى = Utama berhenti | صلى = Utama lanjut\n5. ∴...∴ = Berhenti di satu titik saja',
+              'Waqaf Mim (م) wajib putus suara; tanda Mu’anaqah (∴...∴) hanya pilih satu.',
+            ],
+            [
+              '6 Huruf Tolak Kiri (Khat)',
+              'Pengertian:\nEnam huruf hijaiyah yang TIDAK DAPAT MENYAMBUNG ke huruf kirinya.',
+              'Ciri-ciri:\n1. Hanya menerima sambung dari sebelah kanan.\n2. Huruf di sebelah kirinya wajib ditulis terpisah.',
+              'Alif (ا), Dal (د), Dzal (ذ), Ra (ر), Zai (ز), Wau (و) + Ta Marbuthah.',
+            ],
           ],
         },
       ],
       examples: [
         {
-          caseTitle: 'Mengurai Huruf Sambung Kata "Rasulun"',
+          caseTitle: 'Mengurai Huruf Sambung Kata "Rasulun" & Waqaf Mu’anaqah',
           exampleText:
-            'Kata "Rasulun" terdiri dari huruf: Ra’ + Sin + Wau + Lam.',
+            'Kata "Rasulun" terdiri dari huruf Ra’ + Sin + Wau + Lam. Sementara pada awal QS. Al-Baqarah ayat 2 terdapat tanda titik tiga sepasang (∴ laa raiba ∴ fiihi ∴).',
           sasApplication:
-            'Ra’ menolak sambung kiri sehingga terpisah dari Sin; Sin bersambung kiri ke Wau; Wau menolak sambung kiri sehingga Lam berdiri terpisah.',
+            'Ra’ dan Wau menolak sambung kiri sehingga huruf setelahnya terpisah; pada Waqaf Mu’anaqah pembaca wajib berhenti pada salah satu titik tiga saja.',
         },
         {
-          caseTitle: 'Membaca Akhir Ayat Surat Al-Fatihah',
+          caseTitle: 'Membedakan Mad Aridh Lissukun dengan Mad Iwadh',
           exampleText:
-            'Pada akhir ayat pertama: "Bismillahir-rahmanir-rahiim" (waqaf pada kata Rahiim).',
+            'Pada akhir ayat pertama: "Al-’Alamiin" vs waqaf pada akhir ayat QS. Al-’Adiyat: "...dhabhaa(n)" dibaca "dhabhaa".',
           sasApplication:
-            'Terdapat kasrah+Ya’ sukun sebelum huruf Mim yang disukunkan karena berhenti (waqaf), sehingga menjadi Mad Aridh Lissukun (2, 4, atau 6 harakat).',
+            'Waqaf setelah ya’ sukun pada "Al-’Alamiin" adalah Mad Aridh Lissukun (2/4/6 harakat), sedangkan waqaf mengganti tanwin fathah menjadi alif panjang pada "dhabhaa" adalah Mad Iwadh (2 harakat).',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 3: 6 Huruf Putus Kiri & Klasifikasi Mad',
+      goldenRuleTitle: 'Kaidah Emas Bab 3: Klasifikasi Mad, 6 Waqaf, & 6 Huruf Putus Kiri',
       goldenRuleText:
-        'Awas 6 huruf yang TIDAK BISA menyambung ke kiri: Alif, Dal, Dzal, Ra’, Zai, Wau! Mad Thabi’i = 2 harakat. Ketemu Hamzah 1 kata = Mad Wajib (4-5); beda kata = Mad Jaiz; berhenti di akhir ayat = Mad Aridh Lissukun.',
+        'Hafal Runtut:\n1. 6 Huruf Tolak Kiri: Alif, Dal, Dzal, Ra’, Zai, Wau.\n2. Mad 2 harakat: Thabi’i, Iwadh (tanwin fathah waqaf), Badal.\n3. Mad Cabang: Wajib (1 kata = 4–5), Jaiz (beda kata = 2/4/5), Aridh (waqaf akhir = 2/4/6).\n4. Waqaf: م (wajib), لا (dilarang), ج (boleh), قلى (utama berhenti), صلى (utama lanjut), ∴...∴ (pilih satu).',
     },
   ],
   questions: [

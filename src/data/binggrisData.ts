@@ -18,42 +18,62 @@ export const binggrisSubject: SubjectData = {
       id: 'bab-1',
       number: 1,
       title: 'Chapter 1: About Me',
-      subtitle: 'Greetings, Introducing Oneself & Others, Pronouns, and Hobbies',
+      subtitle: 'Greetings, Introducing Oneself & Others, Describing People, Pronouns, and Hobbies',
       summary:
-        'Siswa mempelajari cara menyapa secara sopan, memperkenalkan jati diri (nama, usia, asal sekolah, hobi), menggunakan kata ganti (pronouns) dan to be (am/is/are) secara tepat.',
+        'Siswa mempelajari cara menyapa secara sopan, memperkenalkan jati diri dan orang lain, menanyakan informasi dengan WH-Questions, mendeskripsikan ciri fisik serta sifat, dan menggunakan Pronouns, To Be, serta Simple Present Tense secara tepat.',
       numberedPoints: [
         {
           heading: '1. Greetings, Leave-Taking, and Expressions of Politeness',
           detail:
-            'Sapaan umum meliputi "Good morning" (pagi hingga pukul 12.00), "Good afternoon" (siang pukul 12.00–18.00), "Good evening" (sore/malam saat bertemu atau menyapa), dan "Good night" (khusus berpamitan hendak tidur/malam). Ungkapan berpisah mencakup "Goodbye", "See you later", "See you tomorrow", serta ungkapan terima kasih dan maaf ("Thank you", "You’re welcome", "I’m sorry").',
+            'Pengertian:\nUngkapan sapaan, perpisahan, dan kesantunan dasar dalam percakapan Bahasa Inggris sehari-hari.\n\nJenis & Waktu Pemakaian:\n1. Good morning: sapaan pagi (pukul 00.00–12.00).\n2. Good afternoon: sapaan siang hingga sore (pukul 12.00–18.00).\n3. Good evening: sapaan sore/malam saat bertemu.\n4. Good night: khusus ucapan perpisahan hendak tidur di malam hari.\n5. Leave-taking: Goodbye, See you later, See you tomorrow.\n6. Politeness: Thank you, You’re welcome, I’m sorry, Excuse me.',
         },
         {
-          heading: '2. Introducing Oneself and Others (Identity & Origin)',
+          heading: '2. Introducing Oneself, Others, & WH-Questions',
           detail:
-            'Memperkenalkan diri menggunakan pola: "Hello, my name is Galang. I am 13 years old. I come from Kalimantan and I live in Sidoarjo. My hobby is cycling." Untuk memperkenalkan teman kepada orang lain, gunakan: "This is my friend, Monita. She likes reading comics and she is from East Java."',
+            'Pola Memperkenalkan Diri:\n1. Name & Origin: "Hello, my name is Galang. I come from Kalimantan and I live in Sidoarjo."\n2. Age & School: "I am 13 years old. I study at SMP Negeri Sidoarjo."\n3. Introducing Others: "This is my friend, Monita. She is from East Java."\n\nKata Tanya Identitas (WH-Questions):\n1. What: menanyakan nama/hobi ("What is your name?").\n2. Where: menanyakan asal/alamat ("Where do you live?").\n3. How old: menanyakan usia ("How old are you?").\n4. Who: menanyakan orang ("Who is your favorite athlete?").',
         },
         {
-          heading: '3. Subject Pronouns, Object Pronouns, Possessive Adjectives, & To Be',
+          heading: '3. Describing Physical Appearance & Personality Traits',
           detail:
-            'Pasangan lengkap Pronoun dan "to be" Simple Present: I -> am (object: me, possessive: my); You -> are (you / your); We -> are (us / our); They -> are (them / their); He -> is (him / his); She -> is (her / her); It -> is (it / its). Ingat: Subject Pronoun di depan kata kerja ("I like him"), sedangkan Possessive Adjective selalu diikuti kata benda ("His favorite sport").',
+            'Ciri Fisik (Physical Appearance):\n1. Height & Build: tall (tinggi), short (pendek), slim/thin (langsing), chubby/plump (berisi).\n2. Hair & Face: straight hair (rambut lurus), curly hair (keriting), wavy hair (bergelombang), round face, wearing glasses, hijab.\n3. Skin & Eyes: tan skin, fair skin, dark brown eyes.\n\nSifat Kepribadian (Personality Traits):\n1. Positive: friendly (ramah), kind (baik hati), cheerful (ceria), honest (jujur), polite (sopan), hardworking (rajin).\n2. Other Traits: shy (pemalu), quiet (pendiam), talkative (banyak bicara).',
         },
         {
-          heading: '4. Simple Present Tense (+ / - / ?) & Adverbs of Frequency',
+          heading: '4. Pronouns, To Be, Simple Present Tense, & Adverbs of Frequency',
           detail:
-            'Simple Present menyatakan kebiasaan/hobi. Kalimat positif (+): I/You/We/They + Verb 1 ("They play football"), sedangkan He/She/It + Verb 1 + -s/-es ("Monita reads comics", "Galang watches TV"). Kalimat negatif (-): don’t / doesn’t + Verb 1 murni tanpa -s ("She doesn’t like spicy food"). Kalimat tanya (?): Do / Does + Subjek + Verb 1? ("Does Galang cycle?"). Keterangan frekuensi: always, usually, often, sometimes, seldom, never.',
+            'Pasangan Pronoun & To Be:\n1. I -> am (object: me, possessive: my).\n2. You / We / They -> are (you/your, us/our, them/their).\n3. He / She / It -> is (him/his, her/her, it/its).\n\nPerbedaan Fungsi:\n1. Subject Pronoun diletakkan sebelum kata kerja ("I like him").\n2. Possessive Adjective wajib diikuti kata benda ("His hobby is cycling").\n\nPola Simple Present (+ / - / ?):\n1. Positif (+): I/You/We/They + Verb-1 ("They play"); He/She/It + Verb-1 + -s/-es ("Galang rides", "Monita watches").\n2. Negatif (-): don’t / doesn’t + Verb-1 murni tanpa -s ("She doesn’t like spicy food").\n3. Tanya (?): Do / Does + Subject + Verb-1? ("Does Galang cycle?").\n4. Adverbs of Frequency: always, usually, often, sometimes, seldom, never.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Grammar Matrix: Pronouns, To Be & Simple Present (Chapter 1)',
-          caption: 'Subject-Verb Agreement rules, pronouns, and sentence patterns based on English for Nusantara Grade 7.',
+          title: 'Tabel Grammar Matrix: Pronouns, Describing People & Simple Present (Chapter 1)',
+          caption: 'Subject-Verb Agreement, WH-Questions, physical/personality adjectives, and pronouns (English for Nusantara).',
           illustrationType: 'english_about',
-          headers: ['Grammar Concept', 'Definition & Usage (English for Nusantara)', 'Characteristics & Form Rules', 'Example Sentence & SAS Test Focus'],
+          headers: ['Grammar / Topic', 'Definition & Usage (English for Nusantara)', 'Characteristics & Form Rules', 'Example Sentence & SAS Test Focus'],
           rows: [
-            ['Subject & Object Pronoun', 'Words replacing nouns as the doer (subject) or receiver (object)', 'Subject before verb (I, you, we, they, he, she, it); Object after verb (me, him, her, us)', '"She loves reading comics and I know her well"'],
-            ['Possessive Adjective', 'Words indicating ownership; always followed immediately by a noun', 'my, your, our, their, his (male), her (female), its (thing/animal)', '"His name is Galang and her favorite color is blue"'],
-            ['To Be (Simple Present)', 'Linking verb connecting subject with noun, adjective, or origin', 'I -> am; You / We / They -> are; He / She / It -> is', '"I am thirteen years old and they are my classmates"'],
-            ['Simple Present (+ / - / ?)', 'Tense expressing daily routine, facts, and personal hobbies', 'He/She/It adds -s/-es in positive; negative uses doesn’t + Verb-1', '"Galang rides his bike to school" vs "She doesn’t like spicy food"'],
+            [
+              'Subject, Object & Possessive',
+              'Pengertian:\nKata ganti pelaku, penerima aksi, dan kepemilikan.',
+              'Aturan:\n1. Subject sebelum verb (I, you, we, they, he, she, it).\n2. Object setelah verb/preposisi (me, him, her, us, them).\n3. Possessive Adjective wajib + noun (my, your, his, her, its, our, their).',
+              '"She loves comics, I know her, and her hobby is drawing."',
+            ],
+            [
+              'To Be & WH-Questions',
+              'Pengertian:\nKata hubung identitas/sifat dan kata tanya dasar.',
+              'Pasangan To Be:\n1. I -> am.\n2. You/We/They -> are.\n3. He/She/It -> is.\n4. WH-Questions: What (apa), Where (di mana), How old (umur).',
+              '"Where is Galang from? He is from Kalimantan and he is 13 years old."',
+            ],
+            [
+              'Describing Appearance & Traits',
+              'Pengertian:\nKata sifat untuk menggambarkan fisik dan watak seseorang.',
+              'Jenis:\n1. Appearance: tall, curly hair, wearing glasses, tan skin.\n2. Personality: friendly, cheerful, polite, honest, shy.',
+              '"Made has short curly hair and he is very friendly to classmates."',
+            ],
+            [
+              'Simple Present (+ / - / ?)',
+              'Pengertian:\nTense untuk kebiasaan, hobi, dan fakta sehari-hari.',
+              'Ciri-Ciri:\n1. Positif: He/She/It wajib tambah -s/-es pada Verb-1.\n2. Negatif: don’t / doesn’t + Verb-1 murni.\n3. Tanya: Do / Does + Subject + Verb-1.',
+              '"Galang rides his bike" vs "She doesn’t like bitter food."',
+            ],
           ],
         },
       ],
@@ -66,57 +86,77 @@ export const binggrisSubject: SubjectData = {
             'Perhatikan kesesuaian "I am", "My name is", "My hobbies are" (jamak), serta kata benda hobi dalam teks asli English for Nusantara.',
         },
         {
-          caseTitle: 'Textbook Reading: "Monita" (Third Person Singular)',
+          caseTitle: 'Textbook Reading: "Monita & Andre" (Third Person Singular)',
           exampleText:
-            '"This is Monita. She comes from East Java. She loves reading comics and usually practices cooking on weekends."',
+            '"This is Monita. She has straight black hair and wears glasses. She is cheerful and usually practices cooking on weekends."',
           sasApplication:
-            'Subjek tunggal "She" wajib memakai akhiran -s/-es pada kata kerja Simple Present ("comes", "loves", "practices").',
+            'Subjek tunggal "She" wajib memakai "has", "is", serta akhiran -s/-es pada kata kerja Simple Present ("wears", "practices").',
         },
       ],
       goldenRuleTitle: 'Golden Rule Chapter 1: Subject-Verb Agreement (-s/-es)',
       goldenRuleText:
-        'Ingat pasangan mutlak: I–am, You/We/They–are, He/She/It–is. Dalam kalimat positif Simple Present, subjek tunggal He/She/It/Nama Orang (1 orang) wajib menambah -s/-es pada kata kerja utama ("Galang rides a bike", bukan "Galang ride").',
+        'Aturan Utama:\n1. Pasangan mutlak: I–am, You/We/They–are, He/She/It–is.\n2. Kalimat positif Simple Present subjek tunggal He/She/It wajib tambah -s/-es ("Galang rides", bukan "Galang ride").\n3. Setelah don’t/doesn’t/Do/Does, kata kerja kembali ke Verb-1 murni tanpa -s.',
     },
     {
       id: 'bab-2',
       number: 2,
       title: 'Chapter 2: Culinary and Me',
-      subtitle: 'Describing Favorite Food, Taste & Texture, and Simple Recipes',
+      subtitle: 'Meals of the Day, Taste & Texture, Quantifiers, Utensils, and Simple Recipes',
       summary:
-        'Chapter 2 membahas kosakata makanan dan minuman khas Nusantara, kata sifat rasa dan tekstur, ungkapan suka/tidak suka, serta teks prosedur resep masakan sederhana.',
+        'Chapter 2 membahas jenis waktu makan harian, kosakata makanan-minuman Nusantara, kata sifat rasa dan tekstur, artikel & quantifiers, daftar belanja, peralatan masak, serta teks prosedur resep.',
       numberedPoints: [
         {
-          heading: '1. Describing Tastes and Textures of Food & Drinks',
+          heading: '1. Meals of the Day, Favorite Foods, Tastes & Textures',
           detail:
-            'Kosakata rasa (tastes): sweet (manis), salty (asin), sour (asam), bitter (pahit), spicy/hot (pedas), savory (gurih), plain (tawar). Kosakata tekstur (textures): crispy/crunchy (renyah), soft (lembut), chewy (kenyal), greasy/oily (berminyak), juicy (berair segar), cold (dingin), warm (hangat).',
+            'Waktu Makan (Meals of the Day):\n1. Breakfast: makan pagi.\n2. Lunch: makan siang.\n3. Dinner / Supper: makan malam.\n4. Snack: camilan di antara waktu makan.\n\nKosakata Rasa (Tastes):\n1. Sweet (manis), Salty (asin), Sour (asam), Bitter (pahit), Spicy/Hot (pedas), Savory (gurih), Plain (tawar).\n\nKosakata Tekstur (Textures):\n1. Crispy/Crunchy (renyah), Soft (lembut), Chewy (kenyal), Greasy/Oily (berminyak), Juicy (berair segar).',
         },
         {
           heading: '2. Articles (a / an), Countable vs Uncountable Nouns, & Quantifiers',
           detail:
-            'Gunakan "a" sebelum bunyi konsonan (a banana, a glass of iced tea, a spoon) dan "an" sebelum bunyi vokal (an apple, an omelet, an hour). Benda tak terhitung (rice, water, sugar, oil, flour, salt) memakai takaran ("a bowl of rice", "a pinch of salt") serta Quantifiers: some (kalimat positif/menawarkan), any (kalimat negatif/tanya: "Do we have any sugar?"), many (benda bisa dihitung jamak), dan much (benda tak terhitung). Perhatikan bentuk jamak beraturan/tak beraturan (tomato -> tomatoes, knife -> knives).',
+            'Penggunaan Artikel:\n1. "a": sebelum bunyi konsonan (a banana, a spoon, a bottle of water).\n2. "an": sebelum bunyi vokal saat diucapkan (an apple, an omelet, an hour).\n\nPerbedaan Kata Benda & Quantifiers:\n1. Countable Nouns (bisa dihitung): memakai jamak -s/-es (tomato -> tomatoes, knife -> knives) dan "many".\n2. Uncountable Nouns (tak terhitung): rice, sugar, oil, flour, salt memakai takaran ("a bowl of rice", "a pinch of salt") dan "much".\n3. Some vs Any: "some" untuk kalimat positif/menawarkan ("I have some eggs"); "any" untuk negatif/tanya ("Do we have any sugar?").',
         },
         {
-          heading: '3. Asking & Stating Likes and Dislikes',
+          heading: '3. Asking Likes/Dislikes & Shopping List Vocabulary',
           detail:
-            'Menanyakan kesukaan: "What is your favorite food?" atau "Do you like fried rice?" Jawaban positif: "Yes, I do. I love savory fried rice." Jawaban negatif: "No, I don’t. I don’t like bitter food." Untuk subjek He/She gunakan "Does she like...?" dan "She doesn’t like...".',
+            'Ungkapan Suka/Tidak Suka:\n1. Tanya: "What is your favorite food?" atau "Do you like fried rice?"\n2. Suka: "Yes, I do. I love savory fried rice."\n3. Tidak suka: "No, I don’t. She doesn’t like bitter food."\n\nIstilah Daftar Belanja (Shopping List):\n1. A pack of noodles (sebungkus mi).\n2. A bunch of spinach (seikat bayam).\n3. A bottle of soy sauce (sebotol kecap).\n4. A kilo of sugar (sekilo gula).',
         },
         {
           heading: '4. Procedure Text: Recipes (Goal, Ingredients, Utensils, & Steps)',
           detail:
-            'Teks prosedur resep memiliki struktur: Goal/Title (judul hidangan), Ingredients & Utensils (bahan takaran dan peralatan seperti pan, knife, spatula, stove), serta Steps (urutan langkah pembuatan). Ciri bahasanya memakai imperative action verbs Verb-1 (cut, peel, slice, mix, stir, boil, fry, pour) dan sequence connectors (first, second, next, then, after that, finally).',
+            'Struktur Teks Prosedur Resep:\n1. Goal / Title: tujuan atau judul hidangan.\n2. Ingredients: bahan dan takaran.\n3. Utensils: peralatan masak (frying pan, knife, spatula, stove, cutting board, bowl, spoon).\n4. Steps: urutan langkah pembuatan.\n\nCiri Kebahasaan Resep:\n1. Imperative Action Verbs (Verb-1): cut, peel, slice, mix, stir, boil, fry, pour, serve.\n2. Sequence Connectors: first, second, next, then, after that, finally.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Taste, Texture, Quantifiers & Recipe Action Verbs (Chapter 2)',
-          caption: 'Vocabulary of Indonesian cuisine, food adjectives, article rules, and procedure imperative verbs.',
+          title: 'Tabel Taste, Texture, Quantifiers & Recipe Procedure (Chapter 2)',
+          caption: 'Vocabulary of Indonesian cuisine, meals, article rules, utensils, and procedure imperative verbs.',
           illustrationType: 'english_culinary',
           headers: ['Culinary Category', 'Definition & Meaning (English for Nusantara)', 'Characteristics & Grammar Usage', 'Sample Sentence & SAS Focus'],
           rows: [
-            ['Food Tastes & Flavors', 'Sensations perceived on tongue: sweet, salty, sour, spicy, savory', 'Adjective describing food taste; placed before noun or after taste/is', '"Lontong Kupang tastes savory and slightly spicy"'],
-            ['Food Textures', 'Physical feel of food: crispy, crunchy, soft, chewy, greasy, juicy', 'Adjective describing mouthfeel; crunchy = renyah, chewy = kenyal', '"Fried tempeh is crispy on the outside and soft inside"'],
-            ['Articles & Quantifiers', 'Determiners for countable and uncountable food items', '"a" before consonant sound, "an" before vowel sound; some (pos) vs any (neg/?)', '"an apple", "a glass of water", "Do we have any sugar?"'],
-            ['Recipe Action Verbs', 'Imperative action verbs directing steps in cooking procedures', 'Verb-1 base form at the beginning of sentence; sequence: first, next, finally', '"First, slice the onions and stir the soup gently"'],
+            [
+              'Meals, Tastes & Textures',
+              'Pengertian:\nWaktu makan harian serta kata sifat rasa dan tekstur makanan.',
+              'Jenis:\n1. Meals: breakfast, lunch, dinner, snack.\n2. Tastes: sweet, salty, sour, bitter, spicy, savory, plain.\n3. Textures: crispy/crunchy, soft, chewy, greasy, juicy.',
+              '"Galang eats savory fried rice for breakfast and crunchy banana fritters as a snack."',
+            ],
+            [
+              'Articles & Quantifiers',
+              'Pengertian:\nKata sandang dan penunjuk jumlah untuk benda terhitung/tak terhitung.',
+              'Aturan:\n1. a (bunyi konsonan) vs an (bunyi vokal).\n2. some (positif/tawaran) vs any (negatif/tanya).\n3. many (countable) vs much (uncountable).',
+              '"an omelet", "a pinch of salt", "Do we have any sugar?"',
+            ],
+            [
+              'Ingredients & Utensils',
+              'Pengertian:\nBahan makanan bertakaran serta alat dapur dalam resep.',
+              'Contoh Utensils:\n1. Frying pan (wajan) & Stove (kompor).\n2. Knife & Cutting board (pisau & talenan).\n3. Spatula, Bowl, Spoon, Grater.',
+              '"Prepare a frying pan, a spatula, a pack of noodles, and two eggs."',
+            ],
+            [
+              'Procedure Text (Recipe)',
+              'Pengertian:\nTeks instruksi berurutan untuk membuat makanan/minuman.',
+              'Struktur & Ciri:\n1. Struktur: Goal -> Ingredients/Utensils -> Steps.\n2. Memakai Imperative Verb-1 di awal kalimat.\n3. Urutan: First, Next, Then, Finally.',
+              '"First, slice the onions. Next, stir the soup gently."',
+            ],
           ],
         },
       ],
@@ -126,60 +166,80 @@ export const binggrisSubject: SubjectData = {
           exampleText:
             '"Galang loves spicy rica-rica chicken for lunch and crunchy banana fritters (pisang goreng) for his afternoon snack, served with sweet iced tea."',
           sasApplication:
-            'Pada bacaan asli English for Nusantara Chapter 2, siswa membedakan adjective rasa (spicy, sweet) dan tekstur (crunchy/crispy).',
+            'Pada bacaan asli English for Nusantara Chapter 2, siswa membedakan meals (lunch/snack), taste (spicy, sweet), dan texture (crunchy/crispy).',
         },
         {
-          caseTitle: 'Describing Traditional Sidoarjo Food',
+          caseTitle: 'Describing Traditional Sidoarjo Food & Procedure Steps',
           exampleText:
-            '"Lontong Kupang is a famous traditional dish from Sidoarjo. It tastes savory, slightly sweet, and a little spicy when served with chili."',
+            '"Lontong Kupang tastes savory and slightly spicy. First, boil the clams; next, mix them with petis sauce and garlic."',
           sasApplication:
-            'Kombinasi nama hidangan dan adjective rasa memudahkan siswa menjawab soal deskripsi makanan.',
+            'Perhatikan kata kerja perintah Verb-1 ("boil", "mix") dan penghubung urutan ("First", "next") dalam soal prosedur.',
         },
       ],
-      goldenRuleTitle: 'Golden Rule Chapter 2: Imperative Verbs & a/an',
+      goldenRuleTitle: 'Golden Rule Chapter 2: Imperative Verbs, Some/Any, & a/an',
       goldenRuleText:
-        'Di dalam langkah resep (Procedure Text), selalu gunakan Verb-1 murni di awal kalimat (contoh: "Stir the soup", bukan "Stirring"). Gunakan "an" berdasarkan bunyi huruf vokal saat diucapkan (an orange, an hour).',
+        'Aturan Utama:\n1. Langkah resep selalu diawali Verb-1 murni ("Stir the soup", bukan "Stirring").\n2. Gunakan "an" berdasar bunyi vokal ("an orange", "an hour"), bukan sekadar huruf awal.\n3. "Some" untuk positif/menawarkan; "Any" untuk kalimat negatif dan tanya.',
     },
     {
       id: 'bab-3',
       number: 3,
       title: 'Chapter 3: Home Sweet Home',
-      subtitle: 'Rooms in a House, Things at Home, Prepositions of Place, & House Chores',
+      subtitle: 'Rooms & Adjectives, There is / There are, Prepositions of Place, & House Chores (3R)',
       summary:
-        'Chapter 3 mengajarkan nama-nama ruangan di rumah, benda-benda di setiap ruangan, preposisi tempat (in, on, under, next to, between), penggunaan "There is / There are", serta tugas kebersihan rumah.',
+        'Chapter 3 mengajarkan nama ruangan di rumah beserta kata sifatnya, penggunaan "There is / There are", preposisi tempat, tugas kebersihan rumah (household chores), serta pengelolaan sampah 3R.',
       numberedPoints: [
         {
-          heading: '1. Rooms and Furniture Vocabulary at Home',
+          heading: '1. Rooms, Furniture, & Adjectives Describing a House',
           detail:
-            'Ruangan rumah: living room (sofa, coffee table, television, carpet), bedroom (bed, pillow, blanket, wardrobe/lemari pakaian, lamp), kitchen (stove, frying pan, refrigerator, sink), dining room (dining table, chairs), bathroom (sink, mirror, towel, dipper/gayung, bucket), garage (car, motorcycle, tools), serta garden/porch (teras/halaman).',
+            'Ruangan dan Benda Rumah:\n1. Living room: sofa, coffee table, television, carpet, wall clock.\n2. Bedroom: bed, pillow, blanket, wardrobe (lemari pakaian), desk, lamp.\n3. Kitchen: stove, frying pan, refrigerator, sink, trash can.\n4. Dining room: dining table, chairs.\n5. Bathroom: mirror, towel, dipper (gayung), bucket (ember).\n6. Garage & Yard/Porch: car, motorcycle, plants.\n\nKata Sifat Ruangan:\n1. Tidy/Neat (rapi), Clean (bersih), Cozy (nyaman), Spacious (luas).\n2. Messy/Untidy (berantakan), Dirty (kotor), Cramped/Narrow (sempit).',
         },
         {
           heading: '2. Using "There is" and "There are" (+ / - / ?)',
           detail:
-            '"There is" digunakan untuk benda tunggal (singular) atau uncountable noun: "There is a white refrigerator in the kitchen" / "Is there a sofa?" "There are" digunakan untuk benda jamak (plural, dua atau lebih): "There are three chairs around the dining table." Bentuk negatifnya: "There isn’t..." / "There aren’t...".',
+            'Pengertian & Aturan:\n1. There is: untuk 1 benda tunggal (singular) atau uncountable noun ("There is a white refrigerator in the kitchen").\n2. There are: untuk 2 benda atau lebih jamak (plural) ("There are three chairs around the dining table").\n3. Bentuk Negatif (-): "There isn’t a TV" / "There aren’t any books".\n4. Bentuk Tanya (?): "Is there a sofa?" / "Are there two pillows?".',
         },
         {
-          heading: '3. Prepositions of Place (Menjelaskan Posisi Benda Secara Tepat)',
+          heading: '3. Prepositions of Place (Posisi Benda)',
           detail:
-            'Preposisi letak: in / inside (di dalam), on (menempel di atas permukaan), above / over (menggantung di atas tanpa menempel, misal wall clock above the sofa), under / underneath (di bawah), beside / next to (di sebelah), behind (di belakang), in front of (di depan), opposite / across from (berseberangan), dan between (tepat di antara dua benda).',
+            'Daftar Preposisi Letak:\n1. In / Inside: di dalam ruangan atau wadah.\n2. On: menempel di atas permukaan (on the table, on the wall).\n3. Above / Over: menggantung di atas tanpa menempel.\n4. Under / Underneath: tepat di bawah benda.\n5. Beside / Next to: di sebelah/samping.\n6. Between: tepat di antara dua benda.\n7. In front of (di depan) vs Behind (di belakang) vs Opposite (berseberangan).',
         },
         {
-          heading: '4. Household Chores, Recycling, & Imperative Signs',
+          heading: '4. Household Chores, 3R Waste Sorting, & Imperative Signs',
           detail:
-            'Kosakata bersih rumah (chores): sweep the floor (menyapu), mop the floor (mengepel), wash the dishes (mencuci piring), wipe the table (mengelap meja), water the plants (menyiram tanaman), make the bed (merapikan tempat tidur), iron clothes (menyetrika), dan take out the trash (membuang sampah serta memilah sampah plastik bersih untuk daur ulang). Kalimat larangan memakai "Do not / Don’t + Verb 1" ("Don’t throw trash here!").',
+            'Tugas Kebersihan Rumah (Chores):\n1. Sweep the floor (menyapu) & Mop the floor (mengepel).\n2. Wash the dishes (mencuci piring) & Wipe the table (mengelap meja).\n3. Make the bed (merapikan tempat tidur) & Water the plants (menyiram tanaman).\n4. Take out the trash (membuang sampah).\n\nAksi Pemilahan Sampah (3R — Reduce, Reuse, Recycle):\n1. Memisahkan sampah organik (sisa makanan untuk kompos) dan anorganik (plastik/botol bersih untuk daur ulang).\n2. Kalimat Larangan: Don’t / Do not + Verb-1 ("Don’t litter!", "Don’t forget to turn off the tap!").',
         },
       ],
       visualTables: [
         {
           title: 'Tabel Rooms, Prepositions of Place, & House Chores (Chapter 3)',
-          caption: 'Vocabulary of rooms, preposition rules, There is vs There are, and household activities.',
+          caption: 'Vocabulary of rooms & adjectives, There is vs There are, prepositions, and household chores/3R.',
           illustrationType: 'english_about',
           headers: ['Concept / Vocabulary', 'Definition & Meaning (English for Nusantara)', 'Characteristics & Grammar Rule', 'Example Sentence & SAS Test Focus'],
           rows: [
-            ['Rooms & Furniture', 'Names of parts of house: living room, bedroom, kitchen, dining room', 'Identifies location of items: sofa, bed, stove, refrigerator, wardrobe', '"There is a cozy sofa in the living room and a stove in the kitchen"'],
-            ['There is vs There are', 'Phrases indicating existence of items in a place', '"There is" for singular noun (1 item); "There are" for plural nouns (2+ items)', '"There is a clock on the wall" vs "There are four chairs in the room"'],
-            ['Prepositions of Place', 'Words showing exact spatial position of objects', 'in (inside), on (surface), under (below), next to (beside), between (two things)', '"The cat sleeps under the table and the lamp is next to the bed"'],
-            ['Household Chores & Signs', 'Daily cleaning activities maintaining a healthy home', 'sweep the floor, mop, wash dishes, take out trash; prohibition: Don’t + Verb-1', '"Galang waters the plants and wipes the dining table every morning"'],
+            [
+              'Rooms, Furniture & Adjectives',
+              'Pengertian:\nNama ruangan, perabotan, dan kata sifat kondisi rumah.',
+              'Jenis:\n1. Living room, bedroom, kitchen, dining room, bathroom.\n2. Adjectives: tidy, clean, cozy, spacious vs messy, dirty, narrow.',
+              '"Galang’s bedroom is tidy and cozy with a bed and a study desk."',
+            ],
+            [
+              'There is vs There are',
+              'Pengertian:\nUngkapan menyatakan keberadaan benda di suatu tempat.',
+              'Aturan:\n1. There is -> benda tunggal (1 item) atau uncountable.\n2. There are -> benda jamak (2+ items).\n3. Negatif/Tanya: There isn’t / Is there / Are there.',
+              '"There is a clock on the wall" vs "There are four chairs in the room."',
+            ],
+            [
+              'Prepositions of Place',
+              'Pengertian:\nKata depan penunjuk letak benda secara tepat.',
+              'Daftar:\n1. in (di dalam) & on (di atas menempel).\n2. above (di atas menggantung) vs under (di bawah).\n3. next to (di sebelah), between (di antara dua), behind (di belakang).',
+              '"The cat sleeps under the table and the lamp is next to the bed."',
+            ],
+            [
+              'House Chores, 3R & Signs',
+              'Pengertian:\nKegiatan bersih rumah, daur ulang sampah, dan rambu perintah.',
+              'Ciri-Ciri:\n1. Chores: sweep, mop, wash dishes, wipe table, water plants.\n2. 3R: pisah sampah organik vs plastik daur ulang.\n3. Prohibition: Don’t + Verb-1.',
+              '"Rani sweeps the living room floor and separates plastic bottles for recycling."',
+            ],
           ],
         },
       ],
@@ -192,16 +252,16 @@ export const binggrisSubject: SubjectData = {
             'Perhatikan perbedaan "There is a..." (tunggal) vs "There are two..." (jamak) serta ketepatan "next to", "on", dan "under".',
         },
         {
-          caseTitle: 'Textbook Reading: "Let’s Clean Up!" (Weekly House Chores)',
+          caseTitle: 'Textbook Reading: "Let’s Clean Up!" (Weekly House Chores & Recycling)',
           exampleText:
-            '"Every Saturday morning, Rani sweeps the living room floor and her brother washes the dishes in the kitchen."',
+            '"Every Saturday morning, Rani sweeps the living room floor, washes the dishes in the kitchen, and puts clean plastic bottles into the recycling bin."',
           sasApplication:
-            'Menghubungkan jenis pekerjaan rumah (sweep, mop, wash, water) dengan ruangan yang sesuai menjadi soal bacaan utama Chapter 3.',
+            'Menghubungkan jenis pekerjaan rumah (sweep, mop, wash, recycle) dengan ruangan dan benda yang tepat menjadi fokus soal Chapter 3.',
         },
       ],
       goldenRuleTitle: 'Golden Rule Chapter 3: There is vs There are & Prepositions',
       goldenRuleText:
-        'Cek jumlah bendanya: 1 benda → "There is a/an..."; 2 benda atau lebih → "There are two/some/many...". Untuk letak benda: in = di dalam, on = menempel di atas permukaan, under = tepat di bawah.',
+        'Aturan Utama:\n1. Cek jumlah bendanya: 1 benda -> "There is a/an..."; 2 benda atau lebih -> "There are two/some/many...".\n2. Bedakan letak: in = di dalam, on = menempel di atas permukaan, above = menggantung di atas, under = tepat di bawah.',
     },
   ],
   questions: [

@@ -18,38 +18,57 @@ export const prakaryaSubject: SubjectData = {
       id: 'bab-1',
       number: 1,
       title: 'Kerajinan Bahan Serat Alam',
-      subtitle: 'Serat Tumbuhan & Hewan, Prinsip Pengolahan, dan Teknik Produksi Kerajinan',
+      subtitle: '4 Elemen CP Prakarya, Serat Tumbuhan & Hewan, Prinsip Pengolahan, dan Teknik Produksi',
       summary:
-        'Indonesia kaya akan bahan serat alam ramah lingkungan dari tumbuhan maupun hewan yang dapat diolah menjadi karya kerajinan fungsional dan bernilai jual melalui teknik anyaman, tenun, makrame, hingga rajutan.',
+        'Pembelajaran Prakarya mengikuti 4 elemen CP (Observasi/Eksplorasi, Desain, Produksi, Refleksi/Evaluasi) dengan mengolah serat alam tumbuhan maupun hewan melalui teknik anyam, tenun, makrame, dan rajutan.',
       numberedPoints: [
         {
-          heading: '1. Pengertian dan Pengelompokan Bahan Serat Alam',
+          heading: '1. Empat Elemen CP Prakarya & Pengelompokan Bahan Serat Alam',
           detail:
-            'Bahan serat adalah bahan berwujud potongan-potongan komponen yang membentuk jaringan memanjang yang utuh. Serat alam dibagi menjadi dua kelompok besar: (1) Serat Tumbuhan (dari biji seperti kapas/kapuk, batang seperti rami/eceng gondok/anggrek, daun seperti pandan/mendong/nanas/agave, serta buah seperti sabut kelapa); dan (2) Serat Hewan (dari stapel/bulu domba menghasilkan wol, serta filamen/kepompong ulat sutera menghasilkan kain sutera).',
+            'Empat Elemen CP Prakarya Kurikulum Merdeka:\n1. Observasi dan Eksplorasi: mengamati sifat bahan, alat, dan teknik lokal.\n2. Desain / Perencanaan: membuat sketsa produk, rincian bahan, dan langkah kerja.\n3. Produksi: proses pembuatan produk kerajinan hingga pengemasan higienis/menarik.\n4. Refleksi dan Evaluasi: menguji kekuatan, kerapian, serta menilai mutu karya.\n\nDua Kelompok Bahan Serat Alam:\n1. Serat Tumbuhan (mengandung selulosa): biji (kapas/kapuk), batang (eceng gondok/rami/anggrek), daun (pandan/mendong/nanas), dan buah (sabut kelapa).\n2. Serat Hewan (mengandung protein): stapel/bulu pendek berombak (bulu domba menghasilkan wol) dan filamen/benang panjang kontinu (kepompong ulat sutera Bombyx mori).',
         },
         {
-          heading: '2. Pengolahan Bahan Serat Sebelum Dikerjakan',
+          heading: '2. Empat Tahap Pengolahan Bahan Serat Sebelum Dikerjakan',
           detail:
-            'Sebelum dibuat menjadi produk kerajinan, serat alam harus melewati proses pengolahan: Pemintalan benang (mengubah kapas/serat menjadi benang), Penggulungan benang, Pencelupan warna (pewarna alami atau sintetis agar menarik), dan Penenunan benang menjadi kain atau lembaran.',
+            'Urutan Pengolahan Bahan Serat:\n1. Pemintalan Benang: mengubah gumpalan kapas/serat mentah menjadi untaian benang.\n2. Penggulungan Benang: menggulung benang hasil pintalan ke dalam kumparan.\n3. Pencelupan Warna: memberi warna dengan pewarna alam atau sintetis lalu dikeringkan.\n4. Penenunan Benang: merangkai benang lungsi dan pakan menjadi lembaran kain utuh.',
         },
         {
-          heading: '3. Teknik Pembuatan Kerajinan Serat dan Prinsip Kemasan',
+          heading: '3. Teknik Produksi Kerajinan Serat & Prinsip Pengemasan Produk',
           detail:
-            'Teknik produksi kerajinan serat meliputi Menenun (pembuatan kain songket/ulos), Menjahit, Mengikat/Makrame (simpul tali seperti tas gantung), Menganyam (silang-menyilang helai daun pandan, eceng gondok, atau bambu menjadi tikar dan keranjang), serta Merajut. Karya dikemas rapi agar terlindung dari debu dan meningkatkan nilai estetika serta harga jual.',
+            'Lima Teknik Pembuatan Kerajinan Serat:\n1. Menenun (kain songket/tenun ikat).\n2. Menjahit (menyambung lembaran kain memakai jarum/benang).\n3. Mengikat / Makrame (aneka simpul manual tali katun menjadi tas/gantungan pot).\n4. Menganyam (silang-menyilang bilah daun pandan, eceng gondok, atau bambu menjadi tikar/keranjang).\n5. Merajut (mengaitkan benang wol memakai hakpen/jarum rajut).\n\nFungsi Pengemasan Produk:\n1. Melindungi karya dari debu, air, dan benturan.\n2. Mempercantik tampilan sekaligus menaikkan nilai jual.',
         },
       ],
       visualTables: [
         {
-          title: 'Klasifikasi Sumber Bahan Serat Alam dan Produk Kerajinannya',
-          caption: 'Referensi resmi Buku Prakarya Kerajinan Kelas VII Kemendikbudristek.',
+          title: 'Tabel Klasifikasi Serat Alam, 4 Elemen CP, & Teknik Produksi (Bab 1)',
+          caption: 'Sumber serat tumbuhan vs hewan, perbedaan teknik anyam/makrame, dan 4 elemen CP Prakarya.',
           illustrationType: 'kerajinan',
           headers: ['Konsep / Asal Serat', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik & Teknik', 'Contoh Produk Kerajinan & SAS'],
           rows: [
-            ['Serat Tumbuhan Biji & Buah', 'Serat alami pembungkus biji atau serabut buah berdaging', 'Mengandung selulosa, mudah menyerap air, serat pendek-halus', 'Kapas (benang katun), sabut kelapa (keset ijuk & pot sabut Sidoarjo)'],
-            ['Serat Tumbuhan Batang & Daun', 'Serat struktural jaringan batang atau pelepah daun tanaman', 'Ulet, berongga lentur setelah dikeringkan, tahan robek', 'Eceng gondok (anyaman tas & wadah tisu), pandan/mendong (tikar)'],
-            ['Serat Hewan Stapel (Bulu)', 'Serat pendek berombak dari bulu binatang mamalia', 'Mengandung protein keratin, elastis tinggi, menghangatkan tubuh', 'Bulu domba/wol (rajutan baju hangat tebal, syal, selimut)'],
-            ['Serat Hewan Filamen (Larva)', 'Serat panjang berkesinambungan kepompong ulat sutera', 'Permukaan sangat halus berkilau, kuat, menyerap keringat', 'Kepompong Bombyx mori (kain tenun sutera halus, selendang sutera)'],
-            ['Teknik Anyam & Makrame', 'Teknik silang-menyilang vs menyimpul tali secara berulang', 'Anyam: bilah saling silang 90°; Makrame: aneka simpul manual tali', 'Anyam: keranjang bambu/pandan; Makrame: gantungan pot bunga & tas simpul'],
+            [
+              'Serat Tumbuhan (Selulosa)',
+              'Pengertian:\nSerat alam dari biji, batang, pelepah daun, dan sabut buah.',
+              'Jenis & Sifat:\n1. Biji & buah: kapas, kapuk, sabut kelapa.\n2. Batang & daun: eceng gondok, rami, pandan, mendong (ulet, lentur kering).',
+              'Kapas (katun), sabut kelapa (keset/pot), eceng gondok Sidoarjo (tas/wadah tisu)',
+            ],
+            [
+              'Serat Hewan (Protein)',
+              'Pengertian:\nSerat alam dari bulu mamalia (stapel) dan kepompong serangga (filamen).',
+              'Perbedaan:\n1. Stapel (bulu domba/wol): serat pendek berombak, hangat.\n2. Filamen (ulat sutera): serat panjang kontinu, halus berkilau.',
+              'Wol domba (baju hangat/syal) vs sutera Bombyx mori (selendang halus)',
+            ],
+            [
+              'Teknik Anyam vs Makrame',
+              'Pengertian:\nDua teknik merangkai bahan serat menjadi benda pakai fungsional.',
+              'Perbedaan Cara:\n1. Anyam: bilah pipih disusun silang-menyilang 90°.\n2. Makrame: tali disimpul manual berulang tanpa alat tenun.',
+              'Anyam: tikar pandan/keranjang; Makrame: gantungan pot & tas simpul tali',
+            ],
+            [
+              '4 Elemen CP Prakarya',
+              'Pengertian:\nTahapan wajib pembelajaran prakarya dalam Kurikulum Merdeka.',
+              'Urutan Elemen:\n1. Observasi/Eksplorasi -> (2) Desain -> (3) Produksi -> (4) Refleksi/Evaluasi.',
+              'Siswa mengamati eceng gondok, menggambar sketsa, menganyam, lalu evaluasi mutu',
+            ],
           ],
         },
       ],
@@ -69,46 +88,65 @@ export const prakaryaSubject: SubjectData = {
             'Menyilangkan bilah pipih disebut menganyam, sedangkan menyimpul tali secara berulang tanpa jarum disebut makrame.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 1: Dua Asal Serat Alam & Pengolahan Dasar',
+      goldenRuleTitle: 'Kaidah Emas Bab 1: Dua Asal Serat Alam & 4 Elemen Prakarya',
       goldenRuleText:
-        'Serat Tumbuhan = kapas, kapuk, sabut kelapa, eceng gondok, daun pandan (mengandung selulosa). Serat Hewan = bulu domba/wol (stapel) & kepompong ulat sutera (filamen, mengandung protein).',
+        'Aturan Utama:\n1. Serat Tumbuhan (selulosa) = kapas, sabut kelapa, eceng gondok, daun pandan.\n2. Serat Hewan (protein) = bulu domba/wol (stapel) & kepompong ulat sutera (filamen).\n3. Siklus Prakarya: Observasi -> Desain -> Produksi -> Refleksi/Evaluasi.',
     },
     {
       id: 'bab-2',
       number: 2,
       title: 'Kerajinan Bahan Lunak (Alam & Buatan)',
-      subtitle: 'Tanah Liat, Plastisin, Sabun, Lilin, Gips, Prinsip Ergonomis, & Teknik Pembentukan',
+      subtitle: 'Tanah Liat, Plastisin, Sabun, Lilin, Gips, 5 Prinsip Ergonomis, & Teknik Pembentukan',
       summary:
-        'Kerajinan bahan lunak memanfaatkan sifat material yang empuk dan mudah dibentuk baik dari bahan alam maupun olahan kimia buatan, dengan memerhatikan syarat ergonomis agar aman serta nyaman dipakai.',
+        'Kerajinan bahan lunak memanfaatkan material empuk yang mudah dibentuk, baik bahan lunak alam maupun buatan, dengan memenuhi 5 prinsip ergonomis serta teknik pilin, pijit tekan, slab, putar, cetak, dan ukir.',
       numberedPoints: [
         {
-          heading: '1. Perbedaan Bahan Lunak Alam dan Bahan Lunak Buatan',
+          heading: '1. Perbedaan Bahan Lunak Alam vs Bahan Lunak Buatan',
           detail:
-            'Bahan lunak alam diperoleh langsung dari alam tanpa campuran zat kimia sintetis, contohnya: tanah liat (pembuatan gerabah/keramik, contoh sentra keramik Dinoyo atau gerabah tradisional), kulit hewan, getah nyatu, dan bubur tepung (flour clay). Bahan lunak buatan diolah manusia dengan campuran bahan kimia agar lunak dan mudah dibentuk, contohnya: lilin (parafin), sabun batang, gips (gypsum), fiberglass, serta polymer clay dan plastisin.',
+            'Dua Jenis Bahan Lunak:\n1. Bahan Lunak Alam (diperoleh langsung dari alam tanpa campuran zat kimia sintetis):\n   - Tanah liat (gerabah/keramik, sentra Dinoyo).\n   - Bubur tepung (flour clay), kulit hewan, getah nyatu, dan bubur tisu.\n2. Bahan Lunak Buatan (diolah dengan campuran bahan kimia sintetis agar lunak):\n   - Sabun batang, lilin parafin, gips (gypsum), plastisin, polymer clay, dan fiberglass.',
         },
         {
-          heading: '2. Syarat Perancangan Benda Kerajinan (Prinsip Ergonomis & Estetika)',
+          heading: '2. Lima Syarat Perancangan Benda Kerajinan (Prinsip Ergonomis)',
           detail:
-            'Benda kerajinan yang berkualitas wajib memenuhi 5 syarat perancangan: (1) Kegunaan (utility — berfungsi praktis, misal cangkir bisa menampung air), (2) Kenyamanan (comfortable — pegangan pas di tangan), (3) Keluwesan (flexibility — keserasian wujud dengan fungsi), (4) Keamanan (safety — cat tidak beracun dan sudut tidak tajam melukai), dan (5) Keindahan (aesthetic — menarik dipandang).',
+            'Lima Syarat Wajib Produk Kerajinan:\n1. Kegunaan (Utility): berfungsi praktis nyata sesuai kegunaan (cangkir mampu menampung air).\n2. Kenyamanan (Comfortable): pegangan/bentuk pas dan nyaman digenggam.\n3. Keluwesan (Flexibility): keserasian antara wujud benda dengan cara penggunaannya.\n4. Keamanan (Safety): bebas zat/cat beracun (non-toxic) dan sudut tidak tajam melukai.\n5. Keindahan (Aesthetic): memiliki daya tarik warna, proporsi, dan motif.',
         },
         {
-          heading: '3. Teknik Pembentukan Kerajinan Tanah Liat (Keramik) & Sabun',
+          heading: '3. Teknik Pembentukan Kerajinan Tanah Liat, Sabun, & Lilin',
           detail:
-            'Empat teknik dasar kerajinan tanah liat: Teknik Pijit Tekan (pinch), Teknik Pilin (coil — memilin tanah seperti cacing lalu disusun melingkar), Teknik Lempengan (slab), Teknik Cetak (tuang/tekan), dan Teknik Putar (throwing memakai meja putar/kickwheel). Sementara bahan lunak sabun dan lilin dapat dibentuk dengan teknik mengukir (pahat) maupun mencairkan lalu mencetak.',
+            'Lima Teknik Pembentukan Tanah Liat:\n1. Teknik Pijit Tekan (Pinch): menekan-nekan gumpalan tanah dengan jari.\n2. Teknik Pilin (Coil): memilin tanah seperti tali silinder lalu menumpuk melingkar.\n3. Teknik Lempengan (Slab): menggilas tanah menjadi lembaran pipih lalu disambung.\n4. Teknik Cetak (Tuang/Tekan): memakai cetakan gips untuk produksi seragam.\n5. Teknik Putar (Throwing): memakai alat meja putar/kickwheel.\n\nTeknik Bahan Lunak Buatan:\n1. Sabun batangan: teknik ukir/pahat (carving) atau parut cetak.\n2. Lilin parafin & gips: teknik cairkan-tuang cetak (cor).',
         },
       ],
       visualTables: [
         {
-          title: 'Klasifikasi Bahan Lunak Alam vs Buatan & 5 Prinsip Ergonomis',
-          caption: 'Pedoman Kerajinan Bahan Lunak Buku Prakarya Kemendikbudristek & SAS.',
+          title: 'Tabel Bahan Lunak Alam vs Buatan & 5 Prinsip Ergonomis (Bab 2)',
+          caption: 'Perbedaan bahan lunak alam vs buatan, 5 syarat perancangan ergonomis, dan teknik pembentukan keramik.',
           illustrationType: 'kerajinan',
           headers: ['Bahan Lunak & Asas', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik & 5 Syarat', 'Contoh Produk Kerajinan & SAS'],
           rows: [
-            ['Bahan Lunak Alam', 'Bahan lunak langsung dari alam tanpa campuran kimia sintesis', 'Alami, mengeras setelah dikeringkan/dibakar, ramah lingkungan', 'Tanah liat (gerabah/keramik sentra Dinoyo), bubur tepung (flour clay), getah nyatu'],
-            ['Bahan Lunak Buatan', 'Bahan olahan manusia campuran zat kimia buatan sintetis', 'Praktis, warna beragam cerah, tidak perlu tungku pembakaran tinggi', 'Sabun ukir batangan, lilin parafin, gips cetak hiasan dinding, plastisin mainan'],
-            ['Kegunaan (Utility)', 'Benda kerajinan harus memiliki fungsi praktis nyata bagi pemakai', 'Bentuk dan ukuran pas sesuai fungsi wadah atau perlengkapan', 'Cangkir keramik mampu menampung teh hangat tanpa rembes atau pecah'],
-            ['Kenyamanan & Keamanan', 'Benda nyaman digenggam serta aman bebas zat beracun (safety)', 'Ergonomis, tidak licin di tangan, pewarna non-toxic, tepi tidak tajam', 'Gagang mug tanah liat pas di jari jemari dan menggunakan glasir food-grade'],
-            ['Teknik Pilin (Coil)', 'Membentuk tanah liat dengan memilin tali silinder bertumpuk', 'Dilakukan manual bertahap, tiap sambungan diratakan agar rapat', 'Membuat vas bunga atau kendi tradisional bertingkat tanpa meja putar'],
+            [
+              'Bahan Lunak Alam vs Buatan',
+              'Pengertian:\nMaterial lunak langsung dari alam vs olahan campuran zat kimia sintetis.',
+              'Perbedaan Contoh:\n1. Alam: tanah liat, kulit, getah nyatu, flour clay.\n2. Buatan: sabun, lilin parafin, gips, plastisin, fiberglass.',
+              'Guci gerabah Dinoyo (alam) vs ukiran bunga sabun mandi (buatan)',
+            ],
+            [
+              'Kegunaan & Kenyamanan',
+              'Pengertian:\nFungsi pakai praktis (utility) serta kesesuaian ukuran di tangan pemakai (comfortable).',
+              'Ciri-Ciri:\n1. Kegunaan: cangkir tidak bocor/rembes.\n2. Kenyamanan: gagang pas digenggam ergonomis.',
+              'Mug keramik bergagang lengkung nyaman untuk minum teh hangat',
+            ],
+            [
+              'Keamanan, Keluwesan, Keindahan',
+              'Pengertian:\nJaminan aman dipakai (safety), luwes (flexibility), dan indah (aesthetic).',
+              'Ciri-Ciri:\n1. Keamanan: cat food-grade bebas timbal, tepi tumpul.\n2. Keluwesan & Keindahan: serasi dan menarik dipandang.',
+              'Mainan plastisin dan cangkir memakai pewarna non-toxic bebas timbal',
+            ],
+            [
+              'Teknik Pilin, Pijit, Lempeng, Putar',
+              'Pengertian:\nCara membentuk tanah liat tanpa maupun dengan meja putar.',
+              'Perbedaan:\n1. Pilin (coil): gulung tali tanah melingkar.\n2. Lempengan (slab): lembaran pipih.\n3. Putar (throwing): putaran simetris.',
+              'Membuat vas bunga bertingkat di kelas tanpa listrik memakai teknik coil',
+            ],
           ],
         },
       ],
@@ -130,44 +168,63 @@ export const prakaryaSubject: SubjectData = {
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 2: Alam vs Buatan & 5 Syarat Ergonomis',
       goldenRuleText:
-        'Lunak Alam = tanah liat, getah nyatu, kulit, flour clay. Lunak Buatan = sabun, lilin, gips, plastisin, polymer clay, fiberglass. Ingat 5 syarat karya: Kegunaan, Kenyamanan, Keluwesan, Keamanan, Keindahan.',
+        'Aturan Utama:\n1. Lunak Alam = tanah liat, getah nyatu, kulit, flour clay; Lunak Buatan = sabun, lilin, gips, plastisin, polymer clay, fiberglass.\n2. Lima syarat karya: Kegunaan, Kenyamanan, Keluwesan, Keamanan, Keindahan.',
     },
     {
       id: 'bab-3',
       number: 3,
       title: 'Pengolahan Bahan Pangan Buah & Sayuran Segar',
-      subtitle: 'Karakteristik Buah & Sayur, Kandungan Gizi, serta Teknik Pengolahan Panas Basah & Kering',
+      subtitle: 'Klasifikasi, Kandungan Gizi Utama, Teknik Panas Basah & Kering, serta Pengemasan Higienis',
       summary:
-        'Buah dan sayuran segar adalah sumber vitamin, mineral, dan serat pangan penting bagi remaja. Pengolahan yang tepat mempertahankan kandungan gizi sekaligus menghasilkan minuman dan makanan sehat higienis.',
+        'Buah dan sayuran segar kaya akan vitamin, mineral, dan serat pangan. Pengolahan panas basah, panas kering, atau tanpa masak yang tepat serta pengemasan higienis menjaga mutu gizi hidangan.',
       numberedPoints: [
         {
-          heading: '1. Klasifikasi Buah Segar dan Sayuran',
+          heading: '1. Klasifikasi Buah Segar, Sayuran, & Kandungan Gizi Utama',
           detail:
-            'Berdasarkan musimnya: buah musiman (mangga, durian, rambutan) vs sepanjang tahun (pisang, pepaya, nanas). Berdasarkan iklim: buah tropis (nangka, jambu biji) vs subtropis (apel, stroberi). Berdasarkan proses pematangan: buah klimakterik (terus matang setelah dipetik karena menghasilkan gas etilen, misal pisang, mangga, alpukat) vs non-klimakterik (tidak matang lagi setelah dipetik, misal semangka, jeruk, anggur). Sementara sayuran dikelompokkan berdasarkan bagian yang dimakan: daun (bayam, kangkung), batang (rebung, asparagus), akar/umbi (wortel, kentang), bunga (brokoli), buah (tomat, terung), dan biji (kacang panjang, buncis).',
+            'Klasifikasi Buah Segar:\n1. Musim: musiman (mangga, durian, rambutan) vs sepanjang tahun (pisang, pepaya, nanas).\n2. Iklim: tropis (jambu biji, nangka) vs subtropis (apel, stroberi).\n3. Pematangan:\n   - Klimakterik: terus matang setelah dipetik karena menghasilkan gas etilen (pisang, mangga, alpukat).\n   - Non-Klimakterik: berhenti matang setelah dipetik (semangka, jeruk, anggur).\n\nKlasifikasi Sayuran (Bagian Dimakan) & Gizi:\n1. Daun (bayam/kangkung: zat besi & vitamin A), Akar/Umbi (wortel: betakaroten/Vit A), Bunga (brokoli: Vit C & K), Buah (tomat: likopen), Biji (buncis: protein nabati & serat).\n2. Gizi Utama: Vitamin C (daya tahan tubuh, jambu biji/jeruk), Serat pangan (pencernaan sehat), dan Mineral.',
         },
         {
           heading: '2. Teknik Pengolahan Panas Basah (Moist Heat Cooking)',
           detail:
-            'Teknik pengolahan yang memanfaatkan cairan (air, kaldu, santan, susu) atau uap panas sebagai penghantar panas: (1) Merebus/Boiling (memasak dalam cairan mendidih 100°C), (2) Mengukus/Steaming (memasak dengan uap air mendidih — sangat menjaga vitamin larut air pada sayuran agar tidak terbuang), (3) Mengetim (memasak memakai dua wadah bertumpuk), dan (4) Menumis/Braising (memakai sedikit cairan dengan api kecil).',
+            'Empat Teknik Memakai Cairan/Uap:\n1. Merebus (Boiling): memasak dalam cairan mendidih suhu 100°C.\n2. Mengukus (Steaming): memasak dengan uap air panas tertutup -> PALING menjaga vitamin B dan C larut air pada sayuran agar tidak terbuang.\n3. Mengetim (Au Bain Marie): memasak memakai dua panci bertumpuk.\n4. Menumis Berkuah/Menyetup (Stewing/Braising): sedikit cairan dengan api kecil.',
         },
         {
-          heading: '3. Teknik Pengolahan Panas Kering (Dry Heat) & Pengolahan Tanpa Masak',
+          heading: '3. Teknik Panas Kering (Dry Heat), Tanpa Masak, & Pengemasan Higienis',
           detail:
-            'Panas kering tidak memakai air sebagai penghantar panas: Menggoreng (minyak banyak/deep frying atau minyak sedikit/pan frying-sautéing), Memanggang (baking di oven), dan Membakar (grilling langsung di atas bara). Sedangkan pengolahan buah tanpa panas (jus, rujak buah, asinan, salad buah) sangat optimal mempertahankan Vitamin C yang mudah rusak oleh panas tinggi.',
+            'Panas Kering & Tanpa Masak:\n1. Panas Kering: Menggoreng (deep frying minyak banyak / pan frying minyak sedikit), Memanggang (baking di oven), dan Membakar (grilling di atas bara).\n2. Tanpa Masak: jus buah, rujak buah, asinan, salad buah -> paling menjaga Vitamin C utuh karena tidak terkena panas tinggi.\n\nPrinsip Pengemasan & Penyajian Higienis:\n1. Cuci bersih buah/sayur sebelum dikupas; gunakan kemasan food-grade tertutup rapat (tidak bocor/tercemar).\n2. Cantumkan label nama produk, komposisi bahan, dan tanggal kedaluwarsa.',
         },
       ],
       visualTables: [
         {
-          title: 'Klasifikasi Buah & Sayur serta Perbandingan Teknik Pengolahan Pangan',
-          caption: 'Materi Pengolahan Pangan Segar Buku Prakarya Kelas VII Kemendikbudristek.',
+          title: 'Tabel Klasifikasi Buah-Sayur, Gizi, Teknik Masak, & Kemasan (Bab 3)',
+          caption: 'Buah klimakterik vs non-klimakterik, kandungan gizi sayuran, teknik panas basah/kering, dan kemasan higienis.',
           illustrationType: 'pengolahan',
           headers: ['Kelompok & Teknik Olah', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik & Suhu', 'Contoh Menu Segar & Kasus SAS'],
           rows: [
-            ['Buah Klimakterik', 'Buah yang mengalami peningkatan respirasi & pematangan setelah dipetik', 'Mengeluarkan gas etilen alami, bertambah manis dan lunak saat disimpan', 'Pisang, mangga, alpukat, pepaya (bisa dipetik tua lalu diperam matang)'],
-            ['Buah Non-Klimakterik', 'Buah yang berhenti proses pematangannya seketika setelah dipetik', 'Tidak menghasilkan peningkatan gas etilen, wajib dipetik saat sudah masak', 'Semangka, jeruk, anggur, nanas (jika dipetik muda rasa tetap masam)'],
-            ['Merebus (Boiling)', 'Memasak bahan pangan dalam cairan mendidih hingga matang', 'Suhu cairan konstan 100°C dengan gelembung udara aktif di permukaan', 'Sayur bening bayam jagung manis, setup buah nanas rempah kayu manis'],
-            ['Mengukus (Steaming)', 'Memasak bahan pangan dengan uap air panas dalam panci tertutup', 'Bahan tidak bersentuhan air rebusan, paling menjaga vitamin B & C larut air', 'Labu siam kukus lalapan, brokoli kukus segar, pisang kepok kukus'],
-            ['Menumis (Sautéing)', 'Memasak bahan pangan dengan sedikit minyak goreng dan api sedang', 'Cepat matang, sayuran tetap renyah segar, bumbu meresap sempurna', 'Tumis kangkung terasi Sidoarjo, oseng buncis wortel sehat bergizi'],
+            [
+              'Klimakterik vs Non-Klimakterik',
+              'Pengertian:\nPengelompokan buah berdasar kemampuan terus matang setelah dipetik.',
+              'Perbedaan:\n1. Klimakterik: menghasilkan gas etilen -> bisa diperam (pisang, mangga).\n2. Non-Klimakterik: berhenti matang -> wajib petik matang (semangka, jeruk).',
+              'Pisang & alpukat diperam matang, sedangkan semangka dipetik siap santap',
+            ],
+            [
+              'Kandungan Gizi Buah & Sayur',
+              'Pengertian:\nZat gizi penting penyokong daya tahan dan pencernaan pelajar.',
+              'Fungsi Utama:\n1. Vitamin C (jambu/jeruk): imunitas.\n2. Vitamin A/Betakaroten (wortel/tomat): mata.\n3. Serat & Zat Besi (bayam/brokoli): pencernaan & darah.',
+              'Wortel kaya betakaroten untuk kesehatan mata; bayam kaya zat besi',
+            ],
+            [
+              'Merebus vs Mengukus (Steaming)',
+              'Pengertian:\nTeknik panas basah memakai rendaman air mendidih vs uap panas.',
+              'Perbedaan Mutu Gizi:\n1. Boiling (100°C): zat gizi larut air mudah lepas ke kuah.\n2. Steaming (uap): paling efektif menjaga Vitamin B & C tetap utuh.',
+              'Brokoli dan labu siam dikukus 5 menit agar vitamin tidak larut',
+            ],
+            [
+              'Panas Kering, Tanpa Masak & Kemasan',
+              'Pengertian:\nPengolahan tanpa air serta standar pengemasan higienis food-grade.',
+              'Aturan:\n1. Panas kering: goreng, panggang, bakar; Tanpa masak: jus/salad (Vit C utuh).\n2. Kemasan: bersih, tertutup rapat, food-grade, berlabel.',
+              'Salad apel diberi perasan jeruk nipis mencegah pencokelatan (browning)',
+            ],
           ],
         },
       ],
@@ -189,7 +246,7 @@ export const prakaryaSubject: SubjectData = {
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 3: Mengukus Jaga Vitamin & Klimakterik vs Non-Klimakterik',
       goldenRuleText:
-        'Steaming (mengukus) paling menjaga vitamin larut air sayuran. Buah klimakterik (pisang, mangga, alpukat) bisa diperam agar matang setelah dipetik; non-klimakterik (jeruk, semangka, anggur) harus dipetik saat sudah matang di pohon.',
+        'Aturan Utama:\n1. Steaming (mengukus) paling menjaga vitamin larut air sayuran; pengolahan tanpa panas menjaga Vitamin C.\n2. Klimakterik (pisang, mangga, alpukat) terus matang sesudah petik; Non-klimakterik (jeruk, semangka, anggur) harus petik matang di pohon.',
     },
   ],
   questions: [

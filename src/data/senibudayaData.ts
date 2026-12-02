@@ -18,42 +18,62 @@ export const senibudayaSubject: SubjectData = {
       id: 'bab-1',
       number: 1,
       title: 'Unit 1: Menggambar & Unsur Rupa Dasar',
-      subtitle: 'Unsur Seni Rupa, Komposisi Alam Benda (Still Life), Teknik Arsir, dan Skala Grid',
+      subtitle: '4 Elemen CP, Unsur Seni Rupa, Komposisi Alam Benda, Kode Pensil, Teknik Arsir, dan Skala Grid',
       summary:
-        'Menggambar merupakan bahasa visual paling dasar dalam seni rupa. Siswa mempelajari unsur rupa (titik, garis, bidang, bentuk, warna, tekstur, gelap-terang), komposisi alam benda, teknik pewarnaan/arsir, dan pembesaran gambar memakai sistem grid.',
+        'Pembelajaran Seni Rupa mengikuti 4 elemen CP (Mengalami, Menciptakan, Merefleksikan, Berdampak) serta menguasai unsur rupa, komposisi still life, tingkat kekerasan pensil (H–B), teknik gelap-terang, dan skala grid.',
       numberedPoints: [
         {
-          heading: '1. Unsur-Unsur Dasar Seni Rupa',
+          heading: '1. Empat Elemen CP Seni Rupa & Unsur-Unsur Dasar',
           detail:
-            'Karya seni rupa tersusun atas unsur-unsur visual penting: Titik (unsur terkecil), Garis (hubungan antar-titik: lurus, lengkung, zig-zag), Bidang (area datar dua dimensi tertutup garis), Bentuk/Bangun (wujud tiga dimensi atau objek bervolume seperti kubus, silinder, dan bola), Warna (primer, sekunder, tersier), Tekstur (kesan permukaan halus atau kasar), dan Gelap-Terang (pencahayaan untuk memunculkan kesan ruang tiga dimensi).',
+            'Empat Elemen CP Seni Rupa Kurikulum Merdeka:\n1. Mengalami: mengamati fenomena alam dan unsur rupa di sekitar.\n2. Menciptakan: memproduksi karya gambar dan desain dengan teknik tepat.\n3. Merefleksikan: mengevaluasi kelebihan dan kekurangan karya sendiri/teman.\n4. Berdampak: menumbuhkan kepedulian estetika serta budaya lokal.\n\nTujuh Unsur Dasar Seni Rupa:\n1. Titik (unsur terkecil), Garis (lurus, lengkung, zig-zag), Bidang (datar 2D), dan Bentuk/Bangun (volume 3D seperti bola, kubus, silinder).\n2. Warna (primer, sekunder, tersier), Tekstur (halus/kasar nyata atau semu), dan Gelap-Terang (kesan ruang 3D berdasar cahaya).',
         },
         {
           heading: '2. Prinsip Komposisi pada Menggambar Alam Benda (Still Life)',
           detail:
-            'Menggambar alam benda (flora, fauna, atau benda mati seperti kendi, buah, dan gelas) perlu memperhatikan prinsip komposisi: Keseimbangan (simetris maupun asimetris), Proporsi (perbandingan ukuran antarbagian benda yang wajar), Kesatuan (hubungan antarelemen yang padu), serta Irama dan Pusat Perhatian (focal point).',
+            'Lima Prinsip Komposisi:\n1. Keseimbangan (Balance): penataan objek kanan-kiri seimbang secara simetris maupun asimetris.\n2. Proporsi: perbandingan ukuran antarbagian benda yang wajar (mulut kendi vs badan kendi).\n3. Kesatuan (Unity): hubungan antarelemen objek tampak padu menyatu.\n4. Irama (Rhythm) & Pusat Perhatian (Focal Point): pengulangan harmonis dengan satu fokus utama.',
         },
         {
-          heading: '3. Teknik Menggambar dan Memberi Kesan Volume (Gelap-Terang)',
+          heading: '3. Kode Kekerasan Pensil (H, HB, B) & Teknik Gelap-Terang',
           detail:
-            'Untuk menghasilkan kesan tiga dimensi pada kertas datar, digunakan teknik arsir (garis sejajar atau silang/cross-hatching), dusel (menggosok pensil secara halus dengan jari/kapas untuk gradasi lembut), pointilis (titik-titik rapat dan renggang), blok/siluet, serta teknik aquarel (sapuan cat air transparan).',
+            'Jenis Kode Kekerasan Pensil Gambar:\n1. Seri H (Hard — H, 2H): grafit keras, goresan tipis terang untuk membuat sketsa awal.\n2. HB (Medium): sedang untuk garis umum.\n3. Seri B (Black/Soft — 2B, 4B, 6B): grafit lunak dan pekat hitam untuk arsiran bayangan/dusel.\n\nLima Teknik Memberi Kesan Volume:\n1. Arsir (Hatching/Cross-Hatching): garis sejajar atau menyilang teratur.\n2. Dusel (Gosok): menggosok goresan pensil 2B–6B dengan tisu/kapas agar gradasi halus.\n3. Pointilis: susunan titik rapat (gelap) dan renggang (terang).\n4. Blok/Siluet & Aquarel (sapuan cat air tipis transparan).',
         },
         {
           heading: '4. Menggambar Proporsional dengan Bantuan Skala Grid (Kisi-Kisi)',
           detail:
-            'Metode grid (kotak-kotak garis bantu berukuran sama pada gambar acuan dan kertas gambar) mempermudah pemindahan proporsi serta pembesaran atau pengecilan gambar secara akurat tanpa merusak bentuk asli objek.',
+            'Pengertian & Langkah Skala Grid:\n1. Membuat jaringan kotak berukuran sama pada foto acuan dan kertas gambar target.\n2. Memindahkan kontur objek kotak demi kotak agar perbesaran atau pengecilan gambar tetap presisi tanpa distorsi bentuk.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Ragam Teknik Menggambar Alam Benda & Gelap-Terang (Unit 1)',
-          caption: 'Panduan teknik arsir, dusel, pointilis, aquarel, serta pembesaran skala grid sesuai Buku Seni Rupa Kelas VII.',
+          title: 'Tabel Unsur Rupa, Kode Pensil, & Teknik Menggambar (Unit 1)',
+          caption: 'Panduan 4 elemen CP, tingkat kekerasan pensil H–B, teknik arsir/dusel/pointilis, dan skala grid.',
           illustrationType: 'senirupa',
           headers: ['Teknik Menggambar', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Goresan & Alat Utama', 'Kesan Visual & Pembahasan SAS'],
           rows: [
-            ['Arsir (Hatching)', 'Teknik membuat gelap-terang lewat tarikan garis sejajar atau menyilang', 'Garis teratur searah (hatching) atau tumpuk silang (cross-hatching); pensil grafit', 'Tekstur tegas berdimensi; arah datang cahaya menentukan kerapatan garis'],
-            ['Dusel (Gosok)', 'Teknik menggosok goresan pensil lunak agar membaur lembut', 'Memakai pensil 2B–6B digosok kapas/tisu/jari; menghasilkan gradasi halus', 'Bayangan lengkung benda bulat (kendi, apel, bola) tampak realistis'],
-            ['Pointilis (Bintik)', 'Teknik membentuk gelap-terang objek melalui susunan titik-titik', 'Titik dirapatkan di area bayangan gelap dan direnggangkan di area terang', 'Spidol atau drawing pen; kesan tekstur unik berbintik-bintik'],
-            ['Aquarel & Skala Grid', 'Cat air transparan tipis berair & metode kotak pemindah proporsi', 'Sapuan kuas basah transparan; kisi grid membesarkan gambar tanpa distorsi', 'Foto 10×10 cm dengan grid 2 cm dipindah ke grid 4 cm membesar proporsional 2x'],
+            [
+              'Kode Pensil (H, HB, B)',
+              'Pengertian:\nStandar tingkat kekerasan dan kepekatan grafit pensil gambar.',
+              'Perbedaan:\n1. H (Hard): keras & tipis terang -> sketsa awal.\n2. HB: sedang.\n3. 2B–6B (Black): lunak & hitam pekat -> arsiran bayangan.',
+              'Sketsa tipis memakai H/HB lalu bayangan pekat memakai pensil 2B atau 4B',
+            ],
+            [
+              'Arsir vs Dusel',
+              'Pengertian:\nTeknik memberi gelap-terang lewat goresan garis vs gosokan halus.',
+              'Perbedaan Cara:\n1. Arsir: garis sejajar (hatching) atau silang (cross-hatching).\n2. Dusel: goresan lunak digosok kapas/tisu untuk gradasi mulus.',
+              'Bayangan lengkung benda bulat (kendi, apel) tampak realistis dengan dusel',
+            ],
+            [
+              'Pointilis & Aquarel',
+              'Pengertian:\nGelap-terang dari bintik titik (pointilis) vs sapuan cat air tipis (aquarel).',
+              'Ciri-Ciri:\n1. Pointilis: titik dirapatkan di area gelap, renggang di area terang.\n2. Aquarel: sapuan basah transparan berlapis.',
+              'Pointilis memakai drawing pen; aquarel menghasilkan warna tembus pandang',
+            ],
+            [
+              'Prinsip Still Life & Skala Grid',
+              'Pengertian:\nPenataan alam benda (keseimbangan/proporsi) dan pemindahan memakai kisi kotak.',
+              'Aturan:\n1. Sisi menghadap cahaya = terang (highlight).\n2. Kotak grid 2 cm ke 4 cm memperbesar objek tepat 2 kali lipat.',
+              'Foto 10×10 cm dengan grid 2 cm dipindah ke grid 4 cm membesar proporsional 2x',
+            ],
           ],
         },
       ],
@@ -73,50 +93,70 @@ export const senibudayaSubject: SubjectData = {
             'Gambar akhir membesar tepat dua kali lipat secara proporsional tanpa distorsi bentuk.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 1: Arah Cahaya Menentukan Bayangan',
+      goldenRuleTitle: 'Kaidah Emas Bab 1: Arah Cahaya & Jenis Pensil (H vs B)',
       goldenRuleText:
-        'Dalam menggambar alam benda (still life), tentukan satu arah datang cahaya terlebih dahulu. Sisi yang menghadap cahaya dibuat terang, sedangkan sisi membelakangi cahaya dan alas bawah diberi gradasi arsir/dusel gelap.',
+        'Aturan Utama:\n1. Tentukan arah datang cahaya dahulu: menghadap cahaya = terang, membelakangi cahaya = arsir/dusel gelap.\n2. Pensil H = keras & tipis (sketsa); Pensil B (2B–6B) = lunak & hitam pekat (bayangan).',
     },
     {
       id: 'bab-2',
       number: 2,
       title: 'Unit 2: Mendesain Pola Geometris & Organis',
-      subtitle: 'Pola Geometris, Pola Organis Nusantara, Teori Warna Dasar, dan Aplikasi Desain',
+      subtitle: '4 Motif Ragam Hias Nusantara, Stilasi, Pola Organis vs Geometris, & Teori Warna Lengkap',
       summary:
-        'Desain ragam hias Nusantara memadukan kreativitas pengamatan alam sekitar (pola organis) serta ketepatan bentuk terukur (pola geometris) yang diaplikasikan dengan harmoni warna ke atas benda pakai.',
+        'Desain ragam hias Nusantara memadukan 4 motif tradisi (flora, fauna, geometris, figuratif) melalui teknik stilasi dalam pola organis maupun geometris serta harmoni warna primer, sekunder, tersier, dan hangat-dingin.',
       numberedPoints: [
         {
-          heading: '1. Pengertian Desain dan Pola Ragam Hias',
+          heading: '1. Pengertian Desain, Pola, & Empat Motif Ragam Hias Nusantara',
           detail:
-            'Desain adalah kegiatan merancang tampilan bentuk maupun motif hias suatu karya atau produk agar indah (estetis) sekaligus fungsional. Pola merupakan pengulangan motif secara teratur baik sejajar, berselang-seling, maupun memusat.',
+            'Pengertian:\n1. Desain: kegiatan merancang bentuk dan motif karya agar estetis sekaligus fungsional.\n2. Pola: pengulangan motif secara teratur (sejajar, berselang-seling, maupun memusat).\n3. Stilasi: teknik menggayakan/menyederhanakan bentuk asli alam menjadi motif hias berulang tanpa menghilangkan ciri khasnya.\n\nEmpat Motif Ragam Hias Nusantara:\n1. Flora (tumbuhan/daun/bunga).\n2. Fauna (hewan: burung cenderawasih, kupu-kupu, batik udang-bandeng Sidoarjo).\n3. Geometris (bangun matematika terukur).\n4. Figuratif (objek figur manusia yang digayakan).',
         },
         {
           heading: '2. Pola Organis (Flora, Fauna, Alam)',
           detail:
-            'Pola organis terinspirasi oleh bentuk makhluk hidup dan benda alam yang lentur, tidak kaku, serta berirama alami, misalnya lengkung daun pakis, kelopak bunga teratai, sulur tanaman merambat, sayap kupu-kupu, hingga ombak laut. Pola ini banyak dijumpai pada ragam hias batik Nusantara termasuk batik Sidoarjo (seperti motif udang-bandeng dan beras kutah).',
+            'Ciri-Ciri Pola Organis:\n1. Terinspirasi dari makhluk hidup dan benda alam (daun pakis, bunga teratai, sulur, ombak).\n2. Garisnya lengkung luwes, dinamis, tidak kaku.\n3. Umumnya digambar secara bebas (freehand) dan banyak dijumpai pada batik Sidoarjo (motif udang-bandeng & beras kutah).',
         },
         {
           heading: '3. Pola Geometris (Terukur & Matematis)',
           detail:
-            'Pola geometris disusun dari bentuk-bentuk bangun datar terukur yang umumnya digambar menggunakan penggaris atau jangka, seperti segitiga, persegi, belah ketupat, lingkaran, garis zig-zag (tumpal), dan pilin berganda (meander). Pola kawung dan parang merupakan contoh penerapan struktur geometris dalam tradisi rupa Indonesia.',
+            'Ciri-Ciri Pola Geometris:\n1. Disusun dari bangun datar terukur secara matematis.\n2. Garis lurus, sudut tegas, serta simetris menggunakan penggaris dan jangka.\n3. Contoh motif Nusantara: Tumpal (segitiga berderet), Meander (pilin berganda), Kawung (lingkaran bersinggungan), dan Parang.',
         },
         {
-          heading: '4. Teori Warna Dasar dan Aplikasi Pola pada Benda Sehari-hari',
+          heading: '4. Teori Warna Lengkap (Primer, Sekunder, Tersier, & Hangat–Dingin)',
           detail:
-            'Berdasarkan teori warna Prang/Brewster: Warna Primer (merah, kuning, biru) adalah warna pokok yang tidak dapat dihasilkan dari campuran lain; Warna Sekunder adalah campuran dua warna primer (merah+kuning=oranye, kuning+biru=hijau, merah+biru=ungu); Warna Komplementer adalah warna berseberangan pada roda warna yang tampak kontras tajam. Desain pola dapat diaplikasikan ke tas kain, sampul buku, keramik, maupun kain batik.',
+            'Klasifikasi Warna Brewster:\n1. Warna Primer (pokok): Merah, Kuning, Biru.\n2. Warna Sekunder (campuran 2 primer): Merah+Kuning = Jingga/Oranye; Kuning+Biru = Hijau; Merah+Biru = Ungu.\n3. Warna Tersier: campuran 1 primer + 1 sekunder bersebelahan (misal kuning-hijau, biru-ungu).\n4. Warna Komplementer: warna berseberangan pada roda warna (kontras tajam, misal Merah <-> Hijau).\n5. Warna Hangat vs Dingin: Hangat (merah, oranye, kuning -> berkesan ceria/berenergi) vs Dingin (biru, hijau, ungu -> berkesan sejuk/tenang).',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Ragam Hias Pola Geometris vs Organis & Teori Warna (Unit 2)',
-          caption: 'Perbandingan sumber inspirasi, karakter garis, alat bantu, dan pencampuran warna primer-sekunder.',
+          title: 'Tabel Ragam Hias, Pola Geometris vs Organis, & Teori Warna (Unit 2)',
+          caption: '4 motif ragam hias Nusantara, perbedaan pola organis vs geometris, dan klasifikasi warna lengkap.',
           illustrationType: 'pola',
           headers: ['Konsep Desain Pola', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Bentuk & Karakter Garis', 'Contoh Motif Daerah & Trik SAS'],
           rows: [
-            ['Pola Organis', 'Motif hias terinspirasi dari makhluk hidup dan alam (flora, fauna, air)', 'Garis lengkung luwes, bebas, lentur, dinamis; digambar secara freehand', 'Batik Sidoarjo motif udang-bandeng & beras kutah; motif sulur daun pakis'],
-            ['Pola Geometris', 'Motif hias teratur yang disusun dari bangun-bangun matematika terukur', 'Garis lurus, sudut tajam, simetris; digambar memakai penggaris dan jangka', 'Motif kawung (lingkaran), parang rusak, tumpal (segitiga), meander (pilin)'],
-            ['Warna Primer', 'Tiga warna pokok dasar yang tidak dapat dihasilkan dari campuran lain', 'Merah, Kuning, dan Biru (warna murni dasar lingkaran warna)', 'Menjadi bahan dasar pembentuk seluruh warna turunan sekunder'],
-            ['Warna Sekunder & Komplementer', 'Campuran dua warna primer seimbang; komplementer saling berseberangan', 'Merah+Kuning = Jingga/Oranye; Kuning+Biru = Hijau; Merah+Biru = Ungu', 'Pewarnaan daun memakai hijau (biru+kuning); kontras tajam merah-hijau'],
+            [
+              '4 Motif Ragam Hias & Stilasi',
+              'Pengertian:\nMotif tradisional Nusantara beserta teknik penggayaan bentuk objek alam (stilasi).',
+              'Jenis Motif:\n1. Flora (tumbuhan), (2) Fauna (hewan), (3) Geometris (bangun), (4) Figuratif (manusia).',
+              'Motif batik Sidoarjo menggayakan bentuk udang dan bandeng (stilasi fauna)',
+            ],
+            [
+              'Pola Organis vs Geometris',
+              'Pengertian:\nMotif terinspirasi keluwesan alam (organis) vs bangun terukur (geometris).',
+              'Perbedaan:\n1. Organis: garis lengkung luwes, freehand.\n2. Geometris: simetris terukur memakai penggaris dan jangka.',
+              'Organis: sulur daun pakis; Geometris: Tumpal (segitiga), Kawung, Meander',
+            ],
+            [
+              'Warna Primer, Sekunder & Tersier',
+              'Pengertian:\nTingkatan pencampuran warna pada roda warna Brewster.',
+              'Aturan Campur:\n1. Primer: Merah, Kuning, Biru.\n2. Sekunder: Hijau (Biru+Kuning), Oranye (Merah+Kuning), Ungu (Merah+Biru).\n3. Tersier: campur 1 primer + 1 sekunder.',
+              'Mencampur biru + kuning untuk menghasilkan daun berwarna hijau',
+            ],
+            [
+              'Komplementer & Hangat–Dingin',
+              'Pengertian:\nPasangan warna kontras berseberangan dan pengelompokan suhu psikologis warna.',
+              'Perbedaan:\n1. Komplementer: berseberangan (Merah vs Hijau).\n2. Hangat (merah/kuning/oranye) vs Dingin (biru/hijau/ungu).',
+              'Kesan pantai tropis ceria memakai warna hangat; suasana laut memakai biru dingin',
+            ],
           ],
         },
       ],
@@ -129,16 +169,16 @@ export const senibudayaSubject: SubjectData = {
             'Ia mencampur warna primer biru + kuning untuk menghasilkan hijau, dan merah + biru untuk menghasilkan ungu.',
         },
         {
-          caseTitle: 'Modifikasi Gaya (Stilasi) Flora Lokal',
+          caseTitle: 'Modifikasi Gaya (Stilasi) Flora & Fauna Lokal',
           exampleText:
             'Bentuk daun tebu dan udang khas Sidoarjo digayakan menjadi pola lengkung berulang pada desain tas kanvas sekolah.',
           sasApplication:
             'Penggayaan objek alam menjadi motif hias berulang tanpa meninggalkan ciri khas aslinya disebut stilasi.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 2: Tiga Warna Primer & Prinsip Pengulangan Pola',
+      goldenRuleTitle: 'Kaidah Emas Bab 2: Tiga Warna Primer, 4 Motif Nusantara, & Stilasi',
       goldenRuleText:
-        'Hafal 3 Warna Primer: Merah, Kuning, Biru. Campuran dua primer menjadi Warna Sekunder: Hijau (Biru+Kuning), Oranye/Jingga (Merah+Kuning), Ungu (Merah+Biru). Pola Geometris memakai bangun terukur, sedangkan Pola Organis meniru keluwesan alam.',
+        'Aturan Utama:\n1. Tiga Warna Primer: Merah, Kuning, Biru -> Sekunder: Hijau (B+K), Oranye (M+K), Ungu (M+B).\n2. Pola Geometris memakai bangun terukur; Organis meniru alam; Stilasi = menggayakan bentuk tanpa hilang ciri asli.',
     },
   ],
   questions: [

@@ -18,52 +18,72 @@ export const ipaSubject: SubjectData = {
       id: 'bab-1',
       number: 1,
       title: 'Hakikat Ilmu Sains dan Metode Ilmiah',
-      subtitle: 'Cabang Ilmu Sains, Laboratorium IPA, Merancang Percobaan, dan Pengukuran SI',
+      subtitle: 'Cabang Sains, Laboratorium IPA, Variabel & Grafik Percobaan, dan Konversi Satuan SI',
       summary:
-        'Ilmu Sains mempelajari alam semesta secara sistematis melalui metode ilmiah, keselamatan laboratorium, identifikasi variabel percobaan, serta pengukuran menggunakan satuan baku SI.',
+        'Ilmu Sains mempelajari alam semesta secara sistematis melalui metode ilmiah, keselamatan laboratorium, identifikasi variabel & penyajian grafik percobaan, serta pengukuran dengan satuan baku SI.',
       numberedPoints: [
         {
-          heading: '1. Cabang-Cabang Ilmu Sains dan Manfaatnya',
+          heading: '1. Cabang-Cabang Ilmu Sains dan Tokoh Ilmuwan',
           detail:
-            'Cabang utama Sains meliputi: Biologi (makhluk hidup: botani tumbuhan, zoologi hewan, mikrobiologi jasad renik), Fisika (gejala alam tak hidup, energi, gerak, gaya, suhu), Kimia (komposisi materi, sifat zat, dan reaksinya), Geologi (struktur bumi, batuan, dan gunung api), Astronomi (benda langit dan tata surya), serta Ekologi (interaksi makhluk hidup dan lingkungannya).',
+            'Enam Cabang Utama Sains:\n1. Biologi: makhluk hidup (botani tumbuhan, zoologi hewan, mikrobiologi jasad renik).\n2. Fisika: gejala alam tak hidup, energi, gerak, gaya, suhu.\n3. Kimia: komposisi materi, sifat zat, dan reaksinya.\n4. Geologi: struktur bumi, batuan, dan gunung api.\n5. Astronomi: benda langit dan tata surya.\n6. Ekologi: interaksi makhluk hidup dan lingkungannya (tokoh dunia: Isaac Newton, Marie Curie; tokoh Indonesia: B.J. Habibie).',
         },
         {
-          heading: '2. Alat Ukur Presisi Laboratorium dan Simbol Keselamatan Kerja',
+          heading: '2. Alat Ukur Presisi Laboratorium & Simbol Keselamatan Kerja',
           detail:
-            'Cara membaca alat ukur panjang: Mistar (ketelitian 1 mm), Jangka Sorong (ketelitian 0,1 mm / 0,01 cm; Hasil = Skala Utama + [Skala Nonius sejajar × 0,01 cm]), dan Mikrometer Sekrup (ketelitian 0,01 mm; Hasil = Skala Utama + [Skala Putar × 0,01 mm]). Gelas ukur mengukur volume zat cair maupun benda padat tak beraturan (V = V akhir - V awal), neraca Ohaus mengukur massa, dan stopwatch mengukur waktu. Simbol bahaya bahan kimia: Api (Flammable/mudah terbakar), Tengkorak (Toxic/beracun), Cairan menetes ke tangan/logam (Korosif), Ledakan (Explosive), dan Tanda Seru (Irritant).',
+            'Alat Ukur Panjang & Massa/Volume:\n1. Mistar: ketelitian 1 mm.\n2. Jangka Sorong: ketelitian 0,1 mm (0,01 cm); Hasil = Skala Utama + (Skala Nonius sejajar × 0,01 cm).\n3. Mikrometer Sekrup: ketelitian 0,01 mm; Hasil = Skala Utama + (Skala Putar × 0,01 mm).\n4. Gelas ukur (volume V = V akhir - V awal), Neraca Ohaus (massa), dan Stopwatch (waktu).\n\nSimbol Bahaya Bahan Kimia:\n1. Api (Flammable): mudah terbakar.\n2. Tengkorak (Toxic): beracun.\n3. Cairan Menetes ke Tangan (Corrosive): merusak jaringan/logam.\n4. Ledakan (Explosive) & Tanda Seru (Irritant).',
         },
         {
-          heading: '3. Langkah Metode Ilmiah dan Tiga Variabel Percobaan',
+          heading: '3. Metode Ilmiah, Variabel Percobaan, & Pelaporan Grafik',
           detail:
-            'Alur metode ilmiah: Observasi -> Merumuskan Masalah -> Hipotesis (dugaan sementara yang dapat diuji) -> Eksperimen/Percobaan -> Analisis Data -> Kesimpulan. Tiga variabel percobaan: Variabel Bebas (faktor yang sengaja diubah-ubah peneliti), Variabel Terikat (hasil yang diukur/diamati akibat perubahan), dan Variabel Kontrol (faktor yang dibuat tetap sama agar pengujian adil).',
+            'Urutan Metode Ilmiah:\n1. Observasi -> Rumusan Masalah -> Hipotesis -> Eksperimen -> Analisis Data & Grafik -> Kesimpulan.\n\nTiga Variabel Percobaan:\n1. Variabel Bebas: sengaja diubah peneliti (sumbu X grafik).\n2. Variabel Terikat: diukur sebagai akibat perubahan (sumbu Y grafik).\n3. Variabel Kontrol: dibuat sama rata agar pengujian adil.',
         },
         {
-          heading: '4. Tujuh Besaran Pokok SI dan Besaran Turunan',
+          heading: '4. Tujuh Besaran Pokok SI, Besaran Turunan, & Konversi Satuan',
           detail:
-            'Tujuh besaran pokok dalam Sistem Internasional (SI): Panjang (meter, m), Massa (kilogram, kg), Waktu (sekon, s), Suhu (kelvin, K), Kuat Arus Listrik (ampere, A), Intensitas Cahaya (kandela, cd), dan Jumlah Zat (mol). Besaran turunan diturunkan dari besaran pokok, misalnya luas (m²), volume (m³ atau 1 mL = 1 cm³), kelajuan (m/s), gaya (newton), dan massa jenis (kg/m³).',
+            'Tujuh Besaran Pokok SI:\n1. Panjang -> meter (m).\n2. Massa -> kilogram (kg).\n3. Waktu -> sekon (s).\n4. Suhu -> kelvin (K).\n5. Kuat Arus Listrik -> ampere (A).\n6. Intensitas Cahaya -> kandela (cd).\n7. Jumlah Zat -> mol.\n\nBesaran Turunan & Konversi Penting:\n1. Luas (m²), Volume (m³; 1 L = 1 dm³ = 1.000 mL = 1.000 cm³), Kelajuan (m/s), Gaya (N), Massa Jenis (kg/m³).\n2. Tangga konversi: 1 km = 1.000 m; 1 kg = 1.000 g; 36 km/jam = 10 m/s.',
         },
       ],
       visualTables: [
         {
           title: 'Tabel Besaran Pokok SI, Alat Ukur Presisi, & Metode Ilmiah (Bab 1)',
-          caption: '7 Besaran Pokok SI, ketelitian jangka sorong/mikrometer, dan tiga variabel percobaan ilmiah.',
+          caption: '7 Besaran Pokok SI, ketelitian alat ukur, tiga variabel percobaan, dan konversi satuan.',
           illustrationType: 'sains',
           headers: ['Konsep / Variabel IPA', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Rumus', 'Contoh Nyata & Trik Ujian SAS'],
           rows: [
-            ['Besaran Pokok (SI)', 'Besaran yang satuannya telah didefinisikan secara internasional', '7 besaran: Panjang (m), Massa (kg), Waktu (s), Suhu (K), Arus (A), Cahaya (cd), Zat (mol)', 'Suhu resmi SI wajib Kelvin (K = °C + 273), bukan Celcius'],
-            ['Jangka Sorong & Mikrometer', 'Alat ukur panjang presisi tinggi untuk diameter dan ketebalan tipis', 'Jangka sorong teliti 0,1 mm (0,01 cm); Mikrometer sekrup teliti 0,01 mm', 'Mengukur tebal koin / kertas memakai mikrometer sekrup'],
-            ['Variabel Bebas, Terikat, Kontrol', 'Faktor penentu objektivitas eksperimen dalam metode ilmiah', 'Bebas = diubah; Terikat = diukur akibatnya; Kontrol = dijaga sama rata', 'Uji jenis pupuk (bebas) terhadap tinggi tanaman cabai (terikat)'],
-            ['Simbol Keselamatan Kerja', 'Piktogram bahaya bahan kimia pada botol laboratorium', 'Api = mudah terbakar; Tengkorak = beracun/toksik; Tetesan = korosif', 'Asam pekat korosif merusak jaringan kulit dan meja logam'],
+            [
+              'Besaran Pokok SI & Konversi',
+              'Pengertian:\nBesaran dasar yang satuannya ditetapkan internasional beserta konversinya.',
+              '7 Besaran Pokok:\n1. Panjang (m), Massa (kg), Waktu (s), Suhu (K).\n2. Arus (A), Cahaya (cd), Jumlah Zat (mol).\n3. Konversi: 1 L = 1 dm³ = 1.000 cm³.',
+              'Suhu resmi SI wajib Kelvin (K = °C + 273), bukan Celcius',
+            ],
+            [
+              'Jangka Sorong & Mikrometer',
+              'Pengertian:\nAlat ukur panjang presisi tinggi untuk diameter dan ketebalan tipis.',
+              'Ketelitian:\n1. Mistar: 1 mm (0,1 cm).\n2. Jangka sorong: 0,1 mm (0,01 cm).\n3. Mikrometer sekrup: 0,01 mm.',
+              'Tebal pelat/kertas pakai mikrometer; diameter tabung pakai jangka sorong',
+            ],
+            [
+              'Variabel & Grafik Percobaan',
+              'Pengertian:\nFaktor penentu objektivitas eksperimen dan penyajian grafiknya.',
+              'Perbedaan:\n1. Bebas: diubah peneliti (letak di sumbu X).\n2. Terikat: diukur hasilnya (letak di sumbu Y).\n3. Kontrol: dijaga tetap sama.',
+              'Uji jenis pupuk (X) terhadap tinggi cabai (Y)',
+            ],
+            [
+              'Simbol Keselamatan Kerja',
+              'Pengertian:\nPiktogram peringatan bahaya bahan kimia laboratorium.',
+              'Jenis Simbol:\n1. Api = Flammable (mudah terbakar).\n2. Tengkorak = Toxic (beracun).\n3. Tetesan = Corrosive (korosif).',
+              'Asam pekat korosif merusak kulit dan meja logam',
+            ],
           ],
         },
       ],
       examples: [
         {
-          caseTitle: 'Menentukan Variabel Percobaan',
+          caseTitle: 'Menentukan Variabel Percobaan & Sumbu Grafik',
           exampleText:
             'Siswa menguji pengaruh jenis pupuk (kompos, urea, tanpa pupuk) terhadap tinggi tanaman cabai dengan penyiraman dan sinar matahari sama.',
           sasApplication:
-            'Variabel bebas = jenis pupuk; variabel terikat = tinggi tanaman; variabel kontrol = air siraman, jenis bibit, dan cahaya.',
+            'Variabel bebas (sumbu X) = jenis pupuk; variabel terikat (sumbu Y) = tinggi tanaman; variabel kontrol = air siraman, bibit, dan cahaya.',
         },
         {
           caseTitle: 'Mengukur Volume Batu Tidak Beraturan',
@@ -73,50 +93,70 @@ export const ipaSubject: SubjectData = {
             'Volume batu = V akhir - V awal = 65 - 40 = 25 mL (atau 25 cm³).',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 1: Variabel Bebas vs Terikat',
+      goldenRuleTitle: 'Kaidah Emas Bab 1: Variabel Percobaan & Satuan SI',
       goldenRuleText:
-        'Variabel Bebas = yang kita UBAH; Variabel Terikat = yang kita UKUR sebagai akibatnya; Variabel Kontrol = yang dijaga SAMA agar uji adil.',
+        'Aturan Utama:\n1. Variabel Bebas = yang DIUBAH (sumbu X); Terikat = yang DIUKUR (sumbu Y); Kontrol = dibuat SAMA.\n2. Suhu SI wajib Kelvin (K = °C + 273) dan volume 1 mL = 1 cm³.',
     },
     {
       id: 'bab-2',
       number: 2,
       title: 'Zat dan Perubahannya',
-      subtitle: 'Wujud Zat & Model Partikel, Perubahan Wujud, Fisika vs Kimia, dan Massa Jenis',
+      subtitle: 'Model Partikel & Meniskus, Unsur-Senyawa-Campuran, Asam-Basa, Pemisahan, Fisika vs Kimia, & Massa Jenis',
       summary:
-        'Semua materi tersusun atas partikel yang susunan dan geraknya menentukan wujud padat, cair, atau gas. Zat dapat mengalami perubahan fisika maupun kimia serta dibedakan kerapatannya melalui massa jenis.',
+        'Materi tersusun atas partikel dengan gaya kohesi-adhesi, wujud padat/cair/gas, klasifikasi unsur/senyawa/campuran serta asam-basa, 6 perubahan wujud, 6 teknik pemisahan campuran, perubahan fisika vs kimia, dan massa jenis.',
       numberedPoints: [
         {
-          heading: '1. Wujud Zat, Model Partikel, serta Unsur, Senyawa, & Campuran',
+          heading: '1. Wujud Zat, Kohesi-Adhesi (Meniskus), & Unsur-Senyawa-Campuran',
           detail:
-            'Zat padat partikelnya sangat rapat dan bergetar di tempat (bentuk & volume tetap); zat cair agak renggang dan bergeser (bentuk ikut wadah, volume tetap); zat gas berjauhan dan bergerak sangat cepat ke segala arah (difusi). Materi juga terbagi menjadi zat tunggal (Unsur seperti Oksigen O₂ dan Besi Fe; Senyawa seperti Air H₂O dan Garam NaCl) serta Campuran (Homogen/Larutan yang tercampur seragam seperti air garam vs Heterogen seperti campuran air dan pasir).',
+            'Karakteristik Partikel Wujud Zat:\n1. Padat: partikel sangat rapat, bentuk & volume tetap.\n2. Cair: partikel agak renggang, bentuk ikut wadah, volume tetap.\n3. Gas: partikel bebas berjauhan, mengisi seluruh ruangan.\n\nKohesi, Adhesi & Meniskus:\n1. Kohesi: tarik-menarik antarpartikel sejenis (raksa membentuk meniskus cembung).\n2. Adhesi: tarik-menarik antarpartikel beda jenis (air di kaca membentuk meniskus cekung).\n\nKlasifikasi Materi:\n1. Unsur (zat tunggal murni: O₂, Fe) & Senyawa (gabungan unsur secara kimia: H₂O, NaCl).\n2. Campuran Homogen/Larutan (seragam, misal air garam) vs Heterogen (tampak terpisah, misal air pasir).\n3. Sifat Asam vs Basa: Asam (pH < 7, masam, lakmus biru -> merah); Basa (pH > 7, licin pahit, lakmus merah -> biru); Netral (pH = 7).',
         },
         {
-          heading: '2. Enam Perubahan Wujud Zat & Teknik Pemisahan Campuran',
+          heading: '2. Enam Perubahan Wujud Zat & Enam Teknik Pemisahan Campuran',
           detail:
-            'Menyerap kalor: Mencair (padat->cair), Menguap (cair->gas), Menyublim (padat->gas, contoh kapur barus). Melepaskan kalor: Membeku (cair->padat), Mengembun (gas->cair), Mengkristal/Deposisi (gas->padat, contoh bunga es/jelaga). Campuran dipisahkan dengan: Filtrasi (penyaringan ukuran partikel, misal air keruh), Sentrifugasi (pemutaran cepat), Destilasi/Penyulingan (perbedaan titik didih, misal alkohol-air atau minyak bumi), Kromatografi (perbedaan daya rambat pigmen warna tinta/daun), serta Kristalisasi/Penguapan (pembuatan garam laut).',
+            'Enam Perubahan Wujud Zat:\n1. Menyerap kalor: Mencair (padat->cair), Menguap (cair->gas), Menyublim (padat->gas, kapur barus).\n2. Melepaskan kalor: Membeku (cair->padat), Mengembun (gas->cair), Mengkristal/Deposisi (gas->padat, bunga es).\n\nEnam Metode Pemisahan Campuran:\n1. Filtrasi: penyaringan beda ukuran partikel (pasir & air).\n2. Sentrifugasi: pemisahan endapan sangat halus lewat putaran cepat.\n3. Destilasi: penyulingan berdasar beda titik didih (alkohol & air).\n4. Kromatografi: pemisahan pigmen berdasar kecepatan rambat tinta/daun.\n5. Kristalisasi/Penguapan: memperoleh kristal garam dari air laut.\n6. Sublimasi: memurnikan zat yang menyublim (kapur barus dari pengotor).',
         },
         {
-          heading: '3. Perubahan Fisika dan Perubahan Kimia',
+          heading: '3. Perubahan Fisika vs Perubahan Kimia',
           detail:
-            'Perubahan fisika tidak menghasilkan zat baru dan hanya mengubah bentuk/ukuran/wujud (contoh: es mencair, lilin meleleh, kertas dipotong, gula dilarutkan). Perubahan kimia menghasilkan zat baru yang sifatnya permanen berbeda, ditandai oleh perubahan warna tetap, terbentuk gas, timbul endapan, atau perubahan suhu (contoh: besi berkarat/korosi, kayu terbakar menjadi abu, singkong difermentasi menjadi tapai).',
+            'Perbedaan Utama:\n1. Perubahan Fisika: TIDAK menghasilkan zat baru, hanya berubah wujud/ukuran/bentuk (es mencair, kertas digunting, gula larut).\n2. Perubahan Kimia: menghasilkan ZAT BARU yang sifatnya tetap berbeda.\n\nEmpat Ciri Reaksi Kimia:\n1. Perubahan warna permanen.\n2. Terbentuknya gelembung gas.\n3. Terbentuknya endapan.\n4. Perubahan suhu/cahaya (besi berkarat, pembakaran kayu, fermentasi tapai).',
         },
         {
           heading: '4. Kerapatan atau Massa Jenis Zat (ρ = m / V)',
           detail:
-            'Massa jenis (rho) adalah perbandingan massa terhadap volume: ρ = m / V (satuan SI kg/m³ atau g/cm³; 1 g/cm³ = 1.000 kg/m³). Benda mengapung apabila ρ benda < ρ cairan, melayang apabila ρ benda = ρ cairan, dan tenggelam apabila ρ benda > ρ cairan.',
+            'Rumus & Ketentuan:\n1. Rumus: ρ = m / V (satuan SI kg/m³ atau g/cm³; 1 g/cm³ = 1.000 kg/m³).\n2. Mengapung: ρ benda < ρ cairan.\n3. Melayang: ρ benda = ρ cairan.\n4. Tenggelam: ρ benda > ρ cairan.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Wujud Zat, Perubahan Fisika-Kimia, & Massa Jenis (Bab 2)',
-          caption: 'Karakteristik susunan partikel, 6 perubahan wujud zat, ciri zat baru, dan rumus kerapatan massa jenis.',
+          title: 'Tabel Wujud Zat, Kohesi-Adhesi, Asam-Basa, Pemisahan & Massa Jenis (Bab 2)',
+          caption: 'Partikel, meniskus kohesi-adhesi, indikator asam-basa, pemisahan campuran, fisika vs kimia, dan massa jenis.',
           illustrationType: 'zat',
           headers: ['Konsep Zat & Materi', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Rumus', 'Contoh Nyata & Trik Ujian SAS'],
           rows: [
-            ['Wujud Padat, Cair, Gas', 'Tiga wujud zat berdasarkan susunan dan gaya tarik partikelnya', 'Padat: bentuk & volume tetap; Cair: bentuk ikut wadah volume tetap; Gas: penuhi ruang', 'Partikel padat bergetar rapat; partikel gas bergerak acak bebas'],
-            ['6 Perubahan Wujud Zat', 'Peralihan wujud zat akibat penyerapan atau pelepasan kalor', 'Serap kalor: mencair, menguap, menyublim; Lepas kalor: membeku, mengembun, mengkristal', 'Kapur barus mengecil = menyublim; bunga es freezer = mengkristal'],
-            ['Perubahan Fisika vs Kimia', 'Fisika tidak timbul zat baru; Kimia menghasilkan zat baru berkarakter beda', 'Fisika bisa kembali; Kimia timbul warna tetap/gas/endapan/suhu', 'Es mencair & kertas digunting (fisika) vs besi berkarat & tapai singkong (kimia)'],
-            ['Massa Jenis (ρ = m / V)', 'Kerapatan massa per satuan volume suatu zat', 'Satuan SI kg/m³ atau g/cm³ (1 g/cm³ = 1.000 kg/m³); tentukan terapung/tenggelam', 'Logam 156 g bervolume 20 cm³ -> ρ = 156/20 = 7,8 g/cm³ (tenggelam di air)'],
+            [
+              'Wujud, Meniskus & Asam-Basa',
+              'Pengertian:\nSusunan partikel wujud zat, gaya kohesi-adhesi, dan indikator pH.',
+              'Ciri-Ciri:\n1. Adhesi > Kohesi -> air meniskus cekung; Raksa meniskus cembung.\n2. Asam (<7): biru->merah; Basa (>7): merah->biru.',
+              'Cuka (asam) memerahkan lakmus biru; sabun (basa) membirukan lakmus merah',
+            ],
+            [
+              '6 Perubahan Wujud & Pemisahan',
+              'Pengertian:\nPeralihan wujud akibat kalor dan 6 teknik memurnikan campuran.',
+              'Jenis Pemisahan:\n1. Filtrasi (saring ukuran) & Sentrifugasi (putar).\n2. Destilasi (titik didih) & Sublimasi.\n3. Kromatografi (rambat warna) & Kristalisasi (uap garam).',
+              'Garam laut -> kristalisasi; tinta spidol -> kromatografi',
+            ],
+            [
+              'Perubahan Fisika vs Kimia',
+              'Pengertian:\nFisika tidak bentuk zat baru; Kimia membentuk zat baru permanen.',
+              'Ciri Reaksi Kimia:\n1. Perubahan warna tetap.\n2. Timbul gas atau endapan.\n3. Perubahan suhu (karat, bakar, busuk, fermentasi).',
+              'Es mencair (fisika) vs besi berkarat & tapai (kimia)',
+            ],
+            [
+              'Massa Jenis (ρ = m / V)',
+              'Pengertian:\nKerapatan massa per satuan volume suatu zat.',
+              'Aturan:\n1. ρ = m / V ; 1 g/cm³ = 1.000 kg/m³.\n2. Terapung (ρ<cair), Melayang (ρ=cair), Tenggelam (ρ>cair).',
+              'Logam 156 g, V = 20 cm³ -> ρ = 7,8 g/cm³ (tenggelam)',
+            ],
           ],
         },
       ],
@@ -129,57 +169,77 @@ export const ipaSubject: SubjectData = {
             'Volume logam = 50 - 30 = 20 cm³. Massa jenis ρ = m / V = 156 / 20 = 7,8 g/cm³ (besi).',
         },
         {
-          caseTitle: 'Identifikasi Perubahan Kimia',
+          caseTitle: 'Identifikasi Pemisahan Campuran & Perubahan Kimia',
           exampleText:
-            'Singkong direbus lalu diberi ragi selama dua hari hingga berubah rasa menjadi tapai yang manis dan beraroma khas.',
+            'Singkong direbus lalu diberi ragi selama dua hari menjadi tapai, sedangkan air laut diuapkan menjadi kristal garam.',
           sasApplication:
-            'Terjadi fermentasi yang menghasilkan zat baru (alkohol/asam organik), sehingga termasuk perubahan kimia.',
+            'Tapai adalah perubahan kimia (fermentasi zat baru); penguapan air laut membentuk garam adalah metode kristalisasi.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 2: Perubahan Kimia & Rumus Massa Jenis',
+      goldenRuleTitle: 'Kaidah Emas Bab 2: Lakmus Asam-Basa, Kimia, & Massa Jenis',
       goldenRuleText:
-        'Perubahan kimia selalu membentuk ZAT BARU (karat, pembakaran, pembusukan, fermentasi). Rumus massa jenis: ρ = m / V, dan 1 g/cm³ = 1.000 kg/m³.',
+        'Aturan Utama:\n1. Asam memerahkan lakmus; Basa membirukan lakmus.\n2. Perubahan kimia selalu hasilkan ZAT BARU.\n3. Massa jenis: ρ = m / V (1 g/cm³ = 1.000 kg/m³).',
     },
     {
       id: 'bab-3',
       number: 3,
       title: 'Suhu, Kalor, dan Pemuaian',
-      subtitle: 'Skala Termometer, Perhitungan Kalor (Q = m·c·ΔT), Perpindahan Kalor, dan Pemuaian',
+      subtitle: 'Termometer Raksa vs Alkohol, Skala Suhu, Kalor & Asas Black, Perpindahan Kalor, Anomali Air, & Pemuaian',
       summary:
-        'Suhu menunjukkan derajat panas suatu benda, sedangkan kalor adalah energi panas yang berpindah dari benda bersuhu tinggi ke benda bersuhu lebih rendah dan dapat menyebabkan perubahan suhu, wujud, serta ukuran (pemuaian).',
+        'Suhu menyatakan derajat panas benda melalui termometer raksa/alkohol, sedangkan kalor adalah energi panas berpindah yang memicu perubahan suhu, wujud (Asas Black), serta pemuaian dan fenomena anomali air.',
       numberedPoints: [
         {
-          heading: '1. Skala Suhu Termometer (Celcius, Reamur, Fahrenheit, Kelvin)',
+          heading: '1. Skala Termometer & Perbandingan Raksa vs Alkohol',
           detail:
-            'Titik tetap bawah–atas termometer: Celcius (0–100°C), Reamur (0–80°R), Fahrenheit (32–212°F), dan Kelvin (273–373 K, satuan baku SI). Rumus perbandingan skala: C : R : (F - 32) = 5 : 4 : 9, sedangkan konversi Kelvin adalah T(K) = t(°C) + 273. Contoh: 40°C = (4/5 × 40) = 32°R = (9/5 × 40) + 32 = 104°F = 40 + 273 = 313 K.',
+            'Konversi 4 Skala Suhu:\n1. Titik beku–didih: Celcius (0–100°C), Reamur (0–80°R), Fahrenheit (32–212°F), Kelvin (273–373 K, satuan SI).\n2. Rumus: C : R : (F - 32) = 5 : 4 : 9 dan T(K) = t(°C) + 273.\n\nPerbedaan Cairan Termometer:\n1. Raksa: mengilap, tidak membasahi kaca, jangkauan tinggi (-39°C s.d. 357°C), namun beracun dan mahal.\n2. Alkohol: ukur suhu sangat dingin (-112°C s.d. 78°C), lebih aman/murah, perlu pewarna, tidak bisa mengukur air mendidih.',
         },
         {
           heading: '2. Kalor Sensibel (Q = m·c·ΔT), Kalor Laten (Q = m·L), & Asas Black',
           detail:
-            'Besar kalor untuk menaikkan suhu zat dihitung dengan Q = m · c · ΔT (m = massa, c = kalor jenis, ΔT = selisih suhu; 1 kalori = 4,2 joule). Saat terjadi perubahan wujud pada grafik pemanasan (es melebur pada 0°C atau air mendidih pada 100°C), garis suhu mendatar/konstan karena kalor laten (Q = m · L) digunakan memutus ikatan antarpartikel. Saat dua zat dicampur berlaku Asas Black: Q lepas = Q terima.',
+            'Rumus Kalor & Grafik Pemanasan:\n1. Kalor Sensibel (ubah suhu): Q = m · c · ΔT (1 kalori = 4,2 joule).\n2. Kalor Laten (ubah wujud): Q = m · L (garis mendatar pada grafik, suhu tetap saat es mencair 0°C atau air mendidih 100°C).\n3. Asas Black (pencampuran dua zat): Kalor yang dilepas benda panas = Kalor yang diterima benda dingin (Q lepas = Q terima).',
         },
         {
-          heading: '3. Perpindahan Kalor: Konduksi, Konveksi, dan Radiasi',
+          heading: '3. Perpindahan Kalor (Konduksi, Konveksi, Radiasi), Termos, & Efek Rumah Kaca',
           detail:
-            'Konduksi adalah perambatan kalor lewat zat padat (konduktor logam, ditahan isolator plastik/kayu) tanpa perpindahan partikel. Konveksi adalah perpindahan kalor disertai aliran partikel zat cair/gas akibat beda massa jenis, seperti terjadinya angin darat-angin laut dan air mendidih dalam panci. Radiasi adalah pancaran kalor langsung tanpa zat perantara, misalnya hangatnya api unggun dan panas matahari.',
+            'Tiga Cara Perpindahan Kalor:\n1. Konduksi: merambat lewat zat padat tanpa perpindahan partikel (konduktor logam vs isolator kayu/plastik).\n2. Konveksi: disertai aliran partikel cair/gas akibat beda massa jenis (angin darat-laut, memasak air).\n3. Radiasi: pancaran langsung tanpa medium (panas matahari, api unggun).\n\nAplikasi Termos & Efek Rumah Kaca:\n1. Termos: ruang hampa cegah konduksi/konveksi; dinding mengilap pantulkan radiasi panas.\n2. Efek Rumah Kaca: gas CO₂ memerangkap radiasi panas inframerah di atmosfer bumi.',
         },
         {
-          heading: '4. Pemuaian Zat Padat (ΔL = L₀·α·ΔT), Cair, Gas, dan Bimetal',
+          heading: '4. Pemuaian Zat (ΔL = L₀·α·ΔT), Bimetal, & Anomali Air (0–4°C)',
           detail:
-            'Benda memuai saat dipanaskan dan menyusut saat didinginkan. Pertambahan panjang batang logam mengikuti rumus ΔL = L₀ · α · ΔT (α = koefisien muai panjang). Penerapan sehari-hari: celah sambungan rel kereta api dan bingkai kaca jendela mencegah melengkung/pecah, kabel listrik dipasang agak kendur, serta keping bimetal (dua logam beda α) yang melengkung ke arah logam berkoefisien lebih kecil saat dipanaskan pada sakelar setrika otomatis.',
+            'Pemuaian & Bimetal:\n1. Benda memuai saat dipanaskan (ΔL = L₀ · α · ΔT) -> celah rel kereta api, kaca jendela, kabel listrik kendur.\n2. Bimetal: dua logam dikeling; dipanaskan melengkung ke logam α LEBIH KECIL; didinginkan ke α lebih besar.\n\nAnomali Air (0°C–4°C):\n1. Sifat unik air: dipanaskan dari 0°C ke 4°C volumenya justru MENYUSUT hingga massa jenis paling besar (terberat) pada suhu 4°C.\n2. Akibatnya, es mengapung di permukaan danau sementara air di dasar tetap cair 4°C sehingga ikan tetap hidup saat musim dingin.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Skala Termometer, Kalor, & Perpindahan Panas (Bab 3)',
-          caption: 'Konversi 4 skala termometer, rumus kalor Q = mcΔT, Asas Black, 3 cara perpindahan kalor, dan bimetal.',
+          title: 'Tabel Skala Termometer, Kalor, Asas Black, & Anomali Air (Bab 3)',
+          caption: 'Konversi 4 skala, raksa vs alkohol, kalor & Asas Black, 3 perpindahan kalor + termos, serta bimetal & anomali air.',
           illustrationType: 'kalor',
           headers: ['Besaran Kalor & Termal', 'Pengertian & Rumus Baku (Kemendikbud)', 'Ciri-Ciri Mekanisme / Sifat Termal', 'Contoh Soal Nyata & Trik SAS'],
           rows: [
-            ['Skala Suhu (C, R, F, K)', 'C : R : (F - 32) = 5 : 4 : 9 ; TK = tC + 273', 'Titik beku-didih: C(0-100), R(0-80), F(32-212), K(273-373)', '40°C = 32°R = 104°F = 313 K (Kelvin tanpa derajat)'],
-            ['Kalor Sensibel & Laten', 'Sensibel ubah suhu (Q = m·c·ΔT); Laten ubah wujud (Q = m·L)', 'Suhu konstan saat garis mendatar grafik pemanasan (es melebur / air mendidih)', 'Air 2 kg dipanaskan naik 50°C -> Q = 2 × 4.200 × 50 = 420 kJ'],
-            ['3 Perpindahan Kalor', 'Konduksi (zat padat), Konveksi (aliran fluida), Radiasi (tanpa medium)', 'Konduksi lewat tabrakan partikel; Konveksi beda massa jenis fluida', 'Sendok panas di teh (konduksi), angin darat-laut (konveksi), api unggun (radiasi)'],
-            ['Pemuaian & Keping Bimetal', 'Benda memuai dipanaskan (ΔL = L₀·α·ΔT) dan menyusut didinginkan', 'Dipanaskan melengkung ke logam α KECIL; didinginkan ke α BESAR', 'Bimetal kuningan-besi putus arus setrika otomatis saat panas'],
+            [
+              'Skala & Cairan Termometer',
+              'Rumus:\nC : R : (F - 32) = 5 : 4 : 9 ; T(K) = t(°C) + 273.',
+              'Perbedaan:\n1. Raksa (-39 s.d. 357°C): tidak basahi kaca, ukur panas tinggi.\n2. Alkohol (-112 s.d. 78°C): aman, ukur suhu amat dingin.',
+              '40°C = 32°R = 104°F = 313 K (Kelvin tanpa simbol derajat)',
+            ],
+            [
+              'Kalor & Asas Black',
+              'Rumus:\nQ sensibel = m·c·ΔT ; Q laten = m·L ; Asas Black: Q lepas = Q terima.',
+              'Ciri Grafik:\n1. Garis miring -> suhu berubah (pakai m·c·ΔT).\n2. Garis mendatar -> wujud berubah, suhu tetap (pakai m·L).',
+              'Air 2 kg naik 50°C -> Q = 2 × 4.200 × 50 = 420 kJ',
+            ],
+            [
+              'Perpindahan Kalor & Termos',
+              'Pengertian:\nKonduksi (zat padat), Konveksi (aliran fluida), Radiasi (tanpa medium).',
+              'Aplikasi Termos:\n1. Ruang hampa cegah konduksi & konveksi.\n2. Lapisan perak mengilap pantulkan radiasi panas.',
+              'Sendok panas (konduksi), angin darat-laut (konveksi), matahari (radiasi)',
+            ],
+            [
+              'Bimetal & Anomali Air',
+              'Rumus & Sifat:\nΔL = L₀·α·ΔT ; Anomali air pada suhu 0°C hingga 4°C.',
+              'Ciri Khusus:\n1. Bimetal panas -> melengkung ke α KECIL.\n2. Air 0–4°C dipanaskan malah menyusut; paling rapat di 4°C.',
+              'Es mengapung di danau, air dasar tetap 4°C melindungi ikan',
+            ],
           ],
         },
       ],
@@ -192,57 +252,77 @@ export const ipaSubject: SubjectData = {
             'ΔT = 75 - 25 = 50°C. Kalor Q = 2 × 4.200 × 50 = 420.000 Joule (420 kJ).',
         },
         {
-          caseTitle: 'Prinsip Kerja Keping Bimetal',
+          caseTitle: 'Prinsip Kerja Keping Bimetal & Termos',
           exampleText:
             'Kuningan (koefisien muai lebih besar) dikeling bersama besi (koefisien muai lebih kecil) lalu dipanaskan.',
           sasApplication:
             'Saat dipanaskan, bimetal melengkung ke arah besi (koefisien muai lebih kecil) sehingga memutus arus setrika otomatis.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 3: Bimetal & Rumus Kalor',
+      goldenRuleTitle: 'Kaidah Emas Bab 3: Bimetal, Asas Black, & Anomali Air',
       goldenRuleText:
-        'Saat dipanaskan, keping bimetal melengkung ke arah logam berkoefisien muai LEBIH KECIL; saat didinginkan melengkung ke arah yang lebih besar. Rumus suhu SI: K = °C + 273.',
+        'Aturan Utama:\n1. Bimetal dipanaskan melengkung ke logam berkoefisien α LEBIH KECIL.\n2. Asas Black: Q lepas = Q terima ; Kelvin = °C + 273.\n3. Air terpadat/terberat berada pada suhu 4°C (anomali air).',
     },
     {
       id: 'bab-4',
       number: 4,
       title: 'Gerak dan Gaya',
-      subtitle: 'Jarak vs Perpindahan, Kelajuan, Percepatan, Resultan Gaya, dan Hukum I–III Newton',
+      subtitle: 'Jarak vs Perpindahan, GLB vs GLBB (Grafik & Ticker Timer), Gaya Sentuh-Tak Sentuh, & Hukum Newton',
       summary:
-        'Benda dikatakan bergerak apabila kedudukannya berubah terhadap suatu titik acuan. Perubahan keadaan gerak benda dipengaruhi oleh gaya sesuai tiga Hukum Newton.',
+        'Benda bergerak relatif terhadap titik acuan. Siswa membedakan jarak dengan perpindahan, membaca pola grafik dan pita ketik GLB vs GLBB, mengenal gaya sentuh-tak sentuh & gesek statis-kinetis, serta menerapkan Hukum I–III Newton.',
       numberedPoints: [
         {
           heading: '1. Gerak Bersifat Relatif, Jarak (Skalar), dan Perpindahan (Vektor)',
           detail:
-            'Benda dikatakan bergerak apabila kedudukannya berubah terhadap suatu titik acuan sehingga gerak bersifat relatif. Jarak adalah panjang seluruh lintasan yang dilalui benda tanpa arah (besaran skalar), sedangkan perpindahan adalah perubahan posisi lurus dari titik awal ke titik akhir beserta arahnya (besaran vektor, untuk gerak tegak lurus utara-timur dihitung memakai rumus Pythagoras).',
+            'Pengertian & Perbedaan:\n1. Gerak Bersifat Relatif: bergantung titik acuan yang dipilih.\n2. Jarak (Skalar): panjang seluruh lintasan yang ditempuh tanpa melihat arah.\n3. Perpindahan (Vektor): perubahan posisi lurus dari titik awal ke titik akhir beserta arahnya (jika tegak lurus timur-utara dihitung dengan Pythagoras).',
         },
         {
-          heading: '2. Kelajuan, Kecepatan, GLB vs GLBB, dan Percepatan',
+          heading: '2. Kelajuan, Kecepatan, GLB vs GLBB (Grafik & Ticker Timer)',
           detail:
-            'Kelajuan rata-rata v = s / t (m/s; ingat 36 km/jam = 10 m/s). Gerak Lurus Beraturan (GLB) memiliki kecepatan tetap (percepatan 0, jarak titik pita ketik sama rata), sedangkan Gerak Lurus Berubah Beraturan (GLBB) memiliki percepatan tetap: a = (vt - v0) / t (m/s²), baik GLBB dipercepat (benda jatuh bebas) maupun GLBB diperlambat (bola dilempar ke atas atau kendaraan direm).',
+            'Rumus & Perbedaan:\n1. Kelajuan rata-rata: v = s / t (ingat 36 km/jam = 10 m/s).\n2. GLB (Gerak Lurus Beraturan): kecepatan konstan (a = 0); jarak titik pita ticker timer sama rata; grafik v-t berupa garis mendatar.\n3. GLBB (Gerak Lurus Berubah Beraturan): percepatan tetap a = (vt - v0) / t; titik pita makin renggang (dipercepat, misal benda jatuh) atau makin rapat (diperlambat, misal bola dilempar ke atas); grafik v-t miring naik/turun.',
         },
         {
-          heading: '3. Gaya, Massa vs Gaya Berat (w = m·g), Resultan Gaya, & Gaya Gesek',
+          heading: '3. Gaya Sentuh vs Tak Sentuh, Gaya Gesek Statis vs Kinetis, & Berat',
           detail:
-            'Gaya adalah tarikan atau dorongan (newton, N). Bedakan massa (m dalam kg, tetap di mana pun) dengan gaya berat (w = m · g dalam N, bergantung percepatan gravitasi). Resultan gaya searah dijumlahkan (R = F1 + F2), sedangkan gaya berlawanan dikurangkan (R = |F1 - F2|). Gaya gesek berlawanan arah gerak: ada yang menguntungkan (alur kasar ban & sol sepatu agar tidak tergelincir) dan merugikan (ausnya mesin sehingga perlu pelumas).',
+            'Jenis Gaya & Resultan:\n1. Gaya Sentuh: butuh sentuhan langsung (gaya otot, gesek, pegas, normal).\n2. Gaya Tak Sentuh: bekerja tanpa bersentuhan (gaya gravitasi, magnet, listrik statis).\n3. Gaya Gesek: statis (menahan benda saat masih diam) vs kinetis (saat benda sudah bergerak); menguntungkan (ban beralur) vs merugikan (ausnya mesin).\n4. Massa (m dalam kg, tetap di mana pun) vs Berat (w = m · g dalam N, ikut gravitasi). Resultan searah = F1 + F2; berlawanan = |F1 - F2|.',
         },
         {
           heading: '4. Hukum I, II, dan III Newton tentang Gerak',
           detail:
-            'Hukum I Newton (Inersia/Kelembaman, ΣF = 0): benda diam tetap diam dan benda bergerak lurus beraturan tetap bergerak selama resultan gaya nol (contoh: penumpang terdorong ke depan saat bus direm mendadak). Hukum II Newton (a = ΣF / m atau ΣF = m · a): percepatan sebanding dengan resultan gaya dan berbanding terbalik dengan massa. Hukum III Newton (F aksi = -F reaksi): tiap gaya aksi memicu gaya reaksi sama besar berlawanan arah pada dua benda berbeda (perenang mendorong dinding kolam ke belakang, tubuh meluncur ke depan).',
+            'Bunyi & Contoh Nyata:\n1. Hukum I Newton (Inersia/Kelembaman, ΣF = 0): benda mempertahankan keadaannya (penumpang terdorong ke depan saat bus direm mendadak).\n2. Hukum II Newton (ΣF = m · a): percepatan sebanding resultan gaya dan berbanding terbalik dengan massa.\n3. Hukum III Newton (F aksi = -F reaksi): tiap aksi menimbulkan reaksi sama besar berlawanan arah pada dua benda berbeda (mendayung perahu ke belakang, perahu melaju ke depan).',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Kinematika Gerak & Tiga Hukum Newton (Bab 4)',
-          caption: 'Perbedaan jarak vs perpindahan, GLB vs GLBB, resultan gaya, dan bunyi ketiga Hukum Newton.',
+          title: 'Tabel Kinematika GLB-GLBB, Jenis Gaya, & Tiga Hukum Newton (Bab 4)',
+          caption: 'Perbedaan jarak vs perpindahan, grafik & ticker timer GLB/GLBB, gaya sentuh/tak sentuh, dan Hukum Newton.',
           illustrationType: 'gerak',
           headers: ['Konsep Gerak & Gaya', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Rumus', 'Contoh Nyata & Trik Ujian SAS'],
           rows: [
-            ['Jarak vs Perpindahan', 'Jarak = panjang lintasan (skalar); Perpindahan = posisi lurus awal-akhir (vektor)', 'Jika jalan 4 m ke timur lalu 3 m ke utara: Jarak = 7 m; Perpindahan = 5 m', 'Menghitung perpindahan tegak lurus memakai rumus Pythagoras'],
-            ['GLB vs GLBB', 'GLB kecepatan tetap (a = 0); GLBB percepatan tetap: a = (vt - v0) / t', 'Pita ticker timer GLB berjarak titik sama; GLBB jarak titik makin renggang/rapat', 'Mobil melaju stabil di tol (GLB); buah kelapa jatuh bebas (GLBB dipercepat)'],
-            ['Massa vs Gaya Berat', 'Massa (kg) besaran tetap; Berat w = m · g (Newton) bergantung gravitasi', 'Gaya tarikan/dorongan; resultan searah dijumlahkan, berlawanan dikurangkan', 'Massa di bumi & bulan sama (50 kg); berat di bulan 1/6 berat di bumi'],
-            ['Tiga Hukum Newton', 'Hukum I (ΣF=0, inersia); Hukum II (ΣF=m·a); Hukum III (F aksi = -F reaksi)', 'Inersia = benda pertahankan keadaan; percepatan sebanding gaya terbalik massa', 'Penumpang terdorong ke depan saat bus direm mendadak = Hukum I Newton'],
+            [
+              'Jarak vs Perpindahan',
+              'Pengertian:\nJarak = panjang seluruh lintasan (skalar); Perpindahan = selisih posisi lurus awal-akhir (vektor).',
+              'Cara Hitung:\n1. Lurus berbalik: Jarak = s1 + s2; Perpindahan = |s1 - s2|.\n2. Tegak lurus: Perpindahan = √(a² + b²).',
+              'Jalan 4 m timur lalu 3 m utara -> Jarak = 7 m; Perpindahan = 5 m',
+            ],
+            [
+              'GLB vs GLBB (Ticker Timer)',
+              'Pengertian:\nGLB berkecepatan tetap (a = 0); GLBB berkecepatan berubah beraturan (a tetap).',
+              'Ciri Pita & Grafik v-t:\n1. GLB: jarak titik sama rata; grafik v-t mendatar.\n2. GLBB dipercepat: titik makin renggang; grafik v-t miring naik.\n3. GLBB diperlambat: titik makin rapat; grafik v-t miring turun.',
+              'Melaju stabil di jalan tol (GLB); kelapa jatuh bebas (GLBB dipercepat)',
+            ],
+            [
+              'Gaya Sentuh, Tak Sentuh & Berat',
+              'Pengertian:\nTarikan/dorongan beserta massa (tetap) vs berat (w = m · g).',
+              'Jenis & Sifat:\n1. Sentuh: otot, gesek statis/kinetis, pegas.\n2. Tak sentuh: gravitasi, magnet, listrik.\n3. Resultan searah dijumlah, berlawanan dikurang.',
+              'Massa di bumi & bulan sama (50 kg); berat di bulan jadi 1/6-nya',
+            ],
+            [
+              'Tiga Hukum Newton',
+              'Rumus & Pengertian:\nHukum I (ΣF = 0); Hukum II (ΣF = m · a); Hukum III (F aksi = -F reaksi).',
+              'Aplikasi:\n1. Hukum I: kelembaman benda pertahankan gerak/diam.\n2. Hukum II: a = ΣF / m.\n3. Hukum III: bekerja pada DUA benda berbeda.',
+              'Penumpang terdorong saat bus direm (Hk I); mendayung perahu (Hk III)',
+            ],
           ],
         },
       ],
@@ -262,9 +342,9 @@ export const ipaSubject: SubjectData = {
             'Resultan gaya ΣF = 40 - 10 = 30 N ke kanan. Percepatan a = ΣF / m = 30 / 15 = 2 m/s².',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 4: Bedakan Jarak vs Perpindahan & Hukum Newton',
+      goldenRuleTitle: 'Kaidah Emas Bab 4: Jarak vs Perpindahan, GLB/GLBB, & Hukum Newton',
       goldenRuleText:
-        'Jarak = jumlah seluruh lintasan; Perpindahan = selisih posisi awal ke akhir. Ingat: Hukum I = kelembaman (rem mendadak), Hukum II = F = m · a, Hukum III = aksi-reaksi.',
+        'Aturan Utama:\n1. Jarak = total panjang lintasan; Perpindahan = selisih posisi lurus awal ke akhir.\n2. Hukum I = kelembaman (rem mendadak), Hukum II = ΣF = m · a, Hukum III = aksi-reaksi pada dua benda berbeda.',
     },
   ],
   questions: [

@@ -18,37 +18,57 @@ export const senimusikSubject: SubjectData = {
       id: 'bab-1',
       number: 1,
       title: 'Bernyanyi Solo (Teknik Vokal & Pernapasan)',
-      subtitle: 'Sikap Tubuh, Tiga Teknik Pernapasan, Artikulasi, Phrasering, Intonasi, dan Ekspresi Vokal',
+      subtitle: 'Sikap Tubuh, 3 Pernapasan, Artikulasi, Phrasering, Intonasi, Suara Kepala, & Ambitus Vokal',
       summary:
-        'Bernyanyi solo adalah penyajian vokal oleh satu orang penyanyi yang membutuhkan penguasaan organ pernapasan, ketepatan nada (intonasi), kejelasan pengucapan kata (artikulasi), pemenggalan kalimat lagu (phrasering), dan penghayatan ekspresi.',
+        'Bernyanyi solo memadukan sikap tubuh rileks, teknik pernapasan diafragma, ketepatan nada (intonasi), pengucapan (artikulasi), pemenggalan kalimat (phrasering), resonansi suara kepala/dada, vibrato, dan penghayatan ekspresi.',
       numberedPoints: [
         {
-          heading: '1. Tiga Jenis Pernapasan dalam Teknik Vokal',
+          heading: '1. Sikap Tubuh & Tiga Jenis Pernapasan dalam Teknik Vokal',
           detail:
-            'Bernyanyi membutuhkan suplai udara stabil yang diatur tiga teknik pernapasan: (a) Pernapasan Bahu (mengangkat bahu, kapasitas udara sangat pendek sehingga cepat lelah); (b) Pernapasan Dada (mengisi rongga dada atas, napas kurang stabil untuk nada panjang); dan (c) Pernapasan Diafragma (otot diafragma di bawah rongga dada mengembang menekan perut ke luar saat menarik napas, paling ideal karena menghasilkan kapasitas udara besar dan suara mantap tanpa ketegangan leher).',
+            'Sikap Tubuh Bernyanyi:\n1. Berdiri tegak rileks, kedua kaki dibuka selebar bahu, pandangan ke depan, bahu tidak kaku.\n\nTiga Jenis Pernapasan:\n1. Pernapasan Bahu: mengangkat bahu, kapasitas udara sangat pendek -> cepat lelah.\n2. Pernapasan Dada: mengisi rongga dada atas -> napas kurang stabil untuk nada panjang.\n3. Pernapasan Diafragma: otot sekat perut mengembang saat menarik napas -> PALING IDEAL karena kapasitas udara besar dan suara mantap.',
         },
         {
-          heading: '2. Teknik Vokal Inti: Intonasi, Artikulasi, Phrasering, & Resonansi',
+          heading: '2. Intonasi, Artikulasi, Phrasering, Resonansi (Suara Kepala), & Vibrato',
           detail:
-            'Intonasi adalah ketepatan tinggi rendahnya bunyi nada agar tidak fals (sumbang). Artikulasi adalah kejelasan pengucapan huruf hidup (vokal a-i-u-e-o) dan huruf mati (konsonan) dengan bentuk mulut tepat. Phrasering adalah aturan pemenggalan kalimat lagu yang benar agar pesan lirik utuh dan tempat ambil napas tepat. Resonansi adalah pemantulan suara pada rongga dada, mulut, atau kepala agar suara bulat bergema. Sikap tubuh bernyanyi yang baik adalah berdiri tegak rileks, kaki dibuka selebar bahu, pandangan lurus, dan bahu tidak kaku.',
+            'Lima Unsur Teknik Vokal:\n1. Intonasi: ketepatan tinggi rendahnya bunyi nada agar tidak sumbang/fals.\n2. Artikulasi: kejelasan pengucapan huruf vokal (a-i-u-e-o) dan konsonan dengan bentuk mulut tepat.\n3. Phrasering: pemenggalan kalimat lagu secara tepat agar keutuhan makna lirik terjaga.\n4. Resonansi (Dada, Mulut, & Suara Kepala/Head Voice): pemantulan bunyi di rongga kepala menghasilkan nada tinggi yang ringan dan merdu.\n5. Vibrato & Improvisasi Ringan: getaran halus teratur pada akhir nada panjang dan variasi hiasan melodi wajar.',
         },
         {
           heading: '3. Wilayah Suara Manusia (Ambitus) & Penampilan Solo',
           detail:
-            'Berdasarkan ambitus (jangkauan nada), suara wanita dewasa dibagi menjadi Sopran (tinggi), Mezzo-sopran (sedang), dan Alto (rendah); suara pria dewasa dibagi menjadi Tenor (tinggi), Bariton (sedang), dan Bas (rendah); sedangkan suara anak-anak SMP awal umumnya masih masuk kategori suara tinggi anak dan rendah anak. Selain teknik vokal, penyanyi solo memadukan ekspresi wajah dan gestur wajar sesuai karakter lagu.',
+            'Klasifikasi Ambitus Suara Dewasa:\n1. Wanita: Sopran (tinggi), Mezzo-sopran (sedang), dan Alto (rendah).\n2. Pria: Tenor (tinggi), Bariton (sedang), dan Bas (rendah).\n3. Anak-Anak SMP Awal: suara tinggi anak dan suara rendah anak sebelum masa perubahan suara (mutasi).\n4. Penampilan Solo: memadukan teknik vokal dengan ekspresi wajah dan gestur alami sesuai karakter lagu.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Teknik Vokal Solo, Pernapasan, & Wilayah Suara (Bab 1)',
-          caption: 'Tiga teknik pernapasan, intonasi, artikulasi, phrasering, dan pembagian ambitus suara manusia.',
+          title: 'Tabel Teknik Vokal Solo, Pernapasan, Resonansi, & Ambitus (Bab 1)',
+          caption: 'Tiga teknik pernapasan, intonasi, artikulasi, phrasering, suara kepala/vibrato, dan pembagian ambitus.',
           illustrationType: 'musik',
           headers: ['Konsep Vokal Solo', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Kaidah', 'Contoh Nyata & Trik Ujian SAS'],
           rows: [
-            ['Pernapasan Diafragma', 'Pernapasan ideal memanfaatkan sekat rongga badan (diafragma)', 'Rongga perut mengembang saat tarik napas, bahu tidak naik kaku; udara banyak & stabil', 'Latihan desis "sss..." selama 12 ketukan menjaga kestabilan nada panjang'],
-            ['Intonasi & Artikulasi', 'Intonasi = ketepatan tinggi nada; Artikulasi = kejelasan pengucapan lirik', 'Intonasi mencegah nada sumbang/fals; Artikulasi melatih bentuk mulut vokal a-i-u-e-o', 'Latihan solmisasi do-re-mi (intonasi); membuka mulut bulat melafalkan lirik (artikulasi)'],
-            ['Phrasering & Resonansi', 'Phrasering = pemenggalan kalimat lagu; Resonansi = gema rongga tubuh', 'Napas diambil di jeda antarkalimat (tidak memotong kata di tengah); suara bulat bergema', 'Mengambil napas setelah kata "Indonesia tanah airku", bukan di tengah kata'],
-            ['Ambitus Suara Manusia', 'Jangkauan nada terendah hingga tertinggi yang dapat dicapai penyanyi', 'Wanita: Sopran (tinggi), Mezzo-sopran, Alto (rendah); Pria: Tenor (tinggi), Bariton, Bas', 'Penyanyi solo memilih nada dasar lagu sesuai jangkauan ambitus pita suaranya'],
+            [
+              'Pernapasan Diafragma',
+              'Pengertian:\nPernapasan terbaik penyanyi memakai sekat rongga perut/diafragma.',
+              'Ciri-Ciri:\n1. Perut mengembang saat tarik napas, bahu tetap rileks turun.\n2. Menampung udara paling banyak dan stabil.',
+              'Latihan desis "sss..." selama 12 ketukan menjaga nada panjang tidak goyah',
+            ],
+            [
+              'Intonasi & Artikulasi',
+              'Pengertian:\nKetepatan tinggi nada (intonasi) dan kejelasan pelafalan kata (artikulasi).',
+              'Perbedaan:\n1. Intonasi mencegah suara fals.\n2. Artikulasi melatih bentuk mulut vokal a-i-u-e-o dan konsonan.',
+              'Solmisasi do-re-mi (intonasi) vs buka mulut bulat melafalkan lirik (artikulasi)',
+            ],
+            [
+              'Phrasering, Resonansi & Vibrato',
+              'Pengertian:\nPemenggalan kalimat (phrasering), gema rongga kepala, dan getaran nada (vibrato).',
+              'Aturan:\n1. Napas diambil di jeda kalimat (tidak potong kata).\n2. Suara kepala (head voice) membantu nada tinggi tetap nyaring ringan.',
+              'Mengambil napas setelah "Indonesia tanah airku", bukan di tengah kata',
+            ],
+            [
+              'Ambitus Suara Manusia',
+              'Pengertian:\nJangkauan wilayah nada terendah hingga tertinggi penyanyi.',
+              'Pembagian:\n1. Wanita: Sopran (tinggi), Mezzo-sopran (sedang), Alto (rendah).\n2. Pria: Tenor (tinggi), Bariton (sedang), Bas (rendah).',
+              'Memilih nada dasar lagu yang pas dengan jangkauan suara penyanyi solo',
+            ],
           ],
         },
       ],
@@ -70,43 +90,63 @@ export const senimusikSubject: SubjectData = {
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 1: Diafragma, Intonasi, Artikulasi, & Phrasering',
       goldenRuleText:
-        'Pernapasan terbaik bernyanyi = Diafragma (bukan bahu). Intonasi = ketepatan nada. Artikulasi = kejelasan ucapan kata. Phrasering = pemenggalan kalimat lagu yang tepat.',
+        'Aturan Utama:\n1. Pernapasan terbaik bernyanyi = Diafragma (bukan bahu).\n2. Intonasi = tepat nada; Artikulasi = jelas kata; Phrasering = penggal kalimat lagu yang benar; Head voice = suara kepala untuk nada tinggi.',
     },
     {
       id: 'bab-2',
       number: 2,
       title: 'Bermain Alat Musik Sederhana',
-      subtitle: 'Alat Musik Ritmis, Melodis, Harmonis, Sumber Bunyi, serta Membaca Notasi Angka & Balok',
+      subtitle: 'Fungsi Alat Musik, Sumber Bunyi, Notasi Angka & Notasi Balok Dasar, serta Birama 2/4–4/4',
       summary:
-        'Permainan alat musik sederhana di kelas VII melatih kepekaan ritme, melodi, dan harmoni menggunakan instrumen sekolah seperti pianika, rekorder, gitar, maupun alat musik tradisional Nusantara dan perkusi ritmis.',
+        'Permainan alat musik sederhana melatih kepekaan ritme, melodi, dan harmoni dengan mengenal fungsi instrumen, klasifikasi sumber bunyi Hornbostel-Sachs, pembacaan notasi angka, nilai ketukan notasi balok, serta tanda birama.',
       numberedPoints: [
         {
           heading: '1. Pengelompokan Alat Musik Berdasarkan Fungsi Musikalnya',
           detail:
-            'Berdasarkan fungsinya dalam sajian musik, alat musik terbagi tiga: (a) Alat Musik Ritmis (tidak memiliki nada melodis tertentu, berfungsi mengatur tempo, ketukan, dan irama — contoh: kendang, tamborin, triangel, marakas, tifa, ketipung); (b) Alat Musik Melodis (menghasilkan rangkaian nada do-re-mi untuk membawakan melodi utama lagu — contoh: pianika, rekorder, suling, saron gamelan, biola, seruling bambu); dan (c) Alat Musik Harmonis (memainkan paduan beberapa nada sekaligus/akor sebagai pengiring — contoh: gitar, piano/keyboard, ukulele, sasando, angklung).',
+            'Tiga Fungsi Alat Musik:\n1. Alat Musik Ritmis (tak bernada tetap, mengatur tempo/ketukan): kendang, tamborin, triangel, marakas, tifa.\n2. Alat Musik Melodis (membawakan rangkaian melodi utama do-re-mi): pianika, rekorder, suling, saron gamelan, biola.\n3. Alat Musik Harmonis (memainkan paduan nada/akor pengiring): gitar, piano/keyboard, ukulele, sasando, angklung.',
         },
         {
-          heading: '2. Pengelompokan Berdasarkan Sumber Bunyi (Hornbostel-Sachs)',
+          heading: '2. Pengelompokan Sumber Bunyi (Hornbostel-Sachs)',
           detail:
-            'Menurut sumber bunyinya, instrumen diklasifikasikan menjadi: Idiofon (badan alat bergetar sendiri seperti angklung, saron, triangel, gong), Membranofon (selaput kulit/membran dipukul seperti kendang Jawa, rebana, drum), Kordofon (dawai/senar dipetik atau digesek seperti gitar, kecapi, biola, sasando), Aerofon (getaran kolom udara yang ditiup seperti rekorder, pianika, suling), dan Elektrofon (sumber bunyi listrik seperti kibor elektrik).',
+            'Lima Sumber Bunyi Instrumen:\n1. Idiofon: badan alat bergetar sendiri (angklung, saron, triangel, gong).\n2. Membranofon: selaput kulit dipukul (kendang Jawa, rebana, drum).\n3. Kordofon: dawai/senar dipetik atau digesek (gitar, kecapi, biola, sasando).\n4. Aerofon: getaran kolom udara ditiup (rekorder, pianika, suling).\n5. Elektrofon: sumber bunyi listrik/elektronik (kibor elektrik).',
         },
         {
-          heading: '3. Membaca Notasi Angka, Nilai Ketukan, dan Birama',
+          heading: '3. Membaca Notasi Angka, Notasi Balok Dasar, & Tanda Birama',
           detail:
-            'Dalam notasi angka (1=do, 2=re, 3=mi, 4=fa, 5=sol, 6=la, 7=si), titik di atas angka menandakan oktaf tinggi, titik di bawah angka menandakan oktaf rendah, tanda titik setelah angka menambah 1 ketukan, garis mendatar di atas dua angka membagi nilai menjadi 1/2 ketukan, dan angka 0 menandakan tanda diam (istirahat). Tanda birama seperti 4/4 berarti setiap ruas birama berisi 4 ketukan, sedangkan 3/4 berisi 3 ketukan (biasa pada lagu berirama waltz atau lagu daerah bertempo 3 hitungan).',
+            'Notasi Angka (1=do s.d. 7=si):\n1. Titik di atas = oktaf tinggi; titik di bawah = oktaf rendah.\n2. Titik setelah angka = tambah 1 ketukan; garis atas dua angka = 1/2 ketuk; angka 0 = tanda diam.\n\nNotasi Balok Dasar (Nilai Ketukan dalam 4/4):\n1. Not Penuh (bulat kosong tanpa tangkai) = 4 ketukan.\n2. Not Setengah (bulat kosong bertangkai) = 2 ketukan.\n3. Not Seperempat (bulat penuh bertangkai) = 1 ketukan.\n4. Not Seperdelapan (bertangkai & 1 bendera) = 1/2 ketukan.\n\nTanda Birama Baku:\n1. 2/4 (2 ketukan/birama, ciri lagu mars cepat).\n2. 3/4 (3 ketukan/birama, ciri lagu waltz lembut).\n3. 4/4 (4 ketukan/birama, paling umum dipakai).',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Klasifikasi Alat Musik: Fungsi, Sumber Bunyi, & Notasi (Bab 2)',
-          caption: 'Tiga fungsi musik, klasifikasi sumber bunyi Hornbostel-Sachs, dan aturan tanda ketukan notasi angka.',
+          title: 'Tabel Klasifikasi Alat Musik, Notasi Angka & Balok, & Birama (Bab 2)',
+          caption: 'Tiga fungsi alat musik, 5 sumber bunyi, aturan notasi angka, serta nilai notasi balok dan birama.',
           illustrationType: 'musik',
           headers: ['Konsep Alat Musik', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Kaidah', 'Contoh Nyata & Trik Ujian SAS'],
           rows: [
-            ['Fungsi Ritmis, Melodis, Harmonis', 'Ritmis = pengatur tempo; Melodis = pembawa melodi nada; Harmonis = pengiring akor', 'Ritmis tak bernada tetap; Melodis nada do-re-mi; Harmonis paduan beberapa nada sekaligus', 'Ritmis: kendang/tamborin; Melodis: rekorder/pianika; Harmonis: gitar/ukulele'],
-            ['Sumber Bunyi (Hornbostel)', 'Klasifikasi asal getaran pembentuk suara pada instrumen musik', 'Aerofon (udara ditiup), Kordofon (senar/dawai), Membranofon (kulit), Idiofon (badan alat)', 'Aerofon: pianika/suling; Kordofon: gitar; Membranofon: kendang; Idiofon: angklung/triangel'],
-            ['Membaca Notasi Angka', 'Sistem penulisan nada memakai lambang angka 1 sampai 7 (1=do ... 7=si)', 'Titik atas = nada tinggi; titik bawah = rendah; titik kanan = tambah 1 ketuk; angka 0 = diam', 'Ruas birama | 5 3 . 0 | = sol (1 ketuk), mi (2 ketuk karena titik), diam (1 ketuk)'],
-            ['Teknik Penjarian Instrumen', 'Posisi penjarian tangan menutup lubang rekorder sopran atau tuts pianika', 'Tangan kiri pegang lubang atas (jempol + jari 1-2-3); tangan kanan lubang bawah', 'Bantalan ujung jari wajib menutup rapat lubang agar nada tidak melengking pecah'],
+            [
+              'Fungsi Ritmis, Melodis, Harmonis',
+              'Pengertian:\nPembagian instrumen sebagai pengatur irama, melodi, dan akor.',
+              'Perbedaan:\n1. Ritmis: ketukan tanpa nada (kendang, tamborin).\n2. Melodis: melodi lagu (rekorder, pianika).\n3. Harmonis: akor pengiring (gitar, ukulele).',
+              'Pianika mainkan melodi lagu, gitar mengiringi akor, kendang jaga tempo',
+            ],
+            [
+              'Sumber Bunyi (Hornbostel)',
+              'Pengertian:\nAsal getaran pembentuk bunyi pada instrumen musik.',
+              'Lima Jenis:\n1. Idiofon (badan alat): angklung, gong.\n2. Membranofon (kulit): kendang, rebana.\n3. Kordofon (senar): gitar, sasando.\n4. Aerofon (udara): rekorder, suling.\n5. Elektrofon (listrik).',
+              'Rekorder & pianika berbunyi dari getaran tiupan udara (Aerofon)',
+            ],
+            [
+              'Notasi Angka & Birama',
+              'Pengertian:\nLambang nada 1–7 serta pembagian jumlah ketukan tiap ruas birama.',
+              'Aturan Nilai:\n1. Titik belakang = +1 ketuk; angka 0 = tanda diam.\n2. Birama: 2/4 (2 ketuk), 3/4 (3 ketuk/waltz), 4/4 (4 ketuk).',
+              'Ruas 4/4 | 5 3 . 0 | = sol (1), mi (2 karena titik), diam (1)',
+            ],
+            [
+              'Nilai Notasi Balok Dasar',
+              'Pengertian:\nSimbol panjang pendek bunyi pada garis paranada.',
+              'Nilai dalam Birama 4/4:\n1. Not Penuh = 4 ketuk.\n2. Not Setengah = 2 ketuk.\n3. Not Seperempat = 1 ketuk.\n4. Not Seperdelapan (1 bendera) = 1/2 ketuk.',
+              'Satu not setengah (2 ketuk) setara dengan dua not seperempat (1+1)',
+            ],
           ],
         },
       ],
@@ -119,52 +159,72 @@ export const senimusikSubject: SubjectData = {
             'Nada sol (5) bernilai 1 ketuk, nada mi (3) diperpanjang titik menjadi 2 ketuk, dan angka 0 berarti berhenti 1 ketuk (total = 4 ketuk).',
         },
         {
-          caseTitle: 'Teknik Penjarian Rekorder & Pianika',
+          caseTitle: 'Teknik Penjarian Rekorder & Nilai Notasi Balok',
           exampleText:
-            'Saat memainkan rekorder sopran, tangan kiri memegang lubang bagian atas (ibu jari + jari 1, 2, 3) dan tangan kanan memegang lubang bawah.',
+            'Saat memainkan rekorder sopran, tangan kiri memegang lubang atas (ibu jari + jari 1, 2, 3), sementara pada partitur tertulis 1 not setengah dan 2 not seperempat.',
           sasApplication:
-            'Menutup lubang secara rapat sempurna dengan bantalan ujung jari mencegah suara melengking pecah.',
+            'Menutup lubang rapat dengan bantalan ujung jari mencegah nada pecah; 1 not setengah (2 ketuk) + 2 not seperempat (2 ketuk) pas mengisi birama 4/4.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 2: Fungsi Alat Musik & Nilai Ketukan',
+      goldenRuleTitle: 'Kaidah Emas Bab 2: Fungsi Alat Musik & Nilai Not Angka/Balok',
       goldenRuleText:
-        'Ritmis = ketukan/irama (kendang, tamborin); Melodis = melodi nada (rekorder, pianika); Harmonis = akor pengiring (gitar, ukulele). Titik di belakang not angka = perpanjangan nada; angka 0 = tanda diam.',
+        'Aturan Utama:\n1. Ritmis = irama (kendang/tamborin); Melodis = melodi (rekorder/pianika); Harmonis = akor (gitar).\n2. Not balok 4/4: penuh = 4, setengah = 2, seperempat = 1, seperdelapan = 1/2 ketuk; angka 0 = diam.',
     },
     {
       id: 'bab-3',
       number: 3,
-      title: 'Bernyanyi Bersama (Unisono & Vokal Grup/Paduan Suara)',
-      subtitle: 'Menyanyi Unisono, Paduan Suara Kanon & Dua Suara, Dinamika, Tempo, dan Ansambel Sekolah',
+      title: 'Bernyanyi Bersama & Ansambel Musik',
+      subtitle: 'Unisono, Kanon, Paduan Suara, Dinamika, Tempo, Pola Aba-Aba Dirigen, & Ansambel Sejenis vs Campuran',
       summary:
-        'Bernyanyi bersama menuntut kekompakan tempo, kesamaan dinamika, keseimbangan volume suara antarteman, dan kepekaan terhadap aba-aba dirigen (konduktor).',
+        'Bernyanyi bersama dan bermain ansambel menuntut kekompakan menyanyi unisono/kanon, pengendalian dinamika dan tempo, kepatuhan pada pola aba-aba dirigen, serta harmoni ansambel sejenis maupun campuran.',
       numberedPoints: [
         {
-          heading: '1. Pengertian Bernyanyi Unisono vs Bernyanyi Kanon & Banyak Suara',
+          heading: '1. Bernyanyi Unisono, Kanon, dan Banyak Suara (SATB)',
           detail:
-            'Bernyanyi secara unisono (satu suara) adalah bernyanyi bersama-sama dalam satu kesatuan melodi pokok yang sama oleh banyak orang, misalnya saat menyanyikan lagu wajib atau lagu daerah Jawa Timur "Rek Ayo Rek" bersama satu kelas. Sebaliknya, vokal grup atau paduan suara membagi suara ke dalam beberapa lapis harmoni (2 suara, 3 suara, atau 4 suara SATB: Sopran, Alto, Tenor, Bas). Bentuk peralihan menuju banyak suara yang mudah dipraktikkan siswa SMP ialah bernyanyi kanon, yaitu dua kelompok atau lebih menyanyikan lagu yang sama secara susul-menyusul pada ketukan tertentu.',
+            'Perbedaan Bentuk Penyajian:\n1. Unisono: bernyanyi bersama-sama dalam SATU melodi pokok yang sama (contoh: menyanyikan lagu "Rek Ayo Rek" bersama satu kelas).\n2. Kanon: dua kelompok atau lebih menyanyikan lagu sama secara susul-menyusul pada ketukan berbeda.\n3. Paduan Suara / Vokal Grup: membagi harmoni menjadi 2, 3, atau 4 suara (SATB: Sopran, Alto, Tenor, Bas).',
         },
         {
           heading: '2. Dinamika dan Tempo sebagai Penjaga Kekompakan',
           detail:
-            'Dinamika adalah keras lembutnya bunyi lagu untuk menumbuhkan kesan emosional: piano/p (lembut), mezzo-forte/mf (agak keras), forte/f (keras/lantang), crescendo (makin lama makin keras), dan decrescendo (makin lama makin lembut). Tempo adalah cepat lambatnya lagu: Largo/Lento (sangat lambat khidmat), Andante (sedang seperti orang berjalan), Moderato (sedang mantap), Allegro (cepat riang), dan Vivace/Presto (sangat cepat).',
+            'Tanda Dinamika (Keras-Lembut Suara):\n1. piano (p) = lembut; mezzo-forte (mf) = agak keras; forte (f) = keras lantang; fortissimo (ff) = sangat keras.\n2. Crescendo (<) = makin lama makin keras.\n3. Decrescendo (>) = makin lama makin lembut.\n\nTanda Tempo (Cepat-Lambat Lagu):\n1. Largo / Lento: sangat lambat dan khidmat.\n2. Andante: sedang seperti orang berjalan santai.\n3. Moderato: sedang mantap.\n4. Allegro: cepat riang.\n5. Vivace / Presto: sangat cepat.',
         },
         {
-          heading: '3. Peran Dirigen (Konduktor) & Ansambel Campuran Sederhana',
+          heading: '3. Pola Aba-Aba Dirigen & Ansambel Sejenis vs Campuran',
           detail:
-            'Dalam sajian bersama maupun ansambel musik campuran (gabungan alat ritmis, melodis, harmonis, dan vokal), seorang dirigen bertugas memberi aba-aba masuk lagu (insetting), menjaga kestabilan tempo, mengisyaratkan perubahan dinamika, serta memberi tanda berakhirnya lagu secara serempak.',
+            'Tugas & Pola Gerak Dirigen (Konduktor):\n1. Memberi aba-aba masuk (insetting), menjaga tempo, mengisyaratkan dinamika, dan menutup lagu bersama.\n2. Pola gerakan birama: 2/4 (turun–naik), 3/4 (segitiga: turun–kanan–naik), 4/4 (turun–kiri–kanan–naik).\n\nPerbedaan Jenis Ansambel Sekolah:\n1. Ansambel Sejenis: dimainkan oleh satu jenis/kelompok alat musik saja (misalnya ansambel rekorder saja atau angklung saja).\n2. Ansambel Campuran: perpaduan berbagai jenis alat musik ritmis, melodis, harmonis, dan vokal secara bersamaan.',
         },
       ],
       visualTables: [
         {
-          title: 'Tabel Sajian Bernyanyi Bersama, Dinamika, & Tempo Musik (Bab 3)',
-          caption: 'Perbedaan unisono vs kanon vs paduan suara, simbol perubahan dinamika, dan tanda tempo baku.',
+          title: 'Tabel Unisono, Dinamika-Tempo, Dirigen, & Jenis Ansambel (Bab 3)',
+          caption: 'Perbedaan unisono vs kanon, tanda dinamika & tempo, pola aba-aba dirigen, dan ansambel sejenis vs campuran.',
           illustrationType: 'musik',
           headers: ['Konsep Musik Bersama', 'Pengertian Baku (Buku Kemendikbud)', 'Ciri-Ciri Karakteristik / Kaidah', 'Contoh Nyata & Trik Ujian SAS'],
           rows: [
-            ['Unisono & Kanon', 'Unisono = bernyanyi bersama 1 melodi suara; Kanon = bernyanyi susul-menyusul', 'Unisono seluruh kelas menyanyikan nada sama kompak; Kanon berselisih ketukan', 'Menyanyi lagu daerah "Rek Ayo Rek" bersama (unisono); lagu kanon susul 2 bar'],
-            ['Dinamika (p, mf, f)', 'Keras lembutnya bunyi suara untuk mengungkapkan rasa emosi lagu', 'p (piano, lembut), mf (agak keras), f (forte, keras lantang), ff (fortissimo)', 'Bagian refrain lagu perjuangan dinyanyikan forte (keras bersemangat)'],
-            ['Crescendo & Decrescendo', 'Tanda perubahan keras-lembut bunyi secara berangsur-angsur', 'Crescendo (<) makin lama makin keras; Decrescendo (>) makin lama makin lembut', 'Aba-aba tangan dirigen mengembang ke atas mengisyaratkan crescendo'],
-            ['Tempo Lagu (Largo, Andante, Allegro)', 'Ukuran kecepatan ketukan irama dalam memainkan atau menyanyikan lagu', 'Largo (sangat lambat khidmat), Andante (sedang langkah jalan), Allegro (cepat riang)', 'Lagu nasional hening cipta bertempo Largo; lagu mars bertempo Allegro'],
+            [
+              'Unisono vs Kanon vs Paduan Suara',
+              'Pengertian:\nBernyanyi 1 melodi bersama (unisono), susul-menyusul (kanon), dan pecah suara (SATB).',
+              'Perbedaan:\n1. Unisono: seluruh penyanyi nada sama serempak.\n2. Kanon: lagu sama dimulai berselisih beberapa ketukan.\n3. Paduan suara: Sopran, Alto, Tenor, Bas.',
+              'Menyanyi lagu daerah "Rek Ayo Rek" bersama satu kelas = Unisono',
+            ],
+            [
+              'Dinamika (p, mf, f, <, >)',
+              'Pengertian:\nKeras lembutnya volume lagu untuk menumbuhkan emosi musik.',
+              'Tanda & Arti:\n1. p (lembut), mf (agak keras), f (keras lantang).\n2. Crescendo (<) makin keras; Decrescendo (>) makin lembut.',
+              'Tangan dirigen mengembang ke atas mengisyaratkan crescendo',
+            ],
+            [
+              'Tempo & Pola Aba-Aba Dirigen',
+              'Pengertian:\nKecepatan ketukan lagu dan arah gerakan tangan dirigen sesuai birama.',
+              'Daftar Tempo & Pola:\n1. Largo (sangat lambat), Andante (sedang), Allegro (cepat).\n2. Pola 3/4 membentuk segitiga; 4/4 turun-kiri-kanan-naik.',
+              'Lagu hening cipta bertempo Largo; lagu mars semangat bertempo Allegro',
+            ],
+            [
+              'Ansambel Sejenis vs Campuran',
+              'Pengertian:\nBermain musik bersama memakai alat seragam vs gabungan beragam instrumen.',
+              'Perbedaan:\n1. Sejenis: satu macam instrumen (ansambel gitar saja / rekorder saja).\n2. Campuran: paduan ritmis, melodis, dan harmonis.',
+              'Kolaborasi pianika, gitar, tamborin, dan drum di pentas kelas = Ansambel Campuran',
+            ],
           ],
         },
       ],
@@ -177,16 +237,16 @@ export const senimusikSubject: SubjectData = {
             'Teknik susul-menyusul yang menghasilkan harmoni dua lapis ini disebut bernyanyi kanon.',
         },
         {
-          caseTitle: 'Membaca Isyarat Tangan Dirigen',
+          caseTitle: 'Membaca Isyarat Dirigen & Ansambel Campuran',
           exampleText:
-            'Saat dirigen mengangkat kedua tangan perlahan sambil melebarkan gerakan, penyanyi di kelas VII-B serempak menaikkan volume suara.',
+            'Dirigen menggerakkan tangan membentuk pola turun–kiri–kanan–naik sambil mengangkat lengan ke atas untuk mengarahkan gabungan pianika, gitar, dan tamborin.',
           sasApplication:
-            'Gerakan tangan mengembang ke atas mengisyaratkan dinamika crescendo (makin lama makin keras).',
+            'Pola turun-kiri-kanan-naik menandakan birama 4/4, gerakan ke atas mengisyaratkan crescendo, dan gabungan berbagai alat disebut ansambel campuran.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 3: Unisono, Kanon, Dinamika, & Tempo',
+      goldenRuleTitle: 'Kaidah Emas Bab 3: Unisono, Dinamika, Dirigen, & Ansambel',
       goldenRuleText:
-        'Unisono = menyanyi bersama 1 suara (melodi sama). Kanon = menyanyi lagu sama secara susul-menyusul. Dinamika = keras-lembut suara (p, f, crescendo). Tempo = cepat-lambat lagu (Largo, Andante, Allegro).',
+        'Aturan Utama:\n1. Unisono = 1 suara bersama; Kanon = susul-menyusul; Ansambel Sejenis = 1 jenis alat vs Campuran = paduan alat.\n2. Dinamika = keras-lembut (p, f, crescendo); Tempo = cepat-lambat (Largo, Andante, Allegro).',
     },
   ],
   questions: [
